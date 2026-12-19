@@ -5,6 +5,8 @@ written for Krita's Scripter (hard-coded paths, globals at the top). This
 wrapper runs that exact script unchanged, only overriding its top-level
 settings, so agents can render without the Krita GUI.
 
+Written with AI assistance (Claude Code); see AI-DISCLOSURE.md.
+
 Usage (see instructions/icon-generation.md, section 7):
 
     KRITA_SHADOW_ARGS='{"svgFileName": "actions/zoom/zoom-original",

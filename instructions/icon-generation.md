@@ -1,5 +1,7 @@
 # Creating Luna icons: instructions for AI agents
 
+> Written with AI assistance (Claude Code); see AI-DISCLOSURE.md.
+
 Follow these steps to add or change an icon in this theme, a Windows XP
 "Luna" style icon set for KDE Plasma. Every rule here was checked against
 the repository's files (scripts, `.asl` shadow styles, `index.theme`, and
@@ -23,6 +25,7 @@ doesn't fit the task, stop and ask the human.
 6. Render 10 shadowed PNGs: render-icon.sh (section 7; downloads Krita if needed)
 7. Add alias symlinks if needed             (section 8)
 8. Check again with --png, then report      (sections 9, 10)
+9. Log the change in ai-icon-log.md         (section 11, required)
 ```
 
 What you must deliver for one icon:
@@ -33,6 +36,7 @@ What you must deliver for one icon:
 | `icons-svg/<svg-dir>/<name>.<S>.svg`: simplified variant for size S and below | only when section 6.4 calls for one |
 | `home/dot-local/icons/Luna/<S>x<S>/<context>/<icon-name>.png` for S = 512, 256, 128, 96, 64, 48, 32, 24, 22, 16 | all ten, rendered by `krita-shadow.py` (section 7) |
 | Relative symlinks for alias names | only if requested or obviously needed |
+| An entry in `instructions/ai-icon-log.md` | **always**, for every task that touches an icon (section 11) |
 
 Do **not** edit `index.theme`. All ten sizes × ten contexts are already
 declared. Edit it only to add a whole new context or size, and then edit
@@ -361,4 +365,49 @@ Include:
 - the `check-icon.py` output summary
 - how Krita was obtained (found or temporarily downloaded)
 - every file created or changed
+- the `ai-icon-log.md` entry and the disclosure markers added (section 11)
 - any deviation from this document, stated explicitly
+
+## 11. Log the change in `ai-icon-log.md`
+
+**Required.** Every AI task that creates, modifies, re-renders, aliases,
+renames or deletes an icon (SVG, PNG or symlink) must add an entry to
+[`instructions/ai-icon-log.md`](ai-icon-log.md). This includes small
+fixes and tasks that end with PNGs still to be rendered.
+
+- Write **one entry per task**, at the top of "Entries" (newest first),
+  using the template in that file. A task that touches several icons lists
+  them all in one entry.
+- Fill in every field. Write "none" for empty ones, and don't drop fields.
+- The entry is part of the change. Include it in the same change (and
+  commit, if asked to commit) as the icon files.
+- The log is **append-only**. Never edit or remove earlier entries. To
+  correct an earlier entry, add a new one that refers to it.
+- The task is not finished, and you must not report it as done, until the
+  entry exists. Mention the entry in your report (section 10).
+
+### 11.1 Disclose in the files and commits too
+
+The log is one of several disclosures. All of them are required (see
+[`AI-DISCLOSURE.md`](../AI-DISCLOSURE.md)):
+
+- **SVG marker.** Every SVG you create or edit carries this XML comment as
+  the first child of the root `<svg>` element. Inkscape keeps comments
+  when it saves.
+
+  ```xml
+  <!-- AI: created|modified by <tool> (<model>) on YYYY-MM-DD; see instructions/ai-icon-log.md -->
+  ```
+
+  On an existing SVG, keep any earlier markers and add a new line below
+  them.
+- **Check it:** run `python3 instructions/check-icon.py --ai <svg>…`. It
+  fails if the marker is missing.
+- **Commit trailer.** If asked to commit, end the message with a
+  trailer naming the tool and model, e.g.
+  `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` or
+  `Assisted-by: <tool> (<model>)`.
+- **Non-icon files.** AI-written scripts or docs get a
+  `Written with AI assistance (<tool>); see AI-DISCLOSURE.md` line near
+  the top and a row in `AI-DISCLOSURE.md`.
+

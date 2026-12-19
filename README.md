@@ -109,6 +109,10 @@ If anything goes wrong (like crashes) or you simply don't want it anymore do the
 # Known Issues
  - Emojis are removed from window titles. It causes crashes to Kwin. This a known QT [bug](https://bugreports.qt.io/browse/QTBUG-82311)
 
+# AI usage
+Parts of this repository were written with AI tools: the agent instructions and icon tooling under `instructions/`, plus `AGENTS.md` and `CLAUDE.md`. No theme assets or icons are AI-generated so far.
+Every use of AI is listed in [AI-DISCLOSURE.md](AI-DISCLOSURE.md), and every AI-made or AI-modified icon is logged in [instructions/ai-icon-log.md](instructions/ai-icon-log.md).
+
 # Attributions
  - Multiple assets were derived/modified from the [Expose](https://www.opencode.net/phob1an/expose) theme from Phob1an
  - Decorations were derived/modified from [XBoomer](https://github.com/efskap/XBoomer) from efskap

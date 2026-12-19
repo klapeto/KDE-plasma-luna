@@ -9,6 +9,8 @@ Examples:
     python3 instructions/check-icon.py icons-svg/places/folder-music.svg \
         icons-svg/places/folder-music.16.svg --png places/folder-music
 
+Written with AI assistance (Claude Code); see AI-DISCLOSURE.md.
+
 Exit status: 0 = no errors (warnings may still be printed), 1 = errors found.
 Needs: python3, Pillow (only for --png), inkscape (for the bounding-box check).
 """
@@ -72,13 +74,20 @@ def is_grey(hex_colour):
     return max(r, g, b) - min(r, g, b) <= 8
 
 
-def check_svg(path, palette):
+def check_svg(path, palette, require_ai=False):
     print(f"\n{os.path.relpath(path, ROOT)}")
     try:
         root = ET.parse(path).getroot()
     except ET.ParseError as e:
         err(f"not valid XML: {e}")
         return
+
+    if require_ai:
+        raw = open(path, encoding="utf-8", errors="ignore").read()
+        if re.search(r"<!--\s*AI:\s*(created|modified)\b.*?ai-icon-log\.md", raw, re.S):
+            ok("AI disclosure marker present")
+        else:
+            err("missing AI disclosure marker comment (icon-generation.md section 11.1)")
 
     # 1. Square canvas, width/height equal to the viewBox (else Inkscape
     #    exports a stretched or mis-scaled PNG).
@@ -194,6 +203,8 @@ def check_pngs(icon):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("svg", nargs="*", help="SVG master and/or size variants")
+    ap.add_argument("--ai", action="store_true",
+                    help="require the AI disclosure marker comment in each SVG (section 11.1)")
     ap.add_argument("--png", metavar="CONTEXT/NAME", action="append", default=[],
                     help="check the ten rendered PNGs, e.g. places/folder-music")
     args = ap.parse_args()
@@ -201,7 +212,7 @@ def main():
         ap.error("give at least one SVG or --png")
     palette = load_palette()
     for s in args.svg:
-        check_svg(os.path.abspath(s), palette)
+        check_svg(os.path.abspath(s), palette, args.ai)
     for icon in args.png:
         check_pngs(icon)
     print(f"\n{errors} error(s), {warnings} warning(s)")
