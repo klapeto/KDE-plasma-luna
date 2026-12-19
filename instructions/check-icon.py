@@ -9,7 +9,7 @@ Examples:
     python3 instructions/check-icon.py icons-svg/places/folder-music.svg \
         icons-svg/places/folder-music.16.svg --png places/folder-music
 
-Written with AI assistance (Claude Code); see AI-DISCLOSURE.md.
+Written with AI assistance (Claude Code, Claude Opus 5.5 / claude-opus-5-5); see AI-DISCLOSURE.md.
 
 Exit status: 0 = no errors (warnings may still be printed), 1 = errors found.
 Needs: python3, Pillow (only for --png), inkscape (for the bounding-box check).
@@ -19,6 +19,7 @@ import os
 import re
 import shutil
 import subprocess
+import tempfile
 import sys
 import math
 import xml.etree.ElementTree as ET
@@ -35,7 +36,8 @@ CONTENT = {16: 15, 22: 21, 24: 22, 32: 30, 48: 46, 64: 61, 96: 93,
            128: 122, 256: 246, 512: 496}
 SVG_NS = "{http://www.w3.org/2000/svg}"
 # Stroke width rule for 16x16 canvases (rendered px, after transforms).
-STROKE_16 = (0.25, 1.0)
+STROKE_16 = (0.25, 1.0)            # allowed
+STROKE_16_PREFERRED = (0.5, 0.75)  # preferred
 # Exception for very simple 16px icons (single glyph-like symbol such as an
 # arrow or player button), declared with a marker comment in the SVG:
 #   <!-- luna: stroke-exception: <reason> -->
@@ -43,6 +45,8 @@ STROKE_16_EXCEPTION_MAX = 2.5
 SIMPLE_MAX_SHAPES = 8
 # Accepted small variation of the artwork size / box edges, in canvas px.
 SIZE_TOLERANCE = {16: 0.5, 32: 0.5, 48: 1.0}
+# AI marker model names that don't identify a model.
+GENERIC_MODELS = {"local model", "model", "ai", "llm", "unknown", "local", "local llm", "assistant"}
 SHAPES = {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon"}
 NOT_RENDERED = {"defs", "clipPath", "mask", "marker", "symbol", "pattern", "metadata"}
 # Neutrals that the existing set uses freely (paper, metal, highlights, outlines).
@@ -159,6 +163,67 @@ def stroke_widths(root):
     yield from walk(root, {}, (1.0, 0.0, 0.0, 1.0))
 
 
+def rendered_bounds(path, size, scale):
+    """Measure what Inkscape actually renders, not the geometric outline.
+
+    Exports the whole drawing (also anything outside the page) and returns
+    a dict in canvas units, or None if it can't be measured:
+      on_page: (x0, y0, x1, y1) of visible pixels inside the page, or None
+      cut:     visible pixels touching the outside of a page edge (clipped)
+      parked:  visible pixels elsewhere outside the page (never exported)
+    Invisible content (transparent objects, clipped-away parts, filter
+    regions) doesn't count, so it can't cause false errors.
+    """
+    try:
+        from PIL import Image
+    except ImportError:
+        return None
+    q = subprocess.run(["inkscape", "--query-all", path], capture_output=True, text=True)
+    try:
+        _, bx, by, bw, bh = (q.stdout.splitlines()[0]).split(",")
+        bx, by, bw, bh = (float(v) / scale for v in (bx, by, bw, bh))
+    except (IndexError, ValueError):
+        return None
+    if bw <= 0 or bh <= 0:
+        return None
+    ppu = min(384 / size, 4000 / max(bw, bh))   # rendered pixels per canvas unit
+    with tempfile.TemporaryDirectory() as tmp:
+        out = os.path.join(tmp, "draw.png")
+        subprocess.run(["inkscape", "--export-area-drawing", f"--export-dpi={96 * ppu / scale}",
+                        "--export-background-opacity=0", "-o", out, path], capture_output=True)
+        if not os.path.exists(out):
+            return None
+        alpha = Image.open(out).convert("RGBA").getchannel("A")
+    W, H = alpha.size
+    mask = alpha.point(lambda a: 255 if a >= 32 else 0)  # visible = at least 1/8 opaque
+    ux, uy = bw / W, bh / H                               # canvas units per pixel
+
+    def to_px(x, y):
+        return (max(0, min(W, round((x - bx) / ux))), max(0, min(H, round((y - by) / uy))))
+
+    def count(box_px):
+        x0, y0, x1, y1 = box_px
+        if x1 <= x0 or y1 <= y0:
+            return 0
+        return mask.crop(box_px).histogram()[255]
+
+    # Anti-aliased edge pixels a hair outside the page don't count as cut:
+    # allow a quarter of a 48-grid pixel (at least one rendered pixel).
+    eps = max(0.25 * size / 48, ux, uy)
+    band = eps + 2 * max(ux, uy)                           # then two rendered pixels
+    page = (*to_px(0, 0), *to_px(size, size))
+    inner = (*to_px(-eps, -eps), *to_px(size + eps, size + eps))
+    near = (*to_px(-band, -band), *to_px(size + band, size + band))
+    total, on, on_inner, on_near = mask.histogram()[255], count(page), count(inner), count(near)
+    on_page = None
+    bb = mask.crop(page).getbbox() if on else None
+    if bb:
+        ox, oy = page[0], page[1]
+        on_page = (bx + (ox + bb[0]) * ux, by + (oy + bb[1]) * uy,
+                   bx + (ox + bb[2]) * ux, by + (oy + bb[3]) * uy)
+    return {"on_page": on_page, "cut": on_near - on_inner, "parked": total - on_near, "total": total}
+
+
 def count_shapes(root):
     """Number of drawn shape elements (outside defs, clip paths, masks, ...)."""
     def walk(el):
@@ -179,10 +244,20 @@ def check_svg(path, palette, require_ai=False):
 
     if require_ai:
         raw = open(path, encoding="utf-8", errors="ignore").read()
-        if re.search(r"<!--\s*AI:\s*(created|modified)\b.*?ai-icon-log\.md", raw, re.S):
-            ok("AI disclosure marker present")
-        else:
-            err("missing AI disclosure marker comment (icon-generation.md section 11.1)")
+        markers = re.findall(r"<!--\s*AI:\s*(created|modified)\s+by\s+(.+?)\s+on\s+\d{4}-\d{2}-\d{2}.*?ai-icon-log\.md\s*-->", raw, re.S)
+        if not markers:
+            err("missing AI disclosure marker comment, or not in the documented format (icon-generation.md section 11.1)")
+        for _, who in markers:
+            m_model = re.search(r"\(([^()]+)\)\s*$", who)
+            model = m_model.group(1).strip() if m_model else ""
+            if not model:
+                err(f"AI marker '{who}' names no model; use '<tool> (<exact model>)'")
+            elif model.lower() in GENERIC_MODELS:
+                err(f"AI marker '{who}' doesn't name a specific model ('{model}'); give the exact model name/ID")
+            elif model.lower() == "model not recorded":
+                warn(f"AI marker '{who}': model not recorded; ask the human to supply it")
+            else:
+                ok(f"AI disclosure marker: {who}")
 
     # 1. Square canvas, width/height equal to the viewBox (else Inkscape
     #    exports a stretched or mis-scaled PNG).
@@ -247,7 +322,15 @@ def check_svg(path, palette, require_ai=False):
             shown = ", ".join(f"{i}={w:.2f}" for i, w in bad[:8])
             err(f"{len(bad)} stroke(s) outside {lo:g}-{hi:g} px at 16x16: {shown}{' ...' if len(bad) > 8 else ''}")
         elif widths:
-            ok(f"{len(widths)} stroke(s), {min(w for _, w in widths):.2f}-{max(w for _, w in widths):.2f} px")
+            plo, phi = STROKE_16_PREFERRED
+            loose = [(i, w) for i, w in widths if w < plo - 0.01 or w > phi + 0.01]
+            span = f"{min(w for _, w in widths):.2f}-{max(w for _, w in widths):.2f} px"
+            if loose:
+                shown = ", ".join(f"{i}={w:.2f}" for i, w in loose[:8])
+                warn(f"{len(loose)} of {len(widths)} stroke(s) outside the preferred {plo:g}-{phi:g} px "
+                     f"(allowed, but justify each): {shown}{' ...' if len(loose) > 8 else ''}")
+            else:
+                ok(f"{len(widths)} stroke(s), {span}, all in the preferred range")
 
     # 4. Colours.
     text = open(path, encoding="utf-8", errors="ignore").read()
@@ -265,22 +348,30 @@ def check_svg(path, palette, require_ai=False):
     if not shutil.which("inkscape"):
         warn("inkscape not found; skipped bounding-box check")
         return
-    res = subprocess.run(["inkscape", "--query-all", path], capture_output=True, text=True)
-    first = res.stdout.splitlines()[0] if res.stdout else ""
-    try:
-        _, bx, by, bw, bh = first.split(",")
-        bx, by, bw, bh = (float(v) for v in (bx, by, bw, bh))
-    except ValueError:
-        warn("could not query drawing bounding box")
-        return
     scale = (w / vw) if w else 1.0
-    bx, by, bw, bh = (v / scale for v in (bx, by, bw, bh))
+    rb = rendered_bounds(path, size, scale)
+    if rb is None:
+        warn("could not measure the rendered artwork (needs Pillow and inkscape)")
+        return
+    # Page clipping (section 6.2): Inkscape exports only the page.
+    outside = (rb["cut"] + rb["parked"]) / rb["total"]
+    if rb["cut"]:
+        # Pixels further out usually belong to the same cut-off shapes.
+        err(f"visible artwork crosses the page edge and is cut off on export "
+            f"({outside:.1%} of the visible artwork is outside the page)")
+    elif rb["parked"]:
+        warn(f"{outside:.1%} of the visible artwork lies outside the page and is never exported; "
+             "delete leftover objects")
+    if rb["on_page"] is None:
+        err("no visible artwork inside the page")
+        return
+    bx, by, right, bottom = rb["on_page"]
+    bw, bh = right - bx, bottom - by
     box = CONTENT.get(size, size * 46 / 48)
     unit = size / 48                       # one 48-grid pixel in canvas units
     # Accepted small variation (section 6.2): 0.5 px at 16 and 32, 1 px at 48,
     # one 48-grid pixel elsewhere. Applies to the size and to the box edges.
     tol = SIZE_TOLERANCE.get(size, unit)
-    right, bottom = bx + bw, by + bh
     where = f"artwork bbox x={bx:.1f}..{right:.1f} y={by:.1f}..{bottom:.1f}"
     if bx < -tol or by < -tol or right > box + tol or bottom > box + tol:
         err(f"{where} exceeds content box 0..{box:g} by more than the accepted {tol:g} px")

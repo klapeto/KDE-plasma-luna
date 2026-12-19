@@ -1,6 +1,6 @@
 # Creating Luna icons: instructions for AI agents
 
-> Written with AI assistance (Claude Code); see AI-DISCLOSURE.md.
+> Written with AI assistance (Claude Code; first version: model not recorded; rewritten and revised with Claude Opus 5.5 / claude-opus-5-5); see AI-DISCLOSURE.md.
 
 Follow these steps to add or change an icon in this theme, a Windows XP
 "Luna" style icon set for KDE Plasma. Every rule here was checked against
@@ -51,6 +51,7 @@ declared. Edit it only to add a whole new context or size, and then edit
 | `instructions/luna-icons.gpl` | **The palette to import into Inkscape** (5.2): the XP colours plus Luna's neutrals and extras. |
 | `instructions/windows-xp-icon-palette.gpl` | Microsoft's 31-colour XP palette exactly as published (Figure 6), for reference. |
 | `instructions/check-icon.py` | Automated checks (section 9). |
+| `instructions/remove-icon.sh`, `.claude/skills/remove-generated-icon/SKILL.md` | Removing an icon completely: SVGs, PNGs, aliases, then log and disclosure. Follow the skill. |
 | `instructions/render-icon.sh`, `instructions/krita_shadow_runner.py` | Headless rendering with `krita-shadow.py` (section 7). |
 
 Ignore the Microsoft guide's production steps: Photoshop, FreeHand, Gif
@@ -251,6 +252,26 @@ With the accepted variation, about 70% of the existing 48 masters and
 smaller. Don't copy their size. The rule applies to every SVG you create
 or modify.
 
+**Nothing may be clipped by the page.** Inkscape exports only the page
+(the viewBox), and anything outside it is cut off silently.
+
+- No visible part of the artwork may cross the page edge. Within the
+  content box this can't happen. Watch out for strokes, glows and
+  highlights that stick out, and for objects nudged past the edge.
+- Don't leave spare or reference artwork parked beside the canvas. It
+  isn't exported, it makes the file harder to work with, and it gets
+  copied along into new icons. Delete it before saving. Keep references
+  in a separate file instead.
+- Don't use the page edge as a crop. If a shape must be cut, cut the path
+  itself (Path → Intersection or Difference) or use a clip path inside the
+  content box.
+
+`check-icon.py` measures what Inkscape actually renders (invisible and
+clipped-away content is ignored):
+
+- **error:** artwork crosses the page edge and is cut off;
+- **warning:** leftover artwork lies entirely outside the page.
+
 `check-icon.py` reports an **error** only when the artwork leaves the
 content box, or its long side falls short, by more than the accepted
 variation. It
@@ -293,13 +314,15 @@ A variant has `width`, `height` and viewBox equal to its size. Redraw it
 - Drop secondary objects or details first. Keep the silhouette.
 - Use fewer gradient stops and colours: keep the darkest and brightest
   values, drop the tints.
-- **Stroke width on a 16×16 canvas: 0.25–1 px (1 px maximum).** This is
-  the width as rendered, after any group or path `transform`. Use about
-  1 px for the outer outline, 0.5 px for inner detail lines, and 0.25 px
-  only for the finest hairline accents. Anything thicker clogs the icon.
-  Anything thinner disappears.
-  `check-icon.py` reports an ERROR for any visible stroke outside that
-  range. Widths are measured at the rendered 16 px size, so the few old
+- **Stroke width on a 16×16 canvas: prefer 0.5–0.75 px.** This is the
+  width as rendered, after any group or path `transform`. Use 0.5–0.75 px
+  for outlines and detail lines alike.
+  - **Allowed range is 0.25–1 px.** Go outside the preferred band only
+    when a specific line needs it: 1 px where an outline would otherwise
+    get lost, 0.25 px for the finest hairline accent. Anything thicker
+    clogs the icon, and anything thinner disappears.
+  - `check-icon.py` reports an ERROR for any visible stroke outside
+    0.25–1 px, and a warning listing strokes outside 0.5–0.75 px. Widths are measured at the rendered 16 px size, so the few old
   `.16.svg` files drawn on a 256 canvas are judged correctly.
   The rule applies to every 16px SVG you create or modify.
 
@@ -489,7 +512,10 @@ fixes and tasks that end with PNGs still to be rendered.
 - Fill in every field. Write "none" for empty ones, and don't drop fields.
 - The entry is part of the change. Include it in the same change (and
   commit, if asked to commit) as the icon files.
-- The log is **append-only**. Never edit or remove earlier entries. To
+- The log is **append-only**, with one exception: when an icon whose files
+  were never committed is removed, its entries are removed as well (see
+  the `remove-generated-icon` skill). Otherwise never edit or remove
+  earlier entries. To
   correct an earlier entry, add a new one that refers to it.
 - The task is not finished, and you must not report it as done, until the
   entry exists. Mention the entry in your report (section 10).
@@ -507,15 +533,25 @@ The log is one of several disclosures. All of them are required (see
   <!-- AI: created|modified by <tool> (<model>) on YYYY-MM-DD; see instructions/ai-icon-log.md -->
   ```
 
+  `<model>` is the **exact model**: its product name and, where
+  available, its ID, e.g.
+  `Claude Code (Claude Opus 5.5 / claude-opus-5-5)` or
+  `LM Studio (qwen2.5-coder-32b-instruct Q4_K_M)`. "Local model", "AI" or
+  a tool name on its own is not enough. If you truly can't determine your
+  model, write `model not recorded` and say so in your report, so the
+  human can fill it in.
+
   On an existing SVG, keep any earlier markers and add a new line below
   them.
 - **Check it:** run `python3 instructions/check-icon.py --ai <svg>…`. It
-  fails if the marker is missing.
+  fails if the marker is missing or doesn't name a specific model.
 - **Commit trailer.** If asked to commit, end the message with a
   trailer naming the tool and model, e.g.
   `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` or
   `Assisted-by: <tool> (<model>)`.
 - **Non-icon files.** AI-written scripts or docs get a
-  `Written with AI assistance (<tool>); see AI-DISCLOSURE.md` line near
-  the top and a row in `AI-DISCLOSURE.md`.
+  `Written with AI assistance (<tool>, <model>); see AI-DISCLOSURE.md`
+  line near the top and a row (tool and model) in `AI-DISCLOSURE.md`.
+- **The log entry's Agent field** names the tool and the exact model in
+  the same way.
 

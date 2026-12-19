@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Written with AI assistance (Claude Code); see AI-DISCLOSURE.md.
+# Written with AI assistance (Claude Code, Claude Opus 5.5 / claude-opus-5-5); see AI-DISCLOSURE.md.
 # Render the ten final, shadowed PNGs of one icon with the repository's
 # krita-shadow.py, run headlessly through Krita's `kritarunner`.
 #

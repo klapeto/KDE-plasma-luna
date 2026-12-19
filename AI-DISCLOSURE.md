@@ -11,32 +11,37 @@ If something here is missing or wrong, that is a bug. Please open an issue.
 | Area | AI involvement |
 |---|---|
 | Plasma theme, Aurorae, Kvantum, colour scheme, look-and-feel, plasmoids | None |
-| Icons (`icons-svg/`, `home/dot-local/icons/Luna/`) | None so far. Every AI-made or AI-modified icon is listed in [instructions/ai-icon-log.md](instructions/ai-icon-log.md). |
+| Icons (`icons-svg/`, `home/dot-local/icons/Luna/`) | None. All icons are human-made. Every AI-made or AI-modified icon is listed, with tool and model, in [instructions/ai-icon-log.md](instructions/ai-icon-log.md). |
 | Agent instructions and icon tooling | AI-written, directed and reviewed by the maintainer (see below). |
 | `external-docs/` | Third-party reference material (Microsoft Learn, *Creating Windows XP Icons*). Not AI-authored. Copyright remains with its owner. |
 
 ## AI-authored files
 
 All of these were written by AI coding agents (Claude Code) at the
-maintainer's request, then reviewed by the maintainer.
+maintainer's request, then reviewed by the maintainer. "Not recorded" means
+the work predates the rule that the model must be named, so the model is
+unknown. It will not be guessed.
 
-| File | What the AI did |
-|---|---|
-| `AGENTS.md`, `CLAUDE.md` | Written by AI: entry point for AI agents. |
-| `AI-DISCLOSURE.md` | Written by AI: this file. |
-| `instructions/icon-generation.md` | Written by AI, then revised by AI after checking it against the repository's scripts, `.asl` styles and existing icons. |
-| `instructions/luna-icons.gpl` | Written by AI: Inkscape palette combining the XP colours with neutrals and extras measured from the existing icons. |
-| `instructions/windows-xp-icon-palette.gpl` | Written by AI, transcribing Microsoft's published palette (Figure 6 of the guide). |
-| `instructions/check-icon.py` | Written by AI: icon verification script. |
-| `instructions/render-icon.sh`, `instructions/krita_shadow_runner.py` | Written by AI: headless wrapper around the maintainer's `krita-shadow.py`, which itself is unchanged and human-written. |
-| `instructions/ai-icon-log.md` | Template written by AI. Entries are written by the agents that make icon changes. |
-| `README.md` | AI added the note pointing agents to `instructions/icon-generation.md` and the "AI usage" section. The rest is human-written. |
+| File | Tool | Model | What the AI did |
+|---|---|---|---|
+| `AGENTS.md`, `CLAUDE.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: entry point for AI agents. |
+| `AI-DISCLOSURE.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: this file. |
+| `instructions/icon-generation.md` | Claude Code | First version: not recorded. Rewrite and all later revisions: Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI, then rewritten by AI after checking it against the repository's scripts, `.asl` styles and existing icons. |
+| `instructions/windows-xp-icon-palette.gpl` | Claude Code | not recorded (disclosure comment added by Claude Opus 5.5 (`claude-opus-5-5`)) | Written by AI, transcribing Microsoft's published palette (Figure 6 of the guide). |
+| `instructions/luna-icons.gpl` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: Inkscape palette combining the XP colours with neutrals and extras measured from the existing icons. |
+| `instructions/check-icon.py` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: icon verification script. |
+| `instructions/render-icon.sh`, `instructions/krita_shadow_runner.py` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: headless wrapper around the maintainer's `krita-shadow.py`, which itself is unchanged and human-written. |
+| `instructions/remove-icon.sh`, `.claude/skills/remove-generated-icon/SKILL.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: skill and helper script for removing a generated icon. |
+| `instructions/ai-icon-log.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) (template) | Template written by AI. Each entry names the tool and model of the agent that wrote it. |
+| `README.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | AI added the note pointing agents to `instructions/icon-generation.md` and the "AI usage" section. The rest is human-written. |
 
 ## Commits
 
 | Commit | Note |
 |---|---|
-| `47a058f` "Initial AI instructions" | Contains the AI-authored files above. It was made before the trailer rule below existed, so it carries no AI trailer. |
+| `47a058f` "Initial AI instructions" | Contains the AI-authored files above. It was made before the trailer rule below existed, so it carries no AI trailer. Models: see the table above. |
+| `091128f` "Disclose AI usage and require AI icon logging" | Trailer: `Co-Authored-By: Claude Opus 5.5`. |
+| `5d101d1` "Size/pallete updates" | Contains AI-written changes to `instructions/` (Claude Code, Claude Opus 5.5) and an AI icon-log entry (LM Studio, Muse Glimmer 1.5). No AI trailer. |
 
 From now on, AI involvement is visible in the commit itself (see the rules
 below).
@@ -45,6 +50,12 @@ below).
 
 These apply to every contributor and every AI tool, not only to icons.
 
+0. **Always name the model.** Every disclosure below names both the
+   **tool** (e.g. Claude Code) and the **exact model**: the product name
+   and, where available, the model ID, e.g. `Claude Opus 5.5
+   (claude-opus-5-5)`. If several models contributed, name each one. If
+   the model is genuinely unknown, write "model not recorded". Never
+   guess.
 1. **Commit trailer.** Every commit that contains AI-written or
    AI-generated content ends with a trailer naming the tool and model, for
    example:
@@ -55,8 +66,9 @@ These apply to every contributor and every AI tool, not only to icons.
 
    or, for other tools, `Assisted-by: <tool> (<model>)`.
 2. **This file.** Any new AI-authored or substantially AI-modified file
-   other than an icon is added to the table of AI-authored files in the
-   same change. Icons are logged in `instructions/ai-icon-log.md` instead
+   other than an icon is added to the table of AI-authored files, with
+   tool and model, in the same change. When a different model later
+   revises a listed file, add that model to its row. Icons are logged in `instructions/ai-icon-log.md` instead
    (rule 3).
 3. **Icons.** Every AI icon creation, modification, re-render, alias,
    rename or deletion gets an entry in
@@ -65,9 +77,15 @@ These apply to every contributor and every AI tool, not only to icons.
    [instructions/icon-generation.md](instructions/icon-generation.md)
    section 11.
 4. **In-file marker.** AI-authored scripts and documents state it near
-   the top, for example `Written with AI assistance (Claude Code); see
-   AI-DISCLOSURE.md`.
-5. **Pull requests** that include AI work say so in the description.
-6. Never remove or soften an existing disclosure. If a file is later
+   the top, with the model, for example `Written with AI assistance
+   (Claude Code, Claude Opus 5.5 / claude-opus-5-5); see AI-DISCLOSURE.md`.
+5. **Pull requests** that include AI work say so in the description,
+   naming the tool and model.
+6. Never remove or soften an existing disclosure. **Exception:** an icon
+   whose files were never committed and is then removed is treated as
+   never created, so its log entries and mentions here are removed with
+   it. Uncommitted icons are experiments. The disclosure covers what lands
+   in the repository, and keeping discarded experiments out keeps it
+   clean. (The `remove-generated-icon` skill checks this.) If a file is later
    fully rewritten by a human, add a note to the table rather than
    deleting the row.
