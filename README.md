@@ -43,6 +43,9 @@ If anything goes wrong (like crashes) or you simply don't want it anymore do the
 10. Uninstall Kvantum if you don't need it
 
 # SVG Icon contribution guide lines
+
+> **AI agents / new icons:** follow the complete, authoritative workflow in [instructions/icon-generation.md](instructions/icon-generation.md) — it complements the shadow table below with the official Microsoft *Creating Windows XP Icons* guidance (perspective, outlines, object limits), required file set, and verification checklist. The values below are retained for reference.
+
 - shadows are applied with Krita layer styles:
  - Colour: either #0d1a33 or #000000
  - Angle 135
