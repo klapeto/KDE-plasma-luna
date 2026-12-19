@@ -16,17 +16,14 @@ doesn't fit the task, stop and ask the human.
 
 ## 1. Quick start
 
-```text
-1. Check the icon doesn't already exist     (section 3)
-2. Pick the concept and composition         (section 4)
-3. Draw the SVG master on a 48×48 canvas    (sections 5, 6)
-4. Draw size variants only if needed        (section 6.4)
-5. Self-check: run check-icon.py, preview   (section 9)
-6. Render 10 shadowed PNGs: render-icon.sh (section 7; downloads Krita if needed)
-7. Add alias symlinks if needed             (section 8)
-8. Check again with --png, then report      (sections 9, 10)
-9. Log the change in ai-icon-log.md         (section 11, required)
-```
+This guide is the **rulebook**. The step-by-step procedures live in
+separate files, and each step names the section of this guide it follows:
+
+- **Create, modify or re-render an icon:** [create-icon.md](create-icon.md)
+- **Remove an icon:** [remove-icon.md](remove-icon.md)
+
+In Claude Code these load as the `generate-icon` and
+`remove-generated-icon` skills. Other agents open the files directly.
 
 What you must deliver for one icon:
 
@@ -51,7 +48,8 @@ declared. Edit it only to add a whole new context or size, and then edit
 | `instructions/luna-icons.gpl` | **The palette to import into Inkscape** (5.2): the XP colours plus Luna's neutrals and extras. |
 | `instructions/windows-xp-icon-palette.gpl` | Microsoft's 31-colour XP palette exactly as published (Figure 6), for reference. |
 | `instructions/check-icon.py` | Automated checks (section 9). |
-| `instructions/remove-icon.sh`, `.claude/skills/remove-generated-icon/SKILL.md` | Removing an icon completely: SVGs, PNGs, aliases, then log and disclosure. Follow the skill. |
+| `instructions/create-icon.md` | **Procedure** for creating, modifying or re-rendering an icon. |
+| `instructions/remove-icon.md`, `instructions/remove-icon.sh` | **Procedure** and helper script for removing an icon completely: SVGs, PNGs, aliases, then log and disclosure. |
 | `instructions/render-icon.sh`, `instructions/krita_shadow_runner.py` | Headless rendering with `krita-shadow.py` (section 7). |
 
 Ignore the Microsoft guide's production steps: Photoshop, FreeHand, Gif
@@ -514,7 +512,7 @@ fixes and tasks that end with PNGs still to be rendered.
   commit, if asked to commit) as the icon files.
 - The log is **append-only**, with one exception: when an icon whose files
   were never committed is removed, its entries are removed as well (see
-  the `remove-generated-icon` skill). Otherwise never edit or remove
+  [remove-icon.md](remove-icon.md)). Otherwise never edit or remove
   earlier entries. To
   correct an earlier entry, add a new one that refers to it.
 - The task is not finished, and you must not report it as done, until the

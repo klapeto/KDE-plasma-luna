@@ -7,15 +7,17 @@ theme, Aurorae decorations, Kvantum, colour scheme and an icon theme).
 
 ## Icons
 
-Before creating, editing, renaming or aliasing **any** icon, read and follow
-[instructions/icon-generation.md](instructions/icon-generation.md) in full.
-Verify your work with `python3 instructions/check-icon.py`.
+For any icon work, follow the procedure step by step. Its rules are in
+[instructions/icon-generation.md](instructions/icon-generation.md) (the
+rulebook), and each step names the section to read.
 
-To **remove** a generated icon, follow
-[.claude/skills/remove-generated-icon/SKILL.md](.claude/skills/remove-generated-icon/SKILL.md)
-(Claude Code loads it as the `remove-generated-icon` skill; other agents read
-the file). It uses `instructions/remove-icon.sh`, which is a dry run unless
-given `--delete`.
+- **Create, modify, re-render, alias:** [instructions/create-icon.md](instructions/create-icon.md)
+- **Remove:** [instructions/remove-icon.md](instructions/remove-icon.md)
+  (`instructions/remove-icon.sh` is a dry run unless given `--delete`).
+
+Claude Code loads these as the `generate-icon` and `remove-generated-icon`
+skills (`.claude/skills/`). Other agents open the files directly.
+Verify your work with `python3 instructions/check-icon.py`.
 
 Final PNG shadows are always made by `krita-shadow.py`. Run it headlessly
 with `instructions/render-icon.sh`, which downloads Krita temporarily if
@@ -24,7 +26,7 @@ it isn't installed. Never imitate the shadow with another tool.
 **Every** AI icon creation or modification (SVG, PNG, alias, rename, delete,
 re-render) must be recorded in [instructions/ai-icon-log.md](instructions/ai-icon-log.md)
 using its template, one entry per task, newest first, append-only (except
-when removing a never-committed icon: see the removal skill). A task
+when removing a never-committed icon: see `instructions/remove-icon.md`). A task
 isn't done until its entry exists.
 
 ## Disclosing AI usage (all changes, not only icons)

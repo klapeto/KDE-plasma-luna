@@ -7,7 +7,7 @@ deletes is recorded here, **one entry per task, newest first**. This file is
 append-only. Never edit or remove earlier entries. If an earlier entry was
 wrong, add a new entry that corrects it. **One exception:** when an icon
 that was never committed is removed, its entries are removed too, as if
-it had never been created (see the `remove-generated-icon` skill).
+it had never been created (see [remove-icon.md](remove-icon.md)).
 
 The full requirements are in
 [icon-generation.md, section 11](icon-generation.md#11-log-the-change-in-ai-icon-logmd).

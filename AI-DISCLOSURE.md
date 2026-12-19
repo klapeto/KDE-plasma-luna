@@ -31,7 +31,8 @@ unknown. It will not be guessed.
 | `instructions/luna-icons.gpl` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: Inkscape palette combining the XP colours with neutrals and extras measured from the existing icons. |
 | `instructions/check-icon.py` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: icon verification script. |
 | `instructions/render-icon.sh`, `instructions/krita_shadow_runner.py` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: headless wrapper around the maintainer's `krita-shadow.py`, which itself is unchanged and human-written. |
-| `instructions/remove-icon.sh`, `.claude/skills/remove-generated-icon/SKILL.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: skill and helper script for removing a generated icon. |
+| `instructions/create-icon.md`, `instructions/remove-icon.md`, `instructions/remove-icon.sh` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: step-by-step procedures for creating and removing icons, and the removal helper script. |
+| `.claude/skills/generate-icon/SKILL.md`, `.claude/skills/remove-generated-icon/SKILL.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: Claude Code skill wrappers that point to the two procedures. |
 | `instructions/ai-icon-log.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) (template) | Template written by AI. Each entry names the tool and model of the agent that wrote it. |
 | `README.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | AI added the note pointing agents to `instructions/icon-generation.md` and the "AI usage" section. The rest is human-written. |
 
@@ -86,6 +87,6 @@ These apply to every contributor and every AI tool, not only to icons.
    never created, so its log entries and mentions here are removed with
    it. Uncommitted icons are experiments. The disclosure covers what lands
    in the repository, and keeping discarded experiments out keeps it
-   clean. (The `remove-generated-icon` skill checks this.) If a file is later
+   clean. (The removal procedure, `instructions/remove-icon.md`, checks this.) If a file is later
    fully rewritten by a human, add a note to the table rather than
    deleting the row.

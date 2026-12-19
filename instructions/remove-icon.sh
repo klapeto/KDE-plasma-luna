@@ -5,8 +5,8 @@
 # Usage (from anywhere):
 #   instructions/remove-icon.sh [--delete] SVG_NAME ICON_NAME
 #
-#   SVG_NAME   path under icons-svg/ without .svg       e.g. status/weather/weather-clear
-#   ICON_NAME  <context>/<icon-name> without .png       e.g. status/weather-clear
+#   SVG_NAME   path under icons-svg/ without .svg       e.g. status/example/example-icon
+#   ICON_NAME  <context>/<icon-name> without .png       e.g. status/example-icon
 #              (use "-" for either one to skip that part)
 #   --delete   actually remove the files. Without it, nothing is changed (dry run).
 #

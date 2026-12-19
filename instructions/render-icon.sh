@@ -105,4 +105,10 @@ if [[ $failed == 1 ]]; then
   echo "render FAILED; Krita log: ${TMPDIR:-/tmp}/krita-render-last.log" >&2
   exit 1
 fi
+# Krita saves a "<file>.png~" backup next to every PNG it overwrites; drop
+# the ones this run created so they never end up in the theme or a commit.
+for s in 512 256 128 96 64 48 32 24 22 16; do
+  b="$OUT/${s}x${s}/$ICON_NAME.png~"
+  [[ -f "$b" && "$b" -nt "$TMP/start" ]] && rm -f -- "$b"
+done
 echo "done: 10 PNGs written" >&2
