@@ -20,18 +20,31 @@ import re
 import shutil
 import subprocess
 import sys
+import math
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PNG_ROOT = os.path.join(ROOT, "home/dot-local/icons/Luna")
-PALETTE_FILE = os.path.join(ROOT, "instructions/windows-xp-icon-palette.gpl")
+PALETTE_FILES = [os.path.join(ROOT, "instructions/windows-xp-icon-palette.gpl"),
+                 os.path.join(ROOT, "instructions/luna-icons.gpl")]
 SIZES = [512, 256, 128, 96, 64, 48, 32, 24, 22, 16]
-# Content box per canvas size (README). 24 is not in the README: derived from
-# the 48 shadow style it shares (2 px distance + 2 px blur). Artwork is
-# anchored top-left; the right/bottom margin holds the 135 deg drop shadow.
-CONTENT = {16: 14, 22: 21, 24: 22, 32: 30, 48: 46, 64: 61, 96: 93,
+# Content box per canvas size (README; 16 uses 15 as measured in practice,
+# 24 is derived from the 48 shadow style it shares). Artwork is centred in
+# the box; the right/bottom margin holds the 135 deg drop shadow.
+CONTENT = {16: 15, 22: 21, 24: 22, 32: 30, 48: 46, 64: 61, 96: 93,
            128: 122, 256: 246, 512: 496}
 SVG_NS = "{http://www.w3.org/2000/svg}"
+# Stroke width rule for 16x16 canvases (rendered px, after transforms).
+STROKE_16 = (0.25, 1.0)
+# Exception for very simple 16px icons (single glyph-like symbol such as an
+# arrow or player button), declared with a marker comment in the SVG:
+#   <!-- luna: stroke-exception: <reason> -->
+STROKE_16_EXCEPTION_MAX = 2.5
+SIMPLE_MAX_SHAPES = 8
+# Accepted small variation of the artwork size / box edges, in canvas px.
+SIZE_TOLERANCE = {16: 0.5, 32: 0.5, 48: 1.0}
+SHAPES = {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon"}
+NOT_RENDERED = {"defs", "clipPath", "mask", "marker", "symbol", "pattern", "metadata"}
 # Neutrals that the existing set uses freely (paper, metal, highlights, outlines).
 NEUTRAL_OK = {"#ffffff", "#000000", "#0d1a33"}
 
@@ -61,17 +74,99 @@ def num(value):
 
 def load_palette():
     pal = set()
-    with open(PALETTE_FILE) as fh:
-        for line in fh:
-            parts = line.split()
-            if len(parts) >= 3 and all(p.isdigit() for p in parts[:3]):
-                pal.add("#%02x%02x%02x" % tuple(int(p) for p in parts[:3]))
+    for palette_file in PALETTE_FILES:
+        with open(palette_file) as fh:
+            for line in fh:
+                parts = line.split()
+                if len(parts) >= 3 and all(p.isdigit() for p in parts[:3]):
+                    pal.add("#%02x%02x%02x" % tuple(int(p) for p in parts[:3]))
     return pal
 
 
 def is_grey(hex_colour):
     r, g, b = (int(hex_colour[i:i + 2], 16) for i in (1, 3, 5))
     return max(r, g, b) - min(r, g, b) <= 8
+
+
+def _style(el):
+    d = {}
+    for part in (el.get("style") or "").split(";"):
+        if ":" in part:
+            k, v = part.split(":", 1)
+            d[k.strip()] = v.strip()
+    for k in ("stroke", "stroke-width", "stroke-opacity", "opacity", "display", "vector-effect", "visibility"):
+        if el.get(k) is not None and k not in d:
+            d[k] = el.get(k).strip()
+    return d
+
+
+def _matrix(transform):
+    """2x2 linear part of an SVG transform list (translation is irrelevant)."""
+    m = (1.0, 0.0, 0.0, 1.0)
+    for name, args in re.findall(r"(matrix|scale|rotate|skewX|skewY|translate)\s*\(([^)]*)\)", transform or ""):
+        v = [float(x) for x in re.split(r"[\s,]+", args.strip()) if x]
+        if name == "matrix":
+            t = (v[0], v[1], v[2], v[3])
+        elif name == "scale":
+            t = (v[0], 0.0, 0.0, v[1] if len(v) > 1 else v[0])
+        elif name == "rotate":
+            a = math.radians(v[0]); t = (math.cos(a), math.sin(a), -math.sin(a), math.cos(a))
+        elif name == "skewX":
+            t = (1.0, 0.0, math.tan(math.radians(v[0])), 1.0)
+        elif name == "skewY":
+            t = (1.0, math.tan(math.radians(v[0])), 0.0, 1.0)
+        else:
+            continue
+        a, b, c, d = m
+        e, f, g, h = t
+        m = (a * e + c * f, b * e + d * f, a * g + c * h, b * g + d * h)
+    return m
+
+
+def stroke_widths(root):
+    """Yield (element id, rendered stroke width) for every visible stroked shape."""
+    def walk(el, inherited, m):
+        tag = el.tag.replace(SVG_NS, "")
+        if tag in NOT_RENDERED:
+            return
+        st = dict(inherited)
+        own = _style(el)
+        if own.get("display") == "none" or own.get("visibility") == "hidden":
+            return
+        try:
+            if float(own.get("opacity", "1")) == 0:
+                return
+        except ValueError:
+            pass
+        st.update({k: v for k, v in own.items() if k in ("stroke", "stroke-width", "stroke-opacity", "vector-effect")})
+        m2 = m
+        if el.get("transform"):
+            a, b, c, d = m
+            e, f, g, h = _matrix(el.get("transform"))
+            m2 = (a * e + c * f, b * e + d * f, a * g + c * h, b * g + d * h)
+        if tag in SHAPES:
+            stroke = st.get("stroke", "none")
+            try:
+                visible = stroke not in ("none", "transparent", "") and float(st.get("stroke-opacity", "1")) > 0
+                width = float(re.sub(r"(px)?$", "", st.get("stroke-width", "1")))
+            except ValueError:
+                visible = False
+            if visible and width > 0:
+                scale = 1.0 if st.get("vector-effect") == "non-scaling-stroke" else math.sqrt(abs(m2[0] * m2[3] - m2[1] * m2[2]))
+                yield el.get("id") or tag, width * scale
+        for child in el:
+            yield from walk(child, st, m2)
+    yield from walk(root, {}, (1.0, 0.0, 0.0, 1.0))
+
+
+def count_shapes(root):
+    """Number of drawn shape elements (outside defs, clip paths, masks, ...)."""
+    def walk(el):
+        tag = el.tag.replace(SVG_NS, "")
+        if tag in NOT_RENDERED or "display:none" in (el.get("style") or "").replace(" ", ""):
+            return 0
+        return (tag in SHAPES) + sum(walk(c) for c in el)
+    return walk(root)
 
 
 def check_svg(path, palette, require_ai=False):
@@ -123,19 +218,50 @@ def check_svg(path, palette, require_ai=False):
         if drop:
             err("SVG contains an feOffset filter (drop shadow?); drop shadows are added at the PNG stage only")
 
-    # 3. Colours.
+    # 3. Stroke widths (16 px rule), measured at the rendered 16 px size
+    #    (a few old .16.svg variants are drawn on a 256 canvas).
+    target = int(m.group(1)) if m else size
+    if target == 16:
+        lo, hi = STROKE_16
+        px = 16 / vw
+        widths = [(i, w * px) for i, w in stroke_widths(root)]
+        bad = [(i, w) for i, w in widths if w < lo - 0.01 or w > hi + 0.01]
+        raw = open(path, encoding="utf-8", errors="ignore").read()
+        exc = re.search(r"<!--\s*luna:\s*stroke-exception:\s*(.*?)\s*-->", raw, re.S)
+        if exc and not exc.group(1).strip():
+            err("stroke-exception marker has no reason")
+            exc = None
+        if bad and exc:
+            shapes = count_shapes(root)
+            thin = [(i, w) for i, w in bad if w < lo - 0.01]
+            too_thick = [(i, w) for i, w in bad if w > STROKE_16_EXCEPTION_MAX + 0.01]
+            if shapes > SIMPLE_MAX_SHAPES:
+                err(f"stroke exception declared, but the icon has {shapes} shapes (a very simple icon has at most {SIMPLE_MAX_SHAPES})")
+            elif thin or too_thick:
+                shown = ", ".join(f"{i}={w:.2f}" for i, w in (thin + too_thick)[:8])
+                err(f"stroke(s) outside the exception range {lo:g}-{STROKE_16_EXCEPTION_MAX:g} px: {shown}")
+            else:
+                warn(f"stroke exception ({exc.group(1).strip()}): {len(bad)} stroke(s) up to "
+                     f"{max(w for _, w in bad):.2f} px, {shapes} shapes; record it in ai-icon-log.md")
+        elif bad:
+            shown = ", ".join(f"{i}={w:.2f}" for i, w in bad[:8])
+            err(f"{len(bad)} stroke(s) outside {lo:g}-{hi:g} px at 16x16: {shown}{' ...' if len(bad) > 8 else ''}")
+        elif widths:
+            ok(f"{len(widths)} stroke(s), {min(w for _, w in widths):.2f}-{max(w for _, w in widths):.2f} px")
+
+    # 4. Colours.
     text = open(path, encoding="utf-8", errors="ignore").read()
     used = {c.lower() for c in re.findall(r"(?:fill|stroke|stop-color|flood-color)\s*[:=]\s*\"?\s*(#[0-9a-fA-F]{6})\b", text)}
     if "#ff00ff" in used:
         err("magenta #ff00ff found (legacy transparency key, never used in Luna)")
     off = sorted(c for c in used if c not in palette and c not in NEUTRAL_OK and not is_grey(c))
     if off:
-        warn(f"{len(off)} colour(s) outside the XP palette (fine for gradient in-betweens, check hue): {' '.join(off[:12])}{' ...' if len(off) > 12 else ''}")
+        warn(f"{len(off)} colour(s) outside the Luna palette (fine for gradient in-betweens, check hue): {' '.join(off[:12])}{' ...' if len(off) > 12 else ''}")
     else:
         ok(f"{len(used)} colours, all palette or neutral")
 
-    # 4. Artwork stays inside the content box (top-left anchored; the
-    #    right/bottom margin is reserved for the 135 deg drop shadow).
+    # 5. Size and position (icon-generation.md section 6.2): inside the
+    #    content box, long side filling it, centred in it.
     if not shutil.which("inkscape"):
         warn("inkscape not found; skipped bounding-box check")
         return
@@ -150,20 +276,35 @@ def check_svg(path, palette, require_ai=False):
     scale = (w / vw) if w else 1.0
     bx, by, bw, bh = (v / scale for v in (bx, by, bw, bh))
     box = CONTENT.get(size, size * 46 / 48)
-    # Hard limit: 16px art may reach 15 px (common in the existing set);
-    # elsewhere allow half a pixel at 48 of anti-aliasing slack.
-    hard = 15 if size == 16 else box + size / 48 * 0.5
-    tol = size / 48 * 0.5
+    unit = size / 48                       # one 48-grid pixel in canvas units
+    # Accepted small variation (section 6.2): 0.5 px at 16 and 32, 1 px at 48,
+    # one 48-grid pixel elsewhere. Applies to the size and to the box edges.
+    tol = SIZE_TOLERANCE.get(size, unit)
     right, bottom = bx + bw, by + bh
     where = f"artwork bbox x={bx:.1f}..{right:.1f} y={by:.1f}..{bottom:.1f}"
-    if bx < -tol or by < -tol or right > hard + 0.05 or bottom > hard + 0.05:
-        err(f"{where} exceeds content box 0..{box:g} (hard limit {hard:g})")
-    elif right > box + 0.05 or bottom > box + 0.05:
-        warn(f"{where} uses the {box:g}..{hard:g} slack; aim for 0..{box:g}")
+    if bx < -tol or by < -tol or right > box + tol or bottom > box + tol:
+        err(f"{where} exceeds content box 0..{box:g} by more than the accepted {tol:g} px")
+    elif bx < -0.01 or by < -0.01 or right > box + 0.01 or bottom > box + 0.01:
+        ok(f"{where} within 0..{box:g} (small overshoot, accepted)")
     else:
         ok(f"{where} within 0..{box:g}")
-    if bw < box * 0.6 and bh < box * 0.6:
-        warn("artwork fills less than 60% of the content box; it will look small next to sibling icons")
+    long_side = max(bw, bh)
+    raw = open(path, encoding="utf-8", errors="ignore").read()
+    badge = re.search(r"<!--\s*luna:\s*size-exception:\s*(\S.*?)\s*-->", raw, re.S)
+    report = warn if badge else err
+    note = f" [size-exception: {badge.group(1)}]" if badge else ""
+    # Required long side = the content box (15 at 16, 30 at 32, 46 at 48).
+    if long_side < box - tol - 0.01:
+        report(f"long side {long_side:.2f} is short of the required {box:g} px "
+               f"(accepted down to {box - tol:g}; section 6.2){note}")
+    elif long_side < box - 0.01:
+        ok(f"long side {long_side:.2f}, within the accepted {tol:g} px of {box:g}")
+    else:
+        ok(f"long side {long_side:.2f} fills the content box ({box:g})")
+    ctol = 0.75 if size == 16 else 1.5 * unit
+    cx, cy = bx + bw / 2, by + bh / 2
+    if abs(cx - box / 2) > ctol or abs(cy - box / 2) > ctol:
+        warn(f"centre ({cx:.1f}, {cy:.1f}) is off the content-box centre ({box / 2:g}, {box / 2:g}) by more than {ctol:g}{note}")
 
 
 def check_pngs(icon):

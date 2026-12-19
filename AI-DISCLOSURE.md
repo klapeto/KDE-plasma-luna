@@ -25,6 +25,7 @@ maintainer's request, then reviewed by the maintainer.
 | `AGENTS.md`, `CLAUDE.md` | Written by AI: entry point for AI agents. |
 | `AI-DISCLOSURE.md` | Written by AI: this file. |
 | `instructions/icon-generation.md` | Written by AI, then revised by AI after checking it against the repository's scripts, `.asl` styles and existing icons. |
+| `instructions/luna-icons.gpl` | Written by AI: Inkscape palette combining the XP colours with neutrals and extras measured from the existing icons. |
 | `instructions/windows-xp-icon-palette.gpl` | Written by AI, transcribing Microsoft's published palette (Figure 6 of the guide). |
 | `instructions/check-icon.py` | Written by AI: icon verification script. |
 | `instructions/render-icon.sh`, `instructions/krita_shadow_runner.py` | Written by AI: headless wrapper around the maintainer's `krita-shadow.py`, which itself is unchanged and human-written. |

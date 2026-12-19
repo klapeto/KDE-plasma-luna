@@ -48,7 +48,8 @@ declared. Edit it only to add a whole new context or size, and then edit
 |---|---|
 | This repo: `krita-shadow.py`, `shadow-styles/*.asl`, `icons-svg/`, `home/dot-local/icons/Luna/`, `README.md` ("SVG Icon contribution guide lines") | Pipeline, sizes, content boxes, shadows, layout. **Authoritative.** |
 | `external-docs/microsoft-guidelines.md`: Microsoft, *Creating Windows XP Icons* (2001). Figures are in `external-docs/images/`. There is also a PDF copy, but text can't be extracted from it, so use the `.md`. | Visual language: perspective, light, outlines, colour, conceptualisation. |
-| `instructions/windows-xp-icon-palette.gpl` | The 31-colour XP palette (Figure 6), importable into Inkscape and GIMP. |
+| `instructions/luna-icons.gpl` | **The palette to import into Inkscape** (5.2): the XP colours plus Luna's neutrals and extras. |
+| `instructions/windows-xp-icon-palette.gpl` | Microsoft's 31-colour XP palette exactly as published (Figure 6), for reference. |
 | `instructions/check-icon.py` | Automated checks (section 9). |
 | `instructions/render-icon.sh`, `instructions/krita_shadow_runner.py` | Headless rendering with `krita-shadow.py` (section 7). |
 
@@ -153,6 +154,31 @@ Rules, calibrated to the existing set:
   warm accent, or green with yellow.
 - Never use magenta `#FF00FF`. It is a legacy transparency key.
 
+### 5.2 Inkscape palette (`luna-icons.gpl`)
+
+[`instructions/luna-icons.gpl`](luna-icons.gpl) holds 46 colours, laid
+out as 11 columns:
+
+- the 31 XP colours, one family per row, dark → light;
+- 9 **neutrals** from black to white;
+- 6 **Luna extras**: the shadow navy `#0D1A33` and the most-used non-XP
+  colours in `icons-svg/`, namely `#333399`, `#2DA8FF`, `#74C0FF`,
+  `#CCFFFF` and `#00BF00`.
+
+Every swatch is named with its family and hex code. `check-icon.py`
+accepts all of its colours without a warning.
+
+To use it in Inkscape, install it once:
+
+```bash
+mkdir -p ~/.config/inkscape/palettes
+cp instructions/luna-icons.gpl ~/.config/inkscape/palettes/
+```
+
+Restart Inkscape, then pick **Luna Icons** in the palette menu (the ☰ at
+the right end of the bottom palette bar, or **Object → Swatches**). GIMP
+and Krita can import the same file.
+
 ## 6. Drawing the SVG
 
 ### 6.1 Canvas
@@ -168,22 +194,77 @@ Rules, calibrated to the existing set:
 - Forbidden: embedded `<image>` rasters, `<text>` (convert to paths, and
   avoid letters anyway), and drop-shadow filters (`feOffset`).
 
-### 6.2 Content box: leave room for the shadow
+### 6.2 Size and position
 
-The shadow falls to the **lower right** (135°). Anchor artwork at the
-**top-left** (0, 0) and keep it inside the content box. The remaining
-right and bottom strip belongs to the shadow.
+**Content box.** The shadow falls to the **lower right** (135°), so the
+artwork lives in a box that leaves a strip free on the right and bottom:
 
-| Canvas | Content box | Notes |
-|---|---|---|
-| 48 (master) | 0..46 | Typical icons span about 44–46 in their larger dimension. |
-| 256 (old masters) | 0..246 | |
-| 16 variant | 0..14 | 15 is the hard limit, and many existing 16 px icons use it. |
-| 24 variant | 0..22 | Not in the README. Derived from the 48 shadow it shares. |
-| 32 variant | 0..30 | |
+| Canvas | Content box | Long side of the artwork (**required**) | Centre of the artwork |
+|---|---|---|---|
+| 16 | 0..15 | **15 px** | (7.5, 7.5), ±0.75 |
+| 32 variant | 0..30 | **30 px** | (15, 15), ±1 |
+| 48 (master) | 0..46 | **46 px** | (23, 23), ±1.5 |
+| 24 variant | 0..22 | 22 px | (11, 11) |
+| 256 (old masters) | 0..246 | 246 px | (123, 123) |
 
-Fill the box. An icon that uses less than about 60% of it looks small
-next to its siblings (tall objects like documents can be narrower).
+The 16, 32 and 48 values are the maintainer's explicit sizes. The 24
+and 256 rows apply the same rule (long side = content box). The README
+gives the 16 px content box as 14×14, but 15 is the size to use.
+
+**Rules:**
+
+1. **The long side must fill the content box: at least 15 px at 16,
+   30 px at 32, and 46 px at 48.** Width *or* height, whichever is larger, reaches
+   the full box, whatever the shape. Don't shrink an object to "leave
+   air" around it: the content box already includes the shadow margin.
+   This is measured on the visual bounding box, so strokes count.
+   **Small variations are accepted:** up to **0.5 px at 16 and 32**, and
+   **1 px at 48** (e.g. a 45 px long side at 48, or artwork reaching
+   46.5). For other canvases, one 48-grid pixel applies (5.3 px at 256).
+   Aim for the exact size. The tolerance absorbs rounding and anti-aliasing;
+   it is not a smaller target.
+2. **Centre it in the content box**, both horizontally and vertically, at
+   (23, 23) on a 48 canvas or (7.5, 7.5) on a 16 canvas. Don't centre it
+   on the canvas (24, 24) and don't push it into a corner. With a 46 px
+   long side, the artwork then spans exactly 0..46 along that axis.
+3. **Keep the natural proportions of the object.** Only the long side is
+   fixed. Size the short side by shape (typical values from the existing
+   icons):
+
+   | Shape | Examples | 48 px (w × h) | 16 px (w × h) |
+   |---|---|---|---|
+   | Square-ish | folders, devices, emblems, globes | 46 × 43–46 | 15 × 14–15 |
+   | Tall | documents, files, books, phones, calculators | **35–37** × 46 | **11–12** × 15 |
+   | Wide | windows, consoles, address books, certificates | 46 × **31–38** | 15 × **10–12** |
+
+4. **Composite icons** (main object plus a secondary object or emblem):
+   the **combined** bounding box follows rules 1–3. Shrink the main object
+   just enough to make room for the overlapping secondary object (section
+   5, perspective), and look at a similar existing composite icon for its
+   proportions.
+5. **Use the same size for the same object.** When a concept recurs (a
+   folder, a sheet of paper, a monitor), copy the proportions from an
+   existing icon instead of re-deciding them.
+
+With the accepted variation, about 70% of the existing 48 masters and
+86% of the 16px variants meet the size rule. The rest are noticeably
+smaller. Don't copy their size. The rule applies to every SVG you create
+or modify.
+
+`check-icon.py` reports an **error** only when the artwork leaves the
+content box, or its long side falls short, by more than the accepted
+variation. It
+**warns** when the centre is more than 1.5 px (0.75 px at 16) from the
+content-box centre. A composite icon can be slightly off-centre on
+purpose, so judge that warning by eye.
+
+**Exception: overlay badges.** Small badges drawn to sit in one corner of
+another icon (e.g. `actions/code/static.svg`) are exempt from rules 1
+and 2. Copy the size and position of an existing badge of the same kind,
+and declare it as the first child of `<svg>`:
+`<!-- luna: size-exception: overlay badge, bottom-left -->`.
+Record it under **Deviations** in the log entry. With the marker, the
+size and centre errors become warnings.
 
 ### 6.3 Pixel alignment
 
@@ -212,8 +293,35 @@ A variant has `width`, `height` and viewBox equal to its size. Redraw it
 - Drop secondary objects or details first. Keep the silhouette.
 - Use fewer gradient stops and colours: keep the darkest and brightest
   values, drop the tints.
-- Use bolder strokes. A 1 px outline is 1 unit on a 16 canvas.
-- Snap to the pixel grid (whole-pixel edges).
+- **Stroke width on a 16×16 canvas: 0.25–1 px (1 px maximum).** This is
+  the width as rendered, after any group or path `transform`. Use about
+  1 px for the outer outline, 0.5 px for inner detail lines, and 0.25 px
+  only for the finest hairline accents. Anything thicker clogs the icon.
+  Anything thinner disappears.
+  `check-icon.py` reports an ERROR for any visible stroke outside that
+  range. Widths are measured at the rendered 16 px size, so the few old
+  `.16.svg` files drawn on a 256 canvas are judged correctly.
+  The rule applies to every 16px SVG you create or modify.
+
+  **Exception: very simple icons.** A 16px icon that is a single bold
+  glyph (an arrow, a play/pause/skip button, a plus or minus sign, a check
+  mark) may use strokes thicker than 1 px, up to **2.5 px**, when a thicker
+  stroke is what makes the glyph read. Examples are the ~2 px strokes in
+  `actions/navigation/go-*.16.svg` and `actions/player/*.16.svg`. To use
+  the exception:
+  - The icon must be very simple: one object and **at most 8 drawn
+    shapes**. `check-icon.py` counts them.
+  - Declare it in the SVG, with a reason, as the first child of `<svg>`:
+    `<!-- luna: stroke-exception: single arrow glyph -->`
+  - Record it under **Deviations** in the `ai-icon-log.md` entry.
+  - The 0.25 px minimum still applies. Inner detail lines stay within
+    0.25–1 px wherever the glyph allows it.
+
+  With a valid declaration, `check-icon.py` reports a warning instead of
+  an error. A missing reason, more than 8 shapes, or strokes above 2.5 px
+  remain errors.
+- Snap to the pixel grid (whole-pixel edges). With a 1 px stroke, put the
+  path on half-pixel coordinates so the line covers exactly one pixel.
 
 ## 7. Rendering the PNGs
 

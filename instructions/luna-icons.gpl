@@ -1,0 +1,54 @@
+GIMP Palette
+Name: Luna Icons
+Columns: 11
+# Written with AI assistance (Claude Code); see AI-DISCLOSURE.md.
+# Luna icon palette for Inkscape (also works in GIMP/Krita).
+# 1) the 31 Windows XP icon colours (Microsoft, Figure 6) by family, dark -> light;
+# 2) neutrals and 3) extras, measured as the most-used non-XP colours in icons-svg/.
+# Install: copy to ~/.config/inkscape/palettes/ and restart Inkscape.
+153   0   0	XP Warm Dark Red #990000
+153 102   0	XP Warm Dark Brown #996600
+204 153   0	XP Warm Gold #CC9900
+255  51   0	XP Warm Red-Orange #FF3300
+255 121  75	XP Warm Salmon #FF794B
+255 153  51	XP Warm Orange #FF9933
+255 204   0	XP Warm Yellow-Gold #FFCC00
+255 204 102	XP Warm Peach #FFCC66
+255 219 157	XP Warm Peach Light #FFDB9D
+255 255   0	XP Warm Yellow #FFFF00
+255 255 153	XP Warm Pale Yellow #FFFF99
+ 51  51 102	XP Blue Dark Violet #333366
+  0  51 153	XP Blue Navy #003399
+  0 102 204	XP Blue Medium #0066CC
+  0 131 215	XP Blue Bright #0083D7
+  0 153 255	XP Blue Sky #0099FF
+ 62 154 222	XP Blue Soft #3E9ADE
+153 204 255	XP Blue Pale #99CCFF
+180 226 255	XP Blue Ice #B4E2FF
+222 255 255	XP Blue Mist #DEFFFF
+102 102 153	XP Violet Slate #666699
+102 102 204	XP Violet Medium #6666CC
+153 153 204	XP Violet Soft #9999CC
+153 153 255	XP Violet Lavender #9999FF
+204 204 255	XP Violet Lilac #CCCCFF
+255 204 255	XP Violet Pink Tint #FFCCFF
+  0 102   0	XP Green Dark #006600
+  0 153   0	XP Green Medium #009900
+102 204  51	XP Green Bright #66CC33
+153 255 102	XP Green Lime #99FF66
+204 255 204	XP Green Pale #CCFFCC
+  0   0   0	Neutral Black (outline / shadow) #000000
+ 33  33  33	Neutral Grey 13 #212121
+ 51  51  51	Neutral Grey 20 (outline) #333333
+102 102 102	Neutral Grey 40 #666666
+153 153 153	Neutral Grey 60 #999999
+204 204 204	Neutral Grey 80 #CCCCCC
+221 221 221	Neutral Grey 87 #DDDDDD
+238 238 238	Neutral Grey 93 #EEEEEE
+255 255 255	Neutral White (paper / highlight) #FFFFFF
+ 13  26  51	Luna Shadow navy (shadow-alt.asl) #0D1A33
+ 51  51 153	Luna Navy violet #333399
+ 45 168 255	Luna Bright sky blue #2DA8FF
+116 192 255	Luna Light sky blue #74C0FF
+204 255 255	Luna Pale cyan #CCFFFF
+  0 191   0	Luna Vivid green #00BF00
