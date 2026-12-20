@@ -76,7 +76,7 @@ else
   M="$(head -1 "$TMP/mount.txt")"
   [[ -x "$M/usr/bin/kritarunner" ]] || { echo "could not mount $appimage" >&2; exit 1; }
   pylibs="$M/usr/lib/krita-python-libs"
-  run_args=(env "PYTHONHOME=$M/usr" "LD_LIBRARY_PATH=$M/usr/lib" "QT_PLUGIN_PATH=$M/usr/plugins"
+  run_args=(env "PYTHONDONTWRITEBYTECODE=1" "PYTHONHOME=$M/usr" "LD_LIBRARY_PATH=$M/usr/lib" "QT_PLUGIN_PATH=$M/usr/plugins"
             "PYTHONPATH=$REPO/instructions:$pylibs" "$M/usr/bin/kritarunner")
 fi
 
@@ -86,7 +86,7 @@ args=$(printf '{"svgFileName": "%s", "outFileName": "%s", "altShadow": %s, "noSh
 echo "Rendering icons-svg/$SVG_NAME.svg -> $OUT/<S>x<S>/$ICON_NAME.png (shadow: $([[ $NO_SHADOW == true ]] && echo none || ([[ $ALT == true ]] && echo navy || echo black)))" >&2
 log="$TMP/krita.log"
 touch "$TMP/start"
-KRITA_SHADOW_ARGS="$args" PYTHONPATH="$REPO/instructions${PYTHONPATH:+:$PYTHONPATH}" \
+KRITA_SHADOW_ARGS="$args" PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$REPO/instructions${PYTHONPATH:+:$PYTHONPATH}" \
   "${run_args[@]}" -s krita_shadow_runner >"$log" 2>&1 || true
 
 # Krita doesn't forward Python's stdout, so judge success by the absence of a

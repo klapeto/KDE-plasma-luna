@@ -17,7 +17,8 @@ rulebook), and each step names the section to read.
 
 Claude Code loads these as the `generate-icon` and `remove-generated-icon`
 skills (`.claude/skills/`). Other agents open the files directly.
-Verify your work with `python3 instructions/check-icon.py`.
+Verify your work with `python3 instructions/check-icon.py`, and look at
+the review sheet from `python3 instructions/preview-icon.py` before rendering.
 
 Final PNG shadows are always made by `krita-shadow.py`. Run it headlessly
 with `instructions/render-icon.sh`, which downloads Krita temporarily if

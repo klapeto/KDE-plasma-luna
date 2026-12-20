@@ -16,9 +16,14 @@ Do the steps in order. Don't skip a step because it "obviously" passes.
 ## 0. Before you start
 
 - Note your **tool and exact model** (e.g. `Claude Code / Claude Opus 5.5
-  (claude-opus-5-5)`). Every disclosure needs it (guide §11.1). If you
-  can't determine the model, you will write `model not recorded` and say
-  so in your report.
+  (claude-opus-5-5)`). Every disclosure needs it (guide §11.1).
+  - **LM Studio (e.g. Bionic):** run `lms ps --json`, or
+    `~/.lmstudio/bin/lms ps --json` if `lms` isn't found. Record the
+    loaded LLM's `displayName`, `modelKey` and `quantization.name`, e.g.
+    `LM Studio Bionic (Muse Glimmer 1.5 / meta/muse-glimmer-1.5, Q4_K)`.
+    Don't put extra parentheses inside the marker's model text.
+  - Only if you still can't determine the model, write `model not
+    recorded` and say so in your report.
 - Use a scratch directory for previews and test renders, never the theme
   tree.
 
@@ -48,15 +53,33 @@ Do the steps in order. Don't skip a step because it "obviously" passes.
 
 Decide the metaphor (≤ 3 objects, no letters or faces), straight-on or
 angled perspective, and the colour families. Make sure it can read at
-16 px. Write the concept down; it goes in the log.
+16 px. Then, for **each object**:
 
-## 3. Draw the SVG master — guide §5, §6.1–6.3
+- search for an **existing Luna version** (`find icons-svg -iname
+  '*<keyword>*'`, guide §4). If there is one, open it: it defines the
+  object's shape and colours;
+- write down its **defining shape features** as checkable facts with
+  counts and proportions, taken from that version (or the real object if
+  there is none), e.g. "2 rounded bumps on top, the larger one on the
+  left; rounded bottom; about 1.6× wider than tall";
+- write down its **colours** (from that version, and guide §5.1);
+- what in the **reference** you keep (subject, composition) and what you
+  change to make it Luna style (volume, highlights, missing details).
+  Don't copy the reference's flat shapes.
+
+Write the concept down; it goes in the log.
+
+## 3. Draw the SVG master — guide §4, §5, §6.1–6.3
 
 - New master: `icons-svg/<svg-dir>/<name>.svg`, a **48×48** canvas
   (`width="48" height="48" viewBox="0 0 48 48"`).
 - Size and position (§6.2): **long side 46 px**, centred on (23, 23),
   nothing crossing the page edge, no leftover artwork beside the canvas.
-- Colours from the Luna palette (§5.1–5.2), outlines on every object,
+- **Each object in its own top-level group with an `id`** naming it
+  (`<g id="sun">`, `<g id="cloud">`), so the review sheet can show each
+  object's silhouette (§4).
+- Colours from the Luna palette (§5.1–5.2) and the colours you wrote
+  down in step 2, outlines on every object,
   light from the upper left, **no drop shadow** in the SVG.
 - Add the **AI marker** as the first child of `<svg>` (§11.1):
   ```xml
@@ -86,15 +109,22 @@ renders 24, 22 and 16. Every variant carries the AI marker too.
    Fix every **ERROR** in the SVG and re-run until there are none. Read
    every **warning** and either fix it or justify it in the log
    (Deviations).
-2. Preview, then **look at the images** (16, 22, 32, 48, 128):
+2. Make the review sheet, then **look at the image** (guide §9.2):
    ```bash
-   for s in 16 22 32 48 128; do
-     inkscape -w $s -h $s -o <scratch>/<name>-$s.png icons-svg/<svg-dir>/<name>.svg
-   done
+   python3 instructions/preview-icon.py icons-svg/<svg-dir>/<name>.svg \
+     --ref <reference.svg> --sibling home/dot-local/icons/Luna/48x48/<context>/<sibling>.png \
+     -o <scratch>/<name>-review.png
    ```
-   Use the `.16.svg` for 16 if it exists. Compare at 48 with the sibling
-   icons from step 1.3 for size, weight, perspective and saturation. If
-   16 doesn't read, go back to step 4.
+   It shows 16–128 px, black silhouettes of the whole icon and of each
+   object, the reference and the siblings from step 1.3. Answer the five
+   questions in guide §9.2 (silhouette, look-alike, 16 px, colour, style)
+   from what you see. Check each object's own silhouette against the
+   shape facts you wrote down in step 2, **counting** bumps, rays and
+   proportions. Be strict: when unsure, the answer is no. After a fix,
+   re-check every point, not only the one you fixed.
+   - Any "no": fix the SVG (step 3, or step 4 for 16 px) and make a new
+     sheet. Don't go on to rendering.
+   - Keep the answers; they go in the log's Verification field.
 
 ## 6. Render the PNGs — guide §7
 
@@ -132,7 +162,9 @@ records from step 9.
 1. Add an entry at the top of `instructions/ai-icon-log.md` using its
    template, with action `new`, `modified` or `re-rendered`. The
    **Agent** field gives tool and exact model. Fill in every field.
-   **Verification** has the `check-icon.py` results; **Deviations** has
+   **Verification** has the `check-icon.py` results and your answers to
+   the five review-sheet questions (with counts, and what each object
+   reads as in its silhouette and at 16 px); **Deviations** has
    every justified warning or exception.
 2. Update the **Icons** row in `AI-DISCLOSURE.md` and the "AI usage"
    sentence in `README.md` so they list this icon with tool and model.

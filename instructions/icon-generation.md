@@ -48,6 +48,7 @@ declared. Edit it only to add a whole new context or size, and then edit
 | `instructions/luna-icons.gpl` | **The palette to import into Inkscape** (5.2): the XP colours plus Luna's neutrals and extras. |
 | `instructions/windows-xp-icon-palette.gpl` | Microsoft's 31-colour XP palette exactly as published (Figure 6), for reference. |
 | `instructions/check-icon.py` | Automated checks (section 9). |
+| `instructions/preview-icon.py` | Review sheet: sizes, silhouettes, reference and siblings in one image (section 9). |
 | `instructions/create-icon.md` | **Procedure** for creating, modifying or re-rendering an icon. |
 | `instructions/remove-icon.md`, `instructions/remove-icon.sh` | **Procedure** and helper script for removing an icon completely: SVGs, PNGs, aliases, then log and disclosure. |
 | `instructions/render-icon.sh`, `instructions/krita_shadow_runner.py` | Headless rendering with `krita-shadow.py` (section 7). |
@@ -100,6 +101,40 @@ find icons-svg -iname '*<keyword>*'
   logo artwork is `icons-svg/windows-logo.svg` and `icons-svg/apps/windows.16.svg`.
 - Design for 16×16 first. If the idea can't read at 16 px, simplify it
   until it can.
+- **Translate a reference, don't trace it.** A reference icon (usually
+  Breeze) gives you the *subject and composition*, never the style.
+  Breeze is flat and minimal; Luna needs volume, highlights and the
+  object's characteristic details. If the reference leaves out a detail
+  that defines the object in XP style (a sun's rays, a folder's tab),
+  add it. A Luna icon that is just the Breeze shapes with gradients is
+  wrong.
+- **Match the existing Luna version of each object.** Many objects are
+  already drawn in this theme (a cloud, a folder, a sheet of paper, a
+  monitor). Search for each one:
+  ```bash
+  find icons-svg -iname '*<keyword>*'
+  ```
+  If one exists, it defines that object's shape and colours: look at it
+  and match it (or reuse its parts). Only if none exists, work from the
+  Microsoft guide's figures (`external-docs/`) and the real object.
+- **Every object keeps its real silhouette.** Before drawing, write down
+  each object's defining shape features as **checkable facts**, taken
+  from the existing Luna version (or, failing that, the real object):
+  counts, proportions, which edges are straight or curved, and its
+  colours. For example: "2 rounded bumps on top, the larger one on the
+  left; rounded bottom; about 1.6× wider than tall; white to light grey".
+  Straight edges are allowed only where the real object has them. Never
+  flatten or cut a side to fit the canvas, to sit on the canvas edge, or
+  to meet another object: make the object smaller or move it instead.
+- **One group per object.** Put each object in its own top-level group
+  with an `id` naming it, e.g. `<g id="sun">…</g><g id="cloud">…</g>`.
+  The review sheet (section 9) then shows each object's silhouette on its
+  own, which is the only way to judge overlapping objects.
+- **Look-alikes are a failure.** If an object could be mistaken for
+  something else (a box, folder, blob, bean, egg, speech bubble, coin,
+  plate or button), change the shape until it can't. Fixing one problem
+  must not create another: a box made "rounder" easily becomes a blob, so
+  re-check every fact you wrote down after each fix.
 
 ## 5. Luna style (Microsoft "Icon Design Overview", as practised here)
 
@@ -454,19 +489,50 @@ bounding box against the content box, forbidden `<image>`, `<text>` and
 Read the warnings: colours off the palette are fine as gradient
 in-betweens, but not as new hues.
 
-**2. Look at it.** Render previews into the scratchpad and **view the
-images**. Check 16, 22, 32 and 48 at minimum:
+**2. Look at it.** Make the review sheet in the scratchpad and **view
+the image**:
 
 ```bash
-for s in 16 22 32 48 128; do
-  inkscape -w $s -h $s -o <scratch>/<name>-$s.png icons-svg/<svg-dir>/<name>.svg   # use the .16.svg for 16 if present
-done
+python3 instructions/preview-icon.py icons-svg/<svg-dir>/<name>.svg \
+  --ref <reference.svg> --sibling home/dot-local/icons/Luna/48x48/<context>/<sibling>.png \
+  -o <scratch>/<name>-review.png
 ```
 
-Check that at 16 px the concept is still recognisable, outlines are
-visible, nothing is blurry or mushy, and light comes from the top left.
-Compare it with 2–3 sibling icons from the same context at 48 px. Do
-size, weight, perspective and colour saturation match?
+It shows the icon at 16, 22, 32, 48 and 128 px (small sizes enlarged
+with hard pixels), black **silhouettes** of the whole icon at 16 and
+48 px and of **each object on its own** (the top-level groups with an
+`id`, section 4), the reference and up to three siblings, all in one
+image. If it prints "no top-level ids found", group the objects and make
+the sheet again.
+
+Answer each question below from what you **see in the sheet**, not from
+what you meant to draw. **Be strict: when unsure, the answer is no.** A
+"no" means redraw and make a new sheet:
+
+1. **Silhouette test.** In each object's own silhouette, check every
+   shape fact you wrote down for the concept (section 4), **one by one,
+   and count**: how many bumps or rays do
+   you see, is the bottom flat or bulging, about how many times wider
+   than tall is it? Any point not met is a "no".
+2. **Look-alike test.** Cover the colour cells and look only at each
+   object's silhouette: name what it looks like. If the first thing it
+   resembles is not the object (box, folder, blob, bean, egg, speech
+   bubble, button, coin), it's a "no".
+3. **16 px test.** In the 16 px cell, are the objects still separate and
+   recognisable, with visible outlines and nothing mushy? Does each one
+   still show its main feature (e.g. rays, bumps, a folded corner)?
+4. **Colour test.** Do each object's fill and outline match the colours
+   you wrote down, and the existing Luna version of the object if there
+   is one?
+5. **Style test.** Next to the siblings, do size, weight, perspective,
+   saturation and light from the top left match? Next to the reference,
+   is it a translation into Luna style, not a copy of the flat shapes?
+
+Record the answers in the log's **Verification** field, one short line
+per question, with the counts and what each object reads as (e.g.
+"cloud silhouette: 2 top bumps, rounded bottom, ~1.6:1; reads as a
+cloud").
+"Reads fine", "legible" or "Yes" on its own is not an answer.
 
 **3. After rendering the PNGs:**
 
@@ -535,8 +601,9 @@ The log is one of several disclosures. All of them are required (see
   available, its ID, e.g.
   `Claude Code (Claude Opus 5.5 / claude-opus-5-5)` or
   `LM Studio (qwen2.5-coder-32b-instruct Q4_K_M)`. "Local model", "AI" or
-  a tool name on its own is not enough. If you truly can't determine your
-  model, write `model not recorded` and say so in your report, so the
+  a tool name on its own is not enough. In LM Studio, look it up with
+  `lms ps --json` (or `~/.lmstudio/bin/lms ps --json`); see
+  create-icon.md step 0. If you truly can't determine your model, write `model not recorded` and say so in your report, so the
   human can fill it in.
 
   On an existing SVG, keep any earlier markers and add a new line below

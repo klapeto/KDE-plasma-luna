@@ -22,12 +22,12 @@ Write "none" rather than deleting a line.
 
 - **Agent:** <tool> / <exact model name and ID, e.g. Claude Code / Claude Opus 5.5 (claude-opus-5-5); "local model" is not enough>
 - **Requested by / request:** <who asked, and a one-line summary of the request>
-- **Concept:** <metaphor, objects (≤3), perspective, and why>
-- **Based on:** <existing SVGs or parts reused, or "drawn from scratch">
+- **Concept:** <metaphor, objects (≤3), perspective, and why; each object's defining shape features and colours>
+- **Based on:** <existing SVGs or parts reused, or "drawn from scratch"; for a reference, what was kept and what was changed to make it Luna style>
 - **SVG:** <icons-svg/… paths created or changed, incl. .<S>.svg variants and why each exists>
 - **PNGs:** <icon names rendered (10 sizes each)> · shadow <navy | black | none> · Krita <found at … | temporarily downloaded <version>>
 - **Aliases:** <alias.png -> target.png, …, or none>
-- **Verification:** <check-icon.py result: errors/warnings, and how the warnings were judged; sizes previewed>
+- **Verification:** <check-icon.py result: errors/warnings, and how the warnings were judged; review sheet (preview-icon.py): one line each for the silhouette, look-alike, 16 px, colour and style tests, with counts (bumps, rays, proportions) and what each object reads as. "Reads fine" or "Yes" alone is not enough>
 - **Deviations:** <every deviation from icon-generation.md and why, or none>
 - **Open issues:** <anything left for a human, or none>
 ```

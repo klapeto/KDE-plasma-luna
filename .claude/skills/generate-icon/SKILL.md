@@ -21,7 +21,9 @@ Non-negotiables, which the procedure covers in detail:
 - Final shadows come only from `krita-shadow.py`, via
   `instructions/render-icon.sh`.
 - Fix every `check-icon.py --ai` error before you render.
-- Look at the previews and the rendered PNGs yourself.
+- Look at the review sheet (`preview-icon.py`) and the rendered PNGs
+  yourself. Every object must pass the silhouette test; never copy a
+  reference's flat shapes.
 - Every SVG gets the AI marker, and every task gets an `ai-icon-log.md`
   entry. Both name your exact model.
 - Don't commit unless asked.

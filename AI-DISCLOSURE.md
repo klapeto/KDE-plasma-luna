@@ -30,6 +30,7 @@ unknown. It will not be guessed.
 | `instructions/windows-xp-icon-palette.gpl` | Claude Code | not recorded (disclosure comment added by Claude Opus 5.5 (`claude-opus-5-5`)) | Written by AI, transcribing Microsoft's published palette (Figure 6 of the guide). |
 | `instructions/luna-icons.gpl` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: Inkscape palette combining the XP colours with neutrals and extras measured from the existing icons. |
 | `instructions/check-icon.py` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: icon verification script. |
+| `instructions/preview-icon.py` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: review-sheet script (sizes, silhouettes, reference, siblings). |
 | `instructions/render-icon.sh`, `instructions/krita_shadow_runner.py` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: headless wrapper around the maintainer's `krita-shadow.py`, which itself is unchanged and human-written. |
 | `instructions/create-icon.md`, `instructions/remove-icon.md`, `instructions/remove-icon.sh` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: step-by-step procedures for creating and removing icons, and the removal helper script. |
 | `.claude/skills/generate-icon/SKILL.md`, `.claude/skills/remove-generated-icon/SKILL.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: Claude Code skill wrappers that point to the two procedures. |
