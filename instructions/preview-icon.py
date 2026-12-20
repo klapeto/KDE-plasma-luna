@@ -14,7 +14,8 @@ Written with AI assistance (Claude Code, Claude Opus 5.5 / claude-opus-5-5); see
 
 The sheet has three rows, every cell scaled to the same display size:
   1. the icon at 16, 22, 32, 48 and 128 px (small sizes enlarged with hard
-     pixels, so you see exactly what the user sees). Size variants are
+     pixels, so you see exactly what the user sees), plus the 128 px icon
+     with the XP perspective grid over it (icon-generation.md section 5.3). Size variants are
      picked like krita-shadow.py does: each size uses the smallest
      <name>.<S>.svg with S >= size, otherwise the master.
   2. SILHOUETTES in solid black: the whole icon at 16 and 48 px, then EACH
@@ -51,14 +52,41 @@ def render(svg, size, tmp, obj=None):
     return Image.open(out).convert("RGBA")
 
 
+def xp_grid(im):
+    """Overlay the XP perspective grid (Microsoft Figure 7): vertical lines,
+    and horizontals converging on a vanishing point at (239, -3) per 48 px."""
+    n = im.width
+    out = im.copy()
+    layer = Image.new("RGBA", out.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    vx, vy, colour = 239 / 48 * n, -3 / 48 * n, (0, 150, 90, 150)
+    for i in range(9):
+        x = i * n / 8
+        d.line([(x, 0), (x, n)], fill=colour)
+    for i in range(1, 9):
+        y0 = i * n / 8
+        d.line([(0, y0), (n, y0 - (y0 - vy) * n / vx)], fill=colour)
+    out.alpha_composite(layer)
+    return out
+
+
 def top_level_ids(svg):
+    """ids of the top-level objects; Inkscape layers are looked inside."""
     skip = {"defs", "metadata", "namedview", "title", "desc", "style"}
-    ids = []
-    for el in ET.parse(svg).getroot():
-        tag = el.tag.split("}")[-1] if isinstance(el.tag, str) else ""
-        if tag and tag not in skip and el.get("id"):
-            ids.append(el.get("id"))
-    return ids
+    layer = "{http://www.inkscape.org/namespaces/inkscape}groupmode"
+
+    def walk(parent):
+        ids = []
+        for el in parent:
+            tag = el.tag.split("}")[-1] if isinstance(el.tag, str) else ""
+            if not tag or tag in skip:
+                continue
+            if tag == "g" and el.get(layer) == "layer":
+                ids += walk(el)
+            elif el.get("id"):
+                ids.append(el.get("id"))
+        return ids
+    return walk(ET.parse(svg).getroot())
 
 
 def variant(svg, size):
@@ -91,9 +119,13 @@ def main():
     ap.add_argument("-o", "--out", required=True, help="output PNG (use a scratch directory)")
     a = ap.parse_args()
 
+    for f in [a.svg] + ([a.ref] if a.ref else []) + a.sibling:
+        if not os.path.isfile(f):
+            sys.exit(f"preview-icon.py: file not found: {f}")
     rows = []
     with tempfile.TemporaryDirectory() as tmp:
         rows.append([(f"{s} px", render(variant(a.svg, s), s, tmp)) for s in (16, 22, 32, 48, 128)])
+        rows[0].append(("128 + XP grid", xp_grid(rows[0][-1][1])))
         objs = a.object or top_level_ids(a.svg)
         rows.append([("silhouette 16", silhouette(render(variant(a.svg, 16), 16, tmp))),
                      ("silhouette 48", silhouette(render(a.svg, 48, tmp)))] +

@@ -51,8 +51,10 @@ Do the steps in order. Don't skip a step because it "obviously" passes.
 
 ## 2. Concept — guide §4, §5
 
-Decide the metaphor (≤ 3 objects, no letters or faces), straight-on or
-angled perspective, and the colour families. Make sure it can read at
+Decide the metaphor (≤ 3 objects, no letters or faces), the colour
+families, and the **perspective of each object** (guide §5 item 5):
+the angled XP perspective for objects with depth, straight-on for
+documents, symbols and flat or round single objects. Make sure it can read at
 16 px. Then, for **each object**:
 
 - search for an **existing Luna version** (`find icons-svg -iname
@@ -69,12 +71,16 @@ angled perspective, and the colour families. Make sure it can read at
 
 Write the concept down; it goes in the log.
 
-## 3. Draw the SVG master — guide §4, §5, §6.1–6.3
+## 3. Draw the SVG master — guide §4, §5, §5.3, §6.1–6.3
 
 - New master: `icons-svg/<svg-dir>/<name>.svg`, a **48×48** canvas
   (`width="48" height="48" viewBox="0 0 48 48"`).
 - Size and position (§6.2): **long side 46 px**, centred on (23, 23),
   nothing crossing the page edge, no leftover artwork beside the canvas.
+- **Angled objects follow the XP grid** (§5.3): verticals stay
+  vertical, horizontal edges rise to the right towards the vanishing
+  point at (239, −3) (steeper lower down), and faces get shorter to the
+  right. Use the formula in §5.3 to place the right-hand corners.
 - **Each object in its own top-level group with an `id`** naming it
   (`<g id="sun">`, `<g id="cloud">`), so the review sheet can show each
   object's silhouette (§4).
@@ -115,8 +121,8 @@ renders 24, 22 and 16. Every variant carries the AI marker too.
      --ref <reference.svg> --sibling home/dot-local/icons/Luna/48x48/<context>/<sibling>.png \
      -o <scratch>/<name>-review.png
    ```
-   It shows 16–128 px, black silhouettes of the whole icon and of each
-   object, the reference and the siblings from step 1.3. Answer the five
+   It shows 16–128 px, the 128 px icon over the XP perspective grid,
+   black silhouettes of the whole icon and of each object, the reference and the siblings from step 1.3. Answer the five
    questions in guide §9.2 (silhouette, look-alike, 16 px, colour, style)
    from what you see. Check each object's own silhouette against the
    shape facts you wrote down in step 2, **counting** bumps, rays and

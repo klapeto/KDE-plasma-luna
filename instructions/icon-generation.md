@@ -110,9 +110,10 @@ find icons-svg -iname '*<keyword>*'
   wrong.
 - **Match the existing Luna version of each object.** Many objects are
   already drawn in this theme (a cloud, a folder, a sheet of paper, a
-  monitor). Search for each one:
+  monitor). Search for each one, in the SVGs and the rendered theme:
   ```bash
   find icons-svg -iname '*<keyword>*'
+  find home/dot-local/icons/Luna/48x48 -iname '*<keyword>*'
   ```
   If one exists, it defines that object's shape and colours: look at it
   and match it (or reuse its parts). Only if none exists, work from the
@@ -147,13 +148,20 @@ find icons-svg -iname '*<keyword>*'
    darker shade of the object's own hue (navy on blue, dark red on red,
    dark green on green, dark brown on gold) or `#000000`/`#0d1a33` for
    neutral objects. Never outline with a mid or pale tone.
-5. **Perspective:**
-   - Default: the XP perspective grid, with objects seen slightly from
-     above and turned (see `external-docs/images/…winxpicons7…gif`).
+5. **Perspective** (Microsoft Figure 7; details and numbers in 5.3):
+   - Default for objects with depth (folders, boxes, devices, buildings):
+     the **XP perspective**. The object is turned so its right side
+     recedes, and seen slightly from above. Vertical edges stay vertical;
+     horizontal edges rise towards the right and converge on a vanishing
+     point far to the right, just above the top of the icon.
    - **Straight-on** for documents and paper, symbol icons (warning,
-     information, `+`/`−`), and single objects such as a magnifying glass.
-   - Secondary objects overlap the main object, normally at an angle, but
-     straight-on when that reads better.
+     information, `+`/`−`), and single flat or round objects such as a
+     magnifying glass, a disc or a clock face.
+   - Secondary objects overlap the main object, usually in front of it at
+     the lower right. They are angled (often rotated, like the picture in
+     Figure 7) or straight-on, whichever reads better (Figure 9: the CD,
+     photo and clock are straight-on in front of angled main objects).
+   - At 16 px an angle that doesn't read may be dropped for straight-on.
 6. **Use rich, saturated colour.** This is "fun, color, and energy", not
    flat, grey or corporate. Everyday devices should look modern and
    consumer-like.
@@ -212,6 +220,66 @@ cp instructions/luna-icons.gpl ~/.config/inkscape/palettes/
 Restart Inkscape, then pick **Luna Icons** in the palette menu (the ☰ at
 the right end of the bottom palette bar, or **Object → Swatches**). GIMP
 and Krita can import the same file.
+
+### 5.3 The perspective grid (Microsoft Figure 7)
+
+Figure 7 (`external-docs/images/ms997636.winxpicons7(en-us,msdn.10)_Cbig.gif`)
+shows a folder on the grid. The numbers below were measured from that
+figure: each grid line was traced and fitted, and the figure's icon area
+(the grey square, 153 px) was mapped onto the 48×48 canvas. The existing
+Luna icons (`places/folder`, `devices/computer`, `devices/printer`)
+match it.
+
+**Grid lines in Figure 7**, from top to bottom (canvas y where each line
+meets the left edge of the icon area, and its angle):
+
+| Grid line | y at left edge | Rises to the right by |
+|---|---|---|
+| 1 | 4.8 | 2.0° |
+| 2 | 16.8 | 4.9° |
+| 3 | 28.6 | 7.6° |
+| 4 | 40.6 | 10.5° |
+
+So the angle grows by about **2.8° for every 12 px lower** in the icon.
+The vertical grid lines are exactly vertical (0°), evenly spaced
+(about 5.8 canvas px apart); the horizontal lines are about 12.5 px apart
+at the left edge and closer together at the right.
+
+What that means for drawing:
+
+- **Verticals stay vertical** and parallel. Don't tilt vertical edges.
+- **Horizontals converge on one vanishing point** to the right. On the
+  48×48 canvas it is at about **(239, −3)**: five canvas widths to the
+  right, just above the top edge. A horizontal edge's angle depends on
+  its height, from about 1° at the top of the icon to 12° at the bottom:
+
+  | Edge at y | 0 | 10 | 23 | 36 | 46 |
+  |---|---|---|---|---|---|
+  | Angle (left half of the icon) | 1° | 3° | 6° | 9.5° | 12° |
+  | Angle (right half) | 1° | 4° | 8° | 11.5° | 14° |
+
+  Never draw all horizontal edges at one angle: the bottom edge of a face
+  is always steeper than its top edge.
+- **Faces get shorter to the right.** A front face 36 px wide has its
+  right edge about **85%** as tall as its left edge (about 80% across the
+  whole 46 px content width).
+- **Seen slightly from above.** The eye level is just above the top of
+  the icon, so a little of the top surface of boxes and devices is
+  visible (printer, hard disk), and nothing of the bottom.
+
+To place a point on a receding horizontal edge, move it towards the
+vanishing point: an edge that starts at (x₀, y₀) ends at x₁ with
+
+```
+y₁ = y₀ − (y₀ + 3) · (x₁ − x₀) / (239 − x₀)
+```
+
+e.g. a folder front from x = 4 to 40 with left edge y = 14 … 42 has its
+right edge at y ≈ 11.4 … 35.1. On other canvases scale the vanishing
+point with the canvas (16×16: about (80, −1); 256×256: about (1275, −16)).
+
+The review sheet (section 9) overlays this grid on the 128 px preview,
+so you can check that edges follow it.
 
 ## 6. Drawing the SVG
 
@@ -499,7 +567,8 @@ python3 instructions/preview-icon.py icons-svg/<svg-dir>/<name>.svg \
 ```
 
 It shows the icon at 16, 22, 32, 48 and 128 px (small sizes enlarged
-with hard pixels), black **silhouettes** of the whole icon at 16 and
+with hard pixels), the 128 px icon over the XP perspective grid
+(section 5.3), black **silhouettes** of the whole icon at 16 and
 48 px and of **each object on its own** (the top-level groups with an
 `id`, section 4), the reference and up to three siblings, all in one
 image. If it prints "no top-level ids found", group the objects and make
@@ -525,7 +594,9 @@ what you meant to draw. **Be strict: when unsure, the answer is no.** A
    you wrote down, and the existing Luna version of the object if there
    is one?
 5. **Style test.** Next to the siblings, do size, weight, perspective,
-   saturation and light from the top left match? Next to the reference,
+   saturation and light from the top left match? In the "128 + XP grid"
+   cell, do the angled objects' horizontal edges follow the grid lines
+   and their verticals stay vertical (section 5.3)? Next to the reference,
    is it a translation into Luna style, not a copy of the flat shapes?
 
 Record the answers in the log's **Verification** field, one short line
