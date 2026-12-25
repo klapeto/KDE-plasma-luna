@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="bank-sg" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b8c4e0;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="bank-cg" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a3b1d1;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="bank-r2" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#cc7a33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#803300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="bank-y" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="bank">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <rect x="4" y="17" width="38" height="20" rx="0" style="fill:#7a89b8;stroke:#404d80;stroke-width:2.280" />
+   <rect x="19" y="22" width="8" height="16" rx="0" style="fill:url(#bank-r2);stroke:#4d1a00;stroke-width:1.900" />
+   <rect x="6" y="17" width="4.6" height="20" rx="0" style="fill:url(#bank-cg);stroke:#404d80;stroke-width:1.900" />
+   <rect x="13.4" y="17" width="4.6" height="20" rx="0" style="fill:url(#bank-cg);stroke:#404d80;stroke-width:1.900" />
+   <rect x="28.2" y="17" width="4.6" height="20" rx="0" style="fill:url(#bank-cg);stroke:#404d80;stroke-width:1.900" />
+   <rect x="35.6" y="17" width="4.6" height="20" rx="0" style="fill:url(#bank-cg);stroke:#404d80;stroke-width:1.900" />
+   <rect x="3" y="14" width="40" height="4.2" rx="0" style="fill:url(#bank-sg);stroke:#404d80;stroke-width:2.280" />
+   <path d="M23 1 L45.2 11.6 V14.6 H.8 V11.6 z" style="fill:url(#bank-sg);stroke:#404d80;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="23" cy="9.6" r="2.7" style="fill:url(#bank-y);stroke:#996600;stroke-width:1.520" />
+   <rect x="2.6" y="36.4" width="40.8" height="3.8" rx="0" style="fill:url(#bank-sg);stroke:#404d80;stroke-width:2.280" />
+   <rect x="0.7" y="40.2" width="44.6" height="4" rx="0" style="fill:url(#bank-sg);stroke:#404d80;stroke-width:2.470" />
+  </g>
+ </g>
+</svg>

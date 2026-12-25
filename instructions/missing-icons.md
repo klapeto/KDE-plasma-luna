@@ -82,7 +82,7 @@ Missing names per Breeze context:
 | D19 (done) | Plasma applets and user pictures | 56 | 59 |
 | D20 (done) | Window effects | 41 | 43 |
 | D21 (done) | Certificates and barcodes | 11 | 24 |
-| D22 | Finance | 52 | 116 |
+| D22 (done) | Finance | 52 | 116 |
 | D23 | Version control and debugging | 28 | 62 |
 | D24 | Flags, games and messaging | 29 | 72 |
 | D25 | Tables, cells and borders (1 of 2) | 35 | 94 |
@@ -1063,58 +1063,58 @@ Missing names per Breeze context:
 
 ## D22: Finance
 
-- [ ] `actions/financial-account` (`actions/48/financial-account.svg`)
-- [ ] `actions/financial-categories` (`actions/48/financial-categories.svg`)
-- [ ] `actions/financial-list` (`actions/48/financial-list.svg`)
-- [ ] `actions/institution` (`actions/48/institution.svg`)
-- [ ] `actions/percent` (`actions/32/percent.svg`); aliases: percent-symbolic
-- [ ] `actions/skg-chart-bubble` (`actions/24/skg-chart-bubble.svg`); aliases: skg-chart-bubble-symbolic
-- [ ] `actions/skrooge_less` (`actions/24/skrooge_less.svg`); aliases: skrooge_less-symbolic
-- [ ] `actions/skrooge_more` (`actions/24/skrooge_more.svg`); aliases: skrooge_more-symbolic
-- [ ] `actions/skrooge_much_less` (`actions/24/skrooge_much_less.svg`); aliases: skrooge_much_less-symbolic
-- [ ] `actions/skrooge_much_more` (`actions/24/skrooge_much_more.svg`); aliases: skrooge_much_more-symbolic
-- [ ] `actions/skrooge_type` (`actions/24/skrooge_type.svg`); aliases: skrooge_type-symbolic
-- [ ] `actions/taxes-finances` (`actions/32/taxes-finances.svg`); aliases: taxes-finances-symbolic
-- [ ] `actions/view-currency-list` (`actions/24/view-currency-list.svg`); aliases: view-currency-list-symbolic
-- [ ] `actions/view-financial-account` (`actions/24/view-financial-account.svg`); aliases: view-financial-account-symbolic
-- [ ] `actions/view-financial-account-add` (`actions/24/view-financial-account-add.svg`); aliases: view-financial-account-add-symbolic
-- [ ] `actions/view-financial-account-asset-closed` (`actions/24/view-financial-account-asset-closed.svg`); aliases: view-financial-account-asset-closed-symbolic
-- [ ] `actions/view-financial-account-cash` (`actions/24/view-financial-account-cash.svg`); aliases: view-financial-account-cash-symbolic
-- [ ] `actions/view-financial-account-cash-closed` (`actions/24/view-financial-account-cash-closed.svg`); aliases: view-financial-account-cash-closed-symbolic
-- [ ] `actions/view-financial-account-checking` (`actions/24/view-financial-account-checking.svg`); aliases: view-financial-account-checking-symbolic
-- [ ] `actions/view-financial-account-checking-closed` (`actions/24/view-financial-account-checking-closed.svg`); aliases: view-financial-account-checking-closed-symbolic
-- [ ] `actions/view-financial-account-close` (`actions/24/view-financial-account-close.svg`); aliases: view-financial-account-close-symbolic
-- [ ] `actions/view-financial-account-closed` (`actions/24/view-financial-account-closed.svg`); aliases: view-financial-account-closed-symbolic
-- [ ] `actions/view-financial-account-credit-card` (`actions/24/view-financial-account-credit-card.svg`); aliases: skrooge_credit_card, skrooge_credit_card-symbolic, view-financial-account-credit-card-symbolic
-- [ ] `actions/view-financial-account-credit-card-closed` (`actions/24/view-financial-account-credit-card-closed.svg`); aliases: view-financial-account-credit-card-closed-symbolic
-- [ ] `actions/view-financial-account-delete` (`actions/24/view-financial-account-delete.svg`); aliases: view-financial-account-delete-symbolic
-- [ ] `actions/view-financial-account-edit` (`actions/24/view-financial-account-edit.svg`); aliases: view-financial-account-edit-symbolic
-- [ ] `actions/view-financial-account-investment` (`actions/24/view-financial-account-investment.svg`); aliases: view-financial-account-investment-symbolic
-- [ ] `actions/view-financial-account-investment-closed` (`actions/24/view-financial-account-investment-closed.svg`); aliases: view-financial-account-investment-closed-symbolic
-- [ ] `actions/view-financial-account-investment-security` (`actions/24/view-financial-account-investment-security.svg`); aliases: view-financial-account-investment-security-symbolic
-- [ ] `actions/view-financial-account-investment-security-closed` (`actions/24/view-financial-account-investment-security-closed.svg`); aliases: view-financial-account-investment-security-closed-symbolic
-- [ ] `actions/view-financial-account-liability` (`actions/24/view-financial-account-liability.svg`); aliases: view-financial-account-liability-symbolic
-- [ ] `actions/view-financial-account-liability-closed` (`actions/24/view-financial-account-liability-closed.svg`); aliases: view-financial-account-liability-closed-symbolic
-- [ ] `actions/view-financial-account-loan` (`actions/24/view-financial-account-loan.svg`); aliases: view-financial-account-loan-symbolic
-- [ ] `actions/view-financial-account-loan-closed` (`actions/24/view-financial-account-loan-closed.svg`); aliases: view-financial-account-loan-closed-symbolic
-- [ ] `actions/view-financial-account-reopen` (`actions/24/view-financial-account-reopen.svg`); aliases: view-financial-account-reopen-symbolic
-- [ ] `actions/view-financial-account-savings` (`actions/24/view-financial-account-savings.svg`); aliases: view-financial-account-savings-symbolic
-- [ ] `actions/view-financial-account-savings-closed` (`actions/24/view-financial-account-savings-closed.svg`); aliases: view-financial-account-savings-closed-symbolic
-- [ ] `actions/view-financial-budget` (`actions/24/view-financial-budget.svg`); aliases: view-financial-budget-symbolic
-- [ ] `actions/view-financial-category` (`actions/24/view-financial-category.svg`); aliases: view-financial-category-symbolic
-- [ ] `actions/view-financial-category-add` (`actions/24/view-financial-category-add.svg`); aliases: view-financial-category-add-symbolic
-- [ ] `actions/view-financial-category-delete` (`actions/24/view-financial-category-delete.svg`); aliases: view-financial-category-delete-symbolic
-- [ ] `actions/view-financial-category-edit` (`actions/24/view-financial-category-edit.svg`); aliases: view-financial-category-edit-symbolic
-- [ ] `actions/view-financial-category-expense` (`actions/24/view-financial-category-expense.svg`); aliases: view-categories-expenditures, view-categories-expenditures-symbolic, view-financial-category-expense-symbolic
-- [ ] `actions/view-financial-category-income` (`actions/24/view-financial-category-income.svg`); aliases: view-categories-incomes, view-categories-incomes-symbolic, view-financial-category-income-symbolic
-- [ ] `actions/view-financial-list` (`actions/24/view-financial-list.svg`); aliases: view-financial-list-symbolic
-- [ ] `actions/view-financial-transfer-reconcile` (`actions/24/view-financial-transfer-reconcile.svg`); aliases: view-financial-transfer-reconcile-symbolic
-- [ ] `actions/view-financial-transfer-reconciled` (`actions/24/view-financial-transfer-reconciled.svg`); aliases: view-financial-transfer-reconciled-symbolic
-- [ ] `actions/view-financial-transfer-unreconciled` (`actions/24/view-financial-transfer-unreconciled.svg`); aliases: view-financial-transfer-unreconciled-symbolic
-- [ ] `actions/view-institution` (`actions/64/view-institution.svg`); aliases: view-bank, view-bank-symbolic, view-institution-symbolic, places/folder-library, places/folder-library-symbolic
-- [ ] `actions/view-institution-add` (`actions/24/view-institution-add.svg`); aliases: view-bank-add, view-bank-add-symbolic, view-institution-add-symbolic
-- [ ] `actions/view-institution-delete` (`actions/24/view-institution-delete.svg`); aliases: view-bank-delete, view-bank-delete-symbolic, view-institution-delete-symbolic
-- [ ] `actions/view-institution-edit` (`actions/24/view-institution-edit.svg`); aliases: view-bank-edit, view-bank-edit-symbolic, view-institution-edit-symbolic
+- [x] `actions/financial-account` (`actions/48/financial-account.svg`)
+- [x] `actions/financial-categories` (`actions/48/financial-categories.svg`)
+- [x] `actions/financial-list` (`actions/48/financial-list.svg`)
+- [x] `actions/institution` (`actions/48/institution.svg`)
+- [x] `actions/percent` (`actions/32/percent.svg`); aliases: percent-symbolic
+- [x] `actions/skg-chart-bubble` (`actions/24/skg-chart-bubble.svg`); aliases: skg-chart-bubble-symbolic
+- [x] `actions/skrooge_less` (`actions/24/skrooge_less.svg`); aliases: skrooge_less-symbolic
+- [x] `actions/skrooge_more` (`actions/24/skrooge_more.svg`); aliases: skrooge_more-symbolic
+- [x] `actions/skrooge_much_less` (`actions/24/skrooge_much_less.svg`); aliases: skrooge_much_less-symbolic
+- [x] `actions/skrooge_much_more` (`actions/24/skrooge_much_more.svg`); aliases: skrooge_much_more-symbolic
+- [x] `actions/skrooge_type` (`actions/24/skrooge_type.svg`); aliases: skrooge_type-symbolic
+- [x] `actions/taxes-finances` (`actions/32/taxes-finances.svg`); aliases: taxes-finances-symbolic
+- [x] `actions/view-currency-list` (`actions/24/view-currency-list.svg`); aliases: view-currency-list-symbolic
+- [x] `actions/view-financial-account` (`actions/24/view-financial-account.svg`); aliases: view-financial-account-symbolic
+- [x] `actions/view-financial-account-add` (`actions/24/view-financial-account-add.svg`); aliases: view-financial-account-add-symbolic
+- [x] `actions/view-financial-account-asset-closed` (`actions/24/view-financial-account-asset-closed.svg`); aliases: view-financial-account-asset-closed-symbolic
+- [x] `actions/view-financial-account-cash` (`actions/24/view-financial-account-cash.svg`); aliases: view-financial-account-cash-symbolic
+- [x] `actions/view-financial-account-cash-closed` (`actions/24/view-financial-account-cash-closed.svg`); aliases: view-financial-account-cash-closed-symbolic
+- [x] `actions/view-financial-account-checking` (`actions/24/view-financial-account-checking.svg`); aliases: view-financial-account-checking-symbolic
+- [x] `actions/view-financial-account-checking-closed` (`actions/24/view-financial-account-checking-closed.svg`); aliases: view-financial-account-checking-closed-symbolic
+- [x] `actions/view-financial-account-close` (`actions/24/view-financial-account-close.svg`); aliases: view-financial-account-close-symbolic
+- [x] `actions/view-financial-account-closed` (`actions/24/view-financial-account-closed.svg`); aliases: view-financial-account-closed-symbolic
+- [x] `actions/view-financial-account-credit-card` (`actions/24/view-financial-account-credit-card.svg`); aliases: skrooge_credit_card, skrooge_credit_card-symbolic, view-financial-account-credit-card-symbolic
+- [x] `actions/view-financial-account-credit-card-closed` (`actions/24/view-financial-account-credit-card-closed.svg`); aliases: view-financial-account-credit-card-closed-symbolic
+- [x] `actions/view-financial-account-delete` (`actions/24/view-financial-account-delete.svg`); aliases: view-financial-account-delete-symbolic
+- [x] `actions/view-financial-account-edit` (`actions/24/view-financial-account-edit.svg`); aliases: view-financial-account-edit-symbolic
+- [x] `actions/view-financial-account-investment` (`actions/24/view-financial-account-investment.svg`); aliases: view-financial-account-investment-symbolic
+- [x] `actions/view-financial-account-investment-closed` (`actions/24/view-financial-account-investment-closed.svg`); aliases: view-financial-account-investment-closed-symbolic
+- [x] `actions/view-financial-account-investment-security` (`actions/24/view-financial-account-investment-security.svg`); aliases: view-financial-account-investment-security-symbolic
+- [x] `actions/view-financial-account-investment-security-closed` (`actions/24/view-financial-account-investment-security-closed.svg`); aliases: view-financial-account-investment-security-closed-symbolic
+- [x] `actions/view-financial-account-liability` (`actions/24/view-financial-account-liability.svg`); aliases: view-financial-account-liability-symbolic
+- [x] `actions/view-financial-account-liability-closed` (`actions/24/view-financial-account-liability-closed.svg`); aliases: view-financial-account-liability-closed-symbolic
+- [x] `actions/view-financial-account-loan` (`actions/24/view-financial-account-loan.svg`); aliases: view-financial-account-loan-symbolic
+- [x] `actions/view-financial-account-loan-closed` (`actions/24/view-financial-account-loan-closed.svg`); aliases: view-financial-account-loan-closed-symbolic
+- [x] `actions/view-financial-account-reopen` (`actions/24/view-financial-account-reopen.svg`); aliases: view-financial-account-reopen-symbolic
+- [x] `actions/view-financial-account-savings` (`actions/24/view-financial-account-savings.svg`); aliases: view-financial-account-savings-symbolic
+- [x] `actions/view-financial-account-savings-closed` (`actions/24/view-financial-account-savings-closed.svg`); aliases: view-financial-account-savings-closed-symbolic
+- [x] `actions/view-financial-budget` (`actions/24/view-financial-budget.svg`); aliases: view-financial-budget-symbolic
+- [x] `actions/view-financial-category` (`actions/24/view-financial-category.svg`); aliases: view-financial-category-symbolic
+- [x] `actions/view-financial-category-add` (`actions/24/view-financial-category-add.svg`); aliases: view-financial-category-add-symbolic
+- [x] `actions/view-financial-category-delete` (`actions/24/view-financial-category-delete.svg`); aliases: view-financial-category-delete-symbolic
+- [x] `actions/view-financial-category-edit` (`actions/24/view-financial-category-edit.svg`); aliases: view-financial-category-edit-symbolic
+- [x] `actions/view-financial-category-expense` (`actions/24/view-financial-category-expense.svg`); aliases: view-categories-expenditures, view-categories-expenditures-symbolic, view-financial-category-expense-symbolic
+- [x] `actions/view-financial-category-income` (`actions/24/view-financial-category-income.svg`); aliases: view-categories-incomes, view-categories-incomes-symbolic, view-financial-category-income-symbolic
+- [x] `actions/view-financial-list` (`actions/24/view-financial-list.svg`); aliases: view-financial-list-symbolic
+- [x] `actions/view-financial-transfer-reconcile` (`actions/24/view-financial-transfer-reconcile.svg`); aliases: view-financial-transfer-reconcile-symbolic
+- [x] `actions/view-financial-transfer-reconciled` (`actions/24/view-financial-transfer-reconciled.svg`); aliases: view-financial-transfer-reconciled-symbolic
+- [x] `actions/view-financial-transfer-unreconciled` (`actions/24/view-financial-transfer-unreconciled.svg`); aliases: view-financial-transfer-unreconciled-symbolic
+- [x] `actions/view-institution` (`actions/64/view-institution.svg`); aliases: view-bank, view-bank-symbolic, view-institution-symbolic, places/folder-library, places/folder-library-symbolic
+- [x] `actions/view-institution-add` (`actions/24/view-institution-add.svg`); aliases: view-bank-add, view-bank-add-symbolic, view-institution-add-symbolic
+- [x] `actions/view-institution-delete` (`actions/24/view-institution-delete.svg`); aliases: view-bank-delete, view-bank-delete-symbolic, view-institution-delete-symbolic
+- [x] `actions/view-institution-edit` (`actions/24/view-institution-edit.svg`); aliases: view-bank-edit, view-bank-edit-symbolic, view-institution-edit-symbolic
 
 ## D23: Version control and debugging
 

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="chart-j" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffe680;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff9900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="chart-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="chart-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b4d9ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="chart-r" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ffcccc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff6666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="chart-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="chart">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <rect x="0.9" y="3" width="44.2" height="39" rx="1" style="fill:url(#chart-a);stroke:#6666b3;stroke-width:3.036" />
+   <path d="M7 8 V36 H40" style="fill:none;stroke:#262659;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="14.4" cy="28" r="4" style="fill:url(#chart-g);stroke:#006600;stroke-width:2.090" />
+   <circle cx="19.6" cy="15" r="3.2" style="fill:url(#chart-j);stroke:#994d00;stroke-width:2.090" />
+   <circle cx="27" cy="26.4" r="5.4" style="fill:url(#chart-h);stroke:#003399;stroke-width:2.280" />
+   <circle cx="35" cy="14.4" r="6.4" style="fill:url(#chart-r);stroke:#800000;stroke-width:2.280" />
+  </g>
+ </g>
+</svg>

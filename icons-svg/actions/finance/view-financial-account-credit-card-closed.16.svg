@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="card-y" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#f3f3ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cfcfdd;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="card-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#bfbfcd;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#7c7c8a;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow68-clip">
+   <path d="M0.261 1.957 L14.739 1.957 L14.739 11.935 L0.261 11.935 z" />
+  </clipPath>
+  <filter id="shadow68-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+ </defs>
+ <g id="card">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <rect x="0.8" y="6" width="44.4" height="30.6" rx="2.6" style="fill:url(#card-h);stroke:#232331;stroke-width:2.850" />
+   <rect x="1.5" y="11.2" width="43.0" height="6.12" rx="0" style="fill:#1a1a28;stroke:none;stroke-width:0" />
+   <rect x="5.24" y="21.3" width="7.55" height="5.2" rx="0.6" style="fill:url(#card-y);stroke:#80808e;stroke-width:1.330" />
+   <path d="M5.24 31.70 H11.46 M15.01 31.70 H21.22 M24.78 31.70 H30.99" style="fill:none;stroke:#ffffff;stroke-width:1.700;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="closed-sign-shadow" clip-path="url(#shadow68-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow68-blur);opacity:0.5">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <circle cx="34.4" cy="34.4" r="8.8" style="fill:#000000;stroke:none;stroke-width:0" />
+    <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="34.4" cy="34.4" r="8.8" style="fill:none;stroke:#000000;stroke-width:3.036" />
+    <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="34.4" cy="34.4" r="8.8" style="fill:none;stroke:#000000;stroke-width:3.036" />
+   </g>
+  </g>
+ </g>
+ <g id="closed-sign">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <circle cx="34.4" cy="34.4" r="8.8" style="fill:#ffffff;stroke:none;stroke-width:0" />
+   <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#990000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="34.4" cy="34.4" r="8.8" style="fill:none;stroke:#990000;stroke-width:3.036" />
+   <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#ff4d26;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="34.4" cy="34.4" r="8.8" style="fill:none;stroke:#ff4d26;stroke-width:3.036" />
+  </g>
+ </g>
+</svg>

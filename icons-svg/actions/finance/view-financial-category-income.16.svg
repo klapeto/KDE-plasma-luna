@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="categories-t1" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="categories-t2" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffdd88;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff8800;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="categories-t3" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#b3ec80;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2e991a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="categories-t4" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#e0b3ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#8533cc;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow114-clip">
+   <path d="M0.293 0.457 L7.272 0.457 L7.272 7.174 L0.293 7.174 z M0.293 7.826 L7.272 7.826 L7.272 14.543 L0.293 14.543 z M7.663 0.457 L14.641 0.457 L14.641 7.174 L7.663 7.174 z M7.663 7.826 L14.641 7.826 L14.641 14.543 L7.663 14.543 z" />
+  </clipPath>
+  <filter id="shadow114-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="arrow-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="categories">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <rect x="0.9" y="1.4" width="21.4" height="20.6" rx="2" style="fill:url(#categories-t1);stroke:#003399;stroke-width:2.850" />
+   <path d="M4.3 5.0 H18.9" style="fill:none;stroke-opacity:.7;stroke:#ffffff;stroke-width:1.500;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="23.5" y="1.4" width="21.4" height="20.6" rx="2" style="fill:url(#categories-t2);stroke:#994d00;stroke-width:2.850" />
+   <path d="M26.9 5.0 H41.5" style="fill:none;stroke-opacity:.7;stroke:#ffffff;stroke-width:1.500;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="0.9" y="24" width="21.4" height="20.6" rx="2" style="fill:url(#categories-t3);stroke:#006600;stroke-width:2.850" />
+   <path d="M4.3 27.6 H18.9" style="fill:none;stroke-opacity:.7;stroke:#ffffff;stroke-width:1.500;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="23.5" y="24" width="21.4" height="20.6" rx="2" style="fill:url(#categories-t4);stroke:#4d1a80;stroke-width:2.850" />
+   <path d="M26.9 27.6 H41.5" style="fill:none;stroke-opacity:.7;stroke:#ffffff;stroke-width:1.500;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="arrow-shadow" clip-path="url(#shadow114-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow114-blur);opacity:0.5">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <g transform="rotate(0 34.4 33.6)">
+     <path d="M34.4 21.8 L44.4 32.4 H39.0 V45.400000000000006 H29.799999999999997 V32.4 H24.4 z" style="fill:#000000;stroke:#000000;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="arrow">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <g transform="rotate(0 34.4 33.6)">
+    <path d="M34.4 21.8 L44.4 32.4 H39.0 V45.400000000000006 H29.799999999999997 V32.4 H24.4 z" style="fill:url(#arrow-g);stroke:#006600;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="bank-statement-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b4d9ff;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow128-clip">
+   <path d="M3.913 0.326 L14.674 0.326 L14.674 12.065 L3.913 12.065 z" />
+  </clipPath>
+  <filter id="shadow128-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="ledger-sheet-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b4d9ff;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow130-clip">
+   <path d="M3.913 0.326 L14.674 0.326 L14.674 12.065 L3.913 12.065 z M0.326 4.109 L10.435 4.109 L10.435 14.348 L0.326 14.348 z" />
+  </clipPath>
+  <filter id="shadow130-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="exchange-arrows-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="bank-statement">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <rect x="12" y="1" width="33" height="36" rx="1" style="fill:url(#bank-statement-a);stroke:#016cd1;stroke-width:3.036" />
+   <path d="M16 7.4 H34" style="fill:none;stroke:#4d7399;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M37 7.4 h4.4" style="fill:none;stroke:#e62e00;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M16 12.8 H34" style="fill:none;stroke:#4d7399;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M37 12.8 h4.4" style="fill:none;stroke:#29a329;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M16 18.200000000000003 H34" style="fill:none;stroke:#4d7399;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M37 18.200000000000003 h4.4" style="fill:none;stroke:#e62e00;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M16 23.6 H34" style="fill:none;stroke:#4d7399;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M37 23.6 h4.4" style="fill:none;stroke:#e62e00;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M16 29.0 H34" style="fill:none;stroke:#4d7399;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M37 29.0 h4.4" style="fill:none;stroke:#29a329;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="ledger-sheet-shadow" clip-path="url(#shadow128-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow128-blur);opacity:0.5">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <rect x="1" y="12.6" width="31" height="31.4" rx="1" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+    <path d="M5 19.0 H21" style="fill:none;stroke:#000000;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M24 19.0 h4.4" style="fill:none;stroke:#000000;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M5 24.4 H21" style="fill:none;stroke:#000000;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M24 24.4 h4.4" style="fill:none;stroke:#000000;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M5 29.8 H21" style="fill:none;stroke:#000000;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M24 29.8 h4.4" style="fill:none;stroke:#000000;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M5 35.2 H21" style="fill:none;stroke:#000000;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M24 35.2 h4.4" style="fill:none;stroke:#000000;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="ledger-sheet">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <rect x="1" y="12.6" width="31" height="31.4" rx="1" style="fill:url(#ledger-sheet-a);stroke:#016cd1;stroke-width:3.036" />
+   <path d="M5 19.0 H21" style="fill:none;stroke:#4d7399;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M24 19.0 h4.4" style="fill:none;stroke:#29a329;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M5 24.4 H21" style="fill:none;stroke:#4d7399;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M24 24.4 h4.4" style="fill:none;stroke:#e62e00;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M5 29.8 H21" style="fill:none;stroke:#4d7399;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M24 29.8 h4.4" style="fill:none;stroke:#29a329;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M5 35.2 H21" style="fill:none;stroke:#4d7399;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M24 35.2 h4.4" style="fill:none;stroke:#e62e00;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="exchange-arrows-shadow" clip-path="url(#shadow130-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow130-blur);opacity:0.5">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <g transform="rotate(90 35.4 29.4)">
+     <path d="M35.4 19.4 L41.8 27.4 H38.0 V39.4 H32.8 V27.4 H29.0 z" style="fill:#000000;stroke:#000000;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+    <g transform="rotate(-90 34 39.6)">
+     <path d="M34 29.6 L40.4 37.6 H36.6 V49.6 H31.4 V37.6 H27.6 z" style="fill:#000000;stroke:#000000;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="exchange-arrows">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <g transform="rotate(90 35.4 29.4)">
+    <path d="M35.4 19.4 L41.8 27.4 H38.0 V39.4 H32.8 V27.4 H29.0 z" style="fill:url(#exchange-arrows-h);stroke:#003399;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <g transform="rotate(-90 34 39.6)">
+    <path d="M34 29.6 L40.4 37.6 H36.6 V49.6 H31.4 V37.6 H27.6 z" style="fill:url(#exchange-arrows-h);stroke:#003399;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

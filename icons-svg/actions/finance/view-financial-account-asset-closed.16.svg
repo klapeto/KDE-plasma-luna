@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="car52-w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#c1c1cf;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#81818f;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#282836;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="car52-u" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#aeaebc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#f4f4ff;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="car52-k" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#d8d8e6;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#7f7f8d;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#11111f;stop-opacity:1" />
+  </radialGradient>
+  <clipPath id="shadow54-clip">
+   <path d="M0.978 5.543 L14.022 5.543 L14.022 12.065 L0.978 12.065 z" />
+  </clipPath>
+  <filter id="shadow54-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+ </defs>
+ <g id="car">
+  <g transform="translate(7.5000,7.5000) scale(1.00089,1.00089) translate(-7.4933,-7.5200)">
+   <g id="car52-car">
+    <g transform="translate(0.150,0.150) scale(0.31957)">
+     <rect x="4.4" y="33" width="8.4" height="10" rx="2" style="fill:url(#car52-k);stroke:#00000e;stroke-width:2.280" />
+     <rect x="33.2" y="33" width="8.4" height="10" rx="2" style="fill:url(#car52-k);stroke:#00000e;stroke-width:2.280" />
+     <path d="M12.4 5.6 C13 4 14 3.4 15.6 3.4 H30.4 C32 3.4 33 4 33.6 5.6 L38.4 19 C43 20 45 22 45 26 V35 C45 36.4 44.4 37 43 37 H3 C1.6 37 1 36.4 1 35 V26 C1 22 3 20 7.6 19 z" style="fill:url(#car52-w);stroke:#191927;stroke-width:2.850;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M15.4 7.4 H30.6 L34.4 18.4 H11.6 z" style="fill:url(#car52-u);stroke:#191927;stroke-width:2.090;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="8.8" cy="26.6" r="3.6" style="fill:#f0f0fe;stroke:#191927;stroke-width:2.090" />
+     <circle cx="37.2" cy="26.6" r="3.6" style="fill:#f0f0fe;stroke:#191927;stroke-width:2.090" />
+     <rect x="16.4" y="24.6" width="13.2" height="5" rx="1" style="fill:#191927;stroke:#191927;stroke-width:1.520" />
+     <path d="M2 32.8 H44" style="fill:none;stroke:#d9d9e7;stroke-width:1.600;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="closed-sign-shadow" clip-path="url(#shadow54-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow54-blur);opacity:0.5">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <circle cx="34.4" cy="34.4" r="8.8" style="fill:#000000;stroke:none;stroke-width:0" />
+    <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="34.4" cy="34.4" r="8.8" style="fill:none;stroke:#000000;stroke-width:3.036" />
+    <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="34.4" cy="34.4" r="8.8" style="fill:none;stroke:#000000;stroke-width:3.036" />
+   </g>
+  </g>
+ </g>
+ <g id="closed-sign">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <circle cx="34.4" cy="34.4" r="8.8" style="fill:#ffffff;stroke:none;stroke-width:0" />
+   <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#990000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="34.4" cy="34.4" r="8.8" style="fill:none;stroke:#990000;stroke-width:3.036" />
+   <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#ff4d26;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="34.4" cy="34.4" r="8.8" style="fill:none;stroke:#ff4d26;stroke-width:3.036" />
+  </g>
+ </g>
+</svg>

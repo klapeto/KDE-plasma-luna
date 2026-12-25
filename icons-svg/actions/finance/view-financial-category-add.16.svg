@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="categories-t1" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="categories-t2" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffdd88;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff8800;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="categories-t3" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#b3ec80;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2e991a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="categories-t4" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#e0b3ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#8533cc;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow102-clip">
+   <path d="M0.293 0.457 L7.272 0.457 L7.272 7.174 L0.293 7.174 z M0.293 7.826 L7.272 7.826 L7.272 14.543 L0.293 14.543 z M7.663 0.457 L14.641 0.457 L14.641 7.174 L7.663 7.174 z M7.663 7.826 L14.641 7.826 L14.641 14.543 L7.663 14.543 z" />
+  </clipPath>
+  <filter id="shadow102-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="plus100-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="plus100-stop853" />
+   <stop id="plus100-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="plus100-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.02181737,6.9874125,-6.9655578,-0.02174898,727.27302,-565.41201)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="plus100-radialGradient920" xlink:href="#plus100-linearGradient855" />
+ </defs>
+ <g id="categories">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <rect x="0.9" y="1.4" width="21.4" height="20.6" rx="2" style="fill:url(#categories-t1);stroke:#003399;stroke-width:2.850" />
+   <path d="M4.3 5.0 H18.9" style="fill:none;stroke-opacity:.7;stroke:#ffffff;stroke-width:1.500;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="23.5" y="1.4" width="21.4" height="20.6" rx="2" style="fill:url(#categories-t2);stroke:#994d00;stroke-width:2.850" />
+   <path d="M26.9 5.0 H41.5" style="fill:none;stroke-opacity:.7;stroke:#ffffff;stroke-width:1.500;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="0.9" y="24" width="21.4" height="20.6" rx="2" style="fill:url(#categories-t3);stroke:#006600;stroke-width:2.850" />
+   <path d="M4.3 27.6 H18.9" style="fill:none;stroke-opacity:.7;stroke:#ffffff;stroke-width:1.500;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="23.5" y="24" width="21.4" height="20.6" rx="2" style="fill:url(#categories-t4);stroke:#4d1a80;stroke-width:2.850" />
+   <path d="M26.9 27.6 H41.5" style="fill:none;stroke-opacity:.7;stroke:#ffffff;stroke-width:1.500;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="plus-shadow" clip-path="url(#shadow102-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow102-blur);opacity:0.5">
+   <g transform="translate(10.8000,10.8000) scale(0.70000,0.70000) translate(-8.0000,-8.0000)">
+    <g transform="translate(-91.93755,-88.636871)" id="shadow102-plus100-layer1">
+     <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="shadow102-plus100-rect849" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="plus">
+  <g transform="translate(10.8000,10.8000) scale(0.70000,0.70000) translate(-8.0000,-8.0000)">
+   <g transform="translate(-91.93755,-88.636871)" id="plus100-layer1">
+    <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:url(#plus100-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="plus100-rect849" />
+   </g>
+  </g>
+ </g>
+</svg>

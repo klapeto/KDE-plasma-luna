@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="chart-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ddddeb;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow80-clip">
+   <path d="M0.293 0.978 L14.707 0.978 L14.707 13.696 L0.293 13.696 z" />
+  </clipPath>
+  <filter id="shadow80-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+ </defs>
+ <g id="chart">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <rect x="0.9" y="3" width="44.2" height="39" rx="1" style="fill:url(#chart-a);stroke:#878795;stroke-width:3.036" />
+   <path d="M7 8 V36 H40" style="fill:none;stroke:#21212f;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M10 24 L17 17 L22 21 L30 11 L38 14 L40 9" style="fill:none;stroke:#7f7f8d;stroke-width:3.000;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M10 21 L18 27 L25 25.6 L32 32 L39 30.6" style="fill:none;stroke:#80808e;stroke-width:3.000;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="closed-sign-shadow" clip-path="url(#shadow80-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow80-blur);opacity:0.5">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <circle cx="34.4" cy="34.4" r="8.8" style="fill:#000000;stroke:none;stroke-width:0" />
+    <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="34.4" cy="34.4" r="8.8" style="fill:none;stroke:#000000;stroke-width:3.036" />
+    <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="34.4" cy="34.4" r="8.8" style="fill:none;stroke:#000000;stroke-width:3.036" />
+   </g>
+  </g>
+ </g>
+ <g id="closed-sign">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <circle cx="34.4" cy="34.4" r="8.8" style="fill:#ffffff;stroke:none;stroke-width:0" />
+   <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#990000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="34.4" cy="34.4" r="8.8" style="fill:none;stroke:#990000;stroke-width:3.036" />
+   <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#ff4d26;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="34.4" cy="34.4" r="8.8" style="fill:none;stroke:#ff4d26;stroke-width:3.036" />
+  </g>
+ </g>
+</svg>
