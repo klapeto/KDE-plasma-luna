@@ -17,6 +17,7 @@ A PART is either the path of a master under icons-svg/ without ".svg"
 
     define(name, defs, body)   a drawn part on a 100x100 canvas (see lg, rg, path)
     part(src, box, id, ...)    <g id=...> with the part scaled to fit box=(x, y, w, h)
+    cast_shadow(obj, size, clip)  internal shadow for an object on another one (guide 5, rule 8)
     Output.save(name, size, groups)      write one SVG with marker and canvas
     Output.icon(name, groups48, groups16) write <name>.svg and <name>.16.svg
     Output.folder / coloured_folder / envelope   ready-made Luna layouts
@@ -274,6 +275,57 @@ def part(src, box, id, align=(.5, .5), rot=0, flip=False, drop=(), colours=None,
     i.extend(list(r))
     if strokes:
         _clamp(g, 1, *strokes)
+    return g
+
+
+# Internal shadow of an object that lies on another one (guide 5, rule 8).
+# Per canvas: (right, down, blur, opacity).
+SHADOW = {48: (1, .75, .7, .5), 16: (.5, .4, .25, .5)}
+
+
+def cast_shadow(obj, size=48, clip=None, soft_light=False, id=None):
+    """The internal shadow of obj, a <g> from part() or group(). Put it right before obj.
+
+    It is obj's silhouette in black, moved to the lower right and slightly blurred.
+    clip        path data of the object underneath, in canvas units: the shadow must
+                not fall outside it
+    soft_light  a sharp silhouette in soft light, as in mime/theme-file. It only shows
+                on coloured surfaces: on white, soft light has no effect
+    """
+    dx, dy, blur, alpha = SHADOW[size]
+    _count[0] += 1
+    p = f'shadow{_count[0]}-'
+    c = _prefix(copy.deepcopy(obj), p)
+    for up in list(c.iter()):
+        for e in list(up):
+            if e.tag.split('}')[-1] in ('linearGradient', 'radialGradient', 'filter'):
+                up.remove(e)
+    for e in c.iter():
+        d = _style(e)
+        for a in ('fill', 'stroke'):
+            v = d.get(a) or e.get(a)
+            if v and v != 'none':
+                d[a] = '#000000'
+                e.attrib.pop(a, None)
+        for a in ('mix-blend-mode', 'filter'):
+            d.pop(a, None)
+            e.attrib.pop(a, None)
+        if d:
+            _set_style(e, d)
+    c.set('transform', f'translate({dx},{dy})')
+    c.attrib.pop('id', None)
+    defs = f'<clipPath id="{p}clip"><path d="{clip}"/></clipPath>' if clip else ''
+    if not soft_light:
+        defs += (f'<filter id="{p}blur" x="-.2" y="-.2" width="1.4" height="1.4">'
+                 f'<feGaussianBlur stdDeviation="{blur}"/></filter>')
+    g = group(id or f'{obj.get("id")}-shadow', '', defs)
+    if clip:
+        g.set('clip-path', f'url(#{p}clip)')
+    if soft_light:
+        g.set('style', 'mix-blend-mode:soft-light')
+    else:
+        c.set('style', f'filter:url(#{p}blur);opacity:{alpha}')
+    g.append(c)
     return g
 
 

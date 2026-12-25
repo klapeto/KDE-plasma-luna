@@ -86,7 +86,8 @@ Write the concept down; it goes in the log.
   object's silhouette (§4).
 - Colours from the Luna palette (§5.1–5.2) and the colours you wrote
   down in step 2, outlines on every object,
-  light from the upper left, **no drop shadow** in the SVG.
+  light from the upper left, **no drop shadow** in the SVG, but an internal shadow under an
+  object that lies on another one (section 5, rule 8).
 - Add the **AI marker** as the first child of `<svg>` (§11.1):
   ```xml
   <!-- AI: created by <tool> (<model>) on YYYY-MM-DD; see instructions/ai-icon-log.md -->

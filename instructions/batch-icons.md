@@ -48,6 +48,8 @@ option), and `<scratch>` a temporary directory outside the repository.
    `recolour()` make variants. Always make a 16 px version of a composite icon.
    If a copied master brings its own shadow, add the shadow's id to
    `BAKED_SHADOWS` in `icon_parts.py`.
+   An object that lies on another one gets an internal shadow (guide 5, rule 8):
+   put `cast_shadow(obj, 48, clip)` (or `16`) in the list right before the object.
 4. **Check.** `B check <scratch>/svg` until there are no errors, then
    `B sheet <scratch>/svg -o <scratch>/sheet.png` and view it. For every newly
    drawn or recoloured object, also make the review sheet of one icon with

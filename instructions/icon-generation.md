@@ -167,11 +167,34 @@ find icons-svg -iname '*<keyword>*'
    flat, grey or corporate. Everyday devices should look modern and
    consumer-like.
 7. **Don't put a drop shadow in the SVG.** It is added to the PNGs (section 7).
-   A small internal shadow, where one object sits on another, is allowed:
-   - general rule: offset +0.75/+0.75, 23% blur
-   - on the 48 master: +1 x / +0.75 y, 20% blur, 83% opacity
+   That is the shadow of the whole icon. Shadows *inside* the icon are rule 8.
+8. **Give an object that lies on another one an internal shadow.** This
+   means an object in a window, on a page or on a tile, and a badge on top
+   of another object. It lifts the upper object off the surface.
+   - **Look:** the object's silhouette in black, moved to the lower right
+     and slightly blurred, directly behind the object.
 
-   Use it sparingly, never on every shape.
+     | Canvas | Offset x / y | Blur (`stdDeviation`) | Opacity |
+     |---|---|---|---|
+     | 48 | +1 / +0.75 | 0.7 | 50% |
+     | 16 | +0.5 / +0.4 | 0.25 | 50% |
+
+   - **Clip it to the surface below.** It must never fall outside the icon's
+     artwork, where the PNG shadow takes over.
+   - **One shadow per object**, not per shape. Flat content gets none: text,
+     lines, menu rows, bars that are part of the window.
+   - **At 16 px, leave it out** when several small objects sit close
+     together. It only makes them muddy.
+   - **How:** `cast_shadow()` in `icon_parts.py`, with the object's group.
+     By hand in Inkscape: duplicate, fill black, move, blur, clip. Never use
+     an `feOffset` filter (6.1).
+   - **Soft light instead of blur:** `mime/theme-file` uses a sharp black
+     silhouette with `mix-blend-mode:soft-light`. That is fine on an evenly
+     coloured surface, but it is invisible on white and leaves dark stains on
+     saturated colours, so don't use it on Luna's window.
+
+   Icons made before this rule (2026-12-25) may lack it. Add it when you
+   change them for another reason, not on your own initiative.
 
 ### 5.1 Colour
 
