@@ -88,7 +88,7 @@ Missing names per Breeze context:
 | D25 (done) | Tables, cells and borders (1 of 2) | 35 | 94 |
 | D26 (done) | Tables, cells and borders (2 of 2) | 34 | 70 |
 | D27 (done) | Charts and LabPlot | 50 | 109 |
-| D28 | Drawing tools and paint (1 of 2) | 37 | 124 |
+| D28 (done) | Drawing tools and paint (1 of 2) | 37 | 124 |
 | D29 | Drawing tools and paint (2 of 2) | 37 | 95 |
 | D30 | Vector nodes, paths and objects (1 of 2) | 37 | 110 |
 | D31 | Vector nodes, paths and objects (2 of 2) | 36 | 82 |
@@ -1309,43 +1309,43 @@ Missing names per Breeze context:
 
 ## D28: Drawing tools and paint (1 of 2)
 
-- [ ] `actions/curve-connector` (`actions/24/curve-connector.svg`); aliases: curve-connector-symbolic
-- [ ] `actions/draw-arrow` (`actions/24/draw-arrow.svg`); aliases: draw-arrow-symbolic
-- [ ] `actions/draw-bezier-curves` (`actions/24/draw-bezier-curves.svg`); aliases: draw-bezier-curves-symbolic, path-mode-spiro, path-mode-spiro-symbolic, step_object_Rope, step_object_Rope-symbolic
-- [ ] `actions/draw-circle` (`actions/24/draw-circle.svg`); aliases: draw-circle-symbolic, math2, math2-symbolic, step_object_Particle, step_object_Particle-symbolic
-- [ ] `actions/draw-connector` (`actions/24/draw-connector.svg`); aliases: draw-connector-symbolic, step_object_Stick, step_object_Stick-symbolic, straight-connector, straight-connector-symbolic, x-shape-connection, x-shape-connection-symbolic
-- [ ] `actions/draw-cross` (`actions/24/draw-cross.svg`); aliases: cross-shape, cross-shape-symbolic, draw-cross-symbolic
-- [ ] `actions/draw-cuboid` (`actions/24/draw-cuboid.svg`); aliases: draw-cuboid-symbolic, shape-cuboid, shape-cuboid-symbolic
-- [ ] `actions/draw-donut` (`actions/24/draw-donut.svg`); aliases: draw-donut-symbolic
-- [ ] `actions/draw-ellipse` (`actions/24/draw-ellipse.svg`); aliases: draw-ellipse-symbolic, draw-ellipse-whole, draw-ellipse-whole-symbolic, ellipse-shape, ellipse-shape-symbolic, tool_ellipse, tool_ellipse-symbolic, usecase, usecase-symbolic
-- [ ] `actions/draw-ellipse-arc` (`actions/16/draw-ellipse-arc.svg`); aliases: draw-ellipse-arc-symbolic
-- [ ] `actions/draw-ellipse-segment` (`actions/16/draw-ellipse-segment.svg`); aliases: draw-ellipse-segment-symbolic
-- [ ] `actions/draw-eraser` (`actions/24/draw-eraser.svg`); aliases: draw-eraser-symbolic, tool_eraser, tool_eraser-symbolic
-- [ ] `actions/draw-halfcircle1` (`actions/24/draw-halfcircle1.svg`); aliases: draw-halfcircle1-symbolic
-- [ ] `actions/draw-halfcircle2` (`actions/24/draw-halfcircle2.svg`); aliases: draw-halfcircle2-symbolic
-- [ ] `actions/draw-halfcircle3` (`actions/24/draw-halfcircle3.svg`); aliases: draw-halfcircle3-symbolic
-- [ ] `actions/draw-halfcircle4` (`actions/24/draw-halfcircle4.svg`); aliases: draw-halfcircle4-symbolic
-- [ ] `actions/draw-highlight` (`actions/24/draw-highlight.svg`); aliases: draw-highlight-symbolic
-- [ ] `actions/draw-line` (`actions/24/draw-line.svg`); aliases: draw-line-symbolic, tool_line, tool_line-symbolic
-- [ ] `actions/draw-number` (`actions/24/draw-number.svg`); aliases: draw-number-symbolic
-- [ ] `actions/draw-polygon` (`actions/24/draw-polygon.svg`); aliases: draw-polygon-symbolic, pentagon-shape, pentagon-shape-symbolic
-- [ ] `actions/draw-polygon-star` (`actions/24/draw-polygon-star.svg`); aliases: draw-polygon-star-symbolic
-- [ ] `actions/draw-polyline` (`actions/24/draw-polyline.svg`); aliases: draw-polyline-symbolic, step_object_Polygon, step_object_Polygon-symbolic, tool_polyline, tool_polyline-symbolic
-- [ ] `actions/draw-rectangle-rounded` (`actions/24/draw-rectangle-rounded.svg`); aliases: draw-rectangle-rounded-symbolic, tool_rounded_rectangle, tool_rounded_rectangle-symbolic
-- [ ] `actions/draw-spiral` (`actions/24/draw-spiral.svg`); aliases: distortionfx, distortionfx-symbolic, draw-spiral-symbolic, spiral-shape, spiral-shape-symbolic
-- [ ] `actions/draw-square-inverted-corners` (`actions/24/draw-square-inverted-corners.svg`); aliases: draw-square-inverted-corners-symbolic
-- [ ] `actions/draw-star` (`actions/24/draw-star.svg`); aliases: draw-star-symbolic, kstars_catalog, kstars_catalog-symbolic, star-shape, star-shape-symbolic, view-media-favorite, view-media-favorite-symbolic
-- [ ] `actions/draw-text` (`actions/24/draw-text.svg`); aliases: draw-text-symbolic, text-convert-to-regular, text-convert-to-regular-symbolic
-- [ ] `actions/draw-triangle` (`actions/24/draw-triangle.svg`); aliases: draw-triangle-symbolic
-- [ ] `actions/draw-triangle1` (`actions/24/draw-triangle1.svg`); aliases: draw-triangle1-symbolic
-- [ ] `actions/draw-triangle2` (`actions/24/draw-triangle2.svg`); aliases: draw-triangle2-symbolic
-- [ ] `actions/draw-triangle3` (`actions/24/draw-triangle3.svg`); aliases: draw-triangle3-symbolic
-- [ ] `actions/draw-triangle4` (`actions/24/draw-triangle4.svg`); aliases: draw-triangle4-symbolic
-- [ ] `actions/draw-watercolor` (`actions/24/draw-watercolor.svg`); aliases: draw-watercolor-symbolic
-- [ ] `actions/fill-rule-even-odd` (`actions/16/fill-rule-even-odd.svg`); aliases: fill-rule-even-odd-symbolic
-- [ ] `actions/fill-rule-nonzero` (`actions/16/fill-rule-nonzero.svg`); aliases: fill-rule-nonzero-symbolic
-- [ ] `actions/flower-shape` (`actions/24/flower-shape.svg`); aliases: flower-shape-symbolic
-- [ ] `actions/hexagon-shape` (`actions/24/hexagon-shape.svg`); aliases: hexagon-shape-symbolic
+- [x] `actions/curve-connector` (`actions/24/curve-connector.svg`); aliases: curve-connector-symbolic
+- [x] `actions/draw-arrow` (`actions/24/draw-arrow.svg`); aliases: draw-arrow-symbolic
+- [x] `actions/draw-bezier-curves` (`actions/24/draw-bezier-curves.svg`); aliases: draw-bezier-curves-symbolic, path-mode-spiro, path-mode-spiro-symbolic, step_object_Rope, step_object_Rope-symbolic
+- [x] `actions/draw-circle` (`actions/24/draw-circle.svg`); aliases: draw-circle-symbolic, math2, math2-symbolic, step_object_Particle, step_object_Particle-symbolic
+- [x] `actions/draw-connector` (`actions/24/draw-connector.svg`); aliases: draw-connector-symbolic, step_object_Stick, step_object_Stick-symbolic, straight-connector, straight-connector-symbolic, x-shape-connection, x-shape-connection-symbolic
+- [x] `actions/draw-cross` (`actions/24/draw-cross.svg`); aliases: cross-shape, cross-shape-symbolic, draw-cross-symbolic
+- [x] `actions/draw-cuboid` (`actions/24/draw-cuboid.svg`); aliases: draw-cuboid-symbolic, shape-cuboid, shape-cuboid-symbolic
+- [x] `actions/draw-donut` (`actions/24/draw-donut.svg`); aliases: draw-donut-symbolic
+- [x] `actions/draw-ellipse` (`actions/24/draw-ellipse.svg`); aliases: draw-ellipse-symbolic, draw-ellipse-whole, draw-ellipse-whole-symbolic, ellipse-shape, ellipse-shape-symbolic, tool_ellipse, tool_ellipse-symbolic, usecase, usecase-symbolic
+- [x] `actions/draw-ellipse-arc` (`actions/16/draw-ellipse-arc.svg`); aliases: draw-ellipse-arc-symbolic
+- [x] `actions/draw-ellipse-segment` (`actions/16/draw-ellipse-segment.svg`); aliases: draw-ellipse-segment-symbolic
+- [x] `actions/draw-eraser` (`actions/24/draw-eraser.svg`); aliases: draw-eraser-symbolic, tool_eraser, tool_eraser-symbolic
+- [x] `actions/draw-halfcircle1` (`actions/24/draw-halfcircle1.svg`); aliases: draw-halfcircle1-symbolic
+- [x] `actions/draw-halfcircle2` (`actions/24/draw-halfcircle2.svg`); aliases: draw-halfcircle2-symbolic
+- [x] `actions/draw-halfcircle3` (`actions/24/draw-halfcircle3.svg`); aliases: draw-halfcircle3-symbolic
+- [x] `actions/draw-halfcircle4` (`actions/24/draw-halfcircle4.svg`); aliases: draw-halfcircle4-symbolic
+- [x] `actions/draw-highlight` (`actions/24/draw-highlight.svg`); aliases: draw-highlight-symbolic
+- [x] `actions/draw-line` (`actions/24/draw-line.svg`); aliases: draw-line-symbolic, tool_line, tool_line-symbolic
+- [x] `actions/draw-number` (`actions/24/draw-number.svg`); aliases: draw-number-symbolic
+- [x] `actions/draw-polygon` (`actions/24/draw-polygon.svg`); aliases: draw-polygon-symbolic, pentagon-shape, pentagon-shape-symbolic
+- [x] `actions/draw-polygon-star` (`actions/24/draw-polygon-star.svg`); aliases: draw-polygon-star-symbolic
+- [x] `actions/draw-polyline` (`actions/24/draw-polyline.svg`); aliases: draw-polyline-symbolic, step_object_Polygon, step_object_Polygon-symbolic, tool_polyline, tool_polyline-symbolic
+- [x] `actions/draw-rectangle-rounded` (`actions/24/draw-rectangle-rounded.svg`); aliases: draw-rectangle-rounded-symbolic, tool_rounded_rectangle, tool_rounded_rectangle-symbolic
+- [x] `actions/draw-spiral` (`actions/24/draw-spiral.svg`); aliases: distortionfx, distortionfx-symbolic, draw-spiral-symbolic, spiral-shape, spiral-shape-symbolic
+- [x] `actions/draw-square-inverted-corners` (`actions/24/draw-square-inverted-corners.svg`); aliases: draw-square-inverted-corners-symbolic
+- [x] `actions/draw-star` (`actions/24/draw-star.svg`); aliases: draw-star-symbolic, kstars_catalog, kstars_catalog-symbolic, star-shape, star-shape-symbolic, view-media-favorite, view-media-favorite-symbolic
+- [x] `actions/draw-text` (`actions/24/draw-text.svg`); aliases: draw-text-symbolic, text-convert-to-regular, text-convert-to-regular-symbolic
+- [x] `actions/draw-triangle` (`actions/24/draw-triangle.svg`); aliases: draw-triangle-symbolic
+- [x] `actions/draw-triangle1` (`actions/24/draw-triangle1.svg`); aliases: draw-triangle1-symbolic
+- [x] `actions/draw-triangle2` (`actions/24/draw-triangle2.svg`); aliases: draw-triangle2-symbolic
+- [x] `actions/draw-triangle3` (`actions/24/draw-triangle3.svg`); aliases: draw-triangle3-symbolic
+- [x] `actions/draw-triangle4` (`actions/24/draw-triangle4.svg`); aliases: draw-triangle4-symbolic
+- [x] `actions/draw-watercolor` (`actions/24/draw-watercolor.svg`); aliases: draw-watercolor-symbolic
+- [x] `actions/fill-rule-even-odd` (`actions/16/fill-rule-even-odd.svg`); aliases: fill-rule-even-odd-symbolic
+- [x] `actions/fill-rule-nonzero` (`actions/16/fill-rule-nonzero.svg`); aliases: fill-rule-nonzero-symbolic
+- [x] `actions/flower-shape` (`actions/24/flower-shape.svg`); aliases: flower-shape-symbolic
+- [x] `actions/hexagon-shape` (`actions/24/hexagon-shape.svg`); aliases: hexagon-shape-symbolic
 
 ## D29: Drawing tools and paint (2 of 2)
 
