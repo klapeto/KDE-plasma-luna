@@ -76,7 +76,7 @@ Missing names per Breeze context:
 | D13 (done) | File types (3 of 4) | 39 | 82 |
 | D14 (done) | File types (4 of 4) | 36 | 93 |
 | D15 (done) | Applications (1 of 4) | 42 | 67 |
-| D16 | Applications (2 of 4) | 42 | 66 |
+| D16 (done) | Applications (2 of 4) | 42 | 66 |
 | D17 | Applications (3 of 4) | 42 | 78 |
 | D18 | Applications (4 of 4) | 41 | 58 |
 | D19 | Plasma applets and user pictures | 56 | 59 |
@@ -812,48 +812,48 @@ Missing names per Breeze context:
 
 ## D16: Applications (2 of 4)
 
-- [ ] `apps/kapptemplate` (`apps/48/kapptemplate.svg`)
-- [ ] `apps/karbon` (`apps/48/karbon.svg`); aliases: calligrakarbon
-- [ ] `apps/katomic` (`apps/48/katomic.svg`); aliases: org.kde.katomic
-- [ ] `apps/kblackbox` (`apps/48/kblackbox.svg`); aliases: org.kde.kblackbox
-- [ ] `apps/kblocks` (`apps/48/kblocks.svg`); aliases: org.kde.kblocks
-- [ ] `apps/kblogger` (`apps/48/kblogger.svg`)
-- [ ] `apps/kbreakout` (`apps/48/kbreakout.svg`); aliases: org.kde.kbreakout
-- [ ] `apps/kbruch` (`apps/48/kbruch.svg`); aliases: org.kde.kbruch
-- [ ] `apps/kcachegrind` (`apps/48/kcachegrind.svg`); aliases: org.kde.kcachegrind
-- [ ] `apps/kcolorchooser` (`apps/48/kcolorchooser.svg`); aliases: org.kde.kcolorchooser
-- [ ] `apps/kde-im-log-viewer` (`apps/48/kde-im-log-viewer.svg`)
-- [ ] `apps/kdenlive` (`apps/48/kdenlive.svg`); aliases: org.kde.kdenlive
-- [ ] `apps/kdesrc-build` (`apps/48/kdesrc-build.svg`); aliases: kde-builder
-- [ ] `apps/kdesvn` (`apps/48/kdesvn.svg`)
-- [ ] `apps/kdiamond` (`apps/48/kdiamond.svg`); aliases: org.kde.kdiamond
-- [ ] `apps/kexi` (`apps/48/kexi.svg`); aliases: calligrakexi
-- [ ] `apps/kfontview` (`apps/48/kfontview.svg`)
-- [ ] `apps/kfourinline` (`apps/48/kfourinline.svg`); aliases: org.kde.kfourinline
-- [ ] `apps/kgeography` (`apps/48/kgeography.svg`); aliases: org.kde.kgeography
-- [ ] `apps/kgpg-symbolic` (`apps/24/kgpg-symbolic.svg`)
-- [ ] `apps/khangman` (`apps/48/khangman.svg`); aliases: org.kde.khangman
-- [ ] `apps/kig` (`apps/48/kig.svg`); aliases: org.kde.kig
-- [ ] `apps/kile` (`apps/48/kile.svg`); aliases: org.kde.kile
-- [ ] `apps/kimagemapeditor` (`apps/48/kimagemapeditor.svg`)
-- [ ] `apps/kipi-dngconverter` (`apps/48/kipi-dngconverter.svg`)
-- [ ] `apps/kipi-expoblending` (`apps/48/kipi-expoblending.svg`)
-- [ ] `apps/kipi-panorama` (`apps/48/kipi-panorama.svg`)
-- [ ] `apps/kirigami-gallery` (`apps/48/kirigami-gallery.svg`)
-- [ ] `apps/kiriki` (`apps/48/kiriki.svg`); aliases: org.kde.kiriki
-- [ ] `apps/kirogi` (`apps/48/kirogi.svg`)
-- [ ] `apps/kiten` (`apps/48/kiten.svg`); aliases: org.kde.kiten
-- [ ] `apps/kjumpingcube` (`apps/48/kjumpingcube.svg`); aliases: org.kde.kjumpingcube
-- [ ] `apps/kleopatra` (`apps/48/kleopatra.svg`); aliases: kleopatra-symbolic
-- [ ] `apps/klines` (`apps/48/klines.svg`)
-- [ ] `apps/kmag` (`apps/48/kmag.svg`)
-- [ ] `apps/kmahjongg` (`apps/48/kmahjongg.svg`)
-- [ ] `apps/kmplayer` (`apps/48/kmplayer.svg`)
-- [ ] `apps/kmplot` (`apps/48/kmplot.svg`); aliases: org.kde.kmplot
-- [ ] `apps/kmymoney` (`apps/48/kmymoney.svg`)
-- [ ] `apps/knetattach` (`apps/48/knetattach.svg`)
-- [ ] `apps/knights` (`apps/48/knights.svg`); aliases: org.kde.knights
-- [ ] `apps/knotes` (`apps/48/knotes.svg`); aliases: knotes-symbolic
+- [x] `apps/kapptemplate` (`apps/48/kapptemplate.svg`)
+- [x] `apps/karbon` (`apps/48/karbon.svg`); aliases: calligrakarbon
+- [x] `apps/katomic` (`apps/48/katomic.svg`); aliases: org.kde.katomic
+- [x] `apps/kblackbox` (`apps/48/kblackbox.svg`); aliases: org.kde.kblackbox
+- [x] `apps/kblocks` (`apps/48/kblocks.svg`); aliases: org.kde.kblocks
+- [x] `apps/kblogger` (`apps/48/kblogger.svg`)
+- [x] `apps/kbreakout` (`apps/48/kbreakout.svg`); aliases: org.kde.kbreakout
+- [x] `apps/kbruch` (`apps/48/kbruch.svg`); aliases: org.kde.kbruch
+- [x] `apps/kcachegrind` (`apps/48/kcachegrind.svg`); aliases: org.kde.kcachegrind
+- [x] `apps/kcolorchooser` (`apps/48/kcolorchooser.svg`); aliases: org.kde.kcolorchooser
+- [x] `apps/kde-im-log-viewer` (`apps/48/kde-im-log-viewer.svg`)
+- [x] `apps/kdenlive` (`apps/48/kdenlive.svg`); aliases: org.kde.kdenlive
+- [x] `apps/kdesrc-build` (`apps/48/kdesrc-build.svg`); aliases: kde-builder
+- [x] `apps/kdesvn` (`apps/48/kdesvn.svg`)
+- [x] `apps/kdiamond` (`apps/48/kdiamond.svg`); aliases: org.kde.kdiamond
+- [x] `apps/kexi` (`apps/48/kexi.svg`); aliases: calligrakexi
+- [x] `apps/kfontview` (`apps/48/kfontview.svg`)
+- [x] `apps/kfourinline` (`apps/48/kfourinline.svg`); aliases: org.kde.kfourinline
+- [x] `apps/kgeography` (`apps/48/kgeography.svg`); aliases: org.kde.kgeography
+- [x] `apps/kgpg-symbolic` (`apps/24/kgpg-symbolic.svg`)
+- [x] `apps/khangman` (`apps/48/khangman.svg`); aliases: org.kde.khangman
+- [x] `apps/kig` (`apps/48/kig.svg`); aliases: org.kde.kig
+- [x] `apps/kile` (`apps/48/kile.svg`); aliases: org.kde.kile
+- [x] `apps/kimagemapeditor` (`apps/48/kimagemapeditor.svg`)
+- [x] `apps/kipi-dngconverter` (`apps/48/kipi-dngconverter.svg`)
+- [x] `apps/kipi-expoblending` (`apps/48/kipi-expoblending.svg`)
+- [x] `apps/kipi-panorama` (`apps/48/kipi-panorama.svg`)
+- [x] `apps/kirigami-gallery` (`apps/48/kirigami-gallery.svg`)
+- [x] `apps/kiriki` (`apps/48/kiriki.svg`); aliases: org.kde.kiriki
+- [x] `apps/kirogi` (`apps/48/kirogi.svg`)
+- [x] `apps/kiten` (`apps/48/kiten.svg`); aliases: org.kde.kiten
+- [x] `apps/kjumpingcube` (`apps/48/kjumpingcube.svg`); aliases: org.kde.kjumpingcube
+- [x] `apps/kleopatra` (`apps/48/kleopatra.svg`); aliases: kleopatra-symbolic
+- [x] `apps/klines` (`apps/48/klines.svg`)
+- [x] `apps/kmag` (`apps/48/kmag.svg`)
+- [x] `apps/kmahjongg` (`apps/48/kmahjongg.svg`)
+- [x] `apps/kmplayer` (`apps/48/kmplayer.svg`)
+- [x] `apps/kmplot` (`apps/48/kmplot.svg`); aliases: org.kde.kmplot
+- [x] `apps/kmymoney` (`apps/48/kmymoney.svg`)
+- [x] `apps/knetattach` (`apps/48/knetattach.svg`)
+- [x] `apps/knights` (`apps/48/knights.svg`); aliases: org.kde.knights
+- [x] `apps/knotes` (`apps/48/knotes.svg`); aliases: knotes-symbolic
 
 ## D17: Applications (3 of 4)
 

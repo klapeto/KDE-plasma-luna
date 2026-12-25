@@ -38,6 +38,25 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-25 — apps/* (batch D16 of missing-icons.md: 39 icons and aliases) — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D16", the sixteenth batch of `instructions/missing-icons.md` (Breeze names missing in Luna).
+- **Concept:** as in batch D15: one glossy object or emblem per application, Luna's own objects with a badge where they exist, simplified new drawings otherwise.
+- **Icons:** apps/kapptemplate, apps/karbon, apps/katomic, apps/kblackbox, apps/kblocks, apps/kblogger, apps/kbreakout, apps/kbruch, apps/kcachegrind, apps/kcolorchooser, apps/kde-im-log-viewer, apps/kdenlive, apps/kdesrc-build, apps/kdesvn, apps/kdiamond, apps/kexi, apps/kfontview, apps/kfourinline, apps/kgeography, apps/khangman, apps/kig, apps/kile, apps/kimagemapeditor, apps/kipi-dngconverter, apps/kipi-expoblending, apps/kipi-panorama, apps/kirigami-gallery, apps/kiriki, apps/kirogi, apps/kiten, apps/kjumpingcube, apps/kleopatra, apps/klines, apps/kmag, apps/kmahjongg, apps/kmplayer, apps/kmplot, apps/kmymoney, apps/knights
+- **Based on:** `actions/pim/rss`, `actions/draw/pencil`, `actions/draw/color-picker`, `actions/comment/comment`, `actions/player/video-symbolic`, `actions/cut`, `actions/refresh`, `actions/search`, `actions/window/view-form`, `actions/statistics`, `actions/system/help-donate-usd`, `apps/notepad`, `categories/education-` (board, without its built-in shadow), `clock`, `compass`, `database`, `devices/camera-photo`, `devices/monitor`, `mime/font-file-ttf`, `network/globe`, with their 16 px variants where they exist. No existing master was edited. Letters are outlines of Liberation Serif Bold and Noto Sans CJK Bold (SIL Open Font License), converted to paths with Inkscape. Newly drawn: gears, curve disc, atoms, black box, blocks, breakout field, colour wheel, flasks, gems, four-in-a-row board, gallows sheet, geometry tools, landscapes, paper ribbons, dice, goose, flag, cubes, eye tablet, ball board, mahjong tiles, star, graph, chess knight. From Breeze only the subjects were taken.
+- **SVG:** `icons-svg/apps/<icon>.svg` and `<icon>.16.svg` for each (78 files). The 16 px variants have heavier lines relative to their size and pixel letters.
+- **PNGs:** the icons above (10 sizes each) · shadow navy · Krita 5.3.5 AppImage found in the maintainer's downloads folder, unpacked to a temporary directory by `batch-icons.py render`; `render-icon.sh` and `krita-shadow.py` were unchanged.
+- **Aliases:** apps/calligrakarbon.png -> karbon.png; apps/org.kde.katomic.png -> katomic.png; apps/org.kde.kblackbox.png -> kblackbox.png; apps/org.kde.kblocks.png -> kblocks.png; apps/org.kde.kbreakout.png -> kbreakout.png; apps/org.kde.kbruch.png -> kbruch.png; apps/org.kde.kcachegrind.png -> kcachegrind.png; apps/org.kde.kcolorchooser.png -> kcolorchooser.png; apps/org.kde.kdenlive.png -> kdenlive.png; apps/kde-builder.png -> kdesrc-build.png; apps/org.kde.kdiamond.png -> kdiamond.png; apps/calligrakexi.png -> kexi.png; apps/org.kde.kfourinline.png -> kfourinline.png; apps/org.kde.kgeography.png -> kgeography.png; apps/kgpg-symbolic.png -> actions/lock.png; apps/org.kde.khangman.png -> khangman.png; apps/org.kde.kig.png -> kig.png; apps/org.kde.kile.png -> kile.png; apps/org.kde.kiriki.png -> kiriki.png; apps/org.kde.kiten.png -> kiten.png; apps/org.kde.kjumpingcube.png -> kjumpingcube.png; apps/kleopatra-symbolic.png -> kleopatra.png; apps/org.kde.kmplot.png -> kmplot.png; apps/knetattach.png -> places/folder-network.png; apps/org.kde.knights.png -> knights.png; apps/knotes.png -> actions/view-pim-notes.png; apps/knotes-symbolic.png -> actions/view-pim-notes.png
+- **Verification:** `check-icon.py --ai` on 78 SVGs: 0 errors. `--png` on all 66 names, aliases included: 0 errors. All icons were viewed together at 128, 32 and 16 px; review sheets were inspected for 8 (`knights`, `kirogi`, `kleopatra`, `kdesrc-build`, `kiten`, `kcachegrind`, `kbruch`, `kile`):
+  - Silhouette: horse, flasks, flag, gears, dice and cube are readable as shapes; discs and boards are told apart by their content.
+  - Look-alike: `kiriki` (two red dice) and `kjumpingcube` (blue and green tiles) both show pips, as in Breeze; `kapptemplate` and `kcachegrind` share the gear; `kmplot` and `kalgebra` share the graph paper.
+  - 16 px: readable in most. Weakest: `khangman`, `kbruch`, `kfontview`, `kmplot`, `kipi-dngconverter`.
+  - Colour: Luna blue, green, red, orange and yellow glossy gradients.
+  - Style: matches `apps/media-player` and the icons of batch D15.
+- **Deviations:** three names were not drawn but linked to Luna's icon for the same thing: `kgpg-symbolic`, `knetattach`, `knotes`.
+- **Open issues:** manual review by the maintainer. Logos are free interpretations, not the projects' official artwork.
+
 ### 2026-12-25 — apps/* (batch D15 of missing-icons.md: 36 icons and aliases) — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

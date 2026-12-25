@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="i" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#a6a6b3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#4d4d59;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="gear">
+  <g transform="translate(.15,.15) scale(0.31957)">
+   <path d="M40.42 20.47 L45.11 20.97 L45.11 25.03 L40.42 25.53 L39.35 29.52 L43.16 32.29 L41.13 35.81 L36.82 33.90 L33.90 36.82 L35.81 41.13 L32.29 43.16 L29.52 39.35 L25.53 40.42 L25.03 45.11 L20.97 45.11 L20.47 40.42 L16.48 39.35 L13.71 43.16 L10.19 41.13 L12.10 36.82 L9.18 33.90 L4.87 35.81 L2.84 32.29 L6.65 29.52 L5.58 25.53 L0.89 25.03 L0.89 20.97 L5.58 20.47 L6.65 16.48 L2.84 13.71 L4.87 10.19 L9.18 12.10 L12.10 9.18 L10.19 4.87 L13.71 2.84 L16.48 6.65 L20.47 5.58 L20.97 0.89 L25.03 0.89 L25.53 5.58 L29.52 6.65 L32.29 2.84 L35.81 4.87 L33.90 9.18 L36.82 12.10 L41.13 10.19 L43.16 13.71 L39.35 16.48 z" style="fill:url(#i);stroke:#333340;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="23" cy="23" r="11.6" style="fill:url(#h);stroke:#003399;stroke-width:2.660" />
+   <path d="M19.06 16.04 V29.96 L30.42 23 z" style="fill:#ffffff;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

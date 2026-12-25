@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="film50-film119-dark" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#777777" />
+   <stop offset="0.5" stop-color="#444444" />
+   <stop offset="1" stop-color="#212121" />
+  </linearGradient>
+  <linearGradient id="film50-film119-screen" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" stop-color="#ccffff" />
+   <stop offset="0.45" stop-color="#2da8ff" />
+   <stop offset="1" stop-color="#0066cc" />
+  </linearGradient>
+  <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc66;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff6633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0033;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="film">
+  <g transform="translate(6.0000,6.0000) scale(0.80214,0.80214) translate(-7.5067,-7.5067)">
+   <g id="film50-film">
+    <g transform="translate(7.5000,7.5000) scale(1.69940,1.69940) translate(-10.6000,-10.6000)">
+     <g id="film50-film119-film" transform="matrix(0.19130,0,0,0.19130,6.2,6.2)">
+      <rect x="1.568" y="1.568" width="42.864" height="42.864" rx="2" fill="url(#film50-film119-dark)" stroke="#212121" style="stroke-width:3.076" />
+      <rect x="3.6" y="3.83" width="5.8" height="7.67" rx=".8" fill="#ffffff" />
+      <rect x="3.6" y="19.17" width="5.8" height="7.67" rx=".8" fill="#ffffff" />
+      <rect x="3.6" y="34.50" width="5.8" height="7.67" rx=".8" fill="#ffffff" />
+      <rect x="36.6" y="3.83" width="5.8" height="7.67" rx=".8" fill="#ffffff" />
+      <rect x="36.6" y="19.17" width="5.8" height="7.67" rx=".8" fill="#ffffff" />
+      <rect x="36.6" y="34.50" width="5.8" height="7.67" rx=".8" fill="#ffffff" />
+      <rect x="12.5" y="5" width="21" height="36" fill="url(#film50-film119-screen)" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="star">
+  <g transform="translate(.15,.15) scale(0.31957)">
+   <path d="M31.00 17.40 L34.60 27.04 L44.89 27.49 L36.83 33.89 L39.58 43.81 L31.00 38.13 L22.42 43.81 L25.17 33.89 L17.11 27.49 L27.40 27.04 z" style="fill:url(#w);stroke:#800020;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>
