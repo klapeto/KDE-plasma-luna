@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="plus36-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="plus36-stop853" />
+   <stop id="plus36-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="plus36-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.0727345,23.294554,-23.221695,-0.07250649,2207.3412,-2095.1581)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="plus36-radialGradient920" xlink:href="#plus36-linearGradient855" />
+ </defs>
+ <g id="letter">
+  <path d="m 400.87891,-612.79297 q -92.77344,0 -143.06641,52.73438 -49.80469,52.73437 -49.80469,151.36718 0,86.42579 36.6211,136.71875 36.62109,50.29297 105.95703,61.03516 L 361.81641,0 H 56.640625 L 45.410156,-187.5 H 87.402344 L 117.1875,-125 q 39.0625,7.8125 125.97656,7.8125 h 53.22266 l -2.44141,-51.26953 q -117.1875,-16.60156 -182.61718,-79.10156 -65.429693,-62.5 -65.429693,-161.13282 0,-121.09375 92.285153,-187.01171 92.28516,-66.40625 262.69532,-66.40625 169.92187,0 262.20703,65.91796 92.77343,65.91797 92.77343,187.5 0,98.63282 -65.42968,161.13282 -65.42969,62.5 -182.61719,79.10156 l -2.44141,51.26953 h 53.22266 q 86.91406,0 125.97656,-7.8125 l 29.78516,-62.5 h 41.99219 L 745.11719,0 H 439.94141 l 11.23046,-210.9375 q 69.82422,-10.74219 105.95704,-61.03516 36.62109,-50.78125 36.62109,-136.71875 0,-98.14453 -49.80469,-150.8789 -49.80469,-53.22266 -143.0664,-53.22266 z" transform="matrix(0.053451,0,0,0.053451,-2.427,35.390)" style="fill:#000000;stroke:none" />
+ </g>
+ <g id="plus">
+  <g transform="translate(34.0000,34.0000) scale(0.60000,0.60000) translate(-24.0000,-24.0000)">
+   <g transform="translate(-91.93755,-88.636871)" id="plus36-layer1">
+    <path d="m 110.93755,93.636871 v 13.999999 h -14 v 10 h 14 v 14.00496 l 10,-0.005 v -14 l 14,4e-5 v -10 l -14,-4e-5 V 93.636871 Z" style="fill:url(#plus36-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:2;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="plus36-rect849" />
+   </g>
+  </g>
+ </g>
+</svg>

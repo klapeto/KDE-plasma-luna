@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="record11-disc81-linearGradient1024">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="record11-disc81-stop1020" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="record11-disc81-stop1022" />
+  </linearGradient>
+  <linearGradient id="record11-disc81-linearGradient1018">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="record11-disc81-stop1012" />
+   <stop id="record11-disc81-stop1014" offset="0.69999999" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="record11-disc81-stop1016" />
+  </linearGradient>
+  <linearGradient xlink:href="#record11-disc81-linearGradient1018" id="record11-disc81-linearGradient1492-3" x1="-0.98493528" y1="7.7993326" x2="-4.1303921" y2="3.9215407" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.5071635,0,0,2.5071635,26.535408,-7.2596157)" />
+  <linearGradient xlink:href="#record11-disc81-linearGradient1024" id="record11-disc81-linearGradient903-3" x1="28.650116" y1="12.930144" x2="18.283899" y2="1.4135063" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.91081534,0,0,0.91081534,-0.18737169,-0.08645755)" />
+ </defs>
+ <g id="stopwatch">
+  <g transform="translate(0,0) scale(1.12)">
+   <rect x="4" y="0.5" width="3" height="1.6" rx="0" style="fill:#b3b3b3;stroke:#4d4d59;stroke-width:0.6" />
+   <rect x="5" y="2" width="1" height="1.6" rx="0" style="fill:#808080;stroke:none;stroke-width:0" />
+   <circle cx="5.5" cy="7.9" r="5.4" style="fill:#73737f;stroke:none;stroke-width:0" />
+   <circle cx="5.5" cy="7.9" r="4.2" style="fill:#e6f7ff;stroke:none;stroke-width:0" />
+   <path d="M5.9 7.6 L5.1 8.4 L3.2 6.4 L4 5.6 z" style="fill:#1a1a26;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="5.0" y="4.5" width="1" height="1" rx="0" style="fill:#ff5500;stroke:none;stroke-width:0" />
+   <rect x="7.9" y="7.5" width="1" height="1" rx="0" style="fill:#ff5500;stroke:none;stroke-width:0" />
+   <rect x="5.0" y="10.4" width="1" height="1" rx="0" style="fill:#ff5500;stroke:none;stroke-width:0" />
+   <rect x="2.1" y="7.5" width="1" height="1" rx="0" style="fill:#ff5500;stroke:none;stroke-width:0" />
+  </g>
+ </g>
+ <g id="record">
+  <g transform="translate(11.0000,11.0000) scale(0.53381,0.53381) translate(-7.4933,-7.4933)">
+   <g id="record11-disc">
+    <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+     <g id="record11-disc81-layer1" transform="translate(-12.567709)">
+      <path id="record11-disc81-path905" d="M 18.559603,10.858372 V 4.0212724 l 4.099453,3.646453 z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.61579;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <circle style="fill:url(#record11-disc81-linearGradient1492-3);fill-opacity:1;stroke:url(#record11-disc81-linearGradient903-3);stroke-width:0.737901;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="record11-disc81-path1464-9" cx="20.067709" cy="7.4999995" r="7.1310492" />
+     </g>
+    </g>
+   </g>
+   <g id="record11-glyph">
+    <circle cx="7.5" cy="7.5" r="3.1" style="fill:#ffffff;stroke:none;stroke-width:0" />
+   </g>
+  </g>
+ </g>
+</svg>

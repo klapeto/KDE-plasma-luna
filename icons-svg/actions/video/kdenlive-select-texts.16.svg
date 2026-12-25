@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="pointer39-p1-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="0.55" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#99ccff" />
+  </linearGradient>
+ </defs>
+ <g id="letter">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <path d="m 151.36719,0 v -35.644531 l 104.0039,-13.183594 V -603.02734 h -24.90234 q -111.81641,0 -157.226563,9.76562 L 60.058594,-471.67969 H 15.625 v -183.10547 h 636.23047 v 183.10547 H 606.93359 L 593.75,-593.26172 q -40.52734,-8.78906 -160.15625,-8.78906 h -23.92578 v 553.222655 l 104.0039,13.183594 V 0 Z" transform="matrix(0.054980,0,0,0.054980,-0.859,36.000)" style="fill:#000000;stroke:none" />
+  </g>
+ </g>
+ <g id="pointer">
+  <g transform="translate(11.7860,10.3000) scale(0.62611,0.62611) translate(-7.5067,-7.5067)">
+   <g id="pointer39-cursor" transform="matrix(0.37975,0,0,0.37975,1.9937,0.0000)">
+    <path d="M2,1 V33 L10,26 L15,38.5 L21.5,35.8 L16.4,23.8 H27 Z" fill="url(#pointer39-p1-a)" stroke="#333366" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+   </g>
+  </g>
+ </g>
+</svg>

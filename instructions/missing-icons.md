@@ -95,7 +95,7 @@ Missing names per Breeze context:
 | D32 (done) | Alignment, distribution, snapping and transforms (1 of 2) | 36 | 82 |
 | D33 (done) | Alignment, distribution, snapping and transforms (2 of 2) | 35 | 96 |
 | D34 (done) | Photo and image effects | 35 | 75 |
-| D35 | Kdenlive, timeline and keyframes | 31 | 67 |
+| D35 (done) | Kdenlive, timeline and keyframes | 31 | 67 |
 | D36 | KStars, maps, Step and Krusader | 48 | 104 |
 | D37 | Other actions (1 of 2) | 31 | 71 |
 | D38 | Other actions (2 of 2) | 30 | 73 |
@@ -1583,37 +1583,37 @@ Missing names per Breeze context:
 
 ## D35: Kdenlive, timeline and keyframes
 
-- [ ] `actions/kdenlive-add-clip` (`actions/24/kdenlive-add-clip.svg`); aliases: kdenlive-add-clip-symbolic
-- [ ] `actions/kdenlive-add-color-clip` (`actions/24/kdenlive-add-color-clip.svg`); aliases: kdenlive-add-color-clip-symbolic
-- [ ] `actions/kdenlive-custom-effect` (`actions/24/kdenlive-custom-effect.svg`); aliases: edit_animation, edit_animation-symbolic, kdenlive-custom-effect-symbolic
-- [ ] `actions/kdenlive-insert-rect` (`actions/24/kdenlive-insert-rect.svg`); aliases: kdenlive-insert-rect-symbolic
-- [ ] `actions/kdenlive-insert-unicode` (`actions/24/kdenlive-insert-unicode.svg`); aliases: kdenlive-insert-unicode-symbolic
-- [ ] `actions/kdenlive-ripple` (`actions/24/kdenlive-ripple.svg`); aliases: kdenlive-ripple-symbolic
-- [ ] `actions/kdenlive-rolling` (`actions/24/kdenlive-rolling.svg`); aliases: kdenlive-rolling-symbolic
-- [ ] `actions/kdenlive-select-texts` (`actions/24/kdenlive-select-texts.svg`); aliases: kdenlive-select-texts-symbolic, step_object_Meter, step_object_Meter-symbolic
-- [ ] `actions/kdenlive-show-markers` (`actions/24/kdenlive-show-markers.svg`); aliases: kdenlive-show-markers-symbolic
-- [ ] `actions/kdenlive-slide` (`actions/24/kdenlive-slide.svg`); aliases: kdenlive-slide-symbolic
-- [ ] `actions/kdenlive-slip` (`actions/24/kdenlive-slip.svg`); aliases: kdenlive-slip-symbolic
-- [ ] `actions/kdenlive-split-audio` (`actions/24/kdenlive-split-audio.svg`); aliases: kdenlive-split-audio-symbolic
-- [ ] `actions/kdenlive-track_has_effect` (`actions/24/kdenlive-track_has_effect.svg`); aliases: exit_animations, exit_animations-symbolic, kdenlive-track_has_effect-symbolic
-- [ ] `actions/keyframe` (`actions/24/keyframe.svg`); aliases: keyframe-symbolic
-- [ ] `actions/keyframe-add` (`actions/24/keyframe-add.svg`); aliases: keyframe-add-symbolic
-- [ ] `actions/keyframe-disable` (`actions/24/keyframe-disable.svg`); aliases: keyframe-disable-symbolic
-- [ ] `actions/keyframe-duplicate` (`actions/24/keyframe-duplicate.svg`); aliases: keyframe-duplicate-symbolic
-- [ ] `actions/keyframe-next` (`actions/24/keyframe-next.svg`); aliases: keyframe-next-symbolic
-- [ ] `actions/keyframe-previous` (`actions/24/keyframe-previous.svg`); aliases: keyframe-previous-symbolic
-- [ ] `actions/keyframe-record` (`actions/24/keyframe-record.svg`); aliases: keyframe-record-symbolic
-- [ ] `actions/keyframe-remove` (`actions/24/keyframe-remove.svg`); aliases: keyframe-remove-symbolic
-- [ ] `actions/keyframe-warn` (`actions/24/keyframe-warn.svg`)
-- [ ] `actions/timeline-extract` (`actions/24/timeline-extract.svg`); aliases: timeline-extract-symbolic
-- [ ] `actions/timeline-insert` (`actions/24/timeline-insert.svg`); aliases: timeline-insert-symbolic
-- [ ] `actions/timeline-lift` (`actions/24/timeline-lift.svg`); aliases: timeline-lift-symbolic
-- [ ] `actions/timeline-mode-insert` (`actions/24/timeline-mode-insert.svg`); aliases: timeline-mode-insert-symbolic
-- [ ] `actions/timeline-mode-normal` (`actions/24/timeline-mode-normal.svg`); aliases: timeline-mode-normal-symbolic
-- [ ] `actions/timeline-mode-overwrite` (`actions/24/timeline-mode-overwrite.svg`); aliases: timeline-mode-overwrite-symbolic
-- [ ] `actions/timeline-overwrite` (`actions/24/timeline-overwrite.svg`); aliases: timeline-overwrite-symbolic
-- [ ] `actions/timeline-use-zone-off` (`actions/24/timeline-use-zone-off.svg`); aliases: timeline-use-zone-off-symbolic
-- [ ] `actions/timeline-use-zone-on` (`actions/24/timeline-use-zone-on.svg`); aliases: timeline-use-zone-on-symbolic
+- [x] `actions/kdenlive-add-clip` (`actions/24/kdenlive-add-clip.svg`); aliases: kdenlive-add-clip-symbolic
+- [x] `actions/kdenlive-add-color-clip` (`actions/24/kdenlive-add-color-clip.svg`); aliases: kdenlive-add-color-clip-symbolic
+- [x] `actions/kdenlive-custom-effect` (`actions/24/kdenlive-custom-effect.svg`); aliases: edit_animation, edit_animation-symbolic, kdenlive-custom-effect-symbolic
+- [x] `actions/kdenlive-insert-rect` (`actions/24/kdenlive-insert-rect.svg`); aliases: kdenlive-insert-rect-symbolic
+- [x] `actions/kdenlive-insert-unicode` (`actions/24/kdenlive-insert-unicode.svg`); aliases: kdenlive-insert-unicode-symbolic
+- [x] `actions/kdenlive-ripple` (`actions/24/kdenlive-ripple.svg`); aliases: kdenlive-ripple-symbolic
+- [x] `actions/kdenlive-rolling` (`actions/24/kdenlive-rolling.svg`); aliases: kdenlive-rolling-symbolic
+- [x] `actions/kdenlive-select-texts` (`actions/24/kdenlive-select-texts.svg`); aliases: kdenlive-select-texts-symbolic, step_object_Meter, step_object_Meter-symbolic
+- [x] `actions/kdenlive-show-markers` (`actions/24/kdenlive-show-markers.svg`); aliases: kdenlive-show-markers-symbolic
+- [x] `actions/kdenlive-slide` (`actions/24/kdenlive-slide.svg`); aliases: kdenlive-slide-symbolic
+- [x] `actions/kdenlive-slip` (`actions/24/kdenlive-slip.svg`); aliases: kdenlive-slip-symbolic
+- [x] `actions/kdenlive-split-audio` (`actions/24/kdenlive-split-audio.svg`); aliases: kdenlive-split-audio-symbolic
+- [x] `actions/kdenlive-track_has_effect` (`actions/24/kdenlive-track_has_effect.svg`); aliases: exit_animations, exit_animations-symbolic, kdenlive-track_has_effect-symbolic
+- [x] `actions/keyframe` (`actions/24/keyframe.svg`); aliases: keyframe-symbolic
+- [x] `actions/keyframe-add` (`actions/24/keyframe-add.svg`); aliases: keyframe-add-symbolic
+- [x] `actions/keyframe-disable` (`actions/24/keyframe-disable.svg`); aliases: keyframe-disable-symbolic
+- [x] `actions/keyframe-duplicate` (`actions/24/keyframe-duplicate.svg`); aliases: keyframe-duplicate-symbolic
+- [x] `actions/keyframe-next` (`actions/24/keyframe-next.svg`); aliases: keyframe-next-symbolic
+- [x] `actions/keyframe-previous` (`actions/24/keyframe-previous.svg`); aliases: keyframe-previous-symbolic
+- [x] `actions/keyframe-record` (`actions/24/keyframe-record.svg`); aliases: keyframe-record-symbolic
+- [x] `actions/keyframe-remove` (`actions/24/keyframe-remove.svg`); aliases: keyframe-remove-symbolic
+- [x] `actions/keyframe-warn` (`actions/24/keyframe-warn.svg`)
+- [x] `actions/timeline-extract` (`actions/24/timeline-extract.svg`); aliases: timeline-extract-symbolic
+- [x] `actions/timeline-insert` (`actions/24/timeline-insert.svg`); aliases: timeline-insert-symbolic
+- [x] `actions/timeline-lift` (`actions/24/timeline-lift.svg`); aliases: timeline-lift-symbolic
+- [x] `actions/timeline-mode-insert` (`actions/24/timeline-mode-insert.svg`); aliases: timeline-mode-insert-symbolic
+- [x] `actions/timeline-mode-normal` (`actions/24/timeline-mode-normal.svg`); aliases: timeline-mode-normal-symbolic
+- [x] `actions/timeline-mode-overwrite` (`actions/24/timeline-mode-overwrite.svg`); aliases: timeline-mode-overwrite-symbolic
+- [x] `actions/timeline-overwrite` (`actions/24/timeline-overwrite.svg`); aliases: timeline-overwrite-symbolic
+- [x] `actions/timeline-use-zone-off` (`actions/24/timeline-use-zone-off.svg`); aliases: timeline-use-zone-off-symbolic
+- [x] `actions/timeline-use-zone-on` (`actions/24/timeline-use-zone-on.svg`); aliases: timeline-use-zone-on-symbolic
 
 ## D36: KStars, maps, Step and Krusader
 

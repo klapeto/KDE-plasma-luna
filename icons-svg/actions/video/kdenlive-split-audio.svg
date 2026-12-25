@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="film-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="film">
+  <rect x="0.6" y="0.6" width="44.8" height="21.4" rx="0" style="fill:#26262e;stroke:#0d0d14;stroke-width:1.2" />
+  <rect x="2.8" y="3.374" width="4.4" height="3.067" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+  <rect x="38.8" y="3.374" width="4.4" height="3.067" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+  <rect x="2.8" y="10.734" width="4.4" height="3.067" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+  <rect x="38.8" y="10.734" width="4.4" height="3.067" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+  <rect x="2.8" y="18.094" width="4.4" height="3.067" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+  <rect x="38.8" y="18.094" width="4.4" height="3.067" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+  <rect x="9.4" y="3.8" width="27.2" height="15" rx="0" style="fill:url(#film-h);stroke:none;stroke-width:0" />
+ </g>
+ <g id="waveform">
+  <path d="M1.533 34 V38 M4.6 32 V40 M7.667 29 V43 M10.733 32 V40 M13.8 27 V45 M16.867 30 V42 M19.933 33 V39 M23.0 31 V41 M26.067 26.6 V45.4 M29.133 29 V43 M32.2 32 V40 M35.267 28 V44 M38.333 31 V41 M41.4 33 V39 M44.467 34 V38" style="fill:none;stroke:#0066cc;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:butt" />
+ </g>
+</svg>

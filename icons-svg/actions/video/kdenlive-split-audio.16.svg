@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="film-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="film">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <rect x="0.6" y="0.6" width="44.8" height="21.4" rx="0" style="fill:#26262e;stroke:#0d0d14;stroke-width:1.200" />
+   <rect x="3.067" y="3.067" width="3.067" height="3.067" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+   <rect x="39.87" y="3.067" width="3.067" height="3.067" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+   <rect x="3.067" y="9.2" width="3.067" height="3.067" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+   <rect x="39.87" y="9.2" width="3.067" height="3.067" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+   <rect x="3.067" y="15.334" width="3.067" height="3.067" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+   <rect x="39.87" y="15.334" width="3.067" height="3.067" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+   <rect x="9.4" y="3.8" width="27.2" height="15" rx="0" style="fill:url(#film-h);stroke:none;stroke-width:0" />
+  </g>
+ </g>
+ <g id="waveform">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <path d="M1.533 33 V39 M7.667 28.4 V43.6 M13.8 26.8 V45.2 M19.933 31.4 V40.6 M26.067 26.8 V45.2 M32.2 30 V42 M38.333 26.8 V45.2 M44.467 33 V39" style="fill:none;stroke:#0066cc;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:butt" />
+  </g>
+ </g>
+</svg>
