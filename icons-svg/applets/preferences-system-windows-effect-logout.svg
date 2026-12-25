@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="ds" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#1a75e6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b3dcff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="dh" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#8ce64d;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2e991a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="dt" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#4d9bff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0047c2;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow73-clip">
+   <path d="M1 4 L45 4 L45 42 L1 42 z" />
+  </clipPath>
+  <filter id="shadow73-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="r" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ffcccc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff6666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="desktop">
+  <rect x="1" y="4" width="44" height="38" rx="0" style="fill:url(#ds);stroke:none;stroke-width:0" />
+  <path d="M1 27.56 C12.0 19.2 20.8 21.48 28.28 26.04 C34.0 29.08 40.6 25.28 45 23.0 V36.68 H1 z" style="fill:url(#dh);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="1" y="36.68" width="44" height="5.32" rx="0" style="fill:url(#dt);stroke:none;stroke-width:0" />
+  <rect x="1" y="36.68" width="11.44" height="5.32" rx="0" style="fill:#33a61a;stroke:none;stroke-width:0" />
+  <rect x="1" y="4" width="44" height="38" rx="1" style="fill:none;stroke:#003380;stroke-width:1.5" />
+ </g>
+ <g id="disc-shadow" clip-path="url(#shadow73-clip)">
+  <g transform="translate(1,0.75)" style="filter:url(#shadow73-blur);opacity:0.5">
+   <circle cx="33.4" cy="32" r="11.4" style="fill:#000000;stroke:#000000;stroke-width:1.5" />
+   <path d="M29.6 28.4 A6 6 0 1 0 37.2 28.4 M33.4 25 V32" style="fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="disc">
+  <circle cx="33.4" cy="32" r="11.4" style="fill:url(#r);stroke:#800000;stroke-width:1.5" />
+  <path d="M29.6 28.4 A6 6 0 1 0 37.2 28.4 M33.4 25 V32" style="fill:none;stroke:#ffffff;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

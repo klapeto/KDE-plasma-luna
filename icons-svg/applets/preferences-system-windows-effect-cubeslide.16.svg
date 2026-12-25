@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="ds" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#1a75e6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b3dcff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="dh" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#8ce64d;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2e991a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="dt" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#4d9bff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0047c2;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="j" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffe680;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="desktop-cube">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <path d="M2 13 L25 1.4 L44.6 9 L22 21.4 z" style="fill:url(#ds);stroke:#003380;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M2 13 L22 21.4 V45 L2 34.4 z" style="fill:#3399ff;stroke:#003380;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M2.6 27 C8 25 14 30 22 34 V44.4 L2.6 34.2 z" style="fill:url(#dh);stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M2.6 31 L22 41 V44.4 L2.6 34.2 z" style="fill:url(#dt);stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M22 21.4 L44.6 9 V31 L22 45 z" style="fill:url(#j);stroke:#804d00;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M22.8 41.4 L44 28.2 V30.8 L22.8 43.8 z" style="fill:url(#dt);stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M2 13 L22 21.4 V45 M22 21.4 L44.6 9" style="fill:none;stroke:#ffffff;stroke-width:0.900;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

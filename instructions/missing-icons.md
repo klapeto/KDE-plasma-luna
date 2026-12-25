@@ -80,7 +80,7 @@ Missing names per Breeze context:
 | D17 (done) | Applications (3 of 4) | 42 | 78 |
 | D18 (done) | Applications (4 of 4) | 41 | 58 |
 | D19 (done) | Plasma applets and user pictures | 56 | 59 |
-| D20 | Window effects | 41 | 43 |
+| D20 (done) | Window effects | 41 | 43 |
 | D21 | Certificates and barcodes | 11 | 24 |
 | D22 | Finance | 52 | 116 |
 | D23 | Version control and debugging | 28 | 62 |
@@ -1005,47 +1005,47 @@ Missing names per Breeze context:
 
 ## D20: Window effects
 
-- [ ] `applets/preferences-system-windows-effect-blur` (`applets/64/preferences-system-windows-effect-blur.svg`)
-- [ ] `applets/preferences-system-windows-effect-contrast` (`applets/64/preferences-system-windows-effect-contrast.svg`)
-- [ ] `applets/preferences-system-windows-effect-coverswitch` (`applets/64/preferences-system-windows-effect-coverswitch.svg`)
-- [ ] `applets/preferences-system-windows-effect-cubeslide` (`applets/64/preferences-system-windows-effect-cubeslide.svg`)
-- [ ] `applets/preferences-system-windows-effect-desktopgrid` (`applets/64/preferences-system-windows-effect-desktopgrid.svg`)
-- [ ] `applets/preferences-system-windows-effect-dialog-parent` (`applets/64/preferences-system-windows-effect-dialog-parent.svg`)
-- [ ] `applets/preferences-system-windows-effect-diminactive` (`applets/64/preferences-system-windows-effect-diminactive.svg`)
-- [ ] `applets/preferences-system-windows-effect-dimscreen` (`applets/64/preferences-system-windows-effect-dimscreen.svg`)
-- [ ] `applets/preferences-system-windows-effect-fade` (`applets/64/preferences-system-windows-effect-fade.svg`)
-- [ ] `applets/preferences-system-windows-effect-fadedesktop` (`applets/64/preferences-system-windows-effect-fadedesktop.svg`)
-- [ ] `applets/preferences-system-windows-effect-fallapart` (`applets/64/preferences-system-windows-effect-fallapart.svg`)
-- [ ] `applets/preferences-system-windows-effect-flipswitch` (`applets/64/preferences-system-windows-effect-flipswitch.svg`); aliases: preferences-system-tabbox
-- [ ] `applets/preferences-system-windows-effect-glide` (`applets/64/preferences-system-windows-effect-glide.svg`)
-- [ ] `applets/preferences-system-windows-effect-highlightwindow` (`applets/64/preferences-system-windows-effect-highlightwindow.svg`)
-- [ ] `applets/preferences-system-windows-effect-invert` (`applets/64/preferences-system-windows-effect-invert.svg`)
-- [ ] `applets/preferences-system-windows-effect-kscreen` (`applets/64/preferences-system-windows-effect-kscreen.svg`)
-- [ ] `applets/preferences-system-windows-effect-login` (`applets/64/preferences-system-windows-effect-login.svg`)
-- [ ] `applets/preferences-system-windows-effect-logout` (`applets/64/preferences-system-windows-effect-logout.svg`)
-- [ ] `applets/preferences-system-windows-effect-magiclamp` (`applets/64/preferences-system-windows-effect-magiclamp.svg`)
-- [ ] `applets/preferences-system-windows-effect-magnifier` (`applets/64/preferences-system-windows-effect-magnifier.svg`)
-- [ ] `applets/preferences-system-windows-effect-maximize` (`applets/64/preferences-system-windows-effect-maximize.svg`)
-- [ ] `applets/preferences-system-windows-effect-minimize` (`applets/64/preferences-system-windows-effect-minimize.svg`)
-- [ ] `applets/preferences-system-windows-effect-mouseclick` (`applets/64/preferences-system-windows-effect-mouseclick.svg`)
-- [ ] `applets/preferences-system-windows-effect-mousemark` (`applets/64/preferences-system-windows-effect-mousemark.svg`)
-- [ ] `applets/preferences-system-windows-effect-presentwindows` (`applets/64/preferences-system-windows-effect-presentwindows.svg`)
-- [ ] `applets/preferences-system-windows-effect-resize` (`applets/64/preferences-system-windows-effect-resize.svg`)
-- [ ] `applets/preferences-system-windows-effect-scale-in` (`applets/64/preferences-system-windows-effect-scale-in.svg`)
-- [ ] `applets/preferences-system-windows-effect-screenedge` (`applets/64/preferences-system-windows-effect-screenedge.svg`)
-- [ ] `applets/preferences-system-windows-effect-screenshot` (`applets/64/preferences-system-windows-effect-screenshot.svg`); aliases: applets-screenshooter
-- [ ] `applets/preferences-system-windows-effect-showfps` (`applets/64/preferences-system-windows-effect-showfps.svg`)
-- [ ] `applets/preferences-system-windows-effect-showpaint` (`applets/64/preferences-system-windows-effect-showpaint.svg`)
-- [ ] `applets/preferences-system-windows-effect-slide` (`applets/64/preferences-system-windows-effect-slide.svg`)
-- [ ] `applets/preferences-system-windows-effect-slideback` (`applets/64/preferences-system-windows-effect-slideback.svg`)
-- [ ] `applets/preferences-system-windows-effect-slidingpopups` (`applets/64/preferences-system-windows-effect-slidingpopups.svg`)
-- [ ] `applets/preferences-system-windows-effect-startupfeedback` (`applets/64/preferences-system-windows-effect-startupfeedback.svg`)
-- [ ] `applets/preferences-system-windows-effect-thumbnailaside` (`applets/64/preferences-system-windows-effect-thumbnailaside.svg`)
-- [ ] `applets/preferences-system-windows-effect-trackmouse` (`applets/64/preferences-system-windows-effect-trackmouse.svg`)
-- [ ] `applets/preferences-system-windows-effect-translucency` (`applets/64/preferences-system-windows-effect-translucency.svg`)
-- [ ] `applets/preferences-system-windows-effect-windowaperture` (`applets/64/preferences-system-windows-effect-windowaperture.svg`)
-- [ ] `applets/preferences-system-windows-effect-wobblywindows` (`applets/64/preferences-system-windows-effect-wobblywindows.svg`)
-- [ ] `applets/preferences-system-windows-effect-zoom` (`applets/64/preferences-system-windows-effect-zoom.svg`)
+- [x] `applets/preferences-system-windows-effect-blur` (`applets/64/preferences-system-windows-effect-blur.svg`)
+- [x] `applets/preferences-system-windows-effect-contrast` (`applets/64/preferences-system-windows-effect-contrast.svg`)
+- [x] `applets/preferences-system-windows-effect-coverswitch` (`applets/64/preferences-system-windows-effect-coverswitch.svg`)
+- [x] `applets/preferences-system-windows-effect-cubeslide` (`applets/64/preferences-system-windows-effect-cubeslide.svg`)
+- [x] `applets/preferences-system-windows-effect-desktopgrid` (`applets/64/preferences-system-windows-effect-desktopgrid.svg`)
+- [x] `applets/preferences-system-windows-effect-dialog-parent` (`applets/64/preferences-system-windows-effect-dialog-parent.svg`)
+- [x] `applets/preferences-system-windows-effect-diminactive` (`applets/64/preferences-system-windows-effect-diminactive.svg`)
+- [x] `applets/preferences-system-windows-effect-dimscreen` (`applets/64/preferences-system-windows-effect-dimscreen.svg`)
+- [x] `applets/preferences-system-windows-effect-fade` (`applets/64/preferences-system-windows-effect-fade.svg`)
+- [x] `applets/preferences-system-windows-effect-fadedesktop` (`applets/64/preferences-system-windows-effect-fadedesktop.svg`)
+- [x] `applets/preferences-system-windows-effect-fallapart` (`applets/64/preferences-system-windows-effect-fallapart.svg`)
+- [x] `applets/preferences-system-windows-effect-flipswitch` (`applets/64/preferences-system-windows-effect-flipswitch.svg`); aliases: preferences-system-tabbox
+- [x] `applets/preferences-system-windows-effect-glide` (`applets/64/preferences-system-windows-effect-glide.svg`)
+- [x] `applets/preferences-system-windows-effect-highlightwindow` (`applets/64/preferences-system-windows-effect-highlightwindow.svg`)
+- [x] `applets/preferences-system-windows-effect-invert` (`applets/64/preferences-system-windows-effect-invert.svg`)
+- [x] `applets/preferences-system-windows-effect-kscreen` (`applets/64/preferences-system-windows-effect-kscreen.svg`)
+- [x] `applets/preferences-system-windows-effect-login` (`applets/64/preferences-system-windows-effect-login.svg`)
+- [x] `applets/preferences-system-windows-effect-logout` (`applets/64/preferences-system-windows-effect-logout.svg`)
+- [x] `applets/preferences-system-windows-effect-magiclamp` (`applets/64/preferences-system-windows-effect-magiclamp.svg`)
+- [x] `applets/preferences-system-windows-effect-magnifier` (`applets/64/preferences-system-windows-effect-magnifier.svg`)
+- [x] `applets/preferences-system-windows-effect-maximize` (`applets/64/preferences-system-windows-effect-maximize.svg`)
+- [x] `applets/preferences-system-windows-effect-minimize` (`applets/64/preferences-system-windows-effect-minimize.svg`)
+- [x] `applets/preferences-system-windows-effect-mouseclick` (`applets/64/preferences-system-windows-effect-mouseclick.svg`)
+- [x] `applets/preferences-system-windows-effect-mousemark` (`applets/64/preferences-system-windows-effect-mousemark.svg`)
+- [x] `applets/preferences-system-windows-effect-presentwindows` (`applets/64/preferences-system-windows-effect-presentwindows.svg`)
+- [x] `applets/preferences-system-windows-effect-resize` (`applets/64/preferences-system-windows-effect-resize.svg`)
+- [x] `applets/preferences-system-windows-effect-scale-in` (`applets/64/preferences-system-windows-effect-scale-in.svg`)
+- [x] `applets/preferences-system-windows-effect-screenedge` (`applets/64/preferences-system-windows-effect-screenedge.svg`)
+- [x] `applets/preferences-system-windows-effect-screenshot` (`applets/64/preferences-system-windows-effect-screenshot.svg`); aliases: applets-screenshooter
+- [x] `applets/preferences-system-windows-effect-showfps` (`applets/64/preferences-system-windows-effect-showfps.svg`)
+- [x] `applets/preferences-system-windows-effect-showpaint` (`applets/64/preferences-system-windows-effect-showpaint.svg`)
+- [x] `applets/preferences-system-windows-effect-slide` (`applets/64/preferences-system-windows-effect-slide.svg`)
+- [x] `applets/preferences-system-windows-effect-slideback` (`applets/64/preferences-system-windows-effect-slideback.svg`)
+- [x] `applets/preferences-system-windows-effect-slidingpopups` (`applets/64/preferences-system-windows-effect-slidingpopups.svg`)
+- [x] `applets/preferences-system-windows-effect-startupfeedback` (`applets/64/preferences-system-windows-effect-startupfeedback.svg`)
+- [x] `applets/preferences-system-windows-effect-thumbnailaside` (`applets/64/preferences-system-windows-effect-thumbnailaside.svg`)
+- [x] `applets/preferences-system-windows-effect-trackmouse` (`applets/64/preferences-system-windows-effect-trackmouse.svg`)
+- [x] `applets/preferences-system-windows-effect-translucency` (`applets/64/preferences-system-windows-effect-translucency.svg`)
+- [x] `applets/preferences-system-windows-effect-windowaperture` (`applets/64/preferences-system-windows-effect-windowaperture.svg`)
+- [x] `applets/preferences-system-windows-effect-wobblywindows` (`applets/64/preferences-system-windows-effect-wobblywindows.svg`)
+- [x] `applets/preferences-system-windows-effect-zoom` (`applets/64/preferences-system-windows-effect-zoom.svg`)
 
 ## D21: Certificates and barcodes
 

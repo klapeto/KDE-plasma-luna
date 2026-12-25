@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="ds" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#1a75e6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b3dcff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="dh" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#8ce64d;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2e991a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="dt" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#4d9bff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0047c2;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow113-clip">
+   <path d="M1 3 L27 3 L27 26 L1 26 z M19 19 L45 19 L45 42 L19 42 z" />
+  </clipPath>
+  <filter id="shadow113-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="desktops">
+  <rect x="1" y="3" width="26" height="23" rx="0" style="fill:url(#ds);stroke:none;stroke-width:0" />
+  <path d="M1 17.26 C7.5 12.2 12.7 13.58 17.12 16.34 C20.5 18.18 24.4 15.88 27 14.5 V22.78 H1 z" style="fill:url(#dh);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="1" y="22.78" width="26" height="3.22" rx="0" style="fill:url(#dt);stroke:none;stroke-width:0" />
+  <rect x="1" y="22.78" width="6.76" height="3.22" rx="0" style="fill:#33a61a;stroke:none;stroke-width:0" />
+  <rect x="1" y="3" width="26" height="23" rx="1" style="fill:none;stroke:#003380;stroke-width:1.5" />
+  <rect x="19" y="19" width="26" height="23" rx="0" style="fill:url(#ds);stroke:none;stroke-width:0" />
+  <path d="M19 33.26 C25.5 28.2 30.7 29.58 35.12 32.34 C38.5 34.18 42.4 31.88 45 30.5 V38.78 H19 z" style="fill:url(#dh);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="19" y="38.78" width="26" height="3.22" rx="0" style="fill:url(#dt);stroke:none;stroke-width:0" />
+  <rect x="19" y="38.78" width="6.76" height="3.22" rx="0" style="fill:#33a61a;stroke:none;stroke-width:0" />
+  <rect x="19" y="19" width="26" height="23" rx="1" style="fill:none;stroke:#003380;stroke-width:1.5" />
+ </g>
+ <g id="slide-arrow-shadow" clip-path="url(#shadow113-clip)">
+  <g transform="translate(1,0.75)" style="filter:url(#shadow113-blur);opacity:0.5">
+   <g transform="rotate(90 12.4 34)">
+    <path d="M12.4 24.0 L21.4 33.0 H16.4 V44.0 H8.4 V33.0 H3.4000000000000004 z" style="fill:#000000;stroke:#000000;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="slide-arrow">
+  <g transform="rotate(90 12.4 34)">
+   <path d="M12.4 24.0 L21.4 33.0 H16.4 V44.0 H8.4 V33.0 H3.4000000000000004 z" style="fill:url(#g);stroke:#006600;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>
