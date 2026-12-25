@@ -13,7 +13,7 @@ Directories=16x16/actions,16x16/applets,16x16/apps,16x16/categories,16x16/device
 # 16
 # =====
 [16x16/applets]
-Context=Applets
+Context=Status
 Size=16
 Type=Fixed
 
@@ -73,7 +73,7 @@ Type=Fixed
 # 22
 # =====
 [22x22/applets]
-Context=Applets
+Context=Status
 Size=22
 Type=Fixed
 
@@ -133,7 +133,7 @@ Type=Fixed
 # 24
 # =====
 [24x24/applets]
-Context=Applets
+Context=Status
 Size=24
 Type=Fixed
 
@@ -193,7 +193,7 @@ Type=Fixed
 # 32
 # =====
 [32x32/applets]
-Context=Applets
+Context=Status
 Size=32
 Type=Fixed
 
@@ -253,7 +253,7 @@ Type=Fixed
 # 48
 # =====
 [48x48/applets]
-Context=Applets
+Context=Status
 Size=48
 Type=Fixed
 
@@ -313,7 +313,7 @@ Type=Fixed
 # 64
 # =====
 [64x64/applets]
-Context=Applets
+Context=Status
 Size=64
 Type=Fixed
 
@@ -373,7 +373,7 @@ Type=Fixed
 # 96
 # =====
 [96x96/applets]
-Context=Applets
+Context=Applications
 Size=96
 Type=Fixed
 
@@ -433,7 +433,7 @@ Type=Fixed
 # 128
 # =====
 [128x128/applets]
-Context=Applets
+Context=Applications
 Size=128
 Type=Fixed
 
@@ -493,7 +493,7 @@ Type=Fixed
 # 256
 # =====
 [256x256/applets]
-Context=Applets
+Context=Applications
 Size=256
 Type=Fixed
 
@@ -552,7 +552,7 @@ Type=Fixed
 # 512
 # =====
 [512x512/applets]
-Context=Applets
+Context=Applications
 Size=512
 Type=Fixed
 
