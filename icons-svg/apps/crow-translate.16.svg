@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ff9980;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#e63919;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#800000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="two-languages">
+  <g transform="scale(0.32609)">
+   <path d="M23 1 A22 22 0 0 0 23 45 z" style="fill:url(#h);stroke:#003380;stroke-width:2.0999999999999996;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M23 1 A22 22 0 0 1 23 45 z" style="fill:url(#w);stroke:#660000;stroke-width:2.0999999999999996;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M 534.17969,-132.8125 H 240.23437 L 193.84766,0 H 4.8828125 L 274.90234,-729.00391 h 224.1211 L 769.04297,0 H 580.07812 Z M 287.10937,-268.06641 h 199.70704 l -99.60938,-290.03906 z" transform="matrix(0.021461,0,0,0.021461,4.495,30.823)" style="fill:#ffffff;stroke:none" />
+   <path d="m 412,-822 c 23,43 46,100 57,141 H 44 v 117 h 158 c 54,141 124,262 214,362 C 312,-121 182,-64 25,-25 49,3 85,59 98,88 259,41 394,-26 505,-116 611,-27 740,39 898,81 916,48 952,-4 979,-31 828,-65 702,-125 598,-204 687,-301 755,-420 806,-564 H 960 V -681 H 524 l 85,-27 c -12,-41 -42,-105 -69,-152 z m 95,536 C 430,-365 370,-459 326,-564 h 346 c -41,110 -95,202 -165,278 z" transform="matrix(0.018449,0,0,0.018449,24.139,30.221)" style="fill:#ffffff;stroke:none" />
+  </g>
+ </g>
+</svg>

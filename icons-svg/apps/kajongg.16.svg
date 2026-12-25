@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#f2e6bf;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="tile">
+  <g transform="scale(0.32609)">
+   <path d="M9 1 H39 C40.6 1 41.4 2 41.4 3.4 V37 L35 45 H7 C5.4 45 4.6 44 4.6 42.6 V8 z" style="fill:url(#g);stroke:#004d00;stroke-width:2.25;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M7 8 H33.4 C35 8 35.4 9 35.4 10.4 V42.6 C35.4 44.4 34.6 45 33 45 H7 C5.4 45 4.6 44 4.6 42.6 V10.4 C4.6 9 5.4 8 7 8 z" style="fill:url(#w);stroke:#806640;stroke-width:1.7999999999999998;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="m 97,-657 c 30,17 65,41 92,61 -52,33 -109,59 -167,77 20,21 49,62 64,87 31,-11 61,-24 90,-38 v 15 h 147 v 71 H 145 c -9,79 -25,179 -39,244 h 210 c -7,69 -16,102 -28,112 -9,9 -20,10 -37,10 -20,0 -71,-1 -121,-5 19,27 33,69 34,101 55,1 106,1 134,-2 35,-2 59,-10 81,-33 26,-27 38,-92 48,-228 2,-14 3,-42 3,-42 H 220 l 10,-68 h 199 v -30 c 21,18 50,47 61,63 83,-52 107,-128 111,-198 h 92 v 58 c 0,81 16,115 101,115 14,0 49,0 63,0 20,0 43,0 57,-5 -4,-24 -6,-58 -8,-82 -12,3 -37,5 -51,5 -11,0 -39,0 -49,0 -13,0 -15,-8 -15,-32 v -87 c 36,19 74,35 114,48 16,-29 47,-72 72,-94 -52,-14 -100,-33 -144,-56 37,-26 81,-59 119,-93 l -87,-60 c -28,31 -73,73 -111,103 -19,-14 -37,-29 -54,-45 37,-27 82,-62 123,-98 l -87,-60 c -23,28 -60,64 -94,93 -22,-30 -41,-62 -56,-95 l -96,28 c 48,107 115,197 203,266 H 501 v 71 c 0,45 -9,94 -72,135 V -545 H 298 c 81,-61 148,-140 189,-238 l -74,-36 -19,4 H 130 v 94 h 199 c -17,23 -37,44 -59,64 -29,-22 -72,-46 -105,-63 z m 642,479 c -17,26 -37,49 -61,69 l -131,-69 z m -287,48 140,77 C 539,-26 478,-8 412,3 431,25 453,64 463,90 547,71 623,43 688,3 742,36 790,66 824,90 l 60,-79 c -30,-20 -71,-44 -116,-70 48,-47 85,-106 110,-180 l -65,-23 -19,3 H 468 v 81 h 24 z" transform="matrix(0.025969,0,0,0.025969,7.029,35.803)" style="fill:#008000;stroke:none" />
+  </g>
+ </g>
+</svg>

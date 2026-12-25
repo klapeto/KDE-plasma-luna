@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="newspaper1-b" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#2da8ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="newspaper1-p" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#d6d6eb;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="feed3-f" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffb366;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff8000;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc5200;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="newspaper">
+  <g transform="translate(20.0000,17.5575) scale(0.88496,0.88496) translate(-23.0000,-24.0000)">
+   <g id="newspaper1-newspaper">
+    <g transform="scale(1)">
+     <path d="M8 5 H44.8 V38 Q44.8 43 40 43 H6 Q1.2 43 1.2 38 V13 H8" style="fill:url(#newspaper1-p);stroke:#4d4d80;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M8 5 V38 Q8 43 5 43" style="fill:none;stroke:#4d4d80;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+     <rect x="12" y="9" width="29" height="6" rx="0" style="fill:#003399;stroke:none;stroke-width:0" />
+     <rect x="12" y="19" width="13" height="11" rx="0" style="fill:url(#newspaper1-b);stroke:#003399;stroke-width:1" />
+     <path d="M28 20 H41 M28 24.6 H41 M28 29.2 H41 M12 34.4 H41 M12 39 H36" style="fill:none;stroke:#666680;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="feed">
+  <g transform="translate(35.0000,35.0000) scale(0.47826,0.47826) translate(-23.0000,-23.0000)">
+   <g id="feed3-feed">
+    <g transform="scale(1)">
+     <rect x="0.9" y="0.9" width="44.2" height="44.2" rx="7" style="fill:url(#feed3-f);stroke:#993d00;stroke-width:1.8" />
+     <circle cx="12.6" cy="33.6" r="4.2" style="fill:#ffffff;stroke:none;stroke-width:0" />
+     <path d="M8.4 20.6 A17 17 0 0 1 25.6 37.8 M8.4 10 A27.6 27.6 0 0 1 36.2 37.8" style="fill:none;stroke:#ffffff;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffdd66;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff8000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="parrot-balloon">
+  <g transform="scale(0.32609)">
+   <path d="M6 3 H40 C43 3 45 5 45 8 V30 C45 33 43 35 40 35 H37 V45 L27 35 H6 C3 35 1 33 1 30 V8 C1 5 3 3 6 3 z" style="fill:url(#g);stroke:#006600;stroke-width:2.5600000000000005;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="12" cy="13.4" r="7" style="fill:#ffffff;stroke:#006600;stroke-width:1.92" />
+   <circle cx="34" cy="13.4" r="7" style="fill:#ffffff;stroke:#006600;stroke-width:1.92" />
+   <circle cx="14" cy="14.4" r="2.8" style="fill:#000000;stroke:none;stroke-width:0" />
+   <circle cx="32" cy="14.4" r="2.8" style="fill:#000000;stroke:none;stroke-width:0" />
+   <path d="M13.6 23.4 C17 16 29 16 32.4 23.4 L23 32.4 z" style="fill:url(#w);stroke:#994d00;stroke-width:2.08;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M14 23.6 H32" style="fill:none;stroke:#994d00;stroke-width:1.92;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

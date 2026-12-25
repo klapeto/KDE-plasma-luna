@@ -75,7 +75,7 @@ Missing names per Breeze context:
 | D12 (done) | File types (2 of 4) | 39 | 54 |
 | D13 (done) | File types (3 of 4) | 39 | 82 |
 | D14 (done) | File types (4 of 4) | 36 | 93 |
-| D15 | Applications (1 of 4) | 42 | 67 |
+| D15 (done) | Applications (1 of 4) | 42 | 67 |
 | D16 | Applications (2 of 4) | 42 | 66 |
 | D17 | Applications (3 of 4) | 42 | 78 |
 | D18 | Applications (4 of 4) | 41 | 58 |
@@ -767,48 +767,48 @@ Missing names per Breeze context:
 
 ## D15: Applications (1 of 4)
 
-- [ ] `apps/TeamViewer-symbolic` (`apps/24/TeamViewer-symbolic.svg`)
-- [ ] `apps/accessories-character-map` (`apps/48/accessories-character-map.svg`)
-- [ ] `apps/akonadi-symbolic` (`apps/32/akonadi-symbolic.svg`)
-- [ ] `apps/akregator` (`apps/48/akregator.svg`); aliases: akregator-symbolic, org.kde.akregator
-- [ ] `apps/alligator` (`apps/48/alligator.svg`); aliases: alligator-symbolic, org.kde.alligator
-- [ ] `apps/amarok` (`apps/48/amarok.svg`); aliases: amarok-symbolic, org.kde.amarok
-- [ ] `apps/artikulate` (`apps/48/artikulate.svg`); aliases: org.kde.artikulate
-- [ ] `apps/baloo` (`apps/48/baloo.svg`)
-- [ ] `apps/blinken` (`apps/48/blinken.svg`); aliases: org.kde.blinken
-- [ ] `apps/blogilo` (`apps/48/blogilo.svg`)
-- [ ] `apps/bomber` (`apps/48/bomber.svg`); aliases: org.kde.bomber
-- [ ] `apps/bovo` (`apps/48/bovo.svg`); aliases: org.kde.bovo
-- [ ] `apps/breeze-settings` (`apps/48/breeze-settings.svg`)
-- [ ] `apps/buho` (`apps/48/buho.svg`)
-- [ ] `apps/calamares` (`apps/48/calamares.svg`)
-- [ ] `apps/calindori` (`apps/48/calindori.svg`)
-- [ ] `apps/cantata-symbolic` (`apps/32/cantata-symbolic.svg`)
-- [ ] `apps/cantor` (`apps/48/cantor.svg`); aliases: org.kde.cantor
-- [ ] `apps/cervisia` (`apps/48/cervisia.svg`)
-- [ ] `apps/choqok` (`apps/48/choqok.svg`)
-- [ ] `apps/crow-translate` (`apps/48/crow-translate.svg`); aliases: org.kde.CrowTranslate.svg
-- [ ] `apps/cuttlefish` (`apps/48/cuttlefish.svg`); aliases: org.kde.iconexplorer
-- [ ] `apps/digikam` (`apps/48/digikam.svg`); aliases: org.kde.digikam
-- [ ] `apps/dragonplayer` (`apps/48/dragonplayer.svg`)
-- [ ] `apps/falkon` (`apps/48/falkon.svg`); aliases: org.kde.falkon
-- [ ] `apps/fifteenpuzzle` (`apps/48/fifteenpuzzle.svg`); aliases: fifteenpuzzle-symbolic
-- [ ] `apps/fingerprint-gui` (`apps/48/fingerprint-gui.svg`)
-- [ ] `apps/firewall-config` (`apps/48/firewall-config.svg`)
-- [ ] `apps/gcompris-qt` (`apps/48/gcompris-qt.svg`)
-- [ ] `apps/granatier` (`apps/48/granatier.svg`); aliases: org.kde.granatier
-- [ ] `apps/hotspot-symbolic` (`apps/32/hotspot-symbolic.svg`)
-- [ ] `apps/juk` (`apps/48/juk.svg`); aliases: org.kde.juk
-- [ ] `apps/juliabackend` (`apps/48/juliabackend.svg`)
-- [ ] `apps/k3b` (`apps/48/k3b.svg`)
-- [ ] `apps/kaffeine` (`apps/48/kaffeine.svg`)
-- [ ] `apps/kajongg` (`apps/48/kajongg.svg`)
-- [ ] `apps/kalarm` (`apps/48/kalarm.svg`); aliases: kalarm-symbolic
-- [ ] `apps/kalgebra` (`apps/48/kalgebra.svg`); aliases: kalgebrabackend, org.kde.kalgebra
-- [ ] `apps/kalzium` (`apps/48/kalzium.svg`); aliases: org.kde.kalzium
-- [ ] `apps/kamoso` (`apps/48/kamoso.svg`); aliases: org.kde.kamoso
-- [ ] `apps/kanagram` (`apps/48/kanagram.svg`); aliases: org.kde.kanagram
-- [ ] `apps/kapman` (`apps/48/kapman.svg`); aliases: org.kde.kapman
+- [x] `apps/TeamViewer-symbolic` (`apps/24/TeamViewer-symbolic.svg`)
+- [x] `apps/accessories-character-map` (`apps/48/accessories-character-map.svg`)
+- [x] `apps/akonadi-symbolic` (`apps/32/akonadi-symbolic.svg`)
+- [x] `apps/akregator` (`apps/48/akregator.svg`); aliases: akregator-symbolic, org.kde.akregator
+- [x] `apps/alligator` (`apps/48/alligator.svg`); aliases: alligator-symbolic, org.kde.alligator
+- [x] `apps/amarok` (`apps/48/amarok.svg`); aliases: amarok-symbolic, org.kde.amarok
+- [x] `apps/artikulate` (`apps/48/artikulate.svg`); aliases: org.kde.artikulate
+- [x] `apps/baloo` (`apps/48/baloo.svg`)
+- [x] `apps/blinken` (`apps/48/blinken.svg`); aliases: org.kde.blinken
+- [x] `apps/blogilo` (`apps/48/blogilo.svg`)
+- [x] `apps/bomber` (`apps/48/bomber.svg`); aliases: org.kde.bomber
+- [x] `apps/bovo` (`apps/48/bovo.svg`); aliases: org.kde.bovo
+- [x] `apps/breeze-settings` (`apps/48/breeze-settings.svg`)
+- [x] `apps/buho` (`apps/48/buho.svg`)
+- [x] `apps/calamares` (`apps/48/calamares.svg`)
+- [x] `apps/calindori` (`apps/48/calindori.svg`)
+- [x] `apps/cantata-symbolic` (`apps/32/cantata-symbolic.svg`)
+- [x] `apps/cantor` (`apps/48/cantor.svg`); aliases: org.kde.cantor
+- [x] `apps/cervisia` (`apps/48/cervisia.svg`)
+- [x] `apps/choqok` (`apps/48/choqok.svg`)
+- [x] `apps/crow-translate` (`apps/48/crow-translate.svg`); aliases: org.kde.CrowTranslate.svg
+- [x] `apps/cuttlefish` (`apps/48/cuttlefish.svg`); aliases: org.kde.iconexplorer
+- [x] `apps/digikam` (`apps/48/digikam.svg`); aliases: org.kde.digikam
+- [x] `apps/dragonplayer` (`apps/48/dragonplayer.svg`)
+- [x] `apps/falkon` (`apps/48/falkon.svg`); aliases: org.kde.falkon
+- [x] `apps/fifteenpuzzle` (`apps/48/fifteenpuzzle.svg`); aliases: fifteenpuzzle-symbolic
+- [x] `apps/fingerprint-gui` (`apps/48/fingerprint-gui.svg`)
+- [x] `apps/firewall-config` (`apps/48/firewall-config.svg`)
+- [x] `apps/gcompris-qt` (`apps/48/gcompris-qt.svg`)
+- [x] `apps/granatier` (`apps/48/granatier.svg`); aliases: org.kde.granatier
+- [x] `apps/hotspot-symbolic` (`apps/32/hotspot-symbolic.svg`)
+- [x] `apps/juk` (`apps/48/juk.svg`); aliases: org.kde.juk
+- [x] `apps/juliabackend` (`apps/48/juliabackend.svg`)
+- [x] `apps/k3b` (`apps/48/k3b.svg`)
+- [x] `apps/kaffeine` (`apps/48/kaffeine.svg`)
+- [x] `apps/kajongg` (`apps/48/kajongg.svg`)
+- [x] `apps/kalarm` (`apps/48/kalarm.svg`); aliases: kalarm-symbolic
+- [x] `apps/kalgebra` (`apps/48/kalgebra.svg`); aliases: kalgebrabackend, org.kde.kalgebra
+- [x] `apps/kalzium` (`apps/48/kalzium.svg`); aliases: org.kde.kalzium
+- [x] `apps/kamoso` (`apps/48/kamoso.svg`); aliases: org.kde.kamoso
+- [x] `apps/kanagram` (`apps/48/kanagram.svg`); aliases: org.kde.kanagram
+- [x] `apps/kapman` (`apps/48/kapman.svg`); aliases: org.kde.kapman
 
 ## D16: Applications (2 of 4)
 

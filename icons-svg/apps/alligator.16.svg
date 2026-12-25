@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="feed6-f" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffb366;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff8000;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc5200;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="i" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ccff99;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a8000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="feed">
+  <g transform="translate(5.5000,5.5000) scale(0.73268,0.73268) translate(-7.5067,-7.5067)">
+   <g id="feed6-feed">
+    <rect x="0.5" y="0.5" width="14" height="14" rx="2" style="fill:url(#feed6-f);stroke:#993d00;stroke-width:1" />
+    <rect x="3" y="9.5" width="2.5" height="2.5" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+    <path d="M3 6.5 A5.5 5.5 0 0 1 8.5 12 M3 3.5 A8.5 8.5 0 0 1 11.5 12" style="fill:none;stroke:#ffffff;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
+   </g>
+  </g>
+ </g>
+ <g id="alligator">
+  <g transform="scale(0.32609)">
+   <path d="M18 33 L32 35.4 L17 38 z" style="fill:#990000;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M16.6 32.6 L18.8 36.2 L21 33 L23.4 36 L25.6 33.4 L27.6 35.6 L29.4 34 z M18 38.4 L20.2 35.6 L22.6 38 L25 35.6 L27 37 z" style="fill:#ffffff;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M45 45 H34 L16.6 42.6 C13.4 41.8 13.4 38.4 16.4 38 L32 35.4 L14 33.6 C10.6 33 10.8 28.8 14 28 C20 27 25 26.4 29 23.6 C29 16.4 39.4 15.6 40.4 22 C43 23.4 45 26 45 29 z" style="fill:url(#i);stroke:#0d4d00;stroke-width:2.38;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="35" cy="21.6" r="3" style="fill:#ffffff;stroke:#0d4d00;stroke-width:1.36" />
+   <circle cx="34.2" cy="21.8" r="1.4" style="fill:#000000;stroke:none;stroke-width:0" />
+   <circle cx="15.4" cy="29.8" r="0.9" style="fill:#0d4d00;stroke:none;stroke-width:0" />
+  </g>
+ </g>
+</svg>

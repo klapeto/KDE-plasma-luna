@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="bell38-b" gradientUnits="userSpaceOnUse" x1="5" y1="0" x2="41" y2="0">
+   <stop offset="0" stop-color="#cc7a00" />
+   <stop offset="0.3" stop-color="#ffff99" />
+   <stop offset="0.6" stop-color="#ffcc33" />
+   <stop offset="1" stop-color="#b36b00" />
+  </linearGradient>
+ </defs>
+ <g id="bell">
+  <g transform="translate(23.0000,23.0000) scale(1.09733,1.09733) translate(-19.2000,-20.9600)">
+   <g id="bell38-bell" transform="matrix(0.91304,0,0,0.91304,0,0)">
+    <g fill="url(#bell38-b)" stroke="#804d00" stroke-width="1.095" stroke-linejoin="round">
+     <circle cx="21" cy="40" r="5.3" />
+     <circle cx="21" cy="3.6" r="3" />
+     <path d="M1,38.5 C8,33 9,27 9,20 C9,11 14,5.5 21,5.5 C28,5.5 33,11 33,20 C33,27 34,33 41,38.5 Z" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

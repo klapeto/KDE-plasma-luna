@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="sliders21-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b4d9ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="sliders21-b" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#2da8ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="desktop">
+  <rect x="0.5" y="0.5" width="12" height="11" rx="0" style="fill:url(#h);stroke:#003399;stroke-width:1" />
+  <rect x="1" y="9" width="11" height="2" rx="0" style="fill:#0052cc;stroke:none;stroke-width:0" />
+  <rect x="1" y="9" width="4" height="2" rx="0" style="fill:#33b31a;stroke:none;stroke-width:0" />
+  <rect x="2" y="2" width="5" height="5" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+  <rect x="2" y="2" width="5" height="1" rx="0" style="fill:#ff9933;stroke:none;stroke-width:0" />
+ </g>
+ <g id="sliders">
+  <g transform="translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">
+   <g id="sliders21-equalizer">
+    <rect x="0.4" y="0.4" width="14.2" height="14.2" rx="1" style="fill:url(#sliders21-a);stroke:#333399;stroke-width:0.8" />
+    <path d="M3.5 2 V13" style="fill:none;stroke:#6666cc;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+    <rect x="2.1" y="8.5" width="2.8" height="2" rx="0" style="fill:url(#sliders21-b);stroke:#003399;stroke-width:0.6" />
+    <path d="M7.5 2 V13" style="fill:none;stroke:#6666cc;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+    <rect x="6.1" y="3.5" width="2.8" height="2" rx="0" style="fill:url(#sliders21-b);stroke:#003399;stroke-width:0.6" />
+    <path d="M11.5 2 V13" style="fill:none;stroke:#6666cc;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+    <rect x="10.1" y="6.5" width="2.8" height="2" rx="0" style="fill:url(#sliders21-b);stroke:#003399;stroke-width:0.6" />
+   </g>
+  </g>
+ </g>
+</svg>
