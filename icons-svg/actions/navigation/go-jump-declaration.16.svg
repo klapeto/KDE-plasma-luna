@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="flag13-flag12-f" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ff794b;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#990000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="flag13-flag12-p" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#9999b3;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="jump-arrow14-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="flag">
+  <g transform="translate(5.2500,6.2378) scale(1.37195,1.37195) translate(-11.1867,-10.4667)">
+   <g id="flag13-flag">
+    <g transform="translate(11.1975,10.5000) scale(0.09000,0.09000) translate(-53.7500,-50.0000)">
+     <path d="M24 10 C40 0 52 20 68 12 C78 8 86 8 94 12 V56 C84 50 76 54 66 58 C52 64 40 46 24 56 z" style="fill:url(#flag13-flag12-f);stroke:#990000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M28 14 C42 6 52 24 68 17 C76 13 84 13 90 15" style="fill:none;stroke:#ffcc99;stroke-width:3.3333;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M14 8 h10 v90 h-10 z" style="fill:url(#flag13-flag12-p);stroke:#333366;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="19" cy="7" r="6" style="fill:#ffcc00;stroke:#996600;stroke-width:3.3333" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="jump-arrow">
+  <g transform="translate(11.0000,10.7028) scale(0.09639,0.09639) translate(-45.0000,-48.0833)">
+   <path d="M6 90 C48 92 66 74 66 44 L84 44 L54 6 L22 44 L42 44 C42 62 32 72 6 70 z" style="fill:url(#jump-arrow14-g);stroke:#006600;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M31 39 L54 13" style="fill:none;stroke:#ffffff;stroke-width:3.1124;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

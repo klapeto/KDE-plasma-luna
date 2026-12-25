@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="w" cx="0.4" cy="0.35" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ccccff;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="disc">
+  <circle cx="7.5" cy="7.5" r="6.9" style="fill:url(#w);stroke:#9db3e6;stroke-width:1" />
+ </g>
+ <g id="chevrons">
+  <path d="M4.5 4 H10.5 M4.6 6.3 L7.5 8.6 L10.4 6.3 M4.6 9.2 L7.5 11.5 L10.4 9.2" style="fill:none;stroke:#003399;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

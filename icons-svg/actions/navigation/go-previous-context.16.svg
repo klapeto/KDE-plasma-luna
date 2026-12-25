@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- luna: stroke-exception: single white glyph on a plate -->
+ <defs id="defs">
+  <linearGradient id="plate22-g" x1="0" y1="0" x2="0.7" y2="1">
+   <stop offset="0" style="stop-color:#ccf4cc;stop-opacity:1" />
+   <stop offset="0.25" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="plate">
+  <g transform="translate(7.5000,7.5000) scale(-0.15437,0.15437) translate(-50.7500,-47.0000)">
+   <path d="M4 10 Q4 4 10 4 H64 Q68 4 71 7 L97 44 Q98 47 97 50 L71 87 Q68 90 64 90 H10 Q4 90 4 84 z" style="fill:url(#plate22-g);stroke:#006600;stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="braces">
+  <g transform="translate(2.7,0.45) scale(0.15)">
+   <path d="M31 24 C20 24 28 44 17 47 C28 50 20 70 31 70 M47 24 C58 24 50 44 61 47 C50 50 58 70 47 70" style="fill:none;stroke:#ffffff;stroke-width:9.5;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

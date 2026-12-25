@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b4d9ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="d" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#b4d9ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#74a8e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="pages">
+  <g transform="translate(0,0)">
+   <path d="M5.50 0.50 L40.50 0.50 V45.50 L5.50 45.50 z" style="fill:url(#a);stroke:#333399;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M12.50 9.50 L33.50 9.50 M12.50 15.35 L33.50 15.35 M12.50 21.20 L33.50 21.20 M12.50 27.05 L33.50 27.05 M12.50 32.90 L33.50 32.90" style="fill:none;stroke:#3e7fd6;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

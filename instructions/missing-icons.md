@@ -63,7 +63,7 @@ Missing names per Breeze context:
 |---|---|---|---|
 | D01 (done) | Places | 56 | 121 |
 | D02 (done) | Mail | 28 | 84 |
-| D03 | Navigation, pan and view controls (1 of 2) | 35 | 96 |
+| D03 (done) | Navigation, pan and view controls (1 of 2) | 35 | 96 |
 | D04 | Navigation, pan and view controls (2 of 2) | 35 | 100 |
 | D05 | Documents, folders, lists and tags | 47 | 116 |
 | D06 | Media playback and audio | 53 | 139 |
@@ -202,41 +202,41 @@ Missing names per Breeze context:
 
 ## D03: Navigation, pan and view controls (1 of 2)
 
-- [ ] `actions/drag-handle-symbolic` (`actions/16/drag-handle-symbolic.svg`)
-- [ ] `actions/drag-surface` (`actions/24/drag-surface.svg`); aliases: drag-surface-symbolic
-- [ ] `actions/expand-all` (`actions/32/expand-all.svg`); aliases: expand-all-symbolic, window-unshade, window-unshade-symbolic
-- [ ] `actions/go-bottom` (`actions/32/go-bottom.svg`); aliases: go-bottom-symbolic
-- [ ] `actions/go-first` (`actions/32/go-first.svg`); aliases: go-first-symbolic, go-first-view, go-first-view-page, go-first-view-page-symbolic, go-first-view-symbolic, go-last-rtl-symbolic, go-last-symbolic-rtl
-- [ ] `actions/go-jump` (`actions/32/go-jump.svg`); aliases: go-jump-locationbar, go-jump-locationbar-symbolic, go-jump-rtl-symbolic, go-jump-symbolic, kr_jumpback, kr_jumpback-symbolic
-- [ ] `actions/go-jump-declaration` (`actions/24/go-jump-declaration.svg`); aliases: go-jump-declaration-symbolic
-- [ ] `actions/go-jump-definition` (`actions/24/go-jump-definition.svg`); aliases: go-jump-definition-symbolic, kr_setjumpback, kr_setjumpback-symbolic
-- [ ] `actions/go-last` (`actions/32/go-last.svg`); aliases: go-first-rtl-symbolic, go-first-symbolic-rtl, go-last-symbolic, go-last-view, go-last-view-page, go-last-view-page-symbolic, go-last-view-symbolic
-- [ ] `actions/go-next-context` (`actions/24/go-next-context.svg`); aliases: go-next-context-symbolic
-- [ ] `actions/go-next-use` (`actions/24/go-next-use.svg`); aliases: go-next-use-symbolic
-- [ ] `actions/go-parent-folder` (`actions/32/go-parent-folder.svg`); aliases: go-parent-folder-symbolic
-- [ ] `actions/go-previous-context` (`actions/24/go-previous-context.svg`); aliases: go-previous-context-symbolic
-- [ ] `actions/go-previous-use` (`actions/24/go-previous-use.svg`); aliases: go-previous-use-symbolic
-- [ ] `actions/go-top` (`actions/32/go-top.svg`); aliases: go-top-symbolic
-- [ ] `actions/handle-move` (`actions/24/handle-move.svg`); aliases: handle-move-symbolic
-- [ ] `actions/handle-sort` (`actions/24/handle-sort.svg`); aliases: handle-sort-symbolic
-- [ ] `actions/home` (`actions/48/home.svg`); **same-named SVG exists:** `icons-svg/places/home.svg`
-- [ ] `actions/overflow-menu` (`actions/32/overflow-menu.svg`); aliases: overflow-menu-symbolic, view-more-symbolic
-- [ ] `actions/overflow-menu-left` (`actions/24/overflow-menu-left.svg`); aliases: handle-left, handle-left-symbolic, overflow-menu-left-symbolic
-- [ ] `actions/overflow-menu-right` (`actions/24/overflow-menu-right.svg`); aliases: handle-right, handle-right-symbolic, overflow-menu-right-symbolic
-- [ ] `actions/page-2sides` (`actions/24/page-2sides.svg`); aliases: page-2sides-symbolic, view-dual-symbolic
-- [ ] `actions/page-3sides` (`actions/24/page-3sides.svg`); aliases: page-3sides-symbolic
-- [ ] `actions/page-4sides` (`actions/24/page-4sides.svg`); aliases: page-4sides-symbolic
-- [ ] `actions/page-simple` (`actions/24/page-simple.svg`); aliases: page-simple-symbolic
-- [ ] `actions/pan-down-symbolic` (`actions/16/pan-down-symbolic.svg`)
-- [ ] `actions/pan-end-symbolic` (`actions/16/pan-end-symbolic.svg`); aliases: pan-start-symbolic-rtl
-- [ ] `actions/pan-start-symbolic` (`actions/16/pan-start-symbolic.svg`); aliases: pan-end-symbolic-rtl
-- [ ] `actions/pan-up-symbolic` (`actions/16/pan-up-symbolic.svg`)
-- [ ] `actions/panel-fit-height` (`actions/24/panel-fit-height.svg`)
-- [ ] `actions/panel-fit-width` (`actions/24/panel-fit-width.svg`)
-- [ ] `actions/sidebar-collapse-left` (`actions/24/sidebar-collapse-left.svg`); aliases: sidebar-collapse, sidebar-collapse-left-symbolic, sidebar-collapse-symbolic
-- [ ] `actions/sidebar-collapse-right` (`actions/24/sidebar-collapse-right.svg`); aliases: sidebar-collapse-right-symbolic
-- [ ] `actions/sidebar-expand-left` (`actions/24/sidebar-expand-left.svg`); aliases: sidebar-expand, sidebar-expand-left-symbolic, sidebar-expand-symbolic, sidebar-show-symbolic
-- [ ] `actions/sidebar-expand-right` (`actions/24/sidebar-expand-right.svg`); aliases: sidebar-expand-right-symbolic
+- [x] `actions/drag-handle-symbolic` (`actions/16/drag-handle-symbolic.svg`)
+- [x] `actions/drag-surface` (`actions/24/drag-surface.svg`); aliases: drag-surface-symbolic
+- [x] `actions/expand-all` (`actions/32/expand-all.svg`); aliases: expand-all-symbolic, window-unshade, window-unshade-symbolic
+- [x] `actions/go-bottom` (`actions/32/go-bottom.svg`); aliases: go-bottom-symbolic
+- [x] `actions/go-first` (`actions/32/go-first.svg`); aliases: go-first-symbolic, go-first-view, go-first-view-page, go-first-view-page-symbolic, go-first-view-symbolic, go-last-rtl-symbolic, go-last-symbolic-rtl
+- [x] `actions/go-jump` (`actions/32/go-jump.svg`); aliases: go-jump-locationbar, go-jump-locationbar-symbolic, go-jump-rtl-symbolic, go-jump-symbolic, kr_jumpback, kr_jumpback-symbolic
+- [x] `actions/go-jump-declaration` (`actions/24/go-jump-declaration.svg`); aliases: go-jump-declaration-symbolic
+- [x] `actions/go-jump-definition` (`actions/24/go-jump-definition.svg`); aliases: go-jump-definition-symbolic, kr_setjumpback, kr_setjumpback-symbolic
+- [x] `actions/go-last` (`actions/32/go-last.svg`); aliases: go-first-rtl-symbolic, go-first-symbolic-rtl, go-last-symbolic, go-last-view, go-last-view-page, go-last-view-page-symbolic, go-last-view-symbolic
+- [x] `actions/go-next-context` (`actions/24/go-next-context.svg`); aliases: go-next-context-symbolic
+- [x] `actions/go-next-use` (`actions/24/go-next-use.svg`); aliases: go-next-use-symbolic
+- [x] `actions/go-parent-folder` (`actions/32/go-parent-folder.svg`); aliases: go-parent-folder-symbolic
+- [x] `actions/go-previous-context` (`actions/24/go-previous-context.svg`); aliases: go-previous-context-symbolic
+- [x] `actions/go-previous-use` (`actions/24/go-previous-use.svg`); aliases: go-previous-use-symbolic
+- [x] `actions/go-top` (`actions/32/go-top.svg`); aliases: go-top-symbolic
+- [x] `actions/handle-move` (`actions/24/handle-move.svg`); aliases: handle-move-symbolic
+- [x] `actions/handle-sort` (`actions/24/handle-sort.svg`); aliases: handle-sort-symbolic
+- [x] `actions/home` (`actions/48/home.svg`); **same-named SVG exists:** `icons-svg/places/home.svg`
+- [x] `actions/overflow-menu` (`actions/32/overflow-menu.svg`); aliases: overflow-menu-symbolic, view-more-symbolic
+- [x] `actions/overflow-menu-left` (`actions/24/overflow-menu-left.svg`); aliases: handle-left, handle-left-symbolic, overflow-menu-left-symbolic
+- [x] `actions/overflow-menu-right` (`actions/24/overflow-menu-right.svg`); aliases: handle-right, handle-right-symbolic, overflow-menu-right-symbolic
+- [x] `actions/page-2sides` (`actions/24/page-2sides.svg`); aliases: page-2sides-symbolic, view-dual-symbolic
+- [x] `actions/page-3sides` (`actions/24/page-3sides.svg`); aliases: page-3sides-symbolic
+- [x] `actions/page-4sides` (`actions/24/page-4sides.svg`); aliases: page-4sides-symbolic
+- [x] `actions/page-simple` (`actions/24/page-simple.svg`); aliases: page-simple-symbolic
+- [x] `actions/pan-down-symbolic` (`actions/16/pan-down-symbolic.svg`)
+- [x] `actions/pan-end-symbolic` (`actions/16/pan-end-symbolic.svg`); aliases: pan-start-symbolic-rtl
+- [x] `actions/pan-start-symbolic` (`actions/16/pan-start-symbolic.svg`); aliases: pan-end-symbolic-rtl
+- [x] `actions/pan-up-symbolic` (`actions/16/pan-up-symbolic.svg`)
+- [x] `actions/panel-fit-height` (`actions/24/panel-fit-height.svg`)
+- [x] `actions/panel-fit-width` (`actions/24/panel-fit-width.svg`)
+- [x] `actions/sidebar-collapse-left` (`actions/24/sidebar-collapse-left.svg`); aliases: sidebar-collapse, sidebar-collapse-left-symbolic, sidebar-collapse-symbolic
+- [x] `actions/sidebar-collapse-right` (`actions/24/sidebar-collapse-right.svg`); aliases: sidebar-collapse-right-symbolic
+- [x] `actions/sidebar-expand-left` (`actions/24/sidebar-expand-left.svg`); aliases: sidebar-expand, sidebar-expand-left-symbolic, sidebar-expand-symbolic, sidebar-show-symbolic
+- [x] `actions/sidebar-expand-right` (`actions/24/sidebar-expand-right.svg`); aliases: sidebar-expand-right-symbolic
 
 ## D04: Navigation, pan and view controls (2 of 2)
 

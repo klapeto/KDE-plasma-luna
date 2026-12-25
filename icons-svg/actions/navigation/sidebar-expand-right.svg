@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="window37-linearGradient853">
+   <stop id="window37-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop id="window37-stop851" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(3.7798866,0,0,3.7798866,-84.443646,17.997292)" gradientUnits="userSpaceOnUse" y2="5.0270834" x2="28.442709" y1="7.4083333" x1="31.485418" id="window37-linearGradient855" xlink:href="#window37-linearGradient853" />
+  <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#74c0ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="b" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="window">
+  <g transform="translate(23.0000,23.0000) scale(2.00000,2.00000) translate(-11.5000,-12.5000)">
+   <g transform="translate(-12.567709)" id="window37-layer1">
+    <g id="window37-g1027" transform="translate(0.001947,-24.99829)">
+     <path id="window37-path1012" style="fill:url(#window37-linearGradient855);fill-opacity:1;stroke:none;stroke-width:0.997934;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 35.067709,30.49848 V 46.5 H 13.065643 V 30.49848" />
+     <path d="M 35.067709,30.49848 V 46.5 H 13.065643 V 30.49848" style="fill:none;fill-opacity:1;stroke:#016cd1;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="window37-rect2869" />
+     <path style="fill:#016cd1;fill-opacity:1;stroke:none;stroke-width:0.997934;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 35.065762,30.99829 H 13.063674 l 0.0019,-1.499906 1.500141,-1.000094 h 19.001805 l 1.500142,1.500142 z" id="window37-path839" />
+     <path d="m 13.065643,30.998528 1.19e-4,-1.000238 c 9.9e-5,-0.831079 0.668921,-1.5 1.5,-1.5 h 19 c 0.831079,0 1.501861,0.669063 1.5019,1.500142 l 4.7e-5,1.000096" style="fill:none;fill-opacity:1;stroke:#016cd1;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="window37-rect2865" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="sidebar">
+  <g transform="translate(46,0) scale(-1,1)">
+   <rect x="3.2" y="11.6" width="13" height="28.6" style="fill:url(#s);stroke:none" />
+   <path d="M16.8 11.5 V40.3" style="fill:none;stroke:#006acf;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M6 17 H13.5 M6 22.5 H13.5 M6 28 H13.5 M6 33.5 H13.5" style="fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="arrow">
+  <g transform="rotate(-90 15.7 26)">
+   <path d="M15.7 16.5 L26.2 27.5 H19.7 V35.5 H11.7 V27.5 H5.199999999999999 z" style="fill:url(#b);stroke:#006600;stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

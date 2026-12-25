@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#3e9ade;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#003399;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="triangle">
+  <path d="M.6 4 H14.4 L7.5 11.4 z" style="fill:url(#b);stroke:#003399;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>
