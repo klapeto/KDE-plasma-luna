@@ -97,7 +97,7 @@ Missing names per Breeze context:
 | D34 (done) | Photo and image effects | 35 | 75 |
 | D35 (done) | Kdenlive, timeline and keyframes | 31 | 67 |
 | D36 (done) | KStars, maps, Step and Krusader | 48 | 104 |
-| D37 | Other actions (1 of 2) | 31 | 71 |
+| D37 (done) | Other actions (1 of 2) | 31 | 71 |
 | D38 | Other actions (2 of 2) | 30 | 73 |
 | D39 | Emotes | 33 | 33 |
 | A01 | Aliases: `actions/activities` to `actions/bordertool` | 0 | 150 |
@@ -1668,37 +1668,37 @@ Missing names per Breeze context:
 
 ## D37: Other actions (1 of 2)
 
-- [ ] `actions/PrePostCondition` (`actions/24/PrePostCondition.svg`); aliases: PrePostCondition-symbolic
-- [ ] `actions/accept_signal` (`actions/24/accept_signal.svg`); aliases: accept_signal-symbolic
-- [ ] `actions/automated-tasks` (`actions/16/automated-tasks.svg`); aliases: automated-tasks-symbolic
-- [ ] `actions/backgroundtool` (`actions/24/backgroundtool.svg`); aliases: backgroundtool-symbolic
-- [ ] `actions/builder-view-left-pane-symbolic` (`actions/16/builder-view-left-pane-symbolic.svg`)
-- [ ] `actions/crosshairs` (`actions/24/crosshairs.svg`); aliases: crosshairs-symbolic
-- [ ] `actions/cursor-cross` (`actions/32/cursor-cross.svg`); aliases: cursor-cross-symbolic
-- [ ] `actions/dependency` (`actions/24/dependency.svg`); aliases: dependency-symbolic
-- [ ] `actions/description` (`actions/24/description.svg`); aliases: description-symbolic
-- [ ] `actions/dfrac` (`actions/24/dfrac.svg`); aliases: dfrac-symbolic, smallfrac, smallfrac-symbolic
-- [ ] `actions/discrete` (`actions/24/discrete.svg`); aliases: discrete-symbolic
-- [ ] `actions/dontknow` (`actions/24/dontknow.svg`); aliases: dontknow-symbolic
-- [ ] `actions/entity` (`actions/24/entity.svg`); aliases: entity-symbolic
-- [ ] `actions/entrance_animations` (`actions/24/entrance_animations.svg`); aliases: entrance_animations-symbolic
-- [ ] `actions/errornext` (`actions/24/errornext.svg`); aliases: errornext-symbolic
-- [ ] `actions/errorprev` (`actions/24/errorprev.svg`); aliases: errorprev-symbolic
-- [ ] `actions/exception` (`actions/24/exception.svg`); aliases: exception-symbolic
-- [ ] `actions/final_activity` (`actions/24/final_activity.svg`); aliases: final_activity-symbolic
-- [ ] `actions/food` (`actions/24/food.svg`); aliases: food-symbolic
-- [ ] `actions/formula` (`actions/24/formula.svg`); aliases: formula-symbolic, x-shape-formula, x-shape-formula-symbolic
-- [ ] `actions/gtk-index` (`actions/24/gtk-index.svg`); aliases: gtk-index-symbolic, insert-tableofcontents, insert-tableofcontents-symbolic, view-table-of-contents-ltr, view-table-of-contents-ltr-symbolic
-- [ ] `actions/item` (`actions/24/item.svg`); aliases: item-symbolic
-- [ ] `actions/junction` (`actions/24/junction.svg`); aliases: junction-symbolic
-- [ ] `actions/know` (`actions/24/know.svg`); aliases: know-symbolic
-- [ ] `actions/license` (`actions/24/license.svg`); aliases: license-symbolic
-- [ ] `actions/markasblank` (`actions/24/markasblank.svg`); aliases: markasblank-symbolic
-- [ ] `actions/menu_new_sep` (`actions/24/menu_new_sep.svg`); aliases: gnumeric-object-line, gnumeric-object-line-symbolic, menu_new_sep-symbolic
-- [ ] `actions/messagebox_warning` (`actions/24/messagebox_warning.svg`); aliases: messagebox_warning-symbolic
-- [ ] `actions/mode1` (`actions/24/mode1.svg`); aliases: mode1-symbolic
-- [ ] `actions/mode2` (`actions/24/mode2.svg`); aliases: mode2-symbolic
-- [ ] `actions/mode3` (`actions/24/mode3.svg`); aliases: mode3-symbolic
+- [x] `actions/PrePostCondition` (`actions/24/PrePostCondition.svg`); aliases: PrePostCondition-symbolic
+- [x] `actions/accept_signal` (`actions/24/accept_signal.svg`); aliases: accept_signal-symbolic
+- [x] `actions/automated-tasks` (`actions/16/automated-tasks.svg`); aliases: automated-tasks-symbolic
+- [x] `actions/backgroundtool` (`actions/24/backgroundtool.svg`); aliases: backgroundtool-symbolic
+- [x] `actions/builder-view-left-pane-symbolic` (`actions/16/builder-view-left-pane-symbolic.svg`)
+- [x] `actions/crosshairs` (`actions/24/crosshairs.svg`); aliases: crosshairs-symbolic
+- [x] `actions/cursor-cross` (`actions/32/cursor-cross.svg`); aliases: cursor-cross-symbolic
+- [x] `actions/dependency` (`actions/24/dependency.svg`); aliases: dependency-symbolic
+- [x] `actions/description` (`actions/24/description.svg`); aliases: description-symbolic
+- [x] `actions/dfrac` (`actions/24/dfrac.svg`); aliases: dfrac-symbolic, smallfrac, smallfrac-symbolic
+- [x] `actions/discrete` (`actions/24/discrete.svg`); aliases: discrete-symbolic
+- [x] `actions/dontknow` (`actions/24/dontknow.svg`); aliases: dontknow-symbolic
+- [x] `actions/entity` (`actions/24/entity.svg`); aliases: entity-symbolic
+- [x] `actions/entrance_animations` (`actions/24/entrance_animations.svg`); aliases: entrance_animations-symbolic
+- [x] `actions/errornext` (`actions/24/errornext.svg`); aliases: errornext-symbolic
+- [x] `actions/errorprev` (`actions/24/errorprev.svg`); aliases: errorprev-symbolic
+- [x] `actions/exception` (`actions/24/exception.svg`); aliases: exception-symbolic
+- [x] `actions/final_activity` (`actions/24/final_activity.svg`); aliases: final_activity-symbolic
+- [x] `actions/food` (`actions/24/food.svg`); aliases: food-symbolic
+- [x] `actions/formula` (`actions/24/formula.svg`); aliases: formula-symbolic, x-shape-formula, x-shape-formula-symbolic
+- [x] `actions/gtk-index` (`actions/24/gtk-index.svg`); aliases: gtk-index-symbolic, insert-tableofcontents, insert-tableofcontents-symbolic, view-table-of-contents-ltr, view-table-of-contents-ltr-symbolic
+- [x] `actions/item` (`actions/24/item.svg`); aliases: item-symbolic
+- [x] `actions/junction` (`actions/24/junction.svg`); aliases: junction-symbolic
+- [x] `actions/know` (`actions/24/know.svg`); aliases: know-symbolic
+- [x] `actions/license` (`actions/24/license.svg`); aliases: license-symbolic
+- [x] `actions/markasblank` (`actions/24/markasblank.svg`); aliases: markasblank-symbolic
+- [x] `actions/menu_new_sep` (`actions/24/menu_new_sep.svg`); aliases: gnumeric-object-line, gnumeric-object-line-symbolic, menu_new_sep-symbolic
+- [x] `actions/messagebox_warning` (`actions/24/messagebox_warning.svg`); aliases: messagebox_warning-symbolic
+- [x] `actions/mode1` (`actions/24/mode1.svg`); aliases: mode1-symbolic
+- [x] `actions/mode2` (`actions/24/mode2.svg`); aliases: mode2-symbolic
+- [x] `actions/mode3` (`actions/24/mode3.svg`); aliases: mode3-symbolic
 
 ## D38: Other actions (2 of 2)
 
