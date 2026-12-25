@@ -12,6 +12,8 @@ For any icon work, follow the procedure step by step. Its rules are in
 rulebook), and each step names the section to read.
 
 - **Create, modify, re-render, alias:** [instructions/create-icon.md](instructions/create-icon.md)
+- **Make a batch of missing icons** ("do D03"): [instructions/batch-icons.md](instructions/batch-icons.md),
+  from the list in [instructions/missing-icons.md](instructions/missing-icons.md). One batch per session, never two at once.
 - **Remove:** [instructions/remove-icon.md](instructions/remove-icon.md)
   (`instructions/remove-icon.sh` is a dry run unless given `--delete`).
 

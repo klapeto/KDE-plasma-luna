@@ -32,8 +32,8 @@ Missing names per Breeze context:
 
 ## How to use it
 
-- Ask for a batch by its ID, for example "generate batch D01". Follow
-  [create-icon.md](create-icon.md), then tick the lines that are done.
+- Ask for a batch by its ID, for example "do D03". Follow
+  [batch-icons.md](batch-icons.md), which also ticks the lines that are done.
 - A **D** line is one new icon: `context/name`, then the Breeze file to look at
   (relative to `/usr/share/icons/breeze/`), then the names to link to it.
 - **Same-named SVG exists** on a D line: Luna has a master with that name that was

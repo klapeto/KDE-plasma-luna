@@ -50,6 +50,7 @@ declared. Edit it only to add a whole new context or size, and then edit
 | `instructions/check-icon.py` | Automated checks (section 9). |
 | `instructions/preview-icon.py` | Review sheet: sizes, silhouettes, reference and siblings in one image (section 9). |
 | `instructions/create-icon.md` | **Procedure** for creating, modifying or re-rendering an icon. |
+| `instructions/batch-icons.md`, `instructions/batch-icons.py`, `instructions/icon_parts.py` | **Procedure** and scripts for making one batch of `instructions/missing-icons.md`. |
 | `instructions/remove-icon.md`, `instructions/remove-icon.sh` | **Procedure** and helper script for removing an icon completely: SVGs, PNGs, aliases, then log and disclosure. |
 | `instructions/render-icon.sh`, `instructions/krita_shadow_runner.py` | Headless rendering with `krita-shadow.py` (section 7). |
 
