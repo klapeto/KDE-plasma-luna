@@ -38,6 +38,26 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-25 — actions/view-certificate-*, actions/view-barcode* (batch D21 of missing-icons.md: 10 icons and aliases) — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D21", the twenty-first batch of `instructions/missing-icons.md` (Breeze names missing in Luna).
+- **Concept:** Luna's certificate with a badge for the action; a barcode and a QR code printed on a white label.
+- **Icons:** actions/view-barcode, actions/view-barcode-add, actions/view-barcode-qr, actions/view-certificate-add, actions/view-certificate-export, actions/view-certificate-export-secret, actions/view-certificate-export-server, actions/view-certificate-import, actions/view-certificate-server-configure, actions/view-certificate-sign
+- **Based on:** `mime/certificate`, `actions/add`, `actions/configure`, `actions/draw/pencil`, `devices/server`, `key`, with their 16 px variants where they exist. No existing master was edited. Newly drawn: arrows, barcode, QR code, and a simplified certificate for 16 px (`mime/certificate` has no 16 px variant). The bars and QR modules are made up and encode nothing. From Breeze only the subjects were taken.
+- **SVG:** `icons-svg/actions/certificate/` (7 icons) and `icons-svg/actions/barcode/` (3 icons), each `<icon>.svg` and `<icon>.16.svg` (20 files). At 16 px the barcode has fewer bars and the QR code fewer modules, on whole pixels.
+- **PNGs:** the icons above (10 sizes each) · shadow navy · Krita 5.3.5 AppImage found in the maintainer's downloads folder, unpacked to a temporary directory by `batch-icons.py render`; `render-icon.sh` and `krita-shadow.py` were unchanged.
+- **Aliases:** actions/view-barcode-symbolic.png -> view-barcode.png; actions/view-barcode-add-symbolic.png -> view-barcode-add.png; actions/view-barcode-qr-symbolic.png -> view-barcode-qr.png; actions/view-certificate.png -> mimetypes/application-certificate.png; actions/secure-card.png -> mimetypes/application-certificate.png; actions/secure-card-symbolic.png -> mimetypes/application-certificate.png; actions/view-certificate-symbolic.png -> mimetypes/application-certificate.png; actions/view-certificate-add-symbolic.png -> view-certificate-add.png; actions/view-certificate-export-symbolic.png -> view-certificate-export.png; actions/view-certificate-export-secret-symbolic.png -> view-certificate-export-secret.png; actions/view-certificate-export-server-symbolic.png -> view-certificate-export-server.png; actions/view-certificate-import-symbolic.png -> view-certificate-import.png; actions/view-certificate-server-configure-symbolic.png -> view-certificate-server-configure.png; actions/view-certificate-sign-symbolic.png -> view-certificate-sign.png
+- **Internal shadows:** `cast_shadow()` (guide section 5, rule 8) under every badge, clipped to the certificate or label.
+- **Verification:** `check-icon.py --ai` on 20 SVGs: 0 errors. `--png` on all 24 names, aliases included: 0 errors. All icons were viewed together at 128, 32 and 16 px; review sheets were inspected for 4 (`view-barcode`, `view-barcode-qr`, `view-certificate-export`, `view-certificate-server-configure`):
+  - Silhouette: arrow, server and gear are readable; the labels are plain rectangles by nature and are told apart by their pattern.
+  - Look-alike: the certificate icons differ only in the badge, as in Breeze.
+  - 16 px: readable. Weakest: `view-certificate-server-configure` and `view-certificate-sign`; at 22 px the barcode and QR code are soft.
+  - Colour: blue arrows, because green ones vanish on the green certificate frame.
+  - Style: matches `application-certificate`.
+- **Deviations:** `view-certificate` was not drawn but linked to Luna's `mimetypes/application-certificate`.
+- **Open issues:** manual review by the maintainer.
+
 ### 2026-12-25 — applets/preferences-system-windows-effect-* (batch D20 of missing-icons.md: 36 icons and aliases) — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

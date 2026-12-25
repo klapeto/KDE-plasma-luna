@@ -81,7 +81,7 @@ Missing names per Breeze context:
 | D18 (done) | Applications (4 of 4) | 41 | 58 |
 | D19 (done) | Plasma applets and user pictures | 56 | 59 |
 | D20 (done) | Window effects | 41 | 43 |
-| D21 | Certificates and barcodes | 11 | 24 |
+| D21 (done) | Certificates and barcodes | 11 | 24 |
 | D22 | Finance | 52 | 116 |
 | D23 | Version control and debugging | 28 | 62 |
 | D24 | Flags, games and messaging | 29 | 72 |
@@ -1049,17 +1049,17 @@ Missing names per Breeze context:
 
 ## D21: Certificates and barcodes
 
-- [ ] `actions/view-barcode` (`actions/24/view-barcode.svg`); aliases: view-barcode-symbolic
-- [ ] `actions/view-barcode-add` (`actions/24/view-barcode-add.svg`); aliases: view-barcode-add-symbolic
-- [ ] `actions/view-barcode-qr` (`actions/32/view-barcode-qr.svg`); aliases: view-barcode-qr-symbolic
-- [ ] `actions/view-certificate` (`actions/24/view-certificate.svg`); aliases: secure-card, secure-card-symbolic, view-certificate-symbolic
-- [ ] `actions/view-certificate-add` (`actions/24/view-certificate-add.svg`); aliases: view-certificate-add-symbolic
-- [ ] `actions/view-certificate-export` (`actions/24/view-certificate-export.svg`); aliases: view-certificate-export-symbolic
-- [ ] `actions/view-certificate-export-secret` (`actions/24/view-certificate-export-secret.svg`); aliases: view-certificate-export-secret-symbolic
-- [ ] `actions/view-certificate-export-server` (`actions/24/view-certificate-export-server.svg`); aliases: view-certificate-export-server-symbolic
-- [ ] `actions/view-certificate-import` (`actions/24/view-certificate-import.svg`); aliases: view-certificate-import-symbolic
-- [ ] `actions/view-certificate-server-configure` (`actions/24/view-certificate-server-configure.svg`); aliases: view-certificate-server-configure-symbolic
-- [ ] `actions/view-certificate-sign` (`actions/24/view-certificate-sign.svg`); aliases: view-certificate-sign-symbolic
+- [x] `actions/view-barcode` (`actions/24/view-barcode.svg`); aliases: view-barcode-symbolic
+- [x] `actions/view-barcode-add` (`actions/24/view-barcode-add.svg`); aliases: view-barcode-add-symbolic
+- [x] `actions/view-barcode-qr` (`actions/32/view-barcode-qr.svg`); aliases: view-barcode-qr-symbolic
+- [x] `actions/view-certificate` (`actions/24/view-certificate.svg`); aliases: secure-card, secure-card-symbolic, view-certificate-symbolic
+- [x] `actions/view-certificate-add` (`actions/24/view-certificate-add.svg`); aliases: view-certificate-add-symbolic
+- [x] `actions/view-certificate-export` (`actions/24/view-certificate-export.svg`); aliases: view-certificate-export-symbolic
+- [x] `actions/view-certificate-export-secret` (`actions/24/view-certificate-export-secret.svg`); aliases: view-certificate-export-secret-symbolic
+- [x] `actions/view-certificate-export-server` (`actions/24/view-certificate-export-server.svg`); aliases: view-certificate-export-server-symbolic
+- [x] `actions/view-certificate-import` (`actions/24/view-certificate-import.svg`); aliases: view-certificate-import-symbolic
+- [x] `actions/view-certificate-server-configure` (`actions/24/view-certificate-server-configure.svg`); aliases: view-certificate-server-configure-symbolic
+- [x] `actions/view-certificate-sign` (`actions/24/view-certificate-sign.svg`); aliases: view-certificate-sign-symbolic
 
 ## D22: Finance
 

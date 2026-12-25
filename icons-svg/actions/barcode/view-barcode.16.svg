@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs" />
+ <g id="barcode">
+  <linearGradient id="lb" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cce0f5;stop-opacity:1" />
+  </linearGradient>
+  <rect x="0.4" y="2.4" width="14.2" height="10.2" rx="0.4" style="fill:url(#lb);stroke:#4d6680;stroke-width:0.8" />
+  <rect x="2" y="4.0" width="1" height="6.999999999999999" rx="0" style="fill:#1a1a1a;stroke:none;stroke-width:0" />
+  <rect x="4" y="4.0" width="1" height="6.999999999999999" rx="0" style="fill:#1a1a1a;stroke:none;stroke-width:0" />
+  <rect x="6" y="4.0" width="2" height="6.999999999999999" rx="0" style="fill:#1a1a1a;stroke:none;stroke-width:0" />
+  <rect x="9" y="4.0" width="1" height="6.999999999999999" rx="0" style="fill:#1a1a1a;stroke:none;stroke-width:0" />
+  <rect x="11" y="4.0" width="2" height="6.999999999999999" rx="0" style="fill:#1a1a1a;stroke:none;stroke-width:0" />
+ </g>
+</svg>
