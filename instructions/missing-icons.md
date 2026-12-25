@@ -62,7 +62,7 @@ Missing names per Breeze context:
 | Batch | Contents | Drawings | Names |
 |---|---|---|---|
 | D01 (done) | Places | 56 | 121 |
-| D02 | Mail | 28 | 84 |
+| D02 (done) | Mail | 28 | 84 |
 | D03 | Navigation, pan and view controls (1 of 2) | 35 | 96 |
 | D04 | Navigation, pan and view controls (2 of 2) | 35 | 100 |
 | D05 | Documents, folders, lists and tags | 47 | 116 |
@@ -171,34 +171,34 @@ Missing names per Breeze context:
 
 ## D02: Mail
 
-- [ ] `actions/mail-encrypted-full` (`actions/32/mail-encrypted-full.svg`); aliases: mail-encrypted, mail-encrypted-full-symbolic, mail-encrypted-symbolic
-- [ ] `actions/mail-encrypted-part` (`actions/32/mail-encrypted-part.svg`); aliases: mail-encrypted-part-symbolic
-- [ ] `actions/mail-flag` (`actions/32/mail-flag.svg`); aliases: mail-flag-symbolic
-- [ ] `actions/mail-forward` (`actions/32/mail-forward.svg`); aliases: mail-forward-symbolic
-- [ ] `actions/mail-forward-custom` (`actions/16/mail-forward-custom.svg`); aliases: mail-forward-custom-symbolic
-- [ ] `actions/mail-forwarded` (`actions/32/mail-forwarded.svg`); aliases: mail-forwarded-symbolic, umbr-coll-message-synchronous, umbr-coll-message-synchronous-symbolic, umbr-message-synchronous, umbr-message-synchronous-symbolic
-- [ ] `actions/mail-forwarded-replied` (`actions/32/mail-forwarded-replied.svg`); aliases: mail-forwarded-replied-symbolic, umbr-coll-message-asynchronous, umbr-coll-message-asynchronous-symbolic, umbr-message-asynchronous, umbr-message-asynchronous-symbolic
-- [ ] `actions/mail-invitation` (`actions/32/mail-invitation.svg`); aliases: mail-invitation-symbolic
-- [ ] `actions/mail-mark-important` (`actions/32/mail-mark-important.svg`); aliases: mail-mark-important-symbolic
-- [ ] `actions/mail-mark-junk` (`actions/32/mail-mark-junk.svg`); aliases: mail-mark-junk-symbolic, umbr-message-lost, umbr-message-lost-symbolic
-- [ ] `actions/mail-mark-notjunk` (`actions/32/mail-mark-notjunk.svg`); aliases: mail-mark-notjunk-symbolic, umbr-message-found, umbr-message-found-symbolic
-- [ ] `actions/mail-mark-task` (`actions/24/mail-mark-task.svg`); aliases: mail-mark-task-symbolic, mail-task, mail-task-symbolic
-- [ ] `actions/mail-meeting-request-reply` (`actions/32/mail-meeting-request-reply.svg`); aliases: mail-meeting-request-reply-symbolic
-- [ ] `actions/mail-message-new` (`actions/32/mail-message-new.svg`); aliases: mail-message-new-symbolic
-- [ ] `actions/mail-message-new-list` (`actions/32/mail-message-new-list.svg`); aliases: mail-message-new-list-symbolic
-- [ ] `actions/mail-queue` (`actions/32/mail-queue.svg`); aliases: mail-queue-symbolic, mail-queued, mail-queued-symbolic
-- [ ] `actions/mail-receive` (`actions/24/mail-receive.svg`); aliases: mail-inbox-symbolic, mail-receive-symbolic, mail-send-receive-symbolic
-- [ ] `actions/mail-reply-all` (`actions/32/mail-reply-all.svg`); aliases: mail-reply-all-symbolic
-- [ ] `actions/mail-reply-author` (`actions/16/mail-reply-author.svg`); aliases: mail-reply-author-symbolic
-- [ ] `actions/mail-reply-custom` (`actions/32/mail-reply-custom.svg`); aliases: mail-reply-custom-symbolic
-- [ ] `actions/mail-reply-custom-all` (`actions/32/mail-reply-custom-all.svg`); aliases: mail-reply-custom-all-symbolic
-- [ ] `actions/mail-reply-list` (`actions/32/mail-reply-list.svg`); aliases: mail-reply-list-symbolic
-- [ ] `actions/mail-send` (`actions/32/mail-send.svg`); aliases: mail-send-symbolic, mail-sent, mail-sent-symbolic, places/mail-folder-sent, places/mail-folder-sent-symbolic
-- [ ] `actions/mail-signature-unknown` (`actions/32/mail-signature-unknown.svg`); aliases: mail-signature-unknown-symbolic
-- [ ] `actions/mail-signed-full` (`actions/32/mail-signed-full.svg`); aliases: mail-signed, mail-signed-full-symbolic, mail-signed-fully, mail-signed-fully-symbolic, mail-signed-symbolic
-- [ ] `actions/mail-signed-part` (`actions/32/mail-signed-part.svg`); aliases: mail-signed-part-symbolic
-- [ ] `actions/mail-signed-verified` (`actions/32/mail-signed-verified.svg`); aliases: mail-signed-verified-symbolic
-- [ ] `actions/mail-tagged` (`actions/32/mail-tagged.svg`); aliases: mail-tagged-symbolic
+- [x] `actions/mail-encrypted-full` (`actions/32/mail-encrypted-full.svg`); aliases: mail-encrypted, mail-encrypted-full-symbolic, mail-encrypted-symbolic
+- [x] `actions/mail-encrypted-part` (`actions/32/mail-encrypted-part.svg`); aliases: mail-encrypted-part-symbolic
+- [x] `actions/mail-flag` (`actions/32/mail-flag.svg`); aliases: mail-flag-symbolic
+- [x] `actions/mail-forward` (`actions/32/mail-forward.svg`); aliases: mail-forward-symbolic
+- [x] `actions/mail-forward-custom` (`actions/16/mail-forward-custom.svg`); aliases: mail-forward-custom-symbolic
+- [x] `actions/mail-forwarded` (`actions/32/mail-forwarded.svg`); aliases: mail-forwarded-symbolic, umbr-coll-message-synchronous, umbr-coll-message-synchronous-symbolic, umbr-message-synchronous, umbr-message-synchronous-symbolic
+- [x] `actions/mail-forwarded-replied` (`actions/32/mail-forwarded-replied.svg`); aliases: mail-forwarded-replied-symbolic, umbr-coll-message-asynchronous, umbr-coll-message-asynchronous-symbolic, umbr-message-asynchronous, umbr-message-asynchronous-symbolic
+- [x] `actions/mail-invitation` (`actions/32/mail-invitation.svg`); aliases: mail-invitation-symbolic
+- [x] `actions/mail-mark-important` (`actions/32/mail-mark-important.svg`); aliases: mail-mark-important-symbolic
+- [x] `actions/mail-mark-junk` (`actions/32/mail-mark-junk.svg`); aliases: mail-mark-junk-symbolic, umbr-message-lost, umbr-message-lost-symbolic
+- [x] `actions/mail-mark-notjunk` (`actions/32/mail-mark-notjunk.svg`); aliases: mail-mark-notjunk-symbolic, umbr-message-found, umbr-message-found-symbolic
+- [x] `actions/mail-mark-task` (`actions/24/mail-mark-task.svg`); aliases: mail-mark-task-symbolic, mail-task, mail-task-symbolic
+- [x] `actions/mail-meeting-request-reply` (`actions/32/mail-meeting-request-reply.svg`); aliases: mail-meeting-request-reply-symbolic
+- [x] `actions/mail-message-new` (`actions/32/mail-message-new.svg`); aliases: mail-message-new-symbolic
+- [x] `actions/mail-message-new-list` (`actions/32/mail-message-new-list.svg`); aliases: mail-message-new-list-symbolic
+- [x] `actions/mail-queue` (`actions/32/mail-queue.svg`); aliases: mail-queue-symbolic, mail-queued, mail-queued-symbolic
+- [x] `actions/mail-receive` (`actions/24/mail-receive.svg`); aliases: mail-inbox-symbolic, mail-receive-symbolic, mail-send-receive-symbolic
+- [x] `actions/mail-reply-all` (`actions/32/mail-reply-all.svg`); aliases: mail-reply-all-symbolic
+- [x] `actions/mail-reply-author` (`actions/16/mail-reply-author.svg`); aliases: mail-reply-author-symbolic
+- [x] `actions/mail-reply-custom` (`actions/32/mail-reply-custom.svg`); aliases: mail-reply-custom-symbolic
+- [x] `actions/mail-reply-custom-all` (`actions/32/mail-reply-custom-all.svg`); aliases: mail-reply-custom-all-symbolic
+- [x] `actions/mail-reply-list` (`actions/32/mail-reply-list.svg`); aliases: mail-reply-list-symbolic
+- [x] `actions/mail-send` (`actions/32/mail-send.svg`); aliases: mail-send-symbolic, mail-sent, mail-sent-symbolic, places/mail-folder-sent, places/mail-folder-sent-symbolic
+- [x] `actions/mail-signature-unknown` (`actions/32/mail-signature-unknown.svg`); aliases: mail-signature-unknown-symbolic
+- [x] `actions/mail-signed-full` (`actions/32/mail-signed-full.svg`); aliases: mail-signed, mail-signed-full-symbolic, mail-signed-fully, mail-signed-fully-symbolic, mail-signed-symbolic
+- [x] `actions/mail-signed-part` (`actions/32/mail-signed-part.svg`); aliases: mail-signed-part-symbolic
+- [x] `actions/mail-signed-verified` (`actions/32/mail-signed-verified.svg`); aliases: mail-signed-verified-symbolic
+- [x] `actions/mail-tagged` (`actions/32/mail-tagged.svg`); aliases: mail-tagged-symbolic
 
 ## D03: Navigation, pan and view controls (1 of 2)
 
