@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="disc80-linearGradient1024">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="disc80-stop1020" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="disc80-stop1022" />
+  </linearGradient>
+  <linearGradient id="disc80-linearGradient1018">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="disc80-stop1012" />
+   <stop id="disc80-stop1014" offset="0.69999999" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="disc80-stop1016" />
+  </linearGradient>
+  <linearGradient xlink:href="#disc80-linearGradient1018" id="disc80-linearGradient1492-3" x1="-0.98493528" y1="7.7993326" x2="-4.1303921" y2="3.9215407" gradientUnits="userSpaceOnUse" gradientTransform="matrix(7.5832234,0,0,7.5832234,54.448793,-22.323534)" />
+  <linearGradient xlink:href="#disc80-linearGradient1024" id="disc80-linearGradient903-3" x1="28.650116" y1="12.930144" x2="18.283899" y2="1.4135063" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.7548727,0,0,2.7548727,-26.377534,-0.62743723)" />
+ </defs>
+ <g id="disc">
+  <g transform="translate(23.0000,23.0000) scale(1.03047,1.03047) translate(-22.3200,-22.3200)">
+   <g id="disc80-layer1" transform="translate(-12.567709)">
+    <path id="disc80-path905" d="M 30.324992,32.476543 V 11.796896 L 42.724291,22.82604 Z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.86253;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <circle style="fill:url(#disc80-linearGradient1492-3);fill-opacity:1;stroke:url(#disc80-linearGradient903-3);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="disc80-path1464-9" cx="34.886444" cy="22.318733" r="21.568733" />
+   </g>
+  </g>
+ </g>
+ <g id="glyph">
+  <circle cx="23" cy="23" r="9.5" style="fill:#ffffff;stroke:none;stroke-width:0" />
+ </g>
+</svg>

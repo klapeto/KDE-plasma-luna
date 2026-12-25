@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="disc79-linearGradient1024">
+   <stop style="stop-color:#003399;stop-opacity:1" offset="0" id="disc79-stop1020" />
+   <stop style="stop-color:#096dd0;stop-opacity:1" offset="1" id="disc79-stop1022" />
+  </linearGradient>
+  <linearGradient id="disc79-linearGradient1018">
+   <stop style="stop-color:#0066cc;stop-opacity:1" offset="0" id="disc79-stop1012" />
+   <stop id="disc79-stop1014" offset="0.69999999" style="stop-color:#0076dc;stop-opacity:1" />
+   <stop style="stop-color:#5eb8ff;stop-opacity:1" offset="1" id="disc79-stop1016" />
+  </linearGradient>
+  <linearGradient xlink:href="#disc79-linearGradient1018" id="disc79-linearGradient1492-3" x1="-0.98493528" y1="7.7993326" x2="-4.1303921" y2="3.9215407" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.6963548,0,0,2.6963548,29.104303,-7.7780662)" />
+  <linearGradient xlink:href="#disc79-linearGradient1024" id="disc79-linearGradient903-3" x1="28.650116" y1="12.930144" x2="18.283899" y2="1.4135063" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.97954576,0,0,0.97954576,0.3650129,-0.063619)" />
+ </defs>
+ <g id="disc">
+  <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+   <g id="disc79-layer1" transform="translate(-12.567709)">
+    <path id="disc79-path905" d="M 18.559604,10.858372 V 4.0212726 l 4.099453,3.6464528 z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.61579;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <g transform="matrix(0.92983435,0,0,0.92983435,-0.52677181,-0.02730204)" id="disc79-g1078">
+     <circle r="7.6691608" cy="8.095315" cx="22.148548" id="disc79-path1464-9" style="fill:url(#disc79-linearGradient1492-3);fill-opacity:1;stroke:url(#disc79-linearGradient903-3);stroke-width:0.793584;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="glyph">
+  <g transform="translate(15,0) scale(-1,1)">
+   <path d="M3.3 4 L7.5 7.5 L3.3 11 z M7.8 4 L12 7.5 L7.8 11 z" style="fill:#ffffff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

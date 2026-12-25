@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="film118-dark" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#777777" />
+   <stop offset="0.5" stop-color="#444444" />
+   <stop offset="1" stop-color="#212121" />
+  </linearGradient>
+  <linearGradient id="film118-screen" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" stop-color="#ccffff" />
+   <stop offset="0.45" stop-color="#2da8ff" />
+   <stop offset="1" stop-color="#0066cc" />
+  </linearGradient>
+ </defs>
+ <g id="film">
+  <g transform="translate(23.0000,23.0000) scale(1.83706,1.83706) translate(-33.4800,-33.4800)">
+   <g id="film118-film" transform="matrix(0.54348,0,0,0.54348,21,21)">
+    <rect x="0.92" y="0.92" width="44.16" height="44.16" rx="2" fill="url(#film118-dark)" stroke="#212121" stroke-width="1.84" />
+    <rect x="3.6" y="2.30" width="5.8" height="4.60" rx=".8" fill="#ffffff" />
+    <rect x="3.6" y="11.50" width="5.8" height="4.60" rx=".8" fill="#ffffff" />
+    <rect x="3.6" y="20.70" width="5.8" height="4.60" rx=".8" fill="#ffffff" />
+    <rect x="3.6" y="29.90" width="5.8" height="4.60" rx=".8" fill="#ffffff" />
+    <rect x="3.6" y="39.10" width="5.8" height="4.60" rx=".8" fill="#ffffff" />
+    <rect x="36.6" y="2.30" width="5.8" height="4.60" rx=".8" fill="#ffffff" />
+    <rect x="36.6" y="11.50" width="5.8" height="4.60" rx=".8" fill="#ffffff" />
+    <rect x="36.6" y="20.70" width="5.8" height="4.60" rx=".8" fill="#ffffff" />
+    <rect x="36.6" y="29.90" width="5.8" height="4.60" rx=".8" fill="#ffffff" />
+    <rect x="36.6" y="39.10" width="5.8" height="4.60" rx=".8" fill="#ffffff" />
+    <rect x="12.5" y="4" width="21" height="17.5" rx="1" fill="url(#film118-screen)" />
+    <rect x="12.5" y="24.5" width="21" height="17.5" rx="1" fill="url(#film118-screen)" />
+   </g>
+  </g>
+ </g>
+</svg>

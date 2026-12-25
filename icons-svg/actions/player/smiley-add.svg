@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="face90-f" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffcc;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ffdd33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff9900;stop-opacity:1" />
+  </radialGradient>
+  <linearGradient id="plus92-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="plus92-stop853" />
+   <stop id="plus92-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="plus92-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.0727345,23.294554,-23.221695,-0.07250649,2207.3412,-2095.1581)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="plus92-radialGradient920" xlink:href="#plus92-linearGradient855" />
+ </defs>
+ <g id="face">
+  <g transform="translate(20.0000,20.0000) scale(0.40541,0.40541) translate(-50.0000,-50.0000)">
+   <circle cx="50" cy="50" r="47" style="fill:url(#face90-f);stroke:#996600;stroke-width:4.4" />
+   <path d="M20 27 C26 14 40 9 52 10" style="fill:none;stroke:#fffff0;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+   <ellipse cx="34" cy="38" rx="6.5" ry="10" style="fill:#4d2a00" />
+   <circle cx="32" cy="34" r="2.4" style="fill:#ffffff" />
+   <ellipse cx="66" cy="38" rx="6.5" ry="10" style="fill:#4d2a00" />
+   <circle cx="64" cy="34" r="2.4" style="fill:#ffffff" />
+   <path d="M22 58 C30 64 70 64 78 58 C76 78 64 86 50 86 C36 86 24 78 22 58 z" style="fill:#990000;stroke:#4d2a00;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M27 62.5 C38 66 62 66 73 62.5 L71 69 C60 72 40 72 29 69 z" style="fill:#ffffff;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="plus">
+  <g transform="translate(34.5000,34.5000) scale(0.57500,0.57500) translate(-24.0000,-24.0000)">
+   <g transform="translate(-91.93755,-88.636871)" id="plus92-layer1">
+    <path d="m 110.93755,93.636871 v 13.999999 h -14 v 10 h 14 v 14.00496 l 10,-0.005 v -14 l 14,4e-5 v -10 l -14,-4e-5 V 93.636871 Z" style="fill:url(#plus92-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:2;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="plus92-rect849" />
+   </g>
+  </g>
+ </g>
+</svg>

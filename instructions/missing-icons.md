@@ -66,7 +66,7 @@ Missing names per Breeze context:
 | D03 (done) | Navigation, pan and view controls (1 of 2) | 35 | 96 |
 | D04 (done) | Navigation, pan and view controls (2 of 2) | 35 | 100 |
 | D05 (done) | Documents, folders, lists and tags | 47 | 116 |
-| D06 | Media playback and audio | 53 | 139 |
+| D06 (done) | Media playback and audio | 53 | 139 |
 | D07 | Text formatting | 58 | 165 |
 | D08 | Editing and inserting | 53 | 150 |
 | D09 | Windows, session, system and notifications | 56 | 119 |
@@ -328,59 +328,59 @@ Missing names per Breeze context:
 
 ## D06: Media playback and audio
 
-- [ ] `actions/filename-and-amarok` (`actions/24/filename-and-amarok.svg`); aliases: filename-and-amarok-symbolic
-- [ ] `actions/filename-dash-amarok` (`actions/24/filename-dash-amarok.svg`); aliases: filename-dash-amarok-symbolic
-- [ ] `actions/filename-discnumber-amarok` (`actions/24/filename-discnumber-amarok.svg`); aliases: filename-discnumber-amarok-symbolic, filename-track-amarok, filename-track-amarok-symbolic
-- [ ] `actions/filename-divider` (`actions/24/filename-divider.svg`); aliases: filename-divider-symbolic
-- [ ] `actions/filename-dot-amarok` (`actions/24/filename-dot-amarok.svg`); aliases: filename-dot-amarok-symbolic
-- [ ] `actions/filename-filetype-amarok` (`actions/24/filename-filetype-amarok.svg`); aliases: filename-filetype-amarok-symbolic, view-media-track, view-media-track-symbolic
-- [ ] `actions/filename-group-length` (`actions/24/filename-group-length.svg`); aliases: filename-group-length-symbolic
-- [ ] `actions/filename-group-tracks` (`actions/24/filename-group-tracks.svg`); aliases: filename-group-tracks-symbolic
-- [ ] `actions/filename-initial-amarok` (`actions/24/filename-initial-amarok.svg`); aliases: filename-initial-amarok-symbolic
-- [ ] `actions/filename-moodbar` (`actions/24/filename-moodbar.svg`); aliases: filename-moodbar-symbolic
-- [ ] `actions/filename-slash-amarok` (`actions/24/filename-slash-amarok.svg`); aliases: filename-slash-amarok-symbolic
-- [ ] `actions/filename-space-amarok` (`actions/24/filename-space-amarok.svg`); aliases: filename-space-amarok-symbolic
-- [ ] `actions/filename-title-amarok` (`actions/24/filename-title-amarok.svg`); aliases: filename-title-amarok-symbolic
-- [ ] `actions/filename-underscore-amarok` (`actions/24/filename-underscore-amarok.svg`); aliases: filename-underscore-amarok-symbolic
-- [ ] `actions/media-album-cover-manager-amarok` (`actions/24/media-album-cover-manager-amarok.svg`); aliases: filename-album-amarok, filename-album-amarok-symbolic, media-album-cover, media-album-cover-manager-amarok-symbolic, media-album-cover-symbolic, nocover, nocover-symbolic, view-media-album-cover, view-media-album-cover-symbolic, x-clementine-album, x-clementine-album-symbolic, x-clementine-albums, x-clementine-albums-symbolic
-- [ ] `actions/media-album-track` (`actions/24/media-album-track.svg`); aliases: media-album-track-symbolic
-- [ ] `actions/media-default-track` (`actions/64/media-default-track.svg`); **same-named SVG exists:** `icons-svg/actions/player/media-default-track.svg`
-- [ ] `actions/media-eject` (`actions/32/media-eject.svg`); aliases: media-eject-symbolic
-- [ ] `actions/media-mount` (`actions/24/media-mount.svg`); aliases: media-mount-symbolic
-- [ ] `actions/media-playlist-append` (`actions/24/media-playlist-append.svg`); aliases: media-playlist-append-symbolic
-- [ ] `actions/media-playlist-append-next` (`actions/24/media-playlist-append-next.svg`); aliases: media-playlist-append-next-symbolic
-- [ ] `actions/media-playlist-normal` (`actions/32/media-playlist-normal.svg`); aliases: media-playlist-no-shuffle, media-playlist-no-shuffle-symbolic, media-playlist-normal-symbolic
-- [ ] `actions/media-playlist-play` (`actions/24/media-playlist-play.svg`); aliases: media-playlist-play-symbolic
-- [ ] `actions/media-random-albums-amarok` (`actions/24/media-random-albums-amarok.svg`); aliases: media-random-albums-amarok-symbolic
-- [ ] `actions/media-random-tracks-amarok` (`actions/24/media-random-tracks-amarok.svg`); aliases: media-random-tracks-amarok-symbolic
-- [ ] `actions/media-record` (`actions/32/media-record.svg`); aliases: media-record-symbolic
-- [ ] `actions/media-repeat-album-amarok` (`actions/24/media-repeat-album-amarok.svg`); aliases: media-album-repeat-amarok, media-album-repeat-amarok-symbolic, media-repeat-album-amarok-symbolic
-- [ ] `actions/media-repeat-none` (`actions/32/media-repeat-none.svg`); aliases: media-repeat-none-symbolic
-- [ ] `actions/media-seek-backward` (`actions/32/media-seek-backward.svg`); aliases: media-seek-backward-symbolic
-- [ ] `actions/media-seek-forward` (`actions/32/media-seek-forward.svg`); aliases: media-seek-forward-symbolic
-- [ ] `actions/media-track-queue-amarok` (`actions/24/media-track-queue-amarok.svg`); aliases: media-track-queue-amarok-symbolic
-- [ ] `actions/media-track-show-active` (`actions/24/media-track-show-active.svg`); aliases: media-show-active-track-amarok, media-show-active-track-amarok-symbolic, media-track-show-active-symbolic, music-amarok, music-amarok-symbolic
-- [ ] `actions/media-view-subtitles-symbolic` (`actions/16/media-view-subtitles-symbolic.svg`)
-- [ ] `actions/minuet-chords` (`actions/24/minuet-chords.svg`); aliases: minuet-chords-symbolic
-- [ ] `actions/minuet-intervals` (`actions/24/minuet-intervals.svg`); aliases: minuet-intervals-symbolic
-- [ ] `actions/minuet-rhythms` (`actions/24/minuet-rhythms.svg`); aliases: minuet-rhythms-symbolic
-- [ ] `actions/minuet-scales` (`actions/24/minuet-scales.svg`); aliases: minuet-scales-symbolic
-- [ ] `actions/music-note-16th` (`actions/24/music-note-16th.svg`); aliases: lilypond, lilypond-symbolic, music-note-16th-symbolic
-- [ ] `actions/new-audio-alarm` (`actions/24/new-audio-alarm.svg`); aliases: new-audio-alarm-symbolic
-- [ ] `actions/repeat` (`actions/24/repeat.svg`); aliases: repeat-symbolic
-- [ ] `actions/similarartists-amarok` (`actions/24/similarartists-amarok.svg`); aliases: similarartists-amarok-symbolic, view-media-similarartists, view-media-similarartists-symbolic
-- [ ] `actions/smiley` (`actions/24/smiley.svg`); aliases: smiley-symbolic
-- [ ] `actions/smiley-add` (`actions/24/smiley-add.svg`); aliases: smiley-add-symbolic
-- [ ] `actions/smiley-shape` (`actions/24/smiley-shape.svg`); aliases: smiley-shape-symbolic
-- [ ] `actions/speaker` (`actions/24/speaker.svg`); aliases: speaker-symbolic
-- [ ] `actions/tools-media-optical-burn-image` (`actions/24/tools-media-optical-burn-image.svg`); aliases: tools-media-optical-burn-image-symbolic
-- [ ] `actions/tools-media-optical-copy` (`actions/24/tools-media-optical-copy.svg`); aliases: tools-media-optical-copy-symbolic
-- [ ] `actions/tools-media-optical-erase` (`actions/24/tools-media-optical-erase.svg`); aliases: tools-media-optical-erase-symbolic
-- [ ] `actions/tools-rip-video-dvd` (`actions/24/tools-rip-video-dvd.svg`); aliases: tools-rip-video-dvd-symbolic
-- [ ] `actions/video-symbolic` (`actions/24/video-symbolic.svg`); aliases: kdenlive-show-video, kdenlive-show-video-symbolic, videoclip-amarok, videoclip-amarok-symbolic
-- [ ] `actions/view-media-equalizer` (`actions/24/view-media-equalizer.svg`); aliases: view-media-equalizer-symbolic
-- [ ] `actions/view-media-title` (`actions/24/view-media-title.svg`); aliases: view-media-title-symbolic
-- [ ] `actions/waveform` (`actions/24/waveform.svg`); aliases: filename-sample-rate, filename-sample-rate-symbolic, view-media-visualization, view-media-visualization-symbolic, waveform-symbolic
+- [x] `actions/filename-and-amarok` (`actions/24/filename-and-amarok.svg`); aliases: filename-and-amarok-symbolic
+- [x] `actions/filename-dash-amarok` (`actions/24/filename-dash-amarok.svg`); aliases: filename-dash-amarok-symbolic
+- [x] `actions/filename-discnumber-amarok` (`actions/24/filename-discnumber-amarok.svg`); aliases: filename-discnumber-amarok-symbolic, filename-track-amarok, filename-track-amarok-symbolic
+- [x] `actions/filename-divider` (`actions/24/filename-divider.svg`); aliases: filename-divider-symbolic
+- [x] `actions/filename-dot-amarok` (`actions/24/filename-dot-amarok.svg`); aliases: filename-dot-amarok-symbolic
+- [x] `actions/filename-filetype-amarok` (`actions/24/filename-filetype-amarok.svg`); aliases: filename-filetype-amarok-symbolic, view-media-track, view-media-track-symbolic
+- [x] `actions/filename-group-length` (`actions/24/filename-group-length.svg`); aliases: filename-group-length-symbolic
+- [x] `actions/filename-group-tracks` (`actions/24/filename-group-tracks.svg`); aliases: filename-group-tracks-symbolic
+- [x] `actions/filename-initial-amarok` (`actions/24/filename-initial-amarok.svg`); aliases: filename-initial-amarok-symbolic
+- [x] `actions/filename-moodbar` (`actions/24/filename-moodbar.svg`); aliases: filename-moodbar-symbolic
+- [x] `actions/filename-slash-amarok` (`actions/24/filename-slash-amarok.svg`); aliases: filename-slash-amarok-symbolic
+- [x] `actions/filename-space-amarok` (`actions/24/filename-space-amarok.svg`); aliases: filename-space-amarok-symbolic
+- [x] `actions/filename-title-amarok` (`actions/24/filename-title-amarok.svg`); aliases: filename-title-amarok-symbolic
+- [x] `actions/filename-underscore-amarok` (`actions/24/filename-underscore-amarok.svg`); aliases: filename-underscore-amarok-symbolic
+- [x] `actions/media-album-cover-manager-amarok` (`actions/24/media-album-cover-manager-amarok.svg`); aliases: filename-album-amarok, filename-album-amarok-symbolic, media-album-cover, media-album-cover-manager-amarok-symbolic, media-album-cover-symbolic, nocover, nocover-symbolic, view-media-album-cover, view-media-album-cover-symbolic, x-clementine-album, x-clementine-album-symbolic, x-clementine-albums, x-clementine-albums-symbolic
+- [x] `actions/media-album-track` (`actions/24/media-album-track.svg`); aliases: media-album-track-symbolic
+- [x] `actions/media-default-track` (`actions/64/media-default-track.svg`); **same-named SVG exists:** `icons-svg/actions/player/media-default-track.svg`
+- [x] `actions/media-eject` (`actions/32/media-eject.svg`); aliases: media-eject-symbolic
+- [x] `actions/media-mount` (`actions/24/media-mount.svg`); aliases: media-mount-symbolic
+- [x] `actions/media-playlist-append` (`actions/24/media-playlist-append.svg`); aliases: media-playlist-append-symbolic
+- [x] `actions/media-playlist-append-next` (`actions/24/media-playlist-append-next.svg`); aliases: media-playlist-append-next-symbolic
+- [x] `actions/media-playlist-normal` (`actions/32/media-playlist-normal.svg`); aliases: media-playlist-no-shuffle, media-playlist-no-shuffle-symbolic, media-playlist-normal-symbolic
+- [x] `actions/media-playlist-play` (`actions/24/media-playlist-play.svg`); aliases: media-playlist-play-symbolic
+- [x] `actions/media-random-albums-amarok` (`actions/24/media-random-albums-amarok.svg`); aliases: media-random-albums-amarok-symbolic
+- [x] `actions/media-random-tracks-amarok` (`actions/24/media-random-tracks-amarok.svg`); aliases: media-random-tracks-amarok-symbolic
+- [x] `actions/media-record` (`actions/32/media-record.svg`); aliases: media-record-symbolic
+- [x] `actions/media-repeat-album-amarok` (`actions/24/media-repeat-album-amarok.svg`); aliases: media-album-repeat-amarok, media-album-repeat-amarok-symbolic, media-repeat-album-amarok-symbolic
+- [x] `actions/media-repeat-none` (`actions/32/media-repeat-none.svg`); aliases: media-repeat-none-symbolic
+- [x] `actions/media-seek-backward` (`actions/32/media-seek-backward.svg`); aliases: media-seek-backward-symbolic
+- [x] `actions/media-seek-forward` (`actions/32/media-seek-forward.svg`); aliases: media-seek-forward-symbolic
+- [x] `actions/media-track-queue-amarok` (`actions/24/media-track-queue-amarok.svg`); aliases: media-track-queue-amarok-symbolic
+- [x] `actions/media-track-show-active` (`actions/24/media-track-show-active.svg`); aliases: media-show-active-track-amarok, media-show-active-track-amarok-symbolic, media-track-show-active-symbolic, music-amarok, music-amarok-symbolic
+- [x] `actions/media-view-subtitles-symbolic` (`actions/16/media-view-subtitles-symbolic.svg`)
+- [x] `actions/minuet-chords` (`actions/24/minuet-chords.svg`); aliases: minuet-chords-symbolic
+- [x] `actions/minuet-intervals` (`actions/24/minuet-intervals.svg`); aliases: minuet-intervals-symbolic
+- [x] `actions/minuet-rhythms` (`actions/24/minuet-rhythms.svg`); aliases: minuet-rhythms-symbolic
+- [x] `actions/minuet-scales` (`actions/24/minuet-scales.svg`); aliases: minuet-scales-symbolic
+- [x] `actions/music-note-16th` (`actions/24/music-note-16th.svg`); aliases: lilypond, lilypond-symbolic, music-note-16th-symbolic
+- [x] `actions/new-audio-alarm` (`actions/24/new-audio-alarm.svg`); aliases: new-audio-alarm-symbolic
+- [x] `actions/repeat` (`actions/24/repeat.svg`); aliases: repeat-symbolic
+- [x] `actions/similarartists-amarok` (`actions/24/similarartists-amarok.svg`); aliases: similarartists-amarok-symbolic, view-media-similarartists, view-media-similarartists-symbolic
+- [x] `actions/smiley` (`actions/24/smiley.svg`); aliases: smiley-symbolic
+- [x] `actions/smiley-add` (`actions/24/smiley-add.svg`); aliases: smiley-add-symbolic
+- [x] `actions/smiley-shape` (`actions/24/smiley-shape.svg`); aliases: smiley-shape-symbolic
+- [x] `actions/speaker` (`actions/24/speaker.svg`); aliases: speaker-symbolic
+- [x] `actions/tools-media-optical-burn-image` (`actions/24/tools-media-optical-burn-image.svg`); aliases: tools-media-optical-burn-image-symbolic
+- [x] `actions/tools-media-optical-copy` (`actions/24/tools-media-optical-copy.svg`); aliases: tools-media-optical-copy-symbolic
+- [x] `actions/tools-media-optical-erase` (`actions/24/tools-media-optical-erase.svg`); aliases: tools-media-optical-erase-symbolic
+- [x] `actions/tools-rip-video-dvd` (`actions/24/tools-rip-video-dvd.svg`); aliases: tools-rip-video-dvd-symbolic
+- [x] `actions/video-symbolic` (`actions/24/video-symbolic.svg`); aliases: kdenlive-show-video, kdenlive-show-video-symbolic, videoclip-amarok, videoclip-amarok-symbolic
+- [x] `actions/view-media-equalizer` (`actions/24/view-media-equalizer.svg`); aliases: view-media-equalizer-symbolic
+- [x] `actions/view-media-title` (`actions/24/view-media-title.svg`); aliases: view-media-title-symbolic
+- [x] `actions/waveform` (`actions/24/waveform.svg`); aliases: filename-sample-rate, filename-sample-rate-symbolic, view-media-visualization, view-media-visualization-symbolic, waveform-symbolic
 
 ## D07: Text formatting
 
