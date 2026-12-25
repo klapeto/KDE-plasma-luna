@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="face-fy" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffcc" />
+   <stop offset="0.45" style="stop-color:#ffdd33" />
+   <stop offset="1" style="stop-color:#ff9900" />
+  </radialGradient>
+  <radialGradient id="face-fr" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffccb3" />
+   <stop offset="0.45" style="stop-color:#ff6640" />
+   <stop offset="1" style="stop-color:#cc1a00" />
+  </radialGradient>
+  <radialGradient id="face-fg" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#f2ffcc" />
+   <stop offset="0.45" style="stop-color:#a6d973" />
+   <stop offset="1" style="stop-color:#4d9933" />
+  </radialGradient>
+  <radialGradient id="face-fn" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#8080a6" />
+   <stop offset="0.45" style="stop-color:#33334d" />
+   <stop offset="1" style="stop-color:#0d0d1a" />
+  </radialGradient>
+  <linearGradient id="face-yl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="face">
+  <circle cx="20.8" cy="22.4" r="18.406" style="fill:url(#face-fy);stroke:#996600;stroke-width:1.7231491200000002" />
+  <path d="M9.051 13.393 C11.401 8.302 16.884 6.343 21.583 6.735" style="fill:none;stroke:#fffff0;stroke-width:1.958124;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M10.618 19.267 Q14.534 12.218 18.45 19.267" style="fill:none;stroke:#4d2a00;stroke-width:2.11477392;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M23.15 19.267 Q27.066 12.218 30.982 19.267" style="fill:none;stroke:#4d2a00;stroke-width:2.11477392;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M11.401 26.316 Q20.8 37.282 30.199 26.316" style="fill:none;stroke:#4d2a00;stroke-width:2.3497488;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M2.002 27.099 C5.918 23.966 9.051 26.316 10.618 29.449 C14.534 30.232 14.926 33.365 12.184 34.932 C11.401 38.848 6.702 40.023 3.569 37.673 C0.436 35.324 0.044 30.232 2.002 27.099 z" style="fill:#ffcc33;stroke:#804d00;stroke-width:1.5664992;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M7.485 31.407 L11.009 32.191 M6.702 34.54 L10.618 35.167" style="fill:none;stroke:#804d00;stroke-width:1.1748744;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M39.598 24.75 C43.514 23.966 45.864 27.099 45.081 31.016 C44.297 34.932 40.773 36.498 38.031 34.932 z" style="fill:#ffcc33;stroke:#804d00;stroke-width:1.5664992;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

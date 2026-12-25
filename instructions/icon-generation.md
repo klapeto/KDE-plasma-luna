@@ -35,7 +35,7 @@ What you must deliver for one icon:
 | Relative symlinks for alias names | only if requested or obviously needed |
 | An entry in `instructions/ai-icon-log.md` | **always**, for every task that touches an icon (section 11) |
 
-Do **not** edit `index.theme`. All ten sizes × ten contexts are already
+Do **not** edit `index.theme`. All ten sizes × all contexts are already
 declared. Edit it only to add a whole new context or size, and then edit
 **both** `index.theme` and `index_workaround.theme`.
 
@@ -65,7 +65,7 @@ Two trees with **different layouts**:
 
 | | SVG sources: `icons-svg/` | Theme PNGs: `home/dot-local/icons/Luna/<S>x<S>/` |
 |---|---|---|
-| Organised by | Topic. Free-form subfolders are allowed, e.g. `actions/zoom/`, `status/battery/`, `mime/`, `logos/`, `network/` | Freedesktop **context**: `actions apps categories devices emblems mimetypes notifications places preferences status` |
+| Organised by | Topic. Free-form subfolders are allowed, e.g. `actions/zoom/`, `status/battery/`, `mime/`, `logos/`, `network/` | Freedesktop **context**: `actions applets apps categories devices emblems emotes mimetypes notifications places preferences status` |
 | File name | Descriptive (`font-file-ttf.svg`) | The exact Freedesktop or Breeze **icon name** that apps request (`application-x-font-ttf.png`) |
 
 `krita-shadow.py` maps one to the other with two variables:

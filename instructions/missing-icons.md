@@ -52,8 +52,7 @@ Missing names per Breeze context:
 - "Missing" means that the name is in none of the ten sizes in that context. An icon
   drawn in Luna under a name that Breeze doesn't use is not detected, so
   search `icons-svg/` before drawing.
-- `emotes` is not a context in Luna's `index.theme`. Decide where those icons go
-  before starting that batch.
+- `emotes` was added to Luna's `index.theme` as a new context with batch D39.
 - Not counted, because Luna has the same name in another context and has no such context itself: `animations/process-working`, `emotes/face-smile`.
 - `applets/empty` and `applets/applets-template` are placeholders in Breeze and may not be worth drawing.
 
@@ -99,7 +98,7 @@ Missing names per Breeze context:
 | D36 (done) | KStars, maps, Step and Krusader | 48 | 104 |
 | D37 (done) | Other actions (1 of 2) | 31 | 71 |
 | D38 (done) | Other actions (2 of 2) | 30 | 73 |
-| D39 | Emotes | 33 | 33 |
+| D39 (done) | Emotes | 33 | 33 |
 | A01 | Aliases: `actions/activities` to `actions/bordertool` | 0 | 150 |
 | A02 | Aliases: `actions/bqm-remove` to `actions/dialog-cancel` | 0 | 152 |
 | A03 | Aliases: `actions/dialog-messages` to `actions/edit-delete` | 0 | 159 |
@@ -1735,39 +1734,39 @@ Missing names per Breeze context:
 
 ## D39: Emotes
 
-- [ ] `emotes/drink-beer` (`emotes/22/drink-beer.svg`)
-- [ ] `emotes/drink-martini` (`emotes/22/drink-martini.svg`)
-- [ ] `emotes/face-angel` (`emotes/22/face-angel.svg`)
-- [ ] `emotes/face-angry` (`emotes/22/face-angry.svg`)
-- [ ] `emotes/face-clown` (`emotes/22/face-clown.svg`)
-- [ ] `emotes/face-confused` (`emotes/22/face-confused.svg`)
-- [ ] `emotes/face-cool` (`emotes/22/face-cool.svg`)
-- [ ] `emotes/face-crying` (`emotes/22/face-crying.svg`)
-- [ ] `emotes/face-devilish` (`emotes/22/face-devilish.svg`)
-- [ ] `emotes/face-embarrassed` (`emotes/22/face-embarrassed.svg`)
-- [ ] `emotes/face-glasses` (`emotes/22/face-glasses.svg`)
-- [ ] `emotes/face-hug-left` (`emotes/22/face-hug-left.svg`)
-- [ ] `emotes/face-hug-right` (`emotes/22/face-hug-right.svg`)
-- [ ] `emotes/face-in-love` (`emotes/22/face-in-love.svg`)
-- [ ] `emotes/face-kiss` (`emotes/22/face-kiss.svg`)
-- [ ] `emotes/face-laughing` (`emotes/22/face-laughing.svg`)
-- [ ] `emotes/face-ninja` (`emotes/22/face-ninja.svg`)
-- [ ] `emotes/face-pirate` (`emotes/22/face-pirate.svg`)
-- [ ] `emotes/face-plain` (`emotes/22/face-plain.svg`)
-- [ ] `emotes/face-quiet` (`emotes/22/face-quiet.svg`)
-- [ ] `emotes/face-raspberry` (`emotes/22/face-raspberry.svg`)
-- [ ] `emotes/face-sad` (`emotes/22/face-sad.svg`)
-- [ ] `emotes/face-sick` (`emotes/22/face-sick.svg`)
-- [ ] `emotes/face-sleeping` (`emotes/22/face-sleeping.svg`)
-- [ ] `emotes/face-smile-big` (`emotes/22/face-smile-big.svg`)
-- [ ] `emotes/face-smile-grin` (`emotes/22/face-smile-grin.svg`)
-- [ ] `emotes/face-smirk` (`emotes/22/face-smirk.svg`)
-- [ ] `emotes/face-surprise` (`emotes/22/face-surprise.svg`)
-- [ ] `emotes/face-uncertain` (`emotes/22/face-uncertain.svg`)
-- [ ] `emotes/face-wink` (`emotes/22/face-wink.svg`)
-- [ ] `emotes/face-worried` (`emotes/22/face-worried.svg`)
-- [ ] `emotes/face-yawn` (`emotes/22/face-yawn.svg`)
-- [ ] `emotes/food-cake` (`emotes/22/food-cake.svg`)
+- [x] `emotes/drink-beer` (`emotes/22/drink-beer.svg`)
+- [x] `emotes/drink-martini` (`emotes/22/drink-martini.svg`)
+- [x] `emotes/face-angel` (`emotes/22/face-angel.svg`)
+- [x] `emotes/face-angry` (`emotes/22/face-angry.svg`)
+- [x] `emotes/face-clown` (`emotes/22/face-clown.svg`)
+- [x] `emotes/face-confused` (`emotes/22/face-confused.svg`)
+- [x] `emotes/face-cool` (`emotes/22/face-cool.svg`)
+- [x] `emotes/face-crying` (`emotes/22/face-crying.svg`)
+- [x] `emotes/face-devilish` (`emotes/22/face-devilish.svg`)
+- [x] `emotes/face-embarrassed` (`emotes/22/face-embarrassed.svg`)
+- [x] `emotes/face-glasses` (`emotes/22/face-glasses.svg`)
+- [x] `emotes/face-hug-left` (`emotes/22/face-hug-left.svg`)
+- [x] `emotes/face-hug-right` (`emotes/22/face-hug-right.svg`)
+- [x] `emotes/face-in-love` (`emotes/22/face-in-love.svg`)
+- [x] `emotes/face-kiss` (`emotes/22/face-kiss.svg`)
+- [x] `emotes/face-laughing` (`emotes/22/face-laughing.svg`)
+- [x] `emotes/face-ninja` (`emotes/22/face-ninja.svg`)
+- [x] `emotes/face-pirate` (`emotes/22/face-pirate.svg`)
+- [x] `emotes/face-plain` (`emotes/22/face-plain.svg`)
+- [x] `emotes/face-quiet` (`emotes/22/face-quiet.svg`)
+- [x] `emotes/face-raspberry` (`emotes/22/face-raspberry.svg`)
+- [x] `emotes/face-sad` (`emotes/22/face-sad.svg`)
+- [x] `emotes/face-sick` (`emotes/22/face-sick.svg`)
+- [x] `emotes/face-sleeping` (`emotes/22/face-sleeping.svg`)
+- [x] `emotes/face-smile-big` (`emotes/22/face-smile-big.svg`)
+- [x] `emotes/face-smile-grin` (`emotes/22/face-smile-grin.svg`)
+- [x] `emotes/face-smirk` (`emotes/22/face-smirk.svg`)
+- [x] `emotes/face-surprise` (`emotes/22/face-surprise.svg`)
+- [x] `emotes/face-uncertain` (`emotes/22/face-uncertain.svg`)
+- [x] `emotes/face-wink` (`emotes/22/face-wink.svg`)
+- [x] `emotes/face-worried` (`emotes/22/face-worried.svg`)
+- [x] `emotes/face-yawn` (`emotes/22/face-yawn.svg`)
+- [x] `emotes/food-cake` (`emotes/22/food-cake.svg`)
 
 ## A01: Aliases
 

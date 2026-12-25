@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="face-fy" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffcc" />
+   <stop offset="0.45" style="stop-color:#ffdd33" />
+   <stop offset="1" style="stop-color:#ff9900" />
+  </radialGradient>
+  <radialGradient id="face-fr" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffccb3" />
+   <stop offset="0.45" style="stop-color:#ff6640" />
+   <stop offset="1" style="stop-color:#cc1a00" />
+  </radialGradient>
+  <radialGradient id="face-fg" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#f2ffcc" />
+   <stop offset="0.45" style="stop-color:#a6d973" />
+   <stop offset="1" style="stop-color:#4d9933" />
+  </radialGradient>
+  <radialGradient id="face-fn" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#8080a6" />
+   <stop offset="0.45" style="stop-color:#33334d" />
+   <stop offset="1" style="stop-color:#0d0d1a" />
+  </radialGradient>
+  <linearGradient id="face-yl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="face">
+  <circle cx="6.16" cy="16.585" r="4.811" style="fill:#ff6600;stroke:#802b00;stroke-width:1.2028476000000001" />
+  <circle cx="5.358" cy="23.0" r="4.811" style="fill:#ff6600;stroke:#802b00;stroke-width:1.2028476000000001" />
+  <circle cx="39.84" cy="16.585" r="4.811" style="fill:#ff6600;stroke:#802b00;stroke-width:1.2028476000000001" />
+  <circle cx="40.642" cy="23.0" r="4.811" style="fill:#ff6600;stroke:#802b00;stroke-width:1.2028476000000001" />
+  <circle cx="8.566" cy="10.972" r="4.811" style="fill:#ff6600;stroke:#802b00;stroke-width:1.2028476000000001" />
+  <circle cx="37.434" cy="10.972" r="4.811" style="fill:#ff6600;stroke:#802b00;stroke-width:1.2028476000000001" />
+  <circle cx="23" cy="23" r="18.845" style="fill:url(#face-fy);stroke:#996600;stroke-width:1.7641764800000002" />
+  <path d="M10.972 13.778 C13.377 8.566 18.991 6.561 23.802 6.962" style="fill:none;stroke:#fffff0;stroke-width:2.004746;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M12.575 19.792 Q16.585 12.575 20.594 19.792" style="fill:none;stroke:#4d2a00;stroke-width:2.16512568;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M25.406 19.792 Q29.415 12.575 33.425 19.792" style="fill:none;stroke:#4d2a00;stroke-width:2.16512568;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M10.972 27.009 C14.981 30.217 31.019 30.217 35.028 27.009 C35.028 35.83 29.415 39.038 23.0 39.038 C16.585 39.038 10.972 35.83 10.972 27.009 z" style="fill:#ffffff;stroke:#cc6600;stroke-width:0.8018984;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M14.58 31.019 Q23.0 37.434 31.42 31.019" style="fill:none;stroke:#cc0000;stroke-width:2.16512568;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="23.0" cy="23.802" r="4.41" style="fill:#ff1a1a;stroke:#800000;stroke-width:1.2028476000000001" />
+  <circle cx="21.557" cy="22.198" r="1.203" style="fill:#ffcccc;stroke:none;stroke-width:0" />
+ </g>
+</svg>

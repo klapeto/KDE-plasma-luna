@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="face-fy" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffcc" />
+   <stop offset="0.45" style="stop-color:#ffdd33" />
+   <stop offset="1" style="stop-color:#ff9900" />
+  </radialGradient>
+  <radialGradient id="face-fr" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffccb3" />
+   <stop offset="0.45" style="stop-color:#ff6640" />
+   <stop offset="1" style="stop-color:#cc1a00" />
+  </radialGradient>
+  <radialGradient id="face-fg" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#f2ffcc" />
+   <stop offset="0.45" style="stop-color:#a6d973" />
+   <stop offset="1" style="stop-color:#4d9933" />
+  </radialGradient>
+  <radialGradient id="face-fn" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#8080a6" />
+   <stop offset="0.45" style="stop-color:#33334d" />
+   <stop offset="1" style="stop-color:#0d0d1a" />
+  </radialGradient>
+  <linearGradient id="face-yl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="face">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <circle cx="23" cy="23" r="21.912" style="fill:url(#face-fy);stroke:#996600;stroke-width:2.051" />
+   <rect x="9.2" y="15.333" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+   <rect x="12.267" y="12.267" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+   <rect x="15.333" y="15.333" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+   <rect x="27.6" y="15.333" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+   <rect x="30.667" y="12.267" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+   <rect x="33.733" y="15.333" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+   <rect x="9.2" y="24.533" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+   <rect x="12.267" y="27.6" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+   <rect x="15.333" y="30.667" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+   <rect x="18.4" y="30.667" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+   <rect x="21.467" y="30.667" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+   <rect x="24.533" y="30.667" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+   <rect x="27.6" y="30.667" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+   <rect x="30.667" y="27.6" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+   <rect x="33.733" y="24.533" width="3.067" height="3.067" rx="0" style="fill:#4d2a00;stroke:none;stroke-width:0" />
+  </g>
+ </g>
+</svg>

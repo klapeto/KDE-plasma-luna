@@ -38,6 +38,27 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-26 — emotes (batch D39 of missing-icons.md: 32 icons and 1 alias, new `emotes` context) — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Start D39", the last drawing batch of `instructions/missing-icons.md` (Breeze names missing in Luna), after being told that it needs new `emotes` folders in `index.theme`.
+- **Concept:** the glossy yellow face of `actions/smiley` with a different expression or prop each; red for angry and devilish, green for sick, a dark hood for the ninja. The drinks are a beer mug and a martini glass.
+- **Icons:** emotes/drink-beer, emotes/drink-martini, emotes/face-angel, emotes/face-angry, emotes/face-clown, emotes/face-confused, emotes/face-cool, emotes/face-crying, emotes/face-devilish, emotes/face-embarrassed, emotes/face-glasses, emotes/face-hug-left, emotes/face-hug-right, emotes/face-in-love, emotes/face-kiss, emotes/face-laughing, emotes/face-ninja, emotes/face-pirate, emotes/face-plain, emotes/face-quiet, emotes/face-raspberry, emotes/face-sad, emotes/face-sick, emotes/face-sleeping, emotes/face-smile-big, emotes/face-smile-grin, emotes/face-smirk, emotes/face-surprise, emotes/face-uncertain, emotes/face-wink, emotes/face-worried, emotes/face-yawn.
+- **Based on:** the face of `actions/player/smiley` (batch D06), redrawn with the same disc, colours and eyes. No existing master was edited. From Breeze only the subjects were taken.
+- **SVG:** `icons-svg/emotes/` (new folder), each `<icon>.svg` and `<icon>.16.svg` (64 files). The 16 px faces are drawn on whole pixels.
+- **PNGs:** the 32 icons above (10 sizes each) · Krita AppImage unpacked to a temporary directory by `batch-icons.py render`; `render-icon.sh` and `krita-shadow.py` were unchanged. Shadow navy at all sizes.
+- **Aliases:** emotes/food-cake.png -> actions/view-calendar-birthday.png
+- **Theme files:** `<S>x<S>/emotes` (Context=Emotes) added for all ten sizes to `index.theme` and `index_workaround.theme`, each with the same size settings as `emblems` in that file.
+- **Internal shadows:** none; each icon is one object, and the features are flat parts of the face.
+- **Verification:** `check-icon.py --ai` on 64 SVGs: 0 errors. `--png` on all 33 names, the alias included: 0 errors. Both theme files parse, and every listed directory has its section. A GTK lookup in Luna finds `face-cool` and `food-cake` in `48x48/emotes`. All icons were viewed together before rendering, and at 16, 22, 32 and 48 px after; review sheets were inspected for 6 (`face-hug-left`, `face-sleeping`, `face-devilish`, `face-angel`, `drink-beer`, `face-ninja`):
+  - Silhouette: most faces are plain discs, as smileys are, and are identified by their expression.
+  - Look-alike: `face-sad` and `face-worried` differ by the mouth, `face-smile-grin` and `face-wink` by one eye.
+  - 16 px: weakest are `face-kiss`, `face-quiet`, `face-sad`, `face-worried` and the two hugs.
+  - Colour: Luna yellow, red, green and blue.
+  - Style: matches `smiley`.
+- **Deviations:** `food-cake` links to the birthday cake (`view-calendar-birthday`) instead of a new drawing. `face-laughing` has tears of joy, which Breeze doesn't show.
+- **Open issues:** manual review by the maintainer.
+
 ### 2026-12-26 — other actions, part 2 (batch D38 of missing-icons.md: 26 icons and aliases) — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
