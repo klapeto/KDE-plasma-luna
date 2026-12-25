@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="bolt-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+   <g style="filter:url(#surface-white)"><use xlink:href="#window" /><use xlink:href="#form" /></g>
+  </mask>
   <linearGradient id="window41-linearGradient853">
    <stop id="window41-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
    <stop id="window41-stop851" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
@@ -32,6 +43,9 @@
   <rect x="2.9" y="10" width="1.4" height="1.4" rx="0" style="fill:#009900;stroke:none;stroke-width:0" />
   <rect x="6.6" y="5.4" width="6.2" height="2.2" rx="0" style="fill:#ffffff;stroke:#6699cc;stroke-width:0.6" />
   <rect x="6.6" y="9.6" width="6.2" height="2.2" rx="0" style="fill:#ffffff;stroke:#6699cc;stroke-width:0.6" />
+ </g>
+ <g id="bolt-shadow" mask="url(#bolt-surface)">
+  <use xlink:href="#bolt" transform="translate(0.5,0.4)" style="filter:url(#object-shadow)" />
  </g>
  <g id="bolt">
   <g transform="translate(11.1743,10.0000) scale(0.90799,0.90799) translate(-10.8000,-9.5067)">

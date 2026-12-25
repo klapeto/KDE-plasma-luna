@@ -186,6 +186,9 @@ find icons-svg -iname '*<keyword>*'
      lines, menu rows, bars that are part of the window.
    - **At 16 px, leave it out** when several small objects sit close
      together. It only makes them muddy.
+   - **Match the family.** If the maintainer's own icons of the same family
+     have no such shadow (batteries, `folder-music`, signal bars), leave it
+     out of the generated siblings too, or ask.
    - **How:** `cast_shadow()` in `icon_parts.py`, with the object's group.
      By hand in Inkscape: duplicate, fill black, move, blur, clip. Never use
      an `feOffset` filter (6.1).
@@ -194,8 +197,9 @@ find icons-svg -iname '*<keyword>*'
      coloured surface, but it is invisible on white and leaves dark stains on
      saturated colours, so don't use it on Luna's window.
 
-   Icons made before this rule (2026-12-25) may lack it. Add it when you
-   change them for another reason, not on your own initiative.
+   The generated icons made before this rule were checked on 2026-12-26 and
+   265 were corrected. Others may still lack it: add it when you change them
+   for another reason, not on your own initiative.
 
 ### 5.1 Colour
 

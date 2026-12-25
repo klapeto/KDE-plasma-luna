@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="brush-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#clipboard" /></g>
+  </mask>
   <linearGradient id="clipboard31-linearGradient4379">
    <stop id="clipboard31-stop4375" offset="0" style="stop-color:#d2d6dd;stop-opacity:1" />
    <stop style="stop-color:#ffffff;stop-opacity:1" offset="0.5" id="clipboard31-stop4383" />
@@ -122,6 +133,9 @@
     <path id="clipboard31-path4355-7" d="m 29.067709,0.50000001 c 0,0 0.5,3.49999999 -1.5,3.49999999 -2,0 -2,3.9999997 0,3.9999997 h 16 c 2,0 2,-3.9999997 0,-4.0000021 -2,2.4e-6 -1.5,-3.49999759 -1.5,-3.49999759 z" style="fill:url(#clipboard31-linearGradient1593);fill-opacity:1;stroke:#818ca0;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
    </g>
   </g>
+ </g>
+ <g id="brush-shadow" mask="url(#brush-surface)">
+  <use xlink:href="#brush" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="brush">
   <g transform="translate(29.0000,33.6825) scale(0.13980,0.13980) translate(-121.6000,-128.2133)">

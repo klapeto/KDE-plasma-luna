@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="godot-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#page" /></g>
+  </mask>
   <linearGradient id="page27-linearGradient111966">
    <stop style="stop-color:#8a91ba;stop-opacity:1" offset="0" id="page27-stop111962" />
    <stop style="stop-color:#5e5e91;stop-opacity:1" offset="1" id="page27-stop111964" />
@@ -77,6 +88,9 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="godot-shadow" mask="url(#godot-surface)">
+  <use xlink:href="#godot" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="godot">
   <g transform="translate(23.1000,27.5000) scale(0.99852,0.99852) translate(-30.4800,-13.6400)">

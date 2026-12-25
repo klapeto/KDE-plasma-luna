@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="scanner-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#picture-page" /></g>
+  </mask>
   <linearGradient id="picture-page82-linearGradient861">
    <stop style="stop-color:#99ccff;stop-opacity:1;" offset="0" id="picture-page82-stop857" />
    <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="picture-page82-stop859" />
@@ -145,6 +156,9 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="scanner-shadow" mask="url(#scanner-surface)">
+  <use xlink:href="#scanner" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="scanner">
   <g transform="translate(30.0000,34.8345) scale(0.71942,0.71942) translate(-22.9600,-30.4800)">

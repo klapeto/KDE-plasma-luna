@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="reply-arrow-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+   <g style="filter:url(#surface-white)"><use xlink:href="#template-window" /></g>
+  </mask>
   <linearGradient xlink:href="#template-window116-linearGradient3813" id="template-window116-linearGradient1119" gradientUnits="userSpaceOnUse" x1="-94.14949" y1="7.382513" x2="-94.14949" y2="1.2452079" gradientTransform="matrix(0.32587593,0,0,0.32587593,50.248761,1.5942167)" />
   <linearGradient id="template-window116-linearGradient3813">
    <stop style="stop-color:#003399;stop-opacity:1" offset="0" id="template-window116-stop3809" />
@@ -25,6 +36,9 @@
     <path id="template-window116-rect162598-0-5-3" style="fill:#99ccff;fill-rule:evenodd;stroke-width:0.428294;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" d="m 20.567709,2.5 h 1 L 21.566759,3.5009847 20.567709,3.5 Z" />
    </g>
   </g>
+ </g>
+ <g id="reply-arrow-shadow" mask="url(#reply-arrow-surface)">
+  <use xlink:href="#reply-arrow" transform="translate(0.5,0.4)" style="filter:url(#object-shadow)" />
  </g>
  <g id="reply-arrow">
   <g transform="translate(4.5000,10.8600) scale(0.37500,0.37500) translate(-12.0000,-34.4800)">

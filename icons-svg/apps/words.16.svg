@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="fountain-pen-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+   <g style="filter:url(#surface-white)"><use xlink:href="#page" /></g>
+  </mask>
   <linearGradient id="page30-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page30-stop33214" />
    <stop style="stop-color:#aab3f5;stop-opacity:1" offset="1" id="page30-stop33216" />
@@ -78,6 +89,9 @@
     <path id="page30-path908-36-2-7-7-9" d="m 17.067709,11.5 h 7" style="fill:none;stroke:url(#page30-linearGradient1218);stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
    </g>
   </g>
+ </g>
+ <g id="fountain-pen-shadow" mask="url(#fountain-pen-surface)">
+  <use xlink:href="#fountain-pen" transform="translate(0.5,0.4)" style="filter:url(#object-shadow)" />
  </g>
  <g id="fountain-pen">
   <g transform="translate(0.150,0.150) scale(0.31957)">

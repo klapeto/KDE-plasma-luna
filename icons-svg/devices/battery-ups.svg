@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
 <defs>
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="bolt-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#case" /></g>
+  </mask>
     <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="p1-gradient3-2-4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,0.00550385,0.02404313,0,36.603919,5.9383667)">
       <stop stop-color="#9999cc" offset="0.0" />
       <stop stop-color="#ffffff" offset="1.0" />
@@ -67,6 +78,9 @@
       </g>
     </g>
   </g>
+ <g id="bolt-shadow" mask="url(#bolt-surface)">
+  <use xlink:href="#bolt" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
   <g id="bolt" transform="matrix(1.12,0.246,0,1.12,4.6,9.5)">
     <path d="M 6.5,0 L 0,9.5 H 4.2 L 2.6,17 L 10,6.8 H 5.6 L 8.6,0 Z" fill="url(#b-bolt)" stroke="#996600" stroke-width="0.893" stroke-linejoin="round" />
   </g>

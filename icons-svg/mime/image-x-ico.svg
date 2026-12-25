@@ -1,7 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="folder-large-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#page" /></g>
+  </mask>
+  <mask id="folder-medium-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#page" /><use xlink:href="#folder-large" /></g>
+  </mask>
+  <mask id="folder-small-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#page" /><use xlink:href="#folder-large" /><use xlink:href="#folder-medium" /></g>
+  </mask>
   <linearGradient id="page76-linearGradient111966">
    <stop style="stop-color:#8a91ba;stop-opacity:1" offset="0" id="page76-stop111962" />
    <stop style="stop-color:#5e5e91;stop-opacity:1" offset="1" id="page76-stop111964" />
@@ -139,6 +156,9 @@
    </g>
   </g>
  </g>
+ <g id="folder-large-shadow" mask="url(#folder-large-surface)">
+  <use xlink:href="#folder-large" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
  <g id="folder-large">
   <g transform="translate(18.0000,21.0000) scale(0.45147,0.45147) translate(-22.6800,-24.4800)">
    <g id="folder-large71-layer1" transform="translate(-12.567709)">
@@ -155,6 +175,9 @@
    </g>
   </g>
  </g>
+ <g id="folder-medium-shadow" mask="url(#folder-medium-surface)">
+  <use xlink:href="#folder-medium" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
  <g id="folder-medium">
   <g transform="translate(31.8000,21.8000) scale(0.27088,0.27088) translate(-22.6800,-24.4800)">
    <g id="folder-medium72-layer1" transform="translate(-12.567709)">
@@ -170,6 +193,9 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="folder-small-shadow" mask="url(#folder-small-surface)">
+  <use xlink:href="#folder-small" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="folder-small">
   <g transform="translate(23.0000,35.0000) scale(0.16930,0.16930) translate(-22.6800,-24.4800)">

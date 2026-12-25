@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
 <defs>
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="click-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#page" /></g>
+  </mask>
+  <mask id="cursor-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#page" /><use xlink:href="#click" /></g>
+  </mask>
 <linearGradient id="p1-linearGradient861">
       <stop style="stop-color:#99ccff;stop-opacity:1;" offset="0" id="p1-stop857" />
       <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="p1-stop859" />
@@ -83,6 +97,9 @@
     </g>
     </g>
 </g>
+ <g id="click-shadow" mask="url(#click-surface)">
+  <use xlink:href="#click" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
 <g id="click" transform="matrix(0.19167,0,0,0.19167,-1.0222,0.0000)">
 <g id="p2-layer1" transform="translate(-12.567709)">
     <g transform="matrix(3.6363765,0,0,3.6363765,10.170307,38.348336)" id="p2-g1462">
@@ -97,6 +114,9 @@
     </g>
   </g>
 </g>
+ <g id="cursor-shadow" mask="url(#cursor-surface)">
+  <use xlink:href="#cursor" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
 <g id="cursor" transform="matrix(0.19167,0,0,0.19167,-1.0222,0.0000)">
 <g id="p3-layer1" transform="translate(-12.567709)">
     <path id="p3-path1298" d="m 104.96224,76.53029 c 12.7887,6.954421 78.01721,54.8467 98.18216,69.09116 -8.67238,-0.27018 -21.77952,2.30557 -30.9092,7.62107 l 29.09101,36.01544 -18.18189,16.3637 -30.90919,-40.00015 c -8.91479,6.71297 -13.26171,15.1302 -16.25308,25.6212 -3.72877,-14.11414 -27.78838,-98.430693 -31.01981,-114.71242 z" style="opacity:1;fill:url(#p3-linearGradient1306);fill-opacity:1;stroke:#7075ad;stroke-width:3.63637;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:5;stroke-dasharray:none;stroke-opacity:1" />

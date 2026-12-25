@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="person-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#fields" /></g>
+  </mask>
   <radialGradient spreadMethod="pad" r="819.20001" id="person49-gradient0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.0208,0,0,0.0208,11.718027,21.957457)" cy="0" cx="0">
    <stop id="person49-stop51" stop-color="#ccffcc" offset="0.0" />
    <stop id="person49-stop53" stop-color="#009900" offset="1.0" />
@@ -42,6 +53,9 @@
   <path d="M6 11.5 H20" style="fill:none;stroke:#000000;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
   <circle cx="8.5" cy="34.5" r="2.5" style="fill:#000000;stroke:none;stroke-width:0" />
   <circle cx="16.5" cy="34.5" r="2.5" style="fill:#000000;stroke:none;stroke-width:0" />
+ </g>
+ <g id="person-shadow" mask="url(#person-surface)">
+  <use xlink:href="#person" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="person">
   <g transform="translate(33.0000,28.1051) scale(0.79462,0.79462) translate(-23.6400,-22.5200)">

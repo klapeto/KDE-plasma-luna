@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="envelope-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#tray-back" /></g>
+  </mask>
+  <mask id="arrow-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#tray-back" /><use xlink:href="#envelope" /></g>
+  </mask>
   <linearGradient id="tf" x1="0" y1="0" x2="1" y2="1">
    <stop offset="0" style="stop-color:#ccccff;stop-opacity:1" />
    <stop offset="0.5" style="stop-color:#9999cc;stop-opacity:1" />
@@ -32,6 +46,9 @@
  <g id="tray-back">
   <path d="M10.5 21.5 L45.5 17.6 V28 L36.5 27 L.7 31.6 z" style="fill:url(#ti);stroke:#333366;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
  </g>
+ <g id="envelope-shadow" mask="url(#envelope-surface)">
+  <use xlink:href="#envelope" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
  <g id="envelope">
   <g transform="translate(23.5000,20.3374) scale(0.56522) translate(-23.0000,-23.0000)">
    <g id="envelope148-envelope" transform="matrix(1.00000,0,0,1.00000,0,0)">
@@ -40,6 +57,9 @@
     <path d="M1.5,7.5 H44.5 L25,26.5 Q23,28 21,26.5 Z" fill="url(#envelope148-e2)" stroke="#cc8020" stroke-width="1.0" stroke-linejoin="round" />
    </g>
   </g>
+ </g>
+ <g id="arrow-shadow" mask="url(#arrow-surface)">
+  <use xlink:href="#arrow" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="arrow">
   <path d="M23.2 19.5 L32.7 10.05 H27.799999999999997 V0.6 H18.6 V10.05 H13.7 z" style="fill:url(#ar);stroke:#006600;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />

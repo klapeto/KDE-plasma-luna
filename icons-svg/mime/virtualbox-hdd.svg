@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="disk-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#page" /></g>
+  </mask>
+  <mask id="cube-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#page" /><use xlink:href="#disk" /></g>
+  </mask>
   <linearGradient id="page59-linearGradient111966">
    <stop style="stop-color:#8a91ba;stop-opacity:1" offset="0" id="page59-stop111962" />
    <stop style="stop-color:#5e5e91;stop-opacity:1" offset="1" id="page59-stop111964" />
@@ -116,6 +130,9 @@
    </g>
   </g>
  </g>
+ <g id="disk-shadow" mask="url(#disk-surface)">
+  <use xlink:href="#disk" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
  <g id="disk">
   <g transform="translate(18.1000,22.0000) scale(0.60376,0.60376) translate(-23.5600,-23.2800)">
    <g id="disk61-layer1" transform="translate(-12.567709)">
@@ -143,6 +160,9 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="cube-shadow" mask="url(#cube-surface)">
+  <use xlink:href="#cube" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="cube">
   <g transform="translate(24,23)">

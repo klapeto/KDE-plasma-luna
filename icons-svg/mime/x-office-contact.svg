@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="card-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#page" /></g>
+  </mask>
+  <mask id="person-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#page" /><use xlink:href="#card" /></g>
+  </mask>
   <linearGradient id="page95-linearGradient111966">
    <stop style="stop-color:#8a91ba;stop-opacity:1" offset="0" id="page95-stop111962" />
    <stop style="stop-color:#5e5e91;stop-opacity:1" offset="1" id="page95-stop111964" />
@@ -110,9 +124,15 @@
    </g>
   </g>
  </g>
+ <g id="card-shadow" mask="url(#card-surface)">
+  <use xlink:href="#card" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
  <g id="card">
   <rect x="9.4" y="16.4" width="27.4" height="21" rx="1.5" style="fill:url(#e);stroke:#806640;stroke-width:1.3" />
   <path d="M25.6 22 H34 M25.6 26.4 H34 M25.6 30.8 H31" style="fill:none;stroke:#4d88cc;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
+ </g>
+ <g id="person-shadow" mask="url(#person-surface)">
+  <use xlink:href="#person" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="person">
   <g transform="translate(17.7000,26.7000) scale(0.36856,0.36856) translate(-23.6400,-22.5200)">

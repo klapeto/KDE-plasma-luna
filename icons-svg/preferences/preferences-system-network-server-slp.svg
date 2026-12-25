@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
 <defs>
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="gears-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#server" /></g>
+  </mask>
 <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="p1-gradient3-2-4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,0.00550385,0.02404313,0,36.603919,5.9383667)">
       <stop id="p1-stop68-6-9" stop-color="#9999cc" offset="0.0" />
       <stop id="p1-stop70-1-5" stop-color="#ffffff" offset="1.0" />
@@ -71,6 +82,9 @@
     </g>
   </g>
 </g>
+ <g id="gears-shadow" mask="url(#gears-surface)">
+  <use xlink:href="#gears" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
 <g id="gears" transform="matrix(0.57778,0,0,0.57778,20.1444,20.0000)">
 <g id="p2-layer1" transform="translate(-12.567709)">
     <g id="p2-g1" transform="matrix(1.594114,0,0,1.594114,-20.405967,-13.468136)">

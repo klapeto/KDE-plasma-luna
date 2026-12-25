@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="arrow-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#window" /><use xlink:href="#sidebar" /></g>
+  </mask>
   <linearGradient id="window35-linearGradient853">
    <stop id="window35-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
    <stop id="window35-stop851" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
@@ -33,6 +44,9 @@
   <rect x="3.2" y="11.6" width="13" height="28.6" style="fill:url(#s);stroke:none" />
   <path d="M16.8 11.5 V40.3" style="fill:none;stroke:#006acf;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
   <path d="M6 17 H13.5 M6 22.5 H13.5 M6 28 H13.5 M6 33.5 H13.5" style="fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="arrow-shadow" mask="url(#arrow-surface)">
+  <use xlink:href="#arrow" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="arrow">
   <g transform="rotate(90 30.3 26)">

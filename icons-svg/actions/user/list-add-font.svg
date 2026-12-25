@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="plus-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#font-file" /></g>
+  </mask>
   <linearGradient id="font-file109-linearGradient26">
    <stop style="stop-color:#afafaf;stop-opacity:1" offset="0" id="font-file109-stop25" />
    <stop style="stop-color:#8f8f8f;stop-opacity:1" offset="1" id="font-file109-stop26" />
@@ -81,6 +92,9 @@
    <path style="font-weight:bold;font-size:26.7059px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Bold';text-align:center;letter-spacing:0px;text-anchor:middle;fill:url(#font-file109-radialGradient24-3);fill-rule:evenodd;stroke-width:1.04327;stroke-linecap:round" d="m 27.079301,11.01897 v 4.785676 h -0.469439 q -0.41728,-1.656079 -0.92584,-2.373278 -0.508559,-0.730239 -1.395279,-1.160559 -0.495519,-0.23472 -1.734318,-0.23472 h -1.317039 v 13.63983 q 0,1.356159 0.143439,1.695199 0.15648,0.339039 0.5868,0.599839 0.44336,0.24776 1.199679,0.24776 h 0.5868 v 0.48248 h -9.258393 v -0.48248 h 0.586799 q 0.76936,0 1.238799,-0.27384 0.33904,-0.18256 0.53464,-0.625919 0.14344,-0.31296 0.14344,-1.643039 V 12.036089 H 15.72147 q -1.786479,0 -2.594958,0.756319 -1.13448,1.05624 -1.434399,3.012238 h -0.49552 V 11.01897 Z" id="font-file109-text31-5" aria-label="T" />
    <path style="font-weight:bold;font-size:26.7059px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Bold';text-align:center;letter-spacing:0px;text-anchor:middle;fill:url(#font-file109-radialGradient24);fill-rule:evenodd;stroke-width:1.04327;stroke-linecap:round" d="m 35.028032,18.051622 v 4.785676 h -0.46944 q -0.41728,-1.656079 -0.925839,-2.373278 -0.50856,-0.73024 -1.395279,-1.160559 -0.49552,-0.23472 -1.734319,-0.23472 h -1.317039 v 13.63983 q 0,1.356159 0.14344,1.695199 0.15648,0.339039 0.586799,0.599839 0.44336,0.24776 1.19968,0.24776 h 0.586799 v 0.48248 h -9.258393 v -0.48248 h 0.5868 q 0.769359,0 1.238799,-0.27384 0.339039,-0.18256 0.534639,-0.625919 0.14344,-0.31296 0.14344,-1.643039 V 19.068741 H 23.6702 q -1.786479,0 -2.594958,0.756319 -1.134479,1.05624 -1.434399,3.012238 h -0.49552 v -4.785676 z" id="font-file109-text31" aria-label="T" />
   </g>
+ </g>
+ <g id="plus-shadow" mask="url(#plus-surface)">
+  <use xlink:href="#plus" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="plus">
   <g transform="translate(34.0000,34.0000) scale(0.60000,0.60000) translate(-24.0000,-24.0000)">

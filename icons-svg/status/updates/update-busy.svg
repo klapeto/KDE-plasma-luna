@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
 <defs>
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="badge-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#updates-2" /></g>
+  </mask>
     <linearGradient id="p1-linearGradient4962-0" x1="159.87" x2="100.46" y1="57.84" y2="40.804" gradientTransform="matrix(1 0 0 .95766 13.927 .77576)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#7ec400" offset="0" />
       <stop stop-color="#a6fe0a" offset=".333" />
@@ -244,6 +255,9 @@
       </g>
     </g>
   </g>
+ <g id="badge-shadow" mask="url(#badge-surface)">
+  <use xlink:href="#badge" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
   <g id="badge" transform="matrix(0.50000,0,0,0.50000,25.9978,23.0000)">
     <g id="p2-layer1" transform="translate(-12.567709)">
       <g transform="matrix(0.2992156,0,0,0.2992156,-4.5815403,-15.584833)" id="p2-g1103" style="fill:#009900">

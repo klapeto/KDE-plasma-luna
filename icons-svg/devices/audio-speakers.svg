@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
 <defs>
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="speaker-left-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#speaker-right" /></g>
+  </mask>
     <linearGradient id="top" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#ffffff" />
       <stop offset="1" stop-color="#dddde6" />
@@ -39,6 +50,9 @@
     <ellipse rx="1.61" ry="1.81" fill="#aaaaaa" transform="matrix(1,-0.140,0,1,37.00,25.31)" />
     <ellipse rx="0.90" ry="0.90" fill="#66cc33" transform="matrix(1,-0.185,0,1,43.12,33.32)" />
   </g>
+ <g id="speaker-left-shadow" mask="url(#speaker-left-surface)">
+  <use xlink:href="#speaker-left" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
   <g id="speaker-left" transform="matrix(1.00000,0,0,1.00000,0,0)">
     <path d="M 0.50,8.23 Q 0.50,6.79 1.94,6.71 L 18.40,5.76 Q 19.84,5.67 21.16,6.25 L 22.28,6.74 Q 23.60,7.32 23.60,8.76 L 23.60,40.15 Q 23.60,41.59 22.19,41.88 L 6.61,45.11 Q 5.20,45.40 3.97,44.66 L 1.73,43.32 Q 0.50,42.58 0.50,41.14 Z" fill="url(#top)" stroke="#333366" stroke-width="1.000" stroke-linejoin="round" stroke-linecap="round" />
     <path d="M 0.50,7.87 Q 0.50,6.79 1.53,7.10 L 5.20,8.20 L 5.20,44.68 Q 5.20,45.40 4.58,45.03 L 1.43,43.14 Q 0.50,42.58 0.50,41.50 Z" fill="url(#violets)" />

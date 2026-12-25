@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="pencil-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#gallows-sheet" /></g>
+  </mask>
   <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
    <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
    <stop offset="1" style="stop-color:#d9e6f2;stop-opacity:1" />
@@ -34,6 +45,9 @@
   <circle cx="25" cy="14.4" r="3.4" style="fill:none;stroke:#003399;stroke-width:1.6" />
   <path d="M25 18 V26 M20.6 20.4 H29.4 M25 26 L21.6 31 M25 26 L28.4 31" style="fill:none;stroke:#003399;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
   <path d="M6 40.6 H11 M14 40.6 H19 M22 40.6 H27" style="fill:none;stroke:#333333;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="pencil-shadow" mask="url(#pencil-surface)">
+  <use xlink:href="#pencil" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="pencil">
   <g transform="translate(34.0000,33.9519) scale(0.60120,0.60120) translate(-23.9600,-24.0400)">

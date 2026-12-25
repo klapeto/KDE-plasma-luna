@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="gear-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#people" /></g>
+  </mask>
   <radialGradient spreadMethod="pad" r="819.20001" id="people55-gradient0-0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.0208,0,0,0.0208,45.647671,27.19883)" cy="0" cx="0">
    <stop id="people55-stop46-6" stop-color="#ccffcc" offset="0.0" />
    <stop id="people55-stop48-3" stop-color="#009900" offset="1.0" />
@@ -104,6 +115,9 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="gear-shadow" mask="url(#gear-surface)">
+  <use xlink:href="#gear" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="gear">
   <g transform="translate(34.3623,33.0000) scale(0.57726,0.57726) translate(-24.0000,-22.5200)">

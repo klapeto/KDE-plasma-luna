@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="envelope-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#template-window" /></g>
+  </mask>
+  <mask id="forward-arrow-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#template-window" /><use xlink:href="#envelope" /></g>
+  </mask>
   <linearGradient xlink:href="#template-window118-linearGradient3813" id="template-window118-linearGradient1119" gradientUnits="userSpaceOnUse" x1="-94.678711" y1="6.9935207" x2="-94.678711" y2="1.9904153" gradientTransform="matrix(0.99937929,0,0,0.99937929,126.68765,5.0108201)" />
   <linearGradient id="template-window118-linearGradient3813">
    <stop style="stop-color:#003399;stop-opacity:1" offset="0" id="template-window118-stop3809" />
@@ -35,6 +49,9 @@
    </g>
   </g>
  </g>
+ <g id="envelope-shadow" mask="url(#envelope-surface)">
+  <use xlink:href="#envelope" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
  <g id="envelope">
   <g transform="translate(21.0000,19.5000) scale(0.47826,0.47826) translate(-23.0000,-23.0000)">
    <g id="envelope119-envelope" transform="matrix(1.00000,0,0,1.00000,0,0)">
@@ -43,6 +60,9 @@
     <path d="M1.5,7.5 H44.5 L25,26.5 Q23,28 21,26.5 Z" fill="url(#envelope119-e2)" stroke="#cc8020" stroke-width="1.0" stroke-linejoin="round" />
    </g>
   </g>
+ </g>
+ <g id="forward-arrow-shadow" mask="url(#forward-arrow-surface)">
+  <use xlink:href="#forward-arrow" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="forward-arrow">
   <g transform="translate(33.5000,34.5000) scale(-1.04167,1.04167) translate(-12.0000,-34.4800)">

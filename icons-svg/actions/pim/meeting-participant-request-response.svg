@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="balloon-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#person" /></g>
+  </mask>
   <radialGradient spreadMethod="pad" r="819.20001" id="person41-gradient0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.0208,0,0,0.0208,11.718027,21.957457)" cy="0" cx="0">
    <stop id="person41-stop51" stop-color="#ccffcc" offset="0.0" />
    <stop id="person41-stop53" stop-color="#009900" offset="1.0" />
@@ -55,6 +66,9 @@
     <path style="fill:url(#person41-gradient5);fill-rule:evenodd;stroke:none" id="person41-path24" d="m 10.818027,7.757457 2.5,-1.05 q 1.65,-0.8 3.55,-0.8 4.25,0 5.15,3.75 0.5,-3.3 -2.8,-4.7 -3.6,-1.55 -6.15,-0.4 l -1.75,1.05 q -0.95,0.65 -1.4499995,0.75 -1.4,0.35 -2.1,0 l -0.4,-0.3 -0.3,-0.15 q 0,-0.75 -0.4,-0.1 -0.4,0.7 -0.05,1 0.6,0.5 1.9,0.8 l 2.2999995,0.15" />
    </g>
   </g>
+ </g>
+ <g id="balloon-shadow" mask="url(#balloon-surface)">
+  <use xlink:href="#balloon" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="balloon">
   <path d="M18 1 H42 Q45.2 1 45.2 4.2 V14.8 Q45.2 18 42 18 H29 L22.4 24.6 V18 H18 Q14.8 18 14.8 14.8 V4.2 Q14.8 1 18 1 z" style="fill:url(#a);stroke:#0066cc;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />

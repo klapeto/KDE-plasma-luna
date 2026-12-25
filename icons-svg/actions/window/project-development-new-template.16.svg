@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="new-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+   <g style="filter:url(#surface-white)"><use xlink:href="#window" /><use xlink:href="#code" /></g>
+  </mask>
   <linearGradient id="window126-linearGradient853">
    <stop id="window126-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
    <stop id="window126-stop851" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
@@ -22,6 +33,9 @@
  </g>
  <g id="code">
   <path d="M4.6 6 L2.4 8.5 L4.6 11 M7.6 6 L6 11 M9 6 L11.2 8.5 L9 11" style="fill:none;stroke:#003399;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="new-shadow" mask="url(#new-surface)">
+  <use xlink:href="#new" transform="translate(0.5,0.4)" style="filter:url(#object-shadow)" />
  </g>
  <g id="new">
   <g transform="translate(10.9000,10.9000) scale(0.18206,0.18206) translate(-22.5200,-22.5200)">

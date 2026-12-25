@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="update-arrow-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+   <g style="filter:url(#surface-white)"><use xlink:href="#plate" /></g>
+  </mask>
   <linearGradient id="plate62-linearGradient1128">
    <stop style="stop-color:#a4d9a4;stop-opacity:1" offset="0" id="plate62-stop1124" />
    <stop style="stop-color:#a4d9a4;stop-opacity:0" offset="1" id="plate62-stop1126" />
@@ -93,6 +104,9 @@
     <path style="opacity:1;fill:none;stroke:#fcfcfc;stroke-width:2.8125;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 25.141249,35.42646 6.36396,-6.36396" id="plate62-path1128-3-7-5-3-5-6" />
    </g>
   </g>
+ </g>
+ <g id="update-arrow-shadow" mask="url(#update-arrow-surface)">
+  <use xlink:href="#update-arrow" transform="translate(0.5,0.4)" style="filter:url(#object-shadow)" />
  </g>
  <g id="update-arrow">
   <g transform="translate(10.4000,10.9298) scale(0.63071,0.63071) translate(-7.5067,-7.4400)">

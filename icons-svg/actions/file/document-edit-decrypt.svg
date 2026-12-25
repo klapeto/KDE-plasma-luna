@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="padlock-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#document" /></g>
+  </mask>
   <linearGradient xlink:href="#document11-linearGradient861" id="document11-linearGradient1832" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.8634903,0,0,3.8634903,-389.1189,-322.7853)" x1="110.94085" y1="94.871544" x2="102.62605" y2="83.838333" />
   <linearGradient id="document11-linearGradient861">
    <stop style="stop-color:#99ccff;stop-opacity:1;" offset="0" id="document11-stop857" />
@@ -142,6 +153,9 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="padlock-shadow" mask="url(#padlock-surface)">
+  <use xlink:href="#padlock" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="padlock">
   <g transform="translate(37.4087,33.0000) scale(0.56522,0.56522) translate(-24.0000,-23.0000)">

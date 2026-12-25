@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="document-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#template" /></g>
+  </mask>
+  <mask id="new-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#template" /><use xlink:href="#document" /></g>
+  </mask>
   <linearGradient id="template27-a" x1="0" y1="0" x2="1" y2="1">
    <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
    <stop offset="1" style="stop-color:#d6e9ff;stop-opacity:1" />
@@ -76,6 +90,9 @@
    <path d="M66 3 V25 H88" style="fill:none;stroke:#0066cc;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
   </g>
  </g>
+ <g id="document-shadow" mask="url(#document-surface)">
+  <use xlink:href="#document" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
  <g id="document">
   <g transform="translate(14.7815,27.0000) scale(0.84369,0.84369) translate(-23.5200,-22.5200)">
    <g transform="translate(-12.567709)" id="document29-layer1">
@@ -104,6 +121,9 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="new-shadow" mask="url(#new-surface)">
+  <use xlink:href="#new" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="new">
   <g transform="translate(31.0000,10.0000) scale(0.44405,0.44405) translate(-22.5200,-22.5200)">

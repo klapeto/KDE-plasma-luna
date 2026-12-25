@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="arrow-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#globe" /></g>
+  </mask>
   <linearGradient id="globe147-linearGradient112945">
    <stop style="stop-color:#c1fabb;stop-opacity:1" offset="0" id="globe147-stop112941" />
    <stop style="stop-color:#6ccf3b;stop-opacity:1" offset="0.28949517" id="globe147-stop133158" />
@@ -46,6 +57,9 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="arrow-shadow" mask="url(#arrow-surface)">
+  <use xlink:href="#arrow" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="arrow">
   <g transform="translate(13.8248,33.0000) scale(-0.18410,0.18410) translate(-171.9467,-176.8533)">

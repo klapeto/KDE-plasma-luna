@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="smiley-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+   <g style="filter:url(#surface-white)"><use xlink:href="#balloon" /></g>
+  </mask>
   <linearGradient id="h" x1="0" y1="0" x2="0" y2="1">
    <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
    <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
@@ -16,6 +27,9 @@
   <g transform="translate(0.15,0.15) scale(0.31957)">
    <path d="M6 1.4 H40 Q45 1.4 45 6.4 V30.4 Q45 35.4 40 35.4 H19 L9 44.4 V35.4 H6 Q1 35.4 1 30.4 V6.4 Q1 1.4 6 1.4 z" style="fill:url(#h);stroke:#003399;stroke-width:2.850;stroke-linejoin:round;stroke-linecap:round" />
   </g>
+ </g>
+ <g id="smiley-shadow" mask="url(#smiley-surface)">
+  <use xlink:href="#smiley" transform="translate(0.5,0.4)" style="filter:url(#object-shadow)" />
  </g>
  <g id="smiley">
   <g transform="translate(7.5000,5.9000) scale(0.57384,0.57384) translate(-7.4933,-7.4933)">

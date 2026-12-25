@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="cross-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#newspaper" /></g>
+  </mask>
   <linearGradient id="b" x1="0" y1="0" x2="0.8" y2="1">
    <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
    <stop offset="0.45" style="stop-color:#2da8ff;stop-opacity:1" />
@@ -20,6 +31,9 @@
    <rect x="12" y="19" width="13" height="11" rx="0" style="fill:url(#b);stroke:#003399;stroke-width:1" />
    <path d="M28 20 H41 M28 24.6 H41 M28 29.2 H41 M12 34.4 H41 M12 39 H36" style="fill:none;stroke:#666680;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
   </g>
+ </g>
+ <g id="cross-shadow" mask="url(#cross-surface)">
+  <use xlink:href="#cross" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="cross">
   <g transform="translate(34.0870,34.0000) scale(0.10190,0.10190) translate(-122.8800,-125.0133)">

@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="new-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#clipboard" /></g>
+  </mask>
   <linearGradient id="clipboard35-linearGradient4379">
    <stop id="clipboard35-stop4375" offset="0" style="stop-color:#d2d6dd;stop-opacity:1" />
    <stop style="stop-color:#ffffff;stop-opacity:1" offset="0.5" id="clipboard35-stop4383" />
@@ -124,6 +135,9 @@
     <path style="fill:none;stroke:url(#clipboard35-linearGradient6);stroke-width:1.25;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 34.567709,38.5 h 17" id="clipboard35-path908-36-2-5-2-8" />
    </g>
   </g>
+ </g>
+ <g id="new-shadow" mask="url(#new-surface)">
+  <use xlink:href="#new" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="new">
   <g transform="translate(35.0000,11.0000) scale(0.48845,0.48845) translate(-22.5200,-22.5200)">

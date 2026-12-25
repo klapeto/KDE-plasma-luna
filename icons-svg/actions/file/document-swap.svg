@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="arrow-right-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#document" /></g>
+  </mask>
+  <mask id="arrow-left-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#document" /><use xlink:href="#arrow-right" /></g>
+  </mask>
   <linearGradient xlink:href="#document61-linearGradient861" id="document61-linearGradient1832" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.8634903,0,0,3.8634903,-389.1189,-322.7853)" x1="110.94085" y1="94.871544" x2="102.62605" y2="83.838333" />
   <linearGradient id="document61-linearGradient861">
    <stop style="stop-color:#99ccff;stop-opacity:1;" offset="0" id="document61-stop857" />
@@ -105,10 +119,16 @@
    </g>
   </g>
  </g>
+ <g id="arrow-right-shadow" mask="url(#arrow-right-surface)">
+  <use xlink:href="#arrow-right" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
  <g id="arrow-right">
   <g transform="translate(37.2889,17.0000) scale(0.17778,0.17778) translate(-50.0000,-50.0000)">
    <path d="M4 34 H54 V8 L96 50 L54 92 V66 H4 z" style="fill:url(#arrow-right63-g);stroke:#006600;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
   </g>
+ </g>
+ <g id="arrow-left-shadow" mask="url(#arrow-left-surface)">
+  <use xlink:href="#arrow-left" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="arrow-left">
   <g transform="translate(8.7111,32.0000) scale(-0.17778,0.17778) translate(-50.0000,-50.0000)">

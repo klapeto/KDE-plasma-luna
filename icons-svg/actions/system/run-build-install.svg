@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="install-arrow-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#build" /></g>
+  </mask>
   <linearGradient id="build29-linearGradient2">
    <stop style="stop-color:#0099ff;stop-opacity:1" offset="0" id="build29-stop1" />
    <stop style="stop-color:#0066cc;stop-opacity:1" offset="1" id="build29-stop2" />
@@ -40,6 +51,9 @@
     <path id="build29-path1407-9-7" style="fill:url(#build29-linearGradient5);fill-opacity:1;stroke:none;stroke-width:1.90083;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 48.567709,3.0000005 v 3 h 3 v -3 z m 0,6 V 15 h -6 L 50.234373,24.291453 57.867603,15 H 51.567709 V 9.0000005 Z" />
    </g>
   </g>
+ </g>
+ <g id="install-arrow-shadow" mask="url(#install-arrow-surface)">
+  <use xlink:href="#install-arrow" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="install-arrow">
   <g transform="translate(33.0000,33.2055) rotate(180) scale(0.64229,0.64229) translate(-23.1200,-23.3600)">

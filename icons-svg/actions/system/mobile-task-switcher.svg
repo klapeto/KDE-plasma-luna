@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="window-back-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#phone" /></g>
+  </mask>
+  <mask id="window-front-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#phone" /><use xlink:href="#window-back" /></g>
+  </mask>
   <radialGradient id="k" cx="0.35" cy="0.3" r="0.8">
    <stop offset="0" style="stop-color:#cccccc;stop-opacity:1" />
    <stop offset="0.35" style="stop-color:#666666;stop-opacity:1" />
@@ -27,6 +41,9 @@
   <rect x="10" y="5" width="26" height="33" rx="0" style="fill:url(#h);stroke:#003366;stroke-width:0.8" />
   <rect x="19" y="40.2" width="8" height="2.4" rx="1.2" style="fill:#cccccc;stroke:none;stroke-width:0" />
  </g>
+ <g id="window-back-shadow" mask="url(#window-back-surface)">
+  <use xlink:href="#window-back" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
  <g id="window-back">
   <g transform="translate(20.5000,15.5000) scale(0.73913,0.73913) translate(-11.5000,-12.5000)">
    <g transform="translate(-12.567709)" id="window-back13-layer1">
@@ -38,6 +55,9 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="window-front-shadow" mask="url(#window-front-surface)">
+  <use xlink:href="#window-front" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="window-front">
   <g transform="translate(25.5000,27.5000) scale(0.73913,0.73913) translate(-11.5000,-12.5000)">
