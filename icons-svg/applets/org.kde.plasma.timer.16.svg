@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="window193-linearGradient853">
+   <stop id="window193-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop id="window193-stop851" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(3.7798866,0,0,3.7798866,-84.443646,17.997292)" gradientUnits="userSpaceOnUse" y2="5.0270834" x2="28.442709" y1="7.4083333" x1="31.485418" id="window193-linearGradient855" xlink:href="#window193-linearGradient853" />
+  <clipPath id="shadow195-clip">
+   <path d="M0.00 1.12 H15.00 V14.08 H0.00 z" />
+  </clipPath>
+  <filter id="shadow195-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="i" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#a6a6b3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#4d4d59;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#808080;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="window">
+  <g transform="translate(7.5000,7.6000) scale(1.01534,1.01534) translate(-7.4933,-7.5067)">
+   <g transform="translate(-12.567709)" id="window193-layer1">
+    <g id="window193-g1027" transform="matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" style="stroke-width:1.15010329;stroke-dasharray:none">
+     <path id="window193-path1012" style="fill:url(#window193-linearGradient855);fill-opacity:1;stroke:none;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 35.067709,30.49848 V 46.5 H 13.065643 V 30.49848" />
+     <path d="M 34.801156,29.964867 V 46.333 H 13.332561 V 30.231554" style="fill:none;fill-opacity:1;stroke:#016cd1;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="window193-rect2869" />
+     <path style="fill:#016cd1;fill-opacity:1;stroke:none;stroke-width:1.15010329;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 34.801156,30.998289 -21.468595,0 v -1.533471 l 1.533471,-1.533471 H 34.03442 l 0.766736,1.533471 z" id="window193-path839" />
+     <path d="m 13.332561,30.498241 v -1.033423 c 0,-0.831079 0.702392,-1.533471 1.533471,-1.533471 h 18.401653 c 0.831079,0 1.533471,0.702392 1.533471,1.533471 v 0.766736" style="fill:none;fill-opacity:1;stroke:#016cd1;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="window193-rect2865" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="stopwatch-shadow" clip-path="url(#shadow195-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow195-blur);opacity:0.5">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <g transform="translate(2.53,1.2) scale(.89)">
+     <g transform="translate(8.6,11.4) scale(.68)">
+      <rect x="19.4" y="1" width="7.2" height="5" rx="1" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+      <g transform="rotate(42 23 26)">
+       <rect x="20" y="2.6" width="6" height="5" rx="1" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+      </g>
+      <circle cx="23" cy="26" r="19" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+      <circle cx="23" cy="26" r="14.6" style="fill:#000000;stroke:#000000;stroke-width:2.979" />
+      <path d="M23 26 L23.00 12.00 A14 14 0 0 1 35.12 33.00 z" style="fill:#000000;stroke:#000000;stroke-width:2.383;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M23 26 L33.4 32" style="fill:none;stroke:#000000;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="stopwatch">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <g transform="translate(2.53,1.2) scale(.89)">
+    <g transform="translate(8.6,11.4) scale(.68)">
+     <rect x="19.4" y="1" width="7.2" height="5" rx="1" style="fill:url(#s);stroke:#333340;stroke-width:3.036" />
+     <g transform="rotate(42 23 26)">
+      <rect x="20" y="2.6" width="6" height="5" rx="1" style="fill:url(#s);stroke:#333340;stroke-width:3.036" />
+     </g>
+     <circle cx="23" cy="26" r="19" style="fill:url(#i);stroke:#333340;stroke-width:3.036" />
+     <circle cx="23" cy="26" r="14.6" style="fill:#ffffff;stroke:#333340;stroke-width:2.979" />
+     <path d="M23 26 L23.00 12.00 A14 14 0 0 1 35.12 33.00 z" style="fill:url(#g);stroke:#006600;stroke-width:2.383;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M23 26 L33.4 32" style="fill:none;stroke:#cc0000;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

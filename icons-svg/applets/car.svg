@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ff8080;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#e62626;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#990000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="u" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#4da6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e6f5ff;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="k" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#666666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a1a1a;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="car">
+  <rect x="4.4" y="33" width="8.4" height="10" rx="2" style="fill:url(#k);stroke:#000000;stroke-width:1.2" />
+  <rect x="33.2" y="33" width="8.4" height="10" rx="2" style="fill:url(#k);stroke:#000000;stroke-width:1.2" />
+  <path d="M12.4 5.6 C13 4 14 3.4 15.6 3.4 H30.4 C32 3.4 33 4 33.6 5.6 L38.4 19 C43 20 45 22 45 26 V35 C45 36.4 44.4 37 43 37 H3 C1.6 37 1 36.4 1 35 V26 C1 22 3 20 7.6 19 z" style="fill:url(#w);stroke:#660000;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M15.4 7.4 H30.6 L34.4 18.4 H11.6 z" style="fill:url(#u);stroke:#660000;stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="8.8" cy="26.6" r="3.6" style="fill:#fff2a6;stroke:#660000;stroke-width:1.1" />
+  <circle cx="37.2" cy="26.6" r="3.6" style="fill:#fff2a6;stroke:#660000;stroke-width:1.1" />
+  <rect x="16.4" y="24.6" width="13.2" height="5" rx="1" style="fill:#4d0d0d;stroke:#660000;stroke-width:0.8" />
+  <path d="M2 32.8 H44" style="fill:none;stroke:#ffb3b3;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

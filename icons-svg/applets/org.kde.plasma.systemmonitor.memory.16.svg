@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="window152-linearGradient853">
+   <stop id="window152-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop id="window152-stop851" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(3.7798866,0,0,3.7798866,-84.443646,17.997292)" gradientUnits="userSpaceOnUse" y2="5.0270834" x2="28.442709" y1="7.4083333" x1="31.485418" id="window152-linearGradient855" xlink:href="#window152-linearGradient853" />
+  <clipPath id="shadow157-clip">
+   <path d="M0.00 1.12 H15.00 V14.08 H0.00 z" />
+  </clipPath>
+  <filter id="shadow157-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="i" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ffb3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a9926;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow158-clip">
+   <path d="M0.00 1.12 H15.00 V14.08 H0.00 z" />
+  </clipPath>
+  <filter id="shadow158-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="device154-p1-linearGradient117699">
+   <stop style="stop-color:#0066cc;stop-opacity:1" offset="0" />
+   <stop style="stop-color:#333366;stop-opacity:1" offset="1" />
+  </linearGradient>
+  <linearGradient id="device154-p1-linearGradient71501">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" />
+   <stop style="stop-color:#006600;stop-opacity:1" offset="1" />
+  </linearGradient>
+  <linearGradient id="device154-p1-linearGradient8937">
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="0" />
+   <stop style="stop-color:#996600;stop-opacity:1" offset="1" />
+  </linearGradient>
+  <linearGradient id="device154-p1-linearGradient24123">
+   <stop style="stop-color:#eaf2ff;stop-opacity:1" offset="0" />
+   <stop style="stop-color:#0099ff;stop-opacity:1" offset="1" />
+  </linearGradient>
+  <linearGradient id="device154-p1-linearGradient15588">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" />
+  </linearGradient>
+  <linearGradient id="device154-p1-linearGradient1366">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" />
+   <stop style="stop-color:#006600;stop-opacity:1" offset="1" />
+  </linearGradient>
+  <linearGradient xlink:href="#device154-p1-linearGradient1366" id="device154-p1-linearGradient1368" x1="17.567709" y1="114.5" x2="31.640388" y2="119.62575" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#device154-p1-linearGradient15588" id="device154-p1-linearGradient15590" x1="18.067709" y1="115.5" x2="31.067709" y2="118.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#device154-p1-linearGradient24123" id="device154-p1-linearGradient24125" x1="19.067709" y1="116" x2="29.567709" y2="118" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#device154-p1-linearGradient8937" id="device154-p1-linearGradient8939" x1="17.567709" y1="121.5" x2="31.567709" y2="121.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#device154-p1-linearGradient71501" id="device154-p1-linearGradient69526" gradientUnits="userSpaceOnUse" x1="20.026184" y1="117" x2="30.067709" y2="118.5" />
+  <linearGradient xlink:href="#device154-p1-linearGradient117699" id="device154-p1-linearGradient117701" x1="18.567709" y1="117.75" x2="29.567709" y2="117.75" gradientUnits="userSpaceOnUse" />
+  <linearGradient id="device154-p2-linearGradient117699">
+   <stop style="stop-color:#0066cc;stop-opacity:1" offset="0" />
+   <stop style="stop-color:#333366;stop-opacity:1" offset="1" />
+  </linearGradient>
+  <linearGradient id="device154-p2-linearGradient71501">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" />
+   <stop style="stop-color:#006600;stop-opacity:1" offset="1" />
+  </linearGradient>
+  <linearGradient id="device154-p2-linearGradient8937">
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="0" />
+   <stop style="stop-color:#996600;stop-opacity:1" offset="1" />
+  </linearGradient>
+  <linearGradient id="device154-p2-linearGradient24123">
+   <stop style="stop-color:#eaf2ff;stop-opacity:1" offset="0" />
+   <stop style="stop-color:#0099ff;stop-opacity:1" offset="1" />
+  </linearGradient>
+  <linearGradient id="device154-p2-linearGradient15588">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" />
+  </linearGradient>
+  <linearGradient id="device154-p2-linearGradient1366">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" />
+   <stop style="stop-color:#006600;stop-opacity:1" offset="1" />
+  </linearGradient>
+  <linearGradient xlink:href="#device154-p2-linearGradient1366" id="device154-p2-linearGradient1368" x1="17.567709" y1="114.5" x2="31.640388" y2="119.62575" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#device154-p2-linearGradient15588" id="device154-p2-linearGradient15590" x1="18.067709" y1="115.5" x2="31.067709" y2="118.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#device154-p2-linearGradient24123" id="device154-p2-linearGradient24125" x1="19.067709" y1="116" x2="29.567709" y2="118" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#device154-p2-linearGradient8937" id="device154-p2-linearGradient8939" x1="17.567709" y1="121.5" x2="31.567709" y2="121.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#device154-p2-linearGradient71501" id="device154-p2-linearGradient69526" gradientUnits="userSpaceOnUse" x1="20.026184" y1="117" x2="30.067709" y2="118.5" />
+  <linearGradient xlink:href="#device154-p2-linearGradient117699" id="device154-p2-linearGradient117701" x1="18.567709" y1="117.75" x2="29.567709" y2="117.75" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="window">
+  <g transform="translate(7.5000,7.6000) scale(1.01534,1.01534) translate(-7.4933,-7.5067)">
+   <g transform="translate(-12.567709)" id="window152-layer1">
+    <g id="window152-g1027" transform="matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" style="stroke-width:1.15010329;stroke-dasharray:none">
+     <path id="window152-path1012" style="fill:url(#window152-linearGradient855);fill-opacity:1;stroke:none;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 35.067709,30.49848 V 46.5 H 13.065643 V 30.49848" />
+     <path d="M 34.801156,29.964867 V 46.333 H 13.332561 V 30.231554" style="fill:none;fill-opacity:1;stroke:#016cd1;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="window152-rect2869" />
+     <path style="fill:#016cd1;fill-opacity:1;stroke:none;stroke-width:1.15010329;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 34.801156,30.998289 -21.468595,0 v -1.533471 l 1.533471,-1.533471 H 34.03442 l 0.766736,1.533471 z" id="window152-path839" />
+     <path d="m 13.332561,30.498241 v -1.033423 c 0,-0.831079 0.702392,-1.533471 1.533471,-1.533471 h 18.401653 c 0.831079,0 1.533471,0.702392 1.533471,1.533471 v 0.766736" style="fill:none;fill-opacity:1;stroke:#016cd1;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="window152-rect2865" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="graph-shadow" clip-path="url(#shadow157-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow157-blur);opacity:0.5">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <g transform="translate(2.53,1.2) scale(.89)">
+     <rect x="4.8" y="12.4" width="36.4" height="18" rx="1" style="fill:#000000;stroke:#000000;stroke-width:2.128" />
+     <path d="M5.4 26 L10 24 L14.6 17 L19 22.6 L24 15.6 L29 25 L34 19 L40.6 22 V29.8 H5.4 z" style="fill:#000000;fill-opacity:.55;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M5.4 26 L10 24 L14.6 17 L19 22.6 L24 15.6 L29 25 L34 19 L40.6 22" style="fill:none;stroke:#000000;stroke-width:2.258;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="graph">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <g transform="translate(2.53,1.2) scale(.89)">
+    <rect x="4.8" y="12.4" width="36.4" height="18" rx="1" style="fill:#06260d;stroke:#003300;stroke-width:2.128" />
+    <path d="M5.4 26 L10 24 L14.6 17 L19 22.6 L24 15.6 L29 25 L34 19 L40.6 22 V29.8 H5.4 z" style="fill:url(#i);fill-opacity:.55;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M5.4 26 L10 24 L14.6 17 L19 22.6 L24 15.6 L29 25 L34 19 L40.6 22" style="fill:none;stroke:#66ff80;stroke-width:2.258;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="device-shadow" clip-path="url(#shadow158-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow158-blur);opacity:0.5">
+   <g transform="translate(9.8000,9.8150) scale(0.45226,0.45226) translate(-7.4933,-7.5067)">
+    <g id="shadow158-device154-module-1" transform="matrix(0.06083,0,0,0.06083,0.2000,-4.1367)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(15,0,0,15,-235.94793,-1642)">
+       <path style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 17.067709,119.5 c 0,0.5 0.5,2 1,2 h 5 l 0.5,-1.5 h 1 l 0.5,1.5 h 7 v -2" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" width="15" height="5" x="17.067709" y="114.5" />
+       <path style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 18.567709,116.5 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z" />
+       <path style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 18.567709,116 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="18.567709" y="120" height="1" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="20.567709" y="120" height="1" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="22.567709" y="120" height="1" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="24.567709" y="120" height="1" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="26.567709" y="120" height="1" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="28.567709" y="120" height="1" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="30.567709" y="120" height="1" />
+       <path style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 19.567709,116.5 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z" />
+      </g>
+     </g>
+    </g>
+    <g id="shadow158-device154-module-2" transform="matrix(0.06083,0,0,0.06083,0.2000,3.5633)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(15,0,0,15,-235.94793,-1642)">
+       <path style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 17.067709,119.5 c 0,0.5 0.5,2 1,2 h 5 l 0.5,-1.5 h 1 l 0.5,1.5 h 7 v -2" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" width="15" height="5" x="17.067709" y="114.5" />
+       <path style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 18.567709,116.5 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z" />
+       <path style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 18.567709,116 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="18.567709" y="120" height="1" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="20.567709" y="120" height="1" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="22.567709" y="120" height="1" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="24.567709" y="120" height="1" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="26.567709" y="120" height="1" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="28.567709" y="120" height="1" />
+       <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="30.567709" y="120" height="1" />
+       <path style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 19.567709,116.5 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="device">
+  <g transform="translate(9.8000,9.8150) scale(0.45226,0.45226) translate(-7.4933,-7.5067)">
+   <g id="device154-module-1" transform="matrix(0.06083,0,0,0.06083,0.2000,-4.1367)">
+    <g transform="translate(-12.567709)">
+     <g transform="matrix(15,0,0,15,-235.94793,-1642)">
+      <path style="fill:#cc9900;fill-opacity:1;stroke:url(#device154-p1-linearGradient8939);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 17.067709,119.5 c 0,0.5 0.5,2 1,2 h 5 l 0.5,-1.5 h 1 l 0.5,1.5 h 7 v -2" />
+      <rect style="fill:url(#device154-p1-linearGradient15590);fill-opacity:1;fill-rule:evenodd;stroke:url(#device154-p1-linearGradient1368);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" width="15" height="5" x="17.067709" y="114.5" />
+      <path style="fill:url(#device154-p1-linearGradient117701);fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 18.567709,116.5 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z" />
+      <path style="fill:url(#device154-p1-linearGradient24125);fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 18.567709,116 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z" />
+      <rect style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="18.567709" y="120" height="1" />
+      <rect style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="20.567709" y="120" height="1" />
+      <rect style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="22.567709" y="120" height="1" />
+      <rect style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="24.567709" y="120" height="1" />
+      <rect style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="26.567709" y="120" height="1" />
+      <rect style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="28.567709" y="120" height="1" />
+      <rect style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="30.567709" y="120" height="1" />
+      <path style="fill:url(#device154-p1-linearGradient69526);fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 19.567709,116.5 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z" />
+     </g>
+    </g>
+   </g>
+   <g id="device154-module-2" transform="matrix(0.06083,0,0,0.06083,0.2000,3.5633)">
+    <g transform="translate(-12.567709)">
+     <g transform="matrix(15,0,0,15,-235.94793,-1642)">
+      <path style="fill:#cc9900;fill-opacity:1;stroke:url(#device154-p2-linearGradient8939);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 17.067709,119.5 c 0,0.5 0.5,2 1,2 h 5 l 0.5,-1.5 h 1 l 0.5,1.5 h 7 v -2" />
+      <rect style="fill:url(#device154-p2-linearGradient15590);fill-opacity:1;fill-rule:evenodd;stroke:url(#device154-p2-linearGradient1368);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" width="15" height="5" x="17.067709" y="114.5" />
+      <path style="fill:url(#device154-p2-linearGradient117701);fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 18.567709,116.5 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z" />
+      <path style="fill:url(#device154-p2-linearGradient24125);fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 18.567709,116 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z m 2,0 v 2 h 1 v -2 z" />
+      <rect style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="18.567709" y="120" height="1" />
+      <rect style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="20.567709" y="120" height="1" />
+      <rect style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="22.567709" y="120" height="1" />
+      <rect style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="24.567709" y="120" height="1" />
+      <rect style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="26.567709" y="120" height="1" />
+      <rect style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="28.567709" y="120" height="1" />
+      <rect style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" width="1" x="30.567709" y="120" height="1" />
+      <path style="fill:url(#device154-p2-linearGradient69526);fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 19.567709,116.5 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z m 2,0 v 2.5 h 1 v -2.5 z" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

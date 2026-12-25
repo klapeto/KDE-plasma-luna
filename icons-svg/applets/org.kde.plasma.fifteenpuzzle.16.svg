@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="window78-linearGradient853">
+   <stop id="window78-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop id="window78-stop851" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(3.7798866,0,0,3.7798866,-84.443646,17.997292)" gradientUnits="userSpaceOnUse" y2="5.0270834" x2="28.442709" y1="7.4083333" x1="31.485418" id="window78-linearGradient855" xlink:href="#window78-linearGradient853" />
+  <clipPath id="shadow82-clip">
+   <path d="M0.00 1.12 H15.00 V14.08 H0.00 z" />
+  </clipPath>
+  <filter id="shadow82-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="puzzle80-w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffe6b3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#d99a4d;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="window">
+  <g transform="translate(7.5000,7.6000) scale(1.01534,1.01534) translate(-7.4933,-7.5067)">
+   <g transform="translate(-12.567709)" id="window78-layer1">
+    <g id="window78-g1027" transform="matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" style="stroke-width:1.15010329;stroke-dasharray:none">
+     <path id="window78-path1012" style="fill:url(#window78-linearGradient855);fill-opacity:1;stroke:none;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 35.067709,30.49848 V 46.5 H 13.065643 V 30.49848" />
+     <path d="M 34.801156,29.964867 V 46.333 H 13.332561 V 30.231554" style="fill:none;fill-opacity:1;stroke:#016cd1;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="window78-rect2869" />
+     <path style="fill:#016cd1;fill-opacity:1;stroke:none;stroke-width:1.15010329;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 34.801156,30.998289 -21.468595,0 v -1.533471 l 1.533471,-1.533471 H 34.03442 l 0.766736,1.533471 z" id="window78-path839" />
+     <path d="m 13.332561,30.498241 v -1.033423 c 0,-0.831079 0.702392,-1.533471 1.533471,-1.533471 h 18.401653 c 0.831079,0 1.533471,0.702392 1.533471,1.533471 v 0.766736" style="fill:none;fill-opacity:1;stroke:#016cd1;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="window78-rect2865" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="puzzle-shadow" clip-path="url(#shadow82-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow82-blur);opacity:0.5">
+   <g transform="translate(7.5000,8.4250) scale(0.60280,0.60280) translate(-7.5067,-7.5067)">
+    <g id="shadow82-puzzle80-sliding-tiles">
+     <rect x="0.5" y="0.5" width="14" height="14" rx="0" style="fill:#000000;stroke:#000000;stroke-width:1" />
+     <rect x="1.6" y="1.6" width="3.5" height="3.5" rx="0" style="fill:#000000;stroke:none;stroke-width:0" />
+     <rect x="5.699999999999999" y="1.6" width="3.5" height="3.5" rx="0" style="fill:#000000;stroke:none;stroke-width:0" />
+     <rect x="9.799999999999999" y="1.6" width="3.5" height="3.5" rx="0" style="fill:#000000;stroke:none;stroke-width:0" />
+     <rect x="1.6" y="5.699999999999999" width="3.5" height="3.5" rx="0" style="fill:#000000;stroke:none;stroke-width:0" />
+     <rect x="5.699999999999999" y="5.699999999999999" width="3.5" height="3.5" rx="0" style="fill:#000000;stroke:none;stroke-width:0" />
+     <rect x="9.799999999999999" y="5.699999999999999" width="3.5" height="3.5" rx="0" style="fill:#000000;stroke:none;stroke-width:0" />
+     <rect x="1.6" y="9.799999999999999" width="3.5" height="3.5" rx="0" style="fill:#000000;stroke:none;stroke-width:0" />
+     <rect x="5.699999999999999" y="9.799999999999999" width="3.5" height="3.5" rx="0" style="fill:#000000;stroke:none;stroke-width:0" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="puzzle">
+  <g transform="translate(7.5000,8.4250) scale(0.60280,0.60280) translate(-7.5067,-7.5067)">
+   <g id="puzzle80-sliding-tiles">
+    <rect x="0.5" y="0.5" width="14" height="14" rx="0" style="fill:#66401a;stroke:#331a00;stroke-width:1" />
+    <rect x="1.6" y="1.6" width="3.5" height="3.5" rx="0" style="fill:url(#puzzle80-w);stroke:none;stroke-width:0" />
+    <rect x="5.699999999999999" y="1.6" width="3.5" height="3.5" rx="0" style="fill:url(#puzzle80-w);stroke:none;stroke-width:0" />
+    <rect x="9.799999999999999" y="1.6" width="3.5" height="3.5" rx="0" style="fill:url(#puzzle80-w);stroke:none;stroke-width:0" />
+    <rect x="1.6" y="5.699999999999999" width="3.5" height="3.5" rx="0" style="fill:url(#puzzle80-w);stroke:none;stroke-width:0" />
+    <rect x="5.699999999999999" y="5.699999999999999" width="3.5" height="3.5" rx="0" style="fill:url(#puzzle80-w);stroke:none;stroke-width:0" />
+    <rect x="9.799999999999999" y="5.699999999999999" width="3.5" height="3.5" rx="0" style="fill:url(#puzzle80-w);stroke:none;stroke-width:0" />
+    <rect x="1.6" y="9.799999999999999" width="3.5" height="3.5" rx="0" style="fill:url(#puzzle80-w);stroke:none;stroke-width:0" />
+    <rect x="5.699999999999999" y="9.799999999999999" width="3.5" height="3.5" rx="0" style="fill:url(#puzzle80-w);stroke:none;stroke-width:0" />
+   </g>
+  </g>
+ </g>
+</svg>

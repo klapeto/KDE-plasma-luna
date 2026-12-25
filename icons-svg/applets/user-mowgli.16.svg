@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99d0ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a75d9;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="o" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#d99a66;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99592e;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="i" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#d99a66;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99592e;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="portrait">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <rect x="1" y="1" width="44" height="44" rx="3" style="fill:url(#w);stroke:#003380;stroke-width:3.036" />
+   <path d="M12 12 C8 20 8 28 10 32 L16 31 L14 20 z M34 12 C38 20 38 28 36 32 L30 31 L32 20 z" style="fill:#262626;stroke:#000000;stroke-width:2.090;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M7 44.2 C7 37 13 34.4 19 33.6 H27 C33 34.4 39 37 39 44.2 z" style="fill:url(#i);stroke:#66361a;stroke-width:2.280;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M19.4 29 H26.6 V34.4 C25 37 21 37 19.4 34.4 z" style="fill:url(#o);stroke:#804d26;stroke-width:1.710;stroke-linejoin:round;stroke-linecap:round" />
+   <ellipse cx="23" cy="21" rx="9.6" ry="12" style="fill:url(#o);stroke:#804d26;stroke-width:2.090" />
+   <circle cx="19" cy="21" r="1.9" style="fill:#331a00;stroke:none;stroke-width:0" />
+   <circle cx="27" cy="21" r="1.9" style="fill:#331a00;stroke:none;stroke-width:0" />
+   <path d="M12.4 22 C9.6 10 15 4.6 24 5 C32 5.4 36 11 33.6 22 L30.4 14.6 L28 18 L25 13.6 L21.6 18 L18.6 14 z" style="fill:#33302e;stroke:#000000;stroke-width:2.090;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M15.4 37 C19 41 27 41 30.6 37" style="fill:none;stroke:#ffcc33;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>
