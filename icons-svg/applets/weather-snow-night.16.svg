@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+  <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <defs>
+    <linearGradient id="moon-fill" x1="1" y1="3" x2="14" y2="24" gradientUnits="userSpaceOnUse" ><stop offset="0" stop-color="#ffffff"/><stop offset="0.3" stop-color="#ffff99"/><stop offset="1" stop-color="#ffcc00"/></linearGradient>
+    <linearGradient id="cloud-fill" x1="1" y1="10.5" x2="41" y2="31" gradientUnits="userSpaceOnUse" ><stop offset="0" stop-color="#ffffff"/><stop offset="0.434" stop-color="#deffff"/><stop offset="1" stop-color="#99ccff"/></linearGradient>
+  </defs>
+  <g id="moon"><g transform="translate(0.000,0.000) scale(0.3600)"><path d="M 14.399,25.120 A 12.2,12.2 0 1 1 24.195,8.152 A 9.8,9.8 0 0 0 14.399,25.120 Z" fill="url(#moon-fill)" stroke="#996600" stroke-width="1.667" stroke-linejoin="round"/></g></g>
+  <g id="cloud"><g transform="translate(0.400,-0.225) scale(0.3250)"><path d="m 7.5,33 c -4,0 -6,-3 -6,-6 0,-3.5 2.5,-6 6,-6.5 0.5,-5.5 4.000106,-9.467456 9,-9.5 4.05321,-0.02638 8.5,3 8.5,8.51694 2.690482,-1.90159 5.30837,-2.076932 7.032264,-1.323807 1.723895,0.753124 3.819199,3.182529 3.141278,5.881999 C 39,22.459783 41.832478,24.264836 42.586771,26.488362 43.341064,28.711888 42.633892,33 37,33 Z" fill="url(#cloud-fill)" stroke="#333366" stroke-width="2.154" stroke-linejoin="round"/></g></g>
+  <g id="snow"><path d="M 2.5,12.0 V 15.0 M 1.0,13.5 H 4.0" fill="none" stroke="#0083d7" stroke-width="1"/><rect x="2.0" y="13.0" width="1" height="1" fill="#ffffff"/><path d="M 7.5,12.0 V 15.0 M 6.0,13.5 H 9.0" fill="none" stroke="#0083d7" stroke-width="1"/><rect x="7.0" y="13.0" width="1" height="1" fill="#ffffff"/><path d="M 12.5,12.0 V 15.0 M 11.0,13.5 H 14.0" fill="none" stroke="#0083d7" stroke-width="1"/><rect x="12.0" y="13.0" width="1" height="1" fill="#ffffff"/></g>
+</svg>
