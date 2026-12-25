@@ -70,7 +70,7 @@ Missing names per Breeze context:
 | D07 (done) | Text formatting | 58 | 165 |
 | D08 (done) | Editing and inserting | 53 | 150 |
 | D09 (done) | Windows, session, system and notifications | 56 | 119 |
-| D10 | Calendar, contacts and PIM | 39 | 119 |
+| D10 (done) | Calendar, contacts and PIM | 39 | 119 |
 | D11 | File types (1 of 4) | 39 | 104 |
 | D12 | File types (2 of 4) | 39 | 54 |
 | D13 | File types (3 of 4) | 39 | 82 |
@@ -560,45 +560,45 @@ Missing names per Breeze context:
 
 ## D10: Calendar, contacts and PIM
 
-- [ ] `actions/akonadiconsole` (`actions/24/akonadiconsole.svg`); aliases: akonadiconsole-symbolic
-- [ ] `actions/feed-subscribe` (`actions/24/feed-subscribe.svg`); aliases: feed-subscribe-symbolic
-- [ ] `actions/journal-new` (`actions/24/journal-new.svg`); aliases: journal-new-symbolic
-- [ ] `actions/kontact-import-wizard` (`actions/24/kontact-import-wizard.svg`); aliases: kontact-import-wizard-symbolic
-- [ ] `actions/meeting-participant-no-response` (`actions/24/meeting-participant-no-response.svg`); aliases: meeting-participant-no-response-symbolic
-- [ ] `actions/meeting-participant-request-response` (`actions/24/meeting-participant-request-response.svg`); aliases: meeting-participant-request-response-symbolic
-- [ ] `actions/milestone` (`actions/24/milestone.svg`); aliases: milestone-symbolic
-- [ ] `actions/news-subscribe` (`actions/24/news-subscribe.svg`); aliases: news-subscribe-symbolic, view-pim-news, view-pim-news-symbolic
-- [ ] `actions/news-unsubscribe` (`actions/24/news-unsubscribe.svg`); aliases: news-unsubscribe-symbolic
-- [ ] `actions/resource-calendar-child` (`actions/24/resource-calendar-child.svg`); aliases: resource-calendar-child-symbolic
-- [ ] `actions/resource-calendar-child-insert` (`actions/24/resource-calendar-child-insert.svg`); aliases: resource-calendar-child-insert-symbolic
-- [ ] `actions/resource-calendar-insert` (`actions/24/resource-calendar-insert.svg`); aliases: resource-calendar-insert-symbolic
-- [ ] `actions/rss` (`actions/24/rss.svg`); aliases: rss-symbolic
-- [ ] `actions/view-calendar` (`actions/24/view-calendar.svg`); aliases: filename-year-amarok, filename-year-amarok-symbolic, go-jump-today, go-jump-today-symbolic, knotes_date, knotes_date-symbolic, tag-events, tag-events-symbolic, view-calendar-day, view-calendar-day-symbolic, view-calendar-symbolic, view-media-recent, view-media-recent-symbolic, view-pim-calendar, view-pim-calendar-symbolic, view-resource-calendar, view-resource-calendar-symbolic, view-tasks-today-symbolic
-- [ ] `actions/view-calendar-agenda` (`actions/24/view-calendar-agenda.svg`); aliases: view-calendar-agenda-symbolic
-- [ ] `actions/view-calendar-birthday` (`actions/24/view-calendar-birthday.svg`); aliases: view-calendar-birthday-symbolic
-- [ ] `actions/view-calendar-journal` (`actions/24/view-calendar-journal.svg`); aliases: view-calendar-journal-symbolic, view-pim-journal, view-pim-journal-symbolic
-- [ ] `actions/view-calendar-list` (`actions/24/view-calendar-list.svg`); aliases: view-calendar-list-symbolic
-- [ ] `actions/view-calendar-month` (`actions/24/view-calendar-month.svg`); aliases: view-calendar-month-symbolic
-- [ ] `actions/view-calendar-special-occasion` (`actions/24/view-calendar-special-occasion.svg`); aliases: view-calendar-special-occasion-symbolic
-- [ ] `actions/view-calendar-tasks` (`actions/24/view-calendar-tasks.svg`); aliases: view-calendar-tasks-symbolic, apps/korg-todo-symbolic
-- [ ] `actions/view-calendar-time-spent` (`actions/24/view-calendar-time-spent.svg`); aliases: view-calendar-time-spent-symbolic
-- [ ] `actions/view-calendar-timeline` (`actions/24/view-calendar-timeline.svg`); aliases: filename-last-played, filename-last-played-symbolic, umbrello_diagram_sequence, umbrello_diagram_sequence-symbolic, view-calendar-timeline-symbolic, view-time-schedule, view-time-schedule-symbolic
-- [ ] `actions/view-calendar-upcoming-days` (`actions/24/view-calendar-upcoming-days.svg`); aliases: view-calendar-upcoming-days-symbolic
-- [ ] `actions/view-calendar-upcoming-events` (`actions/24/view-calendar-upcoming-events.svg`); aliases: upcomingevents-amarok, upcomingevents-amarok-symbolic, view-calendar-upcoming-events-symbolic
-- [ ] `actions/view-calendar-wedding-anniversary` (`actions/24/view-calendar-wedding-anniversary.svg`); aliases: view-calendar-wedding-anniversary-symbolic
-- [ ] `actions/view-calendar-week` (`actions/24/view-calendar-week.svg`); aliases: view-calendar-week-symbolic, view-calendar-workweek, view-calendar-workweek-symbolic, view-tasks-week-symbolic
-- [ ] `actions/view-calendar-whatsnext` (`actions/24/view-calendar-whatsnext.svg`); aliases: view-calendar-whatsnext-symbolic
-- [ ] `actions/view-pim-notes` (`actions/24/view-pim-notes.svg`); aliases: note, note-symbolic, step_object_Note, step_object_Note-symbolic, view-pim-notes-symbolic
-- [ ] `actions/view-pim-tasks-pending` (`actions/24/view-pim-tasks-pending.svg`); aliases: view-pim-tasks-pending-symbolic
-- [ ] `actions/view-task` (`actions/24/view-task.svg`); aliases: view-pim-tasks, view-pim-tasks-symbolic, view-task-symbolic
-- [ ] `actions/view-task-child` (`actions/24/view-task-child.svg`); aliases: view-task-child-add, view-task-child-add-symbolic, view-task-child-symbolic
-- [ ] `actions/view-time-schedule-baselined` (`actions/24/view-time-schedule-baselined.svg`); aliases: view-time-schedule-baselined-symbolic
-- [ ] `actions/view-time-schedule-baselined-add` (`actions/24/view-time-schedule-baselined-add.svg`); aliases: view-time-schedule-baselined-add-symbolic
-- [ ] `actions/view-time-schedule-baselined-remove` (`actions/24/view-time-schedule-baselined-remove.svg`); aliases: view-time-schedule-baselined-remove-symbolic
-- [ ] `actions/view-time-schedule-calculus` (`actions/24/view-time-schedule-calculus.svg`); aliases: view-time-schedule-calculus-symbolic
-- [ ] `actions/view-time-schedule-child-insert` (`actions/24/view-time-schedule-child-insert.svg`); aliases: view-time-schedule-child-insert-symbolic
-- [ ] `actions/view-time-schedule-edit` (`actions/24/view-time-schedule-edit.svg`); aliases: view-time-schedule-edit-symbolic
-- [ ] `actions/view-time-schedule-insert` (`actions/24/view-time-schedule-insert.svg`); aliases: view-time-schedule-insert-symbolic
+- [x] `actions/akonadiconsole` (`actions/24/akonadiconsole.svg`); aliases: akonadiconsole-symbolic
+- [x] `actions/feed-subscribe` (`actions/24/feed-subscribe.svg`); aliases: feed-subscribe-symbolic
+- [x] `actions/journal-new` (`actions/24/journal-new.svg`); aliases: journal-new-symbolic
+- [x] `actions/kontact-import-wizard` (`actions/24/kontact-import-wizard.svg`); aliases: kontact-import-wizard-symbolic
+- [x] `actions/meeting-participant-no-response` (`actions/24/meeting-participant-no-response.svg`); aliases: meeting-participant-no-response-symbolic
+- [x] `actions/meeting-participant-request-response` (`actions/24/meeting-participant-request-response.svg`); aliases: meeting-participant-request-response-symbolic
+- [x] `actions/milestone` (`actions/24/milestone.svg`); aliases: milestone-symbolic
+- [x] `actions/news-subscribe` (`actions/24/news-subscribe.svg`); aliases: news-subscribe-symbolic, view-pim-news, view-pim-news-symbolic
+- [x] `actions/news-unsubscribe` (`actions/24/news-unsubscribe.svg`); aliases: news-unsubscribe-symbolic
+- [x] `actions/resource-calendar-child` (`actions/24/resource-calendar-child.svg`); aliases: resource-calendar-child-symbolic
+- [x] `actions/resource-calendar-child-insert` (`actions/24/resource-calendar-child-insert.svg`); aliases: resource-calendar-child-insert-symbolic
+- [x] `actions/resource-calendar-insert` (`actions/24/resource-calendar-insert.svg`); aliases: resource-calendar-insert-symbolic
+- [x] `actions/rss` (`actions/24/rss.svg`); aliases: rss-symbolic
+- [x] `actions/view-calendar` (`actions/24/view-calendar.svg`); aliases: filename-year-amarok, filename-year-amarok-symbolic, go-jump-today, go-jump-today-symbolic, knotes_date, knotes_date-symbolic, tag-events, tag-events-symbolic, view-calendar-day, view-calendar-day-symbolic, view-calendar-symbolic, view-media-recent, view-media-recent-symbolic, view-pim-calendar, view-pim-calendar-symbolic, view-resource-calendar, view-resource-calendar-symbolic, view-tasks-today-symbolic
+- [x] `actions/view-calendar-agenda` (`actions/24/view-calendar-agenda.svg`); aliases: view-calendar-agenda-symbolic
+- [x] `actions/view-calendar-birthday` (`actions/24/view-calendar-birthday.svg`); aliases: view-calendar-birthday-symbolic
+- [x] `actions/view-calendar-journal` (`actions/24/view-calendar-journal.svg`); aliases: view-calendar-journal-symbolic, view-pim-journal, view-pim-journal-symbolic
+- [x] `actions/view-calendar-list` (`actions/24/view-calendar-list.svg`); aliases: view-calendar-list-symbolic
+- [x] `actions/view-calendar-month` (`actions/24/view-calendar-month.svg`); aliases: view-calendar-month-symbolic
+- [x] `actions/view-calendar-special-occasion` (`actions/24/view-calendar-special-occasion.svg`); aliases: view-calendar-special-occasion-symbolic
+- [x] `actions/view-calendar-tasks` (`actions/24/view-calendar-tasks.svg`); aliases: view-calendar-tasks-symbolic, apps/korg-todo-symbolic
+- [x] `actions/view-calendar-time-spent` (`actions/24/view-calendar-time-spent.svg`); aliases: view-calendar-time-spent-symbolic
+- [x] `actions/view-calendar-timeline` (`actions/24/view-calendar-timeline.svg`); aliases: filename-last-played, filename-last-played-symbolic, umbrello_diagram_sequence, umbrello_diagram_sequence-symbolic, view-calendar-timeline-symbolic, view-time-schedule, view-time-schedule-symbolic
+- [x] `actions/view-calendar-upcoming-days` (`actions/24/view-calendar-upcoming-days.svg`); aliases: view-calendar-upcoming-days-symbolic
+- [x] `actions/view-calendar-upcoming-events` (`actions/24/view-calendar-upcoming-events.svg`); aliases: upcomingevents-amarok, upcomingevents-amarok-symbolic, view-calendar-upcoming-events-symbolic
+- [x] `actions/view-calendar-wedding-anniversary` (`actions/24/view-calendar-wedding-anniversary.svg`); aliases: view-calendar-wedding-anniversary-symbolic
+- [x] `actions/view-calendar-week` (`actions/24/view-calendar-week.svg`); aliases: view-calendar-week-symbolic, view-calendar-workweek, view-calendar-workweek-symbolic, view-tasks-week-symbolic
+- [x] `actions/view-calendar-whatsnext` (`actions/24/view-calendar-whatsnext.svg`); aliases: view-calendar-whatsnext-symbolic
+- [x] `actions/view-pim-notes` (`actions/24/view-pim-notes.svg`); aliases: note, note-symbolic, step_object_Note, step_object_Note-symbolic, view-pim-notes-symbolic
+- [x] `actions/view-pim-tasks-pending` (`actions/24/view-pim-tasks-pending.svg`); aliases: view-pim-tasks-pending-symbolic
+- [x] `actions/view-task` (`actions/24/view-task.svg`); aliases: view-pim-tasks, view-pim-tasks-symbolic, view-task-symbolic
+- [x] `actions/view-task-child` (`actions/24/view-task-child.svg`); aliases: view-task-child-add, view-task-child-add-symbolic, view-task-child-symbolic
+- [x] `actions/view-time-schedule-baselined` (`actions/24/view-time-schedule-baselined.svg`); aliases: view-time-schedule-baselined-symbolic
+- [x] `actions/view-time-schedule-baselined-add` (`actions/24/view-time-schedule-baselined-add.svg`); aliases: view-time-schedule-baselined-add-symbolic
+- [x] `actions/view-time-schedule-baselined-remove` (`actions/24/view-time-schedule-baselined-remove.svg`); aliases: view-time-schedule-baselined-remove-symbolic
+- [x] `actions/view-time-schedule-calculus` (`actions/24/view-time-schedule-calculus.svg`); aliases: view-time-schedule-calculus-symbolic
+- [x] `actions/view-time-schedule-child-insert` (`actions/24/view-time-schedule-child-insert.svg`); aliases: view-time-schedule-child-insert-symbolic
+- [x] `actions/view-time-schedule-edit` (`actions/24/view-time-schedule-edit.svg`); aliases: view-time-schedule-edit-symbolic
+- [x] `actions/view-time-schedule-insert` (`actions/24/view-time-schedule-insert.svg`); aliases: view-time-schedule-insert-symbolic
 
 ## D11: File types (1 of 4)
 

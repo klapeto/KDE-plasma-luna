@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="o" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffe0f0;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff80b3;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="y" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffe6b3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc8033;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="cake">
+  <rect x="10.4" y="9.4" width="3.2" height="10" rx="0" style="fill:#66b3ff;stroke:#4d4d80;stroke-width:0.8" />
+  <path d="M12 2 Q15.4 7 12 8.6 Q8.6 7 12 2 z" style="fill:#ffcc00;stroke:#ff6600;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="21.4" y="9.4" width="3.2" height="10" rx="0" style="fill:#99e64d;stroke:#4d4d80;stroke-width:0.8" />
+  <path d="M23 2 Q26.4 7 23 8.6 Q19.6 7 23 2 z" style="fill:#ffcc00;stroke:#ff6600;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="32.4" y="9.4" width="3.2" height="10" rx="0" style="fill:#66b3ff;stroke:#4d4d80;stroke-width:0.8" />
+  <path d="M34 2 Q37.4 7 34 8.6 Q30.6 7 34 2 z" style="fill:#ffcc00;stroke:#ff6600;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="4" y="28" width="38" height="14" rx="2" style="fill:url(#y);stroke:#804000;stroke-width:1.4" />
+  <path d="M4 22 Q4 18.6 8 18.6 H38 Q42 18.6 42 22 V29 Q39.2 34.4 36 29.4 Q32.6 36.6 29 29.6 Q26 34 22.8 29.4 Q19.4 36.8 16 29.6 Q13 34 10 29.4 Q6.6 34.4 4 29 z" style="fill:url(#o);stroke:#993366;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M.9 42.4 H45.1 Q43 45.2 38 45.2 H8 Q3 45.2 .9 42.4 z" style="fill:#e6e6f2;stroke:#666699;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>
