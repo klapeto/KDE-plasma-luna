@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="corner-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="corner">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <path d="M1.53 1.53 L44.47 1.53 L44.47 44.47 L29.13 44.47 L29.13 16.87 L1.53 16.87 z" style="fill:#ffffff;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M3.067 3.067 h3.067 v3.067 h-3.067 z M3.067 9.200 h3.067 v3.067 h-3.067 z M6.134 6.134 h3.067 v3.067 h-3.067 z M9.200 3.067 h3.067 v3.067 h-3.067 z M9.200 9.200 h3.067 v3.067 h-3.067 z M12.267 6.134 h3.067 v3.067 h-3.067 z M15.334 3.067 h3.067 v3.067 h-3.067 z M15.334 9.200 h3.067 v3.067 h-3.067 z M18.400 6.134 h3.067 v3.067 h-3.067 z M21.467 3.067 h3.067 v3.067 h-3.067 z M21.467 9.200 h3.067 v3.067 h-3.067 z M24.534 6.134 h3.067 v3.067 h-3.067 z M27.600 3.067 h3.067 v3.067 h-3.067 z M27.600 9.200 h3.067 v3.067 h-3.067 z M30.667 6.134 h3.067 v3.067 h-3.067 z M33.734 3.067 h3.067 v3.067 h-3.067 z M33.734 9.200 h3.067 v3.067 h-3.067 z M36.800 6.134 h3.067 v3.067 h-3.067 z M30.667 12.267 h3.067 v3.067 h-3.067 z M30.667 18.400 h3.067 v3.067 h-3.067 z M30.667 24.534 h3.067 v3.067 h-3.067 z M30.667 30.667 h3.067 v3.067 h-3.067 z M30.667 36.800 h3.067 v3.067 h-3.067 z M33.734 15.334 h3.067 v3.067 h-3.067 z M33.734 21.467 h3.067 v3.067 h-3.067 z M33.734 27.600 h3.067 v3.067 h-3.067 z M33.734 33.734 h3.067 v3.067 h-3.067 z M36.800 12.267 h3.067 v3.067 h-3.067 z M36.800 18.400 h3.067 v3.067 h-3.067 z M36.800 24.534 h3.067 v3.067 h-3.067 z M36.800 30.667 h3.067 v3.067 h-3.067 z M36.800 36.800 h3.067 v3.067 h-3.067 z " style="fill:#0066cc;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M1.53 1.53 L44.47 1.53 L44.47 44.47 L29.13 44.47 L29.13 16.87 L1.53 16.87 z" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <g transform="rotate(90 13.6 37)">
+    <path d="M13.6 25.0 L21.6 35.0 H17.2 V49.0 H10.0 V35.0 H5.6 z" style="fill:url(#corner-g);stroke:#006600;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

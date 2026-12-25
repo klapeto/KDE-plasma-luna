@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="arrows-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="arrows">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <g transform="rotate(-90 7.4 23)">
+    <path d="M7.4 16.7 L15.8 25.299999999999997 H10.4 V29.3 H4.4 V25.299999999999997 H-1.0 z" style="fill:url(#arrows-h);stroke:#003399;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <g transform="rotate(90 38.6 23)">
+    <path d="M38.6 16.7 L47.0 25.299999999999997 H41.6 V29.3 H35.6 V25.299999999999997 H30.200000000000003 z" style="fill:url(#arrows-h);stroke:#003399;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <circle cx="23" cy="23" r="4.6" style="fill:url(#arrows-h);stroke:#003399;stroke-width:3.036" />
+  </g>
+ </g>
+</svg>

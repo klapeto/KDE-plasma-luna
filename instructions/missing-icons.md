@@ -93,7 +93,7 @@ Missing names per Breeze context:
 | D30 (done) | Vector nodes, paths and objects (1 of 2) | 37 | 110 |
 | D31 (done) | Vector nodes, paths and objects (2 of 2) | 36 | 82 |
 | D32 (done) | Alignment, distribution, snapping and transforms (1 of 2) | 36 | 82 |
-| D33 | Alignment, distribution, snapping and transforms (2 of 2) | 35 | 96 |
+| D33 (done) | Alignment, distribution, snapping and transforms (2 of 2) | 35 | 96 |
 | D34 | Photo and image effects | 35 | 75 |
 | D35 | Kdenlive, timeline and keyframes | 31 | 67 |
 | D36 | KStars, maps, Step and Krusader | 48 | 104 |
@@ -1507,41 +1507,41 @@ Missing names per Breeze context:
 
 ## D33: Alignment, distribution, snapping and transforms (2 of 2)
 
-- [ ] `actions/snap-bounding-box-midpoints` (`actions/24/snap-bounding-box-midpoints.svg`); aliases: snap-bounding-box-midpoints-symbolic
-- [ ] `actions/snap-extension` (`actions/24/snap-extension.svg`); aliases: snap-extension-symbolic
-- [ ] `actions/snap-grid-guide-intersections` (`actions/24/snap-grid-guide-intersections.svg`); aliases: snap-grid-guide-intersections-symbolic
-- [ ] `actions/snap-guideline` (`actions/24/snap-guideline.svg`); aliases: guides, guides-symbolic, snap-guideline-symbolic
-- [ ] `actions/snap-intersection` (`actions/24/snap-intersection.svg`); aliases: snap-intersection-symbolic
-- [ ] `actions/snap-node` (`actions/24/snap-node.svg`); aliases: snap-node-symbolic
-- [ ] `actions/snap-nodes-center` (`actions/24/snap-nodes-center.svg`); aliases: snap-nodes-center-symbolic
-- [ ] `actions/snap-nodes-cusp` (`actions/24/snap-nodes-cusp.svg`); aliases: snap-nodes-cusp-symbolic
-- [ ] `actions/snap-nodes-intersection` (`actions/24/snap-nodes-intersection.svg`); aliases: snap-nodes-intersection-symbolic
-- [ ] `actions/snap-nodes-midpoint` (`actions/24/snap-nodes-midpoint.svg`); aliases: snap-nodes-midpoint-symbolic
-- [ ] `actions/snap-nodes-path` (`actions/24/snap-nodes-path.svg`); aliases: snap-nodes-path-symbolic
-- [ ] `actions/snap-nodes-rotation-center` (`actions/24/snap-nodes-rotation-center.svg`); aliases: snap-nodes-rotation-center-symbolic
-- [ ] `actions/snap-nodes-smooth` (`actions/24/snap-nodes-smooth.svg`); aliases: snap-nodes-smooth-symbolic
-- [ ] `actions/snap-orthogonal` (`actions/24/snap-orthogonal.svg`); aliases: snap-orthogonal-symbolic
-- [ ] `actions/snap-page` (`actions/24/snap-page.svg`); aliases: snap-page-symbolic, tool_pagelayout, tool_pagelayout-symbolic, view-pages-single, view-pages-single-symbolic
-- [ ] `actions/snap-text-baseline` (`actions/24/snap-text-baseline.svg`); aliases: snap-text-baseline-symbolic
-- [ ] `actions/transform-affect-gradient` (`actions/16/transform-affect-gradient.svg`); aliases: transform-affect-gradient-symbolic
-- [ ] `actions/transform-affect-pattern` (`actions/16/transform-affect-pattern.svg`); aliases: transform-affect-pattern-symbolic
-- [ ] `actions/transform-affect-rounded-corners` (`actions/16/transform-affect-rounded-corners.svg`); aliases: transform-affect-rounded-corners-symbolic
-- [ ] `actions/transform-affect-stroke` (`actions/16/transform-affect-stroke.svg`); aliases: transform-affect-stroke-symbolic
-- [ ] `actions/transform-browse` (`actions/24/transform-browse.svg`); aliases: hand, hand-symbolic, transform-browse-symbolic
-- [ ] `actions/transform-crop` (`actions/24/transform-crop.svg`); aliases: image-crop-symbolic, ratiocrop, ratiocrop-symbolic, transform-crop-symbolic
-- [ ] `actions/transform-crop-and-resize` (`actions/24/transform-crop-and-resize.svg`); aliases: transform-crop-and-resize-symbolic
-- [ ] `actions/transform-move` (`actions/24/transform-move.svg`); aliases: image-navigator-symbolic, labplot-transform-move, labplot-transform-move-symbolic, transform-move-symbolic
-- [ ] `actions/transform-move-horizontal` (`actions/24/transform-move-horizontal.svg`); aliases: transform-move-horizontal-symbolic
-- [ ] `actions/transform-move-vertical` (`actions/24/transform-move-vertical.svg`); aliases: transform-move-vertical-symbolic
-- [ ] `actions/transform-rotate` (`actions/24/transform-rotate.svg`); aliases: freerotation, freerotation-symbolic, image-rotate-symbolic, transform-rotate-symbolic
-- [ ] `actions/transform-scale` (`actions/24/transform-scale.svg`); aliases: dialog-transform, dialog-transform-symbolic, image-resize-symbolic, transform-scale-symbolic
-- [ ] `actions/transform-scale-textbox-points` (`actions/24/transform-scale-textbox-points.svg`); aliases: transform-scale-textbox-points-symbolic
-- [ ] `actions/transform-shear-down` (`actions/24/transform-shear-down.svg`); aliases: transform-shear-down-symbolic
-- [ ] `actions/transform-shear-left` (`actions/24/transform-shear-left.svg`); aliases: shear, shear-symbolic, transform-shear-left-symbolic, transform-skew-horizontal, transform-skew-horizontal-symbolic
-- [ ] `actions/transform-shear-right` (`actions/24/transform-shear-right.svg`); aliases: transform-shear-right-symbolic
-- [ ] `actions/transform-shear-up` (`actions/24/transform-shear-up.svg`); aliases: transform-shear-up-symbolic, transform-skew-vertical, transform-skew-vertical-symbolic
-- [ ] `actions/trim-margins` (`actions/32/trim-margins.svg`); aliases: trim-margins-symbolic
-- [ ] `actions/trim-to-selection` (`actions/32/trim-to-selection.svg`); aliases: trim-to-selection-symbolic
+- [x] `actions/snap-bounding-box-midpoints` (`actions/24/snap-bounding-box-midpoints.svg`); aliases: snap-bounding-box-midpoints-symbolic
+- [x] `actions/snap-extension` (`actions/24/snap-extension.svg`); aliases: snap-extension-symbolic
+- [x] `actions/snap-grid-guide-intersections` (`actions/24/snap-grid-guide-intersections.svg`); aliases: snap-grid-guide-intersections-symbolic
+- [x] `actions/snap-guideline` (`actions/24/snap-guideline.svg`); aliases: guides, guides-symbolic, snap-guideline-symbolic
+- [x] `actions/snap-intersection` (`actions/24/snap-intersection.svg`); aliases: snap-intersection-symbolic
+- [x] `actions/snap-node` (`actions/24/snap-node.svg`); aliases: snap-node-symbolic
+- [x] `actions/snap-nodes-center` (`actions/24/snap-nodes-center.svg`); aliases: snap-nodes-center-symbolic
+- [x] `actions/snap-nodes-cusp` (`actions/24/snap-nodes-cusp.svg`); aliases: snap-nodes-cusp-symbolic
+- [x] `actions/snap-nodes-intersection` (`actions/24/snap-nodes-intersection.svg`); aliases: snap-nodes-intersection-symbolic
+- [x] `actions/snap-nodes-midpoint` (`actions/24/snap-nodes-midpoint.svg`); aliases: snap-nodes-midpoint-symbolic
+- [x] `actions/snap-nodes-path` (`actions/24/snap-nodes-path.svg`); aliases: snap-nodes-path-symbolic
+- [x] `actions/snap-nodes-rotation-center` (`actions/24/snap-nodes-rotation-center.svg`); aliases: snap-nodes-rotation-center-symbolic
+- [x] `actions/snap-nodes-smooth` (`actions/24/snap-nodes-smooth.svg`); aliases: snap-nodes-smooth-symbolic
+- [x] `actions/snap-orthogonal` (`actions/24/snap-orthogonal.svg`); aliases: snap-orthogonal-symbolic
+- [x] `actions/snap-page` (`actions/24/snap-page.svg`); aliases: snap-page-symbolic, tool_pagelayout, tool_pagelayout-symbolic, view-pages-single, view-pages-single-symbolic
+- [x] `actions/snap-text-baseline` (`actions/24/snap-text-baseline.svg`); aliases: snap-text-baseline-symbolic
+- [x] `actions/transform-affect-gradient` (`actions/16/transform-affect-gradient.svg`); aliases: transform-affect-gradient-symbolic
+- [x] `actions/transform-affect-pattern` (`actions/16/transform-affect-pattern.svg`); aliases: transform-affect-pattern-symbolic
+- [x] `actions/transform-affect-rounded-corners` (`actions/16/transform-affect-rounded-corners.svg`); aliases: transform-affect-rounded-corners-symbolic
+- [x] `actions/transform-affect-stroke` (`actions/16/transform-affect-stroke.svg`); aliases: transform-affect-stroke-symbolic
+- [x] `actions/transform-browse` (`actions/24/transform-browse.svg`); aliases: hand, hand-symbolic, transform-browse-symbolic
+- [x] `actions/transform-crop` (`actions/24/transform-crop.svg`); aliases: image-crop-symbolic, ratiocrop, ratiocrop-symbolic, transform-crop-symbolic
+- [x] `actions/transform-crop-and-resize` (`actions/24/transform-crop-and-resize.svg`); aliases: transform-crop-and-resize-symbolic
+- [x] `actions/transform-move` (`actions/24/transform-move.svg`); aliases: image-navigator-symbolic, labplot-transform-move, labplot-transform-move-symbolic, transform-move-symbolic
+- [x] `actions/transform-move-horizontal` (`actions/24/transform-move-horizontal.svg`); aliases: transform-move-horizontal-symbolic
+- [x] `actions/transform-move-vertical` (`actions/24/transform-move-vertical.svg`); aliases: transform-move-vertical-symbolic
+- [x] `actions/transform-rotate` (`actions/24/transform-rotate.svg`); aliases: freerotation, freerotation-symbolic, image-rotate-symbolic, transform-rotate-symbolic
+- [x] `actions/transform-scale` (`actions/24/transform-scale.svg`); aliases: dialog-transform, dialog-transform-symbolic, image-resize-symbolic, transform-scale-symbolic
+- [x] `actions/transform-scale-textbox-points` (`actions/24/transform-scale-textbox-points.svg`); aliases: transform-scale-textbox-points-symbolic
+- [x] `actions/transform-shear-down` (`actions/24/transform-shear-down.svg`); aliases: transform-shear-down-symbolic
+- [x] `actions/transform-shear-left` (`actions/24/transform-shear-left.svg`); aliases: shear, shear-symbolic, transform-shear-left-symbolic, transform-skew-horizontal, transform-skew-horizontal-symbolic
+- [x] `actions/transform-shear-right` (`actions/24/transform-shear-right.svg`); aliases: transform-shear-right-symbolic
+- [x] `actions/transform-shear-up` (`actions/24/transform-shear-up.svg`); aliases: transform-shear-up-symbolic, transform-skew-vertical, transform-skew-vertical-symbolic
+- [x] `actions/trim-margins` (`actions/32/trim-margins.svg`); aliases: trim-margins-symbolic
+- [x] `actions/trim-to-selection` (`actions/32/trim-to-selection.svg`); aliases: trim-to-selection-symbolic
 
 ## D34: Photo and image effects
 
