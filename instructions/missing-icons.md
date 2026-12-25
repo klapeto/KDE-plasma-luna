@@ -90,7 +90,7 @@ Missing names per Breeze context:
 | D27 (done) | Charts and LabPlot | 50 | 109 |
 | D28 (done) | Drawing tools and paint (1 of 2) | 37 | 124 |
 | D29 (done) | Drawing tools and paint (2 of 2) | 37 | 95 |
-| D30 | Vector nodes, paths and objects (1 of 2) | 37 | 110 |
+| D30 (done) | Vector nodes, paths and objects (1 of 2) | 37 | 110 |
 | D31 | Vector nodes, paths and objects (2 of 2) | 36 | 82 |
 | D32 | Alignment, distribution, snapping and transforms (1 of 2) | 36 | 82 |
 | D33 | Alignment, distribution, snapping and transforms (2 of 2) | 35 | 96 |
@@ -1389,43 +1389,43 @@ Missing names per Breeze context:
 
 ## D30: Vector nodes, paths and objects (1 of 2)
 
-- [ ] `actions/bitmap-trace` (`actions/16/bitmap-trace.svg`); aliases: bitmap-trace-symbolic
-- [ ] `actions/exchange-positions` (`actions/24/exchange-positions.svg`); aliases: exchange-positions-symbolic
-- [ ] `actions/exchange-positions-clockwise` (`actions/24/exchange-positions-clockwise.svg`); aliases: exchange-positions-clockwise-symbolic
-- [ ] `actions/exchange-positions-zorder` (`actions/24/exchange-positions-zorder.svg`); aliases: exchange-positions-zorder-symbolic
-- [ ] `actions/format-add-node` (`actions/24/format-add-node.svg`); aliases: format-add-node-symbolic, node-add, node-add-symbolic, polygon-add-nodes, polygon-add-nodes-symbolic
-- [ ] `actions/format-break-node` (`actions/24/format-break-node.svg`); aliases: format-break-node-symbolic, node-break, node-break-symbolic
-- [ ] `actions/format-connect-node` (`actions/24/format-connect-node.svg`); aliases: format-connect-node-symbolic, node-join-segment, node-join-segment-symbolic
-- [ ] `actions/format-convert-to-path` (`actions/24/format-convert-to-path.svg`); aliases: format-convert-to-path-symbolic
-- [ ] `actions/format-disconnect-node` (`actions/24/format-disconnect-node.svg`); aliases: format-disconnect-node-symbolic, node-delete-segment, node-delete-segment-symbolic
-- [ ] `actions/format-insert-node` (`actions/24/format-insert-node.svg`); aliases: format-insert-node-symbolic
-- [ ] `actions/format-join-node` (`actions/24/format-join-node.svg`); aliases: format-join-node-symbolic, node-join, node-join-symbolic, polygon-merge-nodes, polygon-merge-nodes-symbolic
-- [ ] `actions/format-node-corner` (`actions/24/format-node-corner.svg`); aliases: format-node-corner-symbolic
-- [ ] `actions/format-node-curve` (`actions/24/format-node-curve.svg`); aliases: format-node-curve-symbolic
-- [ ] `actions/format-node-line` (`actions/24/format-node-line.svg`); aliases: format-node-line-symbolic
-- [ ] `actions/format-node-smooth` (`actions/24/format-node-smooth.svg`); aliases: format-node-smooth-symbolic
-- [ ] `actions/format-node-symmetric` (`actions/24/format-node-symmetric.svg`); aliases: format-node-symmetric-symbolic
-- [ ] `actions/format-remove-node` (`actions/24/format-remove-node.svg`); aliases: format-remove-node-symbolic, node-delete, node-delete-symbolic
-- [ ] `actions/format-segment-curve` (`actions/24/format-segment-curve.svg`); aliases: format-segment-curve-symbolic
-- [ ] `actions/format-segment-line` (`actions/24/format-segment-line.svg`); aliases: format-segment-line-symbolic
-- [ ] `actions/grid-axonometric` (`actions/16/grid-axonometric.svg`); aliases: grid-axonometric-symbolic
-- [ ] `actions/join` (`actions/24/join.svg`); aliases: join-symbolic
-- [ ] `actions/node` (`actions/24/node.svg`); aliases: node-symbolic
-- [ ] `actions/node-segment-curve` (`actions/24/node-segment-curve.svg`); aliases: node-segment-curve-symbolic
-- [ ] `actions/node-segment-line` (`actions/24/node-segment-line.svg`); aliases: node-segment-line-symbolic
-- [ ] `actions/node-transform` (`actions/24/node-transform.svg`); aliases: node-transform-symbolic
-- [ ] `actions/node-type-auto-smooth` (`actions/24/node-type-auto-smooth.svg`); aliases: node-type-auto-smooth-symbolic
-- [ ] `actions/node-type-cusp` (`actions/24/node-type-cusp.svg`); aliases: node-type-cusp-symbolic
-- [ ] `actions/node-type-smooth` (`actions/24/node-type-smooth.svg`); aliases: node-type-smooth-symbolic
-- [ ] `actions/node-type-symmetric` (`actions/24/node-type-symmetric.svg`); aliases: node-type-symmetric-symbolic
-- [ ] `actions/object-columns` (`actions/24/object-columns.svg`); aliases: object-columns-symbolic
-- [ ] `actions/object-flip-horizontal` (`actions/24/object-flip-horizontal.svg`); aliases: image-flip-horizontal-symbolic, object-flip-horizontal-symbolic
-- [ ] `actions/object-flip-vertical` (`actions/24/object-flip-vertical.svg`); aliases: image-flip-vertical-symbolic, object-flip-vertical-symbolic
-- [ ] `actions/object-group` (`actions/24/object-group.svg`); aliases: gnumeric-group, gnumeric-group-symbolic, object, object-group-calligra, object-group-calligra-symbolic, object-group-symbolic, object-symbolic
-- [ ] `actions/object-height` (`actions/24/object-height.svg`); aliases: object-height-symbolic
-- [ ] `actions/object-order-back` (`actions/32/object-order-back.svg`); aliases: object-order-back-calligra, object-order-back-calligra-symbolic, object-order-back-symbolic, selection-bottom, selection-bottom-symbolic
-- [ ] `actions/object-order-front` (`actions/32/object-order-front.svg`); aliases: object-order-front-calligra, object-order-front-calligra-symbolic, object-order-front-symbolic, selection-top, selection-top-symbolic
-- [ ] `actions/object-order-lower` (`actions/32/object-order-lower.svg`); aliases: object-order-lower-calligra, object-order-lower-calligra-symbolic, object-order-lower-symbolic, selection-lower, selection-lower-symbolic
+- [x] `actions/bitmap-trace` (`actions/16/bitmap-trace.svg`); aliases: bitmap-trace-symbolic
+- [x] `actions/exchange-positions` (`actions/24/exchange-positions.svg`); aliases: exchange-positions-symbolic
+- [x] `actions/exchange-positions-clockwise` (`actions/24/exchange-positions-clockwise.svg`); aliases: exchange-positions-clockwise-symbolic
+- [x] `actions/exchange-positions-zorder` (`actions/24/exchange-positions-zorder.svg`); aliases: exchange-positions-zorder-symbolic
+- [x] `actions/format-add-node` (`actions/24/format-add-node.svg`); aliases: format-add-node-symbolic, node-add, node-add-symbolic, polygon-add-nodes, polygon-add-nodes-symbolic
+- [x] `actions/format-break-node` (`actions/24/format-break-node.svg`); aliases: format-break-node-symbolic, node-break, node-break-symbolic
+- [x] `actions/format-connect-node` (`actions/24/format-connect-node.svg`); aliases: format-connect-node-symbolic, node-join-segment, node-join-segment-symbolic
+- [x] `actions/format-convert-to-path` (`actions/24/format-convert-to-path.svg`); aliases: format-convert-to-path-symbolic
+- [x] `actions/format-disconnect-node` (`actions/24/format-disconnect-node.svg`); aliases: format-disconnect-node-symbolic, node-delete-segment, node-delete-segment-symbolic
+- [x] `actions/format-insert-node` (`actions/24/format-insert-node.svg`); aliases: format-insert-node-symbolic
+- [x] `actions/format-join-node` (`actions/24/format-join-node.svg`); aliases: format-join-node-symbolic, node-join, node-join-symbolic, polygon-merge-nodes, polygon-merge-nodes-symbolic
+- [x] `actions/format-node-corner` (`actions/24/format-node-corner.svg`); aliases: format-node-corner-symbolic
+- [x] `actions/format-node-curve` (`actions/24/format-node-curve.svg`); aliases: format-node-curve-symbolic
+- [x] `actions/format-node-line` (`actions/24/format-node-line.svg`); aliases: format-node-line-symbolic
+- [x] `actions/format-node-smooth` (`actions/24/format-node-smooth.svg`); aliases: format-node-smooth-symbolic
+- [x] `actions/format-node-symmetric` (`actions/24/format-node-symmetric.svg`); aliases: format-node-symmetric-symbolic
+- [x] `actions/format-remove-node` (`actions/24/format-remove-node.svg`); aliases: format-remove-node-symbolic, node-delete, node-delete-symbolic
+- [x] `actions/format-segment-curve` (`actions/24/format-segment-curve.svg`); aliases: format-segment-curve-symbolic
+- [x] `actions/format-segment-line` (`actions/24/format-segment-line.svg`); aliases: format-segment-line-symbolic
+- [x] `actions/grid-axonometric` (`actions/16/grid-axonometric.svg`); aliases: grid-axonometric-symbolic
+- [x] `actions/join` (`actions/24/join.svg`); aliases: join-symbolic
+- [x] `actions/node` (`actions/24/node.svg`); aliases: node-symbolic
+- [x] `actions/node-segment-curve` (`actions/24/node-segment-curve.svg`); aliases: node-segment-curve-symbolic
+- [x] `actions/node-segment-line` (`actions/24/node-segment-line.svg`); aliases: node-segment-line-symbolic
+- [x] `actions/node-transform` (`actions/24/node-transform.svg`); aliases: node-transform-symbolic
+- [x] `actions/node-type-auto-smooth` (`actions/24/node-type-auto-smooth.svg`); aliases: node-type-auto-smooth-symbolic
+- [x] `actions/node-type-cusp` (`actions/24/node-type-cusp.svg`); aliases: node-type-cusp-symbolic
+- [x] `actions/node-type-smooth` (`actions/24/node-type-smooth.svg`); aliases: node-type-smooth-symbolic
+- [x] `actions/node-type-symmetric` (`actions/24/node-type-symmetric.svg`); aliases: node-type-symmetric-symbolic
+- [x] `actions/object-columns` (`actions/24/object-columns.svg`); aliases: object-columns-symbolic
+- [x] `actions/object-flip-horizontal` (`actions/24/object-flip-horizontal.svg`); aliases: image-flip-horizontal-symbolic, object-flip-horizontal-symbolic
+- [x] `actions/object-flip-vertical` (`actions/24/object-flip-vertical.svg`); aliases: image-flip-vertical-symbolic, object-flip-vertical-symbolic
+- [x] `actions/object-group` (`actions/24/object-group.svg`); aliases: gnumeric-group, gnumeric-group-symbolic, object, object-group-calligra, object-group-calligra-symbolic, object-group-symbolic, object-symbolic
+- [x] `actions/object-height` (`actions/24/object-height.svg`); aliases: object-height-symbolic
+- [x] `actions/object-order-back` (`actions/32/object-order-back.svg`); aliases: object-order-back-calligra, object-order-back-calligra-symbolic, object-order-back-symbolic, selection-bottom, selection-bottom-symbolic
+- [x] `actions/object-order-front` (`actions/32/object-order-front.svg`); aliases: object-order-front-calligra, object-order-front-calligra-symbolic, object-order-front-symbolic, selection-top, selection-top-symbolic
+- [x] `actions/object-order-lower` (`actions/32/object-order-lower.svg`); aliases: object-order-lower-calligra, object-order-lower-calligra-symbolic, object-order-lower-symbolic, selection-lower, selection-lower-symbolic
 
 ## D31: Vector nodes, paths and objects (2 of 2)
 
