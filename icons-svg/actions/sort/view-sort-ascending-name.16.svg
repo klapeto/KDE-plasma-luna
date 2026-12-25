@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="arrow26-linearGradient1616">
+   <stop id="arrow26-stop1612-5" offset="0" style="stop-color:#2fb119;stop-opacity:1" />
+   <stop id="arrow26-stop1614-5" offset="1" style="stop-color:#8df35b;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient xlink:href="#arrow26-linearGradient1616" id="arrow26-linearGradient15711" x1="67.280045" y1="48.437843" x2="67.280045" y2="220.2859" gradientUnits="userSpaceOnUse" gradientTransform="translate(110.29792,-5.2862367e-4)" />
+ </defs>
+ <g id="letter-1">
+  <g transform="translate(0,0)">
+   <path d="M.8 6.3 L3.5 .7 H4 L6.7 6.3 M2 4.5 H5.5" style="fill:none;stroke:#0066cc;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="letter-2">
+  <g transform="translate(0,8)">
+   <path d="M1 .8 H6.3 L1.2 6.2 H6.6" style="fill:none;stroke:#0066cc;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="arrow">
+  <g transform="translate(11.6000,7.5000) rotate(180) scale(0.04874,0.04874) translate(-177.2800,-126.7200)">
+   <path id="arrow26-path880" d="M 177.17006,8.9418194 204.70563,184.78703 h 39.33656 l -66.87213,59.71205 -66.87214,-59.71205 h 39.33655 z" style="fill:url(#arrow26-linearGradient15711);fill-opacity:1;stroke:#1d701d;stroke-width:6.1551;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+ </g>
+</svg>

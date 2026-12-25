@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="hat59-h" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#6666cc;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#333399;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a1a5e;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="glasses60-l" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#deffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#5b93d8;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="hat">
+  <g transform="translate(7.5000,3.6188) scale(0.15679,0.15679) translate(-50.0000,-21.6667)">
+   <path d="M27 30 L34 5 Q36 1 41 3 Q50 7 59 3 Q64 1 66 5 L73 30 z" style="fill:url(#hat59-h);stroke:#1a1a4d;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M27.5 28 H72.5 L74 35 H26 z" style="fill:#ff3300;stroke:#990000;stroke-width:2.5512;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M4 41 Q4 34 14 34 H86 Q96 34 96 41 z" style="fill:url(#hat59-h);stroke:#1a1a4d;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M37 9 L32 25" style="fill:none;stroke:#ccccff;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="glasses">
+  <g transform="translate(7.5000,11.5500) scale(0.13400,0.13400) translate(-50.0000,-26.0000)">
+   <path d="M38 24 Q50 14 62 24" style="fill:none;stroke:#333366;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="22" cy="26" r="19" style="fill:url(#glasses60-l);stroke:#333366;stroke-width:6" />
+   <path d="M12 24 Q13 15 21 14" style="fill:none;stroke:#ffffff;stroke-width:5.2239;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="78" cy="26" r="19" style="fill:url(#glasses60-l);stroke:#333366;stroke-width:6" />
+   <path d="M68 24 Q69 15 77 14" style="fill:none;stroke:#ffffff;stroke-width:5.2239;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

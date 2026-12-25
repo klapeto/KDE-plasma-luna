@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="book61-c" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc66;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff6600;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="book61-p" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#b4d9ff;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#deefff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="book61-q" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#74a8e6;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#deefff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="book">
+  <g transform="translate(23.0000,23.0000) scale(0.46465,0.46465) translate(-50.0000,-50.5000)">
+   <path d="M2 18 H98 V88 H56 Q50 94 44 88 H2 z" style="fill:url(#book61-c);stroke:#993300;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M50 20 C40 8 20 8 7 13 V80 C20 75 40 75 50 86 z" style="fill:url(#book61-p);stroke:#333399;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M50 20 C60 8 80 8 93 13 V80 C80 75 60 75 50 86 z" style="fill:url(#book61-q);stroke:#333399;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M15 27 Q30 24 42 32 M85 27 Q70 24 58 32 M15 38 Q30 35 42 43 M85 38 Q70 35 58 43 M15 49 Q30 46 42 54 M85 49 Q70 46 58 54 M15 60 Q30 57 42 65 M85 60 Q70 57 58 65" style="fill:none;stroke:#3e7fd6;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

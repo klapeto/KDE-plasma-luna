@@ -64,7 +64,7 @@ Missing names per Breeze context:
 | D01 (done) | Places | 56 | 121 |
 | D02 (done) | Mail | 28 | 84 |
 | D03 (done) | Navigation, pan and view controls (1 of 2) | 35 | 96 |
-| D04 | Navigation, pan and view controls (2 of 2) | 35 | 100 |
+| D04 (done) | Navigation, pan and view controls (2 of 2) | 35 | 100 |
 | D05 | Documents, folders, lists and tags | 47 | 116 |
 | D06 | Media playback and audio | 53 | 139 |
 | D07 | Text formatting | 58 | 165 |
@@ -240,41 +240,41 @@ Missing names per Breeze context:
 
 ## D04: Navigation, pan and view controls (2 of 2)
 
-- [ ] `actions/upindicator` (`actions/24/upindicator.svg`); aliases: upindicator-symbolic
-- [ ] `actions/view-catalog` (`actions/24/view-catalog.svg`); aliases: view-catalog-symbolic
-- [ ] `actions/view-close` (`actions/24/view-close.svg`); aliases: view-close-symbolic
-- [ ] `actions/view-file-columns` (`actions/24/view-file-columns.svg`); aliases: view-file-columns-symbolic
-- [ ] `actions/view-form` (`actions/24/view-form.svg`); aliases: view-form-symbolic
-- [ ] `actions/view-form-action` (`actions/24/view-form-action.svg`); aliases: view-form-action-symbolic
-- [ ] `actions/view-grid` (`actions/24/view-grid.svg`); aliases: kstars_guides, kstars_guides-symbolic, show-grid, show-grid-symbolic, view-app-grid-symbolic, view-grid-symbolic
-- [ ] `actions/view-list-text` (`actions/32/view-list-text.svg`); aliases: view-list-text-symbolic, x-shape-text, x-shape-text-symbolic
-- [ ] `actions/view-multiple-objects` (`actions/24/view-multiple-objects.svg`); aliases: view-multiple-objects-symbolic
-- [ ] `actions/view-pages-continuous` (`actions/24/view-pages-continuous.svg`); aliases: view-pages-continuous-symbolic
-- [ ] `actions/view-pages-facing` (`actions/24/view-pages-facing.svg`); aliases: view-pages-facing-symbolic
-- [ ] `actions/view-pages-facing-first-centered` (`actions/24/view-pages-facing-first-centered.svg`); aliases: view-pages-facing-first-centered-symbolic
-- [ ] `actions/view-pages-overview` (`actions/24/view-pages-overview.svg`); aliases: view-pages-overview-symbolic
-- [ ] `actions/view-private` (`actions/16/view-private.svg`); aliases: view-private-symbolic
-- [ ] `actions/view-readermode` (`actions/16/view-readermode.svg`); aliases: accessories-dictionary-symbolic, view-readermode-symbolic
-- [ ] `actions/view-readermode-active` (`actions/16/view-readermode-active.svg`); aliases: view-readermode-active-symbolic
-- [ ] `actions/view-restore` (`actions/24/view-restore.svg`); aliases: view-restore-symbolic
-- [ ] `actions/view-sort-ascending-name` (`actions/32/view-sort-ascending-name.svg`); aliases: sort-name, sort-name-symbolic, view-sort-ascending-name-symbolic
-- [ ] `actions/view-sort-descending-name` (`actions/32/view-sort-descending-name.svg`); aliases: view-sort-descending-name-symbolic
-- [ ] `actions/view-split-effect` (`actions/24/view-split-effect.svg`); aliases: view-split-effect-symbolic
-- [ ] `actions/view-split-top-bottom` (`actions/24/view-split-top-bottom.svg`); aliases: view-split-top-bottom-symbolic
-- [ ] `actions/view-table-of-contents-rtl` (`actions/24/view-table-of-contents-rtl.svg`); aliases: view-table-of-contents-rtl-symbolic
-- [ ] `actions/view-web-browser-dom-tree` (`actions/24/view-web-browser-dom-tree.svg`); aliases: view-web-browser-dom-tree-symbolic
-- [ ] `actions/y-zoom-in` (`actions/32/y-zoom-in.svg`); aliases: labplot-zoom-in-y, labplot-zoom-in-y-symbolic, y-zoom-in-symbolic, zoom-in-y, zoom-in-y-symbolic
-- [ ] `actions/zone-in` (`actions/24/zone-in.svg`); aliases: zone-in-symbolic
-- [ ] `actions/zone-out` (`actions/24/zone-out.svg`); aliases: zone-out-symbolic
-- [ ] `actions/zoom` (`actions/32/zoom.svg`); aliases: zoom-symbolic
-- [ ] `actions/zoom-1-to-2` (`actions/32/zoom-1-to-2.svg`); aliases: zoom-1-to-2-symbolic, zoom-double-size, zoom-double-size-symbolic
-- [ ] `actions/zoom-2-to-1` (`actions/32/zoom-2-to-1.svg`); aliases: zoom-2-to-1-symbolic, zoom-half-size, zoom-half-size-symbolic
-- [ ] `actions/zoom-in-x` (`actions/32/zoom-in-x.svg`); aliases: labplot-zoom-in-x, labplot-zoom-in-x-symbolic, x-zoom-in, x-zoom-in-symbolic, zoom-in-x-symbolic
-- [ ] `actions/zoom-next` (`actions/32/zoom-next.svg`); aliases: zoom-next-symbolic
-- [ ] `actions/zoom-out-x` (`actions/32/zoom-out-x.svg`); aliases: labplot-zoom-out-x, labplot-zoom-out-x-symbolic, x-zoom-out, x-zoom-out-symbolic, zoom-out-x-symbolic
-- [ ] `actions/zoom-out-y` (`actions/32/zoom-out-y.svg`); aliases: labplot-zoom-out-y, labplot-zoom-out-y-symbolic, y-zoom-out, y-zoom-out-symbolic, zoom-out-y-symbolic
-- [ ] `actions/zoom-pixels` (`actions/32/zoom-pixels.svg`); aliases: zoom-pixels-symbolic
-- [ ] `actions/zoom-previous` (`actions/32/zoom-previous.svg`); aliases: zoom-previous-symbolic
+- [x] `actions/upindicator` (`actions/24/upindicator.svg`); aliases: upindicator-symbolic
+- [x] `actions/view-catalog` (`actions/24/view-catalog.svg`); aliases: view-catalog-symbolic
+- [x] `actions/view-close` (`actions/24/view-close.svg`); aliases: view-close-symbolic
+- [x] `actions/view-file-columns` (`actions/24/view-file-columns.svg`); aliases: view-file-columns-symbolic
+- [x] `actions/view-form` (`actions/24/view-form.svg`); aliases: view-form-symbolic
+- [x] `actions/view-form-action` (`actions/24/view-form-action.svg`); aliases: view-form-action-symbolic
+- [x] `actions/view-grid` (`actions/24/view-grid.svg`); aliases: kstars_guides, kstars_guides-symbolic, show-grid, show-grid-symbolic, view-app-grid-symbolic, view-grid-symbolic
+- [x] `actions/view-list-text` (`actions/32/view-list-text.svg`); aliases: view-list-text-symbolic, x-shape-text, x-shape-text-symbolic
+- [x] `actions/view-multiple-objects` (`actions/24/view-multiple-objects.svg`); aliases: view-multiple-objects-symbolic
+- [x] `actions/view-pages-continuous` (`actions/24/view-pages-continuous.svg`); aliases: view-pages-continuous-symbolic
+- [x] `actions/view-pages-facing` (`actions/24/view-pages-facing.svg`); aliases: view-pages-facing-symbolic
+- [x] `actions/view-pages-facing-first-centered` (`actions/24/view-pages-facing-first-centered.svg`); aliases: view-pages-facing-first-centered-symbolic
+- [x] `actions/view-pages-overview` (`actions/24/view-pages-overview.svg`); aliases: view-pages-overview-symbolic
+- [x] `actions/view-private` (`actions/16/view-private.svg`); aliases: view-private-symbolic
+- [x] `actions/view-readermode` (`actions/16/view-readermode.svg`); aliases: accessories-dictionary-symbolic, view-readermode-symbolic
+- [x] `actions/view-readermode-active` (`actions/16/view-readermode-active.svg`); aliases: view-readermode-active-symbolic
+- [x] `actions/view-restore` (`actions/24/view-restore.svg`); aliases: view-restore-symbolic
+- [x] `actions/view-sort-ascending-name` (`actions/32/view-sort-ascending-name.svg`); aliases: sort-name, sort-name-symbolic, view-sort-ascending-name-symbolic
+- [x] `actions/view-sort-descending-name` (`actions/32/view-sort-descending-name.svg`); aliases: view-sort-descending-name-symbolic
+- [x] `actions/view-split-effect` (`actions/24/view-split-effect.svg`); aliases: view-split-effect-symbolic
+- [x] `actions/view-split-top-bottom` (`actions/24/view-split-top-bottom.svg`); aliases: view-split-top-bottom-symbolic
+- [x] `actions/view-table-of-contents-rtl` (`actions/24/view-table-of-contents-rtl.svg`); aliases: view-table-of-contents-rtl-symbolic
+- [x] `actions/view-web-browser-dom-tree` (`actions/24/view-web-browser-dom-tree.svg`); aliases: view-web-browser-dom-tree-symbolic
+- [x] `actions/y-zoom-in` (`actions/32/y-zoom-in.svg`); aliases: labplot-zoom-in-y, labplot-zoom-in-y-symbolic, y-zoom-in-symbolic, zoom-in-y, zoom-in-y-symbolic
+- [x] `actions/zone-in` (`actions/24/zone-in.svg`); aliases: zone-in-symbolic
+- [x] `actions/zone-out` (`actions/24/zone-out.svg`); aliases: zone-out-symbolic
+- [x] `actions/zoom` (`actions/32/zoom.svg`); aliases: zoom-symbolic
+- [x] `actions/zoom-1-to-2` (`actions/32/zoom-1-to-2.svg`); aliases: zoom-1-to-2-symbolic, zoom-double-size, zoom-double-size-symbolic
+- [x] `actions/zoom-2-to-1` (`actions/32/zoom-2-to-1.svg`); aliases: zoom-2-to-1-symbolic, zoom-half-size, zoom-half-size-symbolic
+- [x] `actions/zoom-in-x` (`actions/32/zoom-in-x.svg`); aliases: labplot-zoom-in-x, labplot-zoom-in-x-symbolic, x-zoom-in, x-zoom-in-symbolic, zoom-in-x-symbolic
+- [x] `actions/zoom-next` (`actions/32/zoom-next.svg`); aliases: zoom-next-symbolic
+- [x] `actions/zoom-out-x` (`actions/32/zoom-out-x.svg`); aliases: labplot-zoom-out-x, labplot-zoom-out-x-symbolic, x-zoom-out, x-zoom-out-symbolic, zoom-out-x-symbolic
+- [x] `actions/zoom-out-y` (`actions/32/zoom-out-y.svg`); aliases: labplot-zoom-out-y, labplot-zoom-out-y-symbolic, y-zoom-out, y-zoom-out-symbolic, zoom-out-y-symbolic
+- [x] `actions/zoom-pixels` (`actions/32/zoom-pixels.svg`); aliases: zoom-pixels-symbolic
+- [x] `actions/zoom-previous` (`actions/32/zoom-previous.svg`); aliases: zoom-previous-symbolic
 
 ## D05: Documents, folders, lists and tags
 
