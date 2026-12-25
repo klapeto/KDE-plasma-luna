@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="plate116-linearGradient19433">
+   <stop style="stop-color:#c4b27f;stop-opacity:1" offset="0" id="plate116-stop19429" />
+   <stop style="stop-color:#745737;stop-opacity:1" offset="1" id="plate116-stop19431" />
+  </linearGradient>
+  <linearGradient id="plate116-linearGradient1135">
+   <stop style="stop-color:#e1d464;stop-opacity:1" offset="0" id="plate116-stop1131" />
+   <stop style="stop-color:#f6f3b5;stop-opacity:1" offset="1" id="plate116-stop1133" />
+  </linearGradient>
+  <linearGradient xlink:href="#plate116-linearGradient1135" id="plate116-linearGradient1137" x1="3" y1="11" x2="2" y2="6.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#plate116-linearGradient19433" id="plate116-linearGradient19435" x1="1" y1="4" x2="8" y2="12" gradientUnits="userSpaceOnUse" />
+  <linearGradient id="plus118-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="plus118-stop853" />
+   <stop id="plus118-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="plus118-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.02181737,6.9874125,-6.9655578,-0.02174898,727.27302,-565.41201)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="plus118-radialGradient920" xlink:href="#plus118-linearGradient855" />
+ </defs>
+ <g id="plate">
+  <g transform="translate(7.2000,5.3226) scale(0.95915,0.95915) translate(-7.5067,-7.4933)">
+   <g id="plate116-g29720">
+    <rect style="fill:url(#plate116-linearGradient1137);fill-rule:evenodd;stroke:url(#plate116-linearGradient19435);stroke-linecap:round;stroke-linejoin:round;stop-color:#000000;fill-opacity:1" id="plate116-rect1027" width="14" height="8" x="0.5" y="3.5" rx="1.5" ry="1.5" />
+    <g transform="matrix(1.0155827,0,0,1.0155827,-0.70344484,-0.62059927)" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" id="plate116-g6" />
+   </g>
+  </g>
+ </g>
+ <g id="letter">
+  <path d="M 553.22266,0 492.1875,-175.78125 H 229.98047 L 168.94531,0 H 24.902344 L 275.87891,-687.98828 H 445.80078 L 695.80078,0 Z m -192.38282,-582.03125 -2.92968,10.74219 q -4.88282,17.57812 -11.71875,40.03906 -6.83594,22.46094 -83.98438,247.07031 h 197.75391 l -67.8711,-197.7539 -20.99609,-66.40625 z" transform="matrix(0.009302,0,0,0.009302,3.648,8.800)" style="fill:#000000;stroke:none" />
+ </g>
+ <g id="plus">
+  <g transform="translate(11.0000,11.0000) scale(0.66667,0.66667) translate(-8.0000,-8.0000)">
+   <g transform="translate(-91.93755,-88.636871)" id="plus118-layer1">
+    <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:url(#plus118-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="plus118-rect849" />
+   </g>
+  </g>
+ </g>
+</svg>

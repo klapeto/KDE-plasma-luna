@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b4d9ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="plus68-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="plus68-stop853" />
+   <stop id="plus68-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="plus68-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.02181737,6.9874125,-6.9655578,-0.02174898,727.27302,-565.41201)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="plus68-radialGradient920" xlink:href="#plus68-linearGradient855" />
+ </defs>
+ <g id="frame">
+  <rect x="0.5" y="0.5" width="12" height="12" rx="0" style="fill:url(#a);stroke:#0066cc;stroke-width:1" />
+  <path d="M 208.98437,-35.644531 V 0 H 9.765625 V -35.644531 L 58.59375,-48.828125 291.50391,-660.15625 h 141.60156 l 231.93359,611.328125 49.80469,13.183594 V 0 H 423.33984 v -35.644531 l 75.6836,-13.183594 -62.5,-169.433595 H 185.05859 L 125,-48.828125 Z M 312.98828,-561.52344 205.07812,-271.97266 h 212.89063 z" transform="matrix(0.012765,0,0,0.012765,1.875,10.713)" style="fill:#000000;stroke:none" />
+ </g>
+ <g id="plus">
+  <g transform="translate(11.0000,11.0000) scale(0.66667,0.66667) translate(-8.0000,-8.0000)">
+   <g transform="translate(-91.93755,-88.636871)" id="plus68-layer1">
+    <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:url(#plus68-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="plus68-rect849" />
+   </g>
+  </g>
+ </g>
+</svg>

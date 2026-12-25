@@ -68,7 +68,7 @@ Missing names per Breeze context:
 | D05 (done) | Documents, folders, lists and tags | 47 | 116 |
 | D06 (done) | Media playback and audio | 53 | 139 |
 | D07 (done) | Text formatting | 58 | 165 |
-| D08 | Editing and inserting | 53 | 150 |
+| D08 (done) | Editing and inserting | 53 | 150 |
 | D09 | Windows, session, system and notifications | 56 | 119 |
 | D10 | Calendar, contacts and PIM | 39 | 119 |
 | D11 | File types (1 of 4) | 39 | 104 |
@@ -445,59 +445,59 @@ Missing names per Breeze context:
 
 ## D08: Editing and inserting
 
-- [ ] `actions/edit-bomb` (`actions/24/edit-bomb.svg`); aliases: edit-bomb-symbolic
-- [ ] `actions/edit-clear-locationbar-ltr` (`actions/24/edit-clear-locationbar-ltr.svg`); aliases: edit-clear-locationbar-ltr-symbolic
-- [ ] `actions/edit-clone` (`actions/24/edit-clone.svg`); aliases: edit-clone-symbolic, entry-clone, entry-clone-symbolic, umbrello_diagram_entityrelationship, umbrello_diagram_entityrelationship-symbolic
-- [ ] `actions/edit-clone-unlink` (`actions/24/edit-clone-unlink.svg`); aliases: edit-clone-unlink-symbolic
-- [ ] `actions/edit-copy-path` (`actions/24/edit-copy-path.svg`); aliases: edit-copy-path-symbolic
-- [ ] `actions/edit-delete-shred` (`actions/32/edit-delete-shred.svg`); aliases: edit-delete-shred-symbolic
-- [ ] `actions/edit-group` (`actions/24/edit-group.svg`); aliases: edit-group-symbolic
-- [ ] `actions/edit-guides` (`actions/24/edit-guides.svg`); aliases: edit-guides-symbolic, interface, interface-symbolic
-- [ ] `actions/edit-image-face-add` (`actions/24/edit-image-face-add.svg`); aliases: edit-image-face-add-symbolic
-- [ ] `actions/edit-image-face-detect` (`actions/24/edit-image-face-detect.svg`); aliases: edit-image-face-detect-symbolic
-- [ ] `actions/edit-image-face-recognize` (`actions/24/edit-image-face-recognize.svg`); aliases: edit-image-face-recognize-symbolic
-- [ ] `actions/edit-image-face-show` (`actions/24/edit-image-face-show.svg`); aliases: edit-image-face-show-symbolic, tag-people, tag-people-symbolic
-- [ ] `actions/edit-line-width` (`actions/24/edit-line-width.svg`); aliases: edit-line-width-symbolic
-- [ ] `actions/edit-node` (`actions/24/edit-node.svg`); aliases: edit-node-symbolic, editpath, editpath-symbolic, tool-node-editor, tool-node-editor-symbolic
-- [ ] `actions/edit-opacity` (`actions/24/edit-opacity.svg`); aliases: edit-opacity-symbolic
-- [ ] `actions/edit-paste-style` (`actions/16/edit-paste-style.svg`); aliases: edit-paste-style-symbolic
-- [ ] `actions/edit-select-all-layers` (`actions/16/edit-select-all-layers.svg`); aliases: edit-select-all-layers-symbolic
-- [ ] `actions/edit-select-original` (`actions/16/edit-select-original.svg`); aliases: edit-select-original-symbolic
-- [ ] `actions/edit-table-cell-merge` (`actions/24/edit-table-cell-merge.svg`); aliases: edit-table-cell-merge-symbolic, insertcell, insertcell-symbolic
-- [ ] `actions/edit-table-cell-split` (`actions/24/edit-table-cell-split.svg`); aliases: edit-table-cell-split-symbolic, gnumeric-cells-split, gnumeric-cells-split-symbolic
-- [ ] `actions/edit-table-delete-column` (`actions/24/edit-table-delete-column.svg`); aliases: edit-table-delete-column-symbolic, gnumeric-column-delete, gnumeric-column-delete-symbolic
-- [ ] `actions/edit-table-delete-row` (`actions/24/edit-table-delete-row.svg`); aliases: delete-table-row, delete-table-row-symbolic, edit-table-delete-row-symbolic, gnumeric-row-delete, gnumeric-row-delete-symbolic, removecell, removecell-symbolic
-- [ ] `actions/edit-table-insert-column-left` (`actions/24/edit-table-insert-column-left.svg`); aliases: edit-table-insert-column-left-symbolic
-- [ ] `actions/edit-table-insert-column-right` (`actions/24/edit-table-insert-column-right.svg`); aliases: edit-table-insert-column-right-symbolic, gnumeric-column-add, gnumeric-column-add-symbolic
-- [ ] `actions/edit-table-insert-row-above` (`actions/24/edit-table-insert-row-above.svg`); aliases: edit-table-insert-row-above-symbolic, gnumeric-row-add, gnumeric-row-add-symbolic, insert-table-row, insert-table-row-symbolic
-- [ ] `actions/edit-table-insert-row-below` (`actions/24/edit-table-insert-row-below.svg`); aliases: edit-table-insert-row-below-symbolic
-- [ ] `actions/edit-table-insert-row-under` (`actions/24/edit-table-insert-row-under.svg`); aliases: edit-table-insert-row-under-symbolic
-- [ ] `actions/edit-text-frame-update` (`actions/24/edit-text-frame-update.svg`); aliases: edit-text-frame-update-symbolic
-- [ ] `actions/entry-new` (`actions/24/entry-new.svg`); aliases: entry-new-symbolic
-- [ ] `actions/insert-button` (`actions/24/insert-button.svg`); aliases: insert-button-symbolic
-- [ ] `actions/insert-endnote` (`actions/24/insert-endnote.svg`); aliases: insert-endnote-symbolic
-- [ ] `actions/insert-footnote` (`actions/24/insert-footnote.svg`); aliases: insert-footnote-symbolic
-- [ ] `actions/insert-horizontal-rule` (`actions/24/insert-horizontal-rule.svg`); aliases: insert-horizontal-rule-symbolic
-- [ ] `actions/insert-image` (`actions/24/insert-image.svg`); aliases: insert-image-symbolic
-- [ ] `actions/insert-link` (`actions/24/insert-link.svg`); aliases: gnumeric-link-add, gnumeric-link-add-symbolic, insert-link-symbolic
-- [ ] `actions/insert-math-expression` (`actions/24/insert-math-expression.svg`); aliases: displaymathmode, displaymathmode-symbolic, insert-math-expression-symbolic, mathmode, mathmode-symbolic
-- [ ] `actions/insert-more-mark` (`actions/24/insert-more-mark.svg`); aliases: insert-more-mark-symbolic
-- [ ] `actions/insert-page-break` (`actions/24/insert-page-break.svg`); aliases: insert-page-break-symbolic
-- [ ] `actions/insert-table` (`actions/24/insert-table.svg`); aliases: insert-table-symbolic, labplot-spreadsheet-new, labplot-spreadsheet-new-symbolic, spreadsheetshape, spreadsheetshape-symbolic
-- [ ] `actions/insert-table-of-contents` (`actions/24/insert-table-of-contents.svg`); aliases: insert-table-of-contents-symbolic
-- [ ] `actions/insert-text` (`actions/24/insert-text.svg`); aliases: insert-text-symbolic, kdenlive-add-text-clip, kdenlive-add-text-clip-symbolic
-- [ ] `actions/insert-text-frame` (`actions/24/insert-text-frame.svg`); aliases: insert-text-frame-symbolic
-- [ ] `actions/insertcellcopy` (`actions/16/insertcellcopy.svg`); aliases: insertcellcopy-symbolic
-- [ ] `actions/key-enter` (`actions/24/key-enter.svg`); aliases: key-enter-symbolic
-- [ ] `actions/newline` (`actions/24/newline.svg`); aliases: newline-symbolic, smartnewline, smartnewline-symbolic
-- [ ] `actions/password-copy` (`actions/24/password-copy.svg`); aliases: password-copy-symbolic
-- [ ] `actions/special_paste` (`actions/24/special_paste.svg`); aliases: special_paste-symbolic
-- [ ] `actions/symbols` (`actions/16/symbols.svg`); aliases: symbols-symbolic
-- [ ] `actions/username-copy` (`actions/24/username-copy.svg`); aliases: username-copy-symbolic
-- [ ] `actions/xml-element-new` (`actions/24/xml-element-new.svg`); aliases: xml-element-new-symbolic
-- [ ] `actions/xml-node-delete` (`actions/24/xml-node-delete.svg`); aliases: xml-node-delete-symbolic
-- [ ] `actions/xml-node-duplicate` (`actions/24/xml-node-duplicate.svg`); aliases: xml-node-duplicate-symbolic
-- [ ] `actions/xml-text-new` (`actions/24/xml-text-new.svg`); aliases: xml-text-new-symbolic
+- [x] `actions/edit-bomb` (`actions/24/edit-bomb.svg`); aliases: edit-bomb-symbolic
+- [x] `actions/edit-clear-locationbar-ltr` (`actions/24/edit-clear-locationbar-ltr.svg`); aliases: edit-clear-locationbar-ltr-symbolic
+- [x] `actions/edit-clone` (`actions/24/edit-clone.svg`); aliases: edit-clone-symbolic, entry-clone, entry-clone-symbolic, umbrello_diagram_entityrelationship, umbrello_diagram_entityrelationship-symbolic
+- [x] `actions/edit-clone-unlink` (`actions/24/edit-clone-unlink.svg`); aliases: edit-clone-unlink-symbolic
+- [x] `actions/edit-copy-path` (`actions/24/edit-copy-path.svg`); aliases: edit-copy-path-symbolic
+- [x] `actions/edit-delete-shred` (`actions/32/edit-delete-shred.svg`); aliases: edit-delete-shred-symbolic
+- [x] `actions/edit-group` (`actions/24/edit-group.svg`); aliases: edit-group-symbolic
+- [x] `actions/edit-guides` (`actions/24/edit-guides.svg`); aliases: edit-guides-symbolic, interface, interface-symbolic
+- [x] `actions/edit-image-face-add` (`actions/24/edit-image-face-add.svg`); aliases: edit-image-face-add-symbolic
+- [x] `actions/edit-image-face-detect` (`actions/24/edit-image-face-detect.svg`); aliases: edit-image-face-detect-symbolic
+- [x] `actions/edit-image-face-recognize` (`actions/24/edit-image-face-recognize.svg`); aliases: edit-image-face-recognize-symbolic
+- [x] `actions/edit-image-face-show` (`actions/24/edit-image-face-show.svg`); aliases: edit-image-face-show-symbolic, tag-people, tag-people-symbolic
+- [x] `actions/edit-line-width` (`actions/24/edit-line-width.svg`); aliases: edit-line-width-symbolic
+- [x] `actions/edit-node` (`actions/24/edit-node.svg`); aliases: edit-node-symbolic, editpath, editpath-symbolic, tool-node-editor, tool-node-editor-symbolic
+- [x] `actions/edit-opacity` (`actions/24/edit-opacity.svg`); aliases: edit-opacity-symbolic
+- [x] `actions/edit-paste-style` (`actions/16/edit-paste-style.svg`); aliases: edit-paste-style-symbolic
+- [x] `actions/edit-select-all-layers` (`actions/16/edit-select-all-layers.svg`); aliases: edit-select-all-layers-symbolic
+- [x] `actions/edit-select-original` (`actions/16/edit-select-original.svg`); aliases: edit-select-original-symbolic
+- [x] `actions/edit-table-cell-merge` (`actions/24/edit-table-cell-merge.svg`); aliases: edit-table-cell-merge-symbolic, insertcell, insertcell-symbolic
+- [x] `actions/edit-table-cell-split` (`actions/24/edit-table-cell-split.svg`); aliases: edit-table-cell-split-symbolic, gnumeric-cells-split, gnumeric-cells-split-symbolic
+- [x] `actions/edit-table-delete-column` (`actions/24/edit-table-delete-column.svg`); aliases: edit-table-delete-column-symbolic, gnumeric-column-delete, gnumeric-column-delete-symbolic
+- [x] `actions/edit-table-delete-row` (`actions/24/edit-table-delete-row.svg`); aliases: delete-table-row, delete-table-row-symbolic, edit-table-delete-row-symbolic, gnumeric-row-delete, gnumeric-row-delete-symbolic, removecell, removecell-symbolic
+- [x] `actions/edit-table-insert-column-left` (`actions/24/edit-table-insert-column-left.svg`); aliases: edit-table-insert-column-left-symbolic
+- [x] `actions/edit-table-insert-column-right` (`actions/24/edit-table-insert-column-right.svg`); aliases: edit-table-insert-column-right-symbolic, gnumeric-column-add, gnumeric-column-add-symbolic
+- [x] `actions/edit-table-insert-row-above` (`actions/24/edit-table-insert-row-above.svg`); aliases: edit-table-insert-row-above-symbolic, gnumeric-row-add, gnumeric-row-add-symbolic, insert-table-row, insert-table-row-symbolic
+- [x] `actions/edit-table-insert-row-below` (`actions/24/edit-table-insert-row-below.svg`); aliases: edit-table-insert-row-below-symbolic
+- [x] `actions/edit-table-insert-row-under` (`actions/24/edit-table-insert-row-under.svg`); aliases: edit-table-insert-row-under-symbolic
+- [x] `actions/edit-text-frame-update` (`actions/24/edit-text-frame-update.svg`); aliases: edit-text-frame-update-symbolic
+- [x] `actions/entry-new` (`actions/24/entry-new.svg`); aliases: entry-new-symbolic
+- [x] `actions/insert-button` (`actions/24/insert-button.svg`); aliases: insert-button-symbolic
+- [x] `actions/insert-endnote` (`actions/24/insert-endnote.svg`); aliases: insert-endnote-symbolic
+- [x] `actions/insert-footnote` (`actions/24/insert-footnote.svg`); aliases: insert-footnote-symbolic
+- [x] `actions/insert-horizontal-rule` (`actions/24/insert-horizontal-rule.svg`); aliases: insert-horizontal-rule-symbolic
+- [x] `actions/insert-image` (`actions/24/insert-image.svg`); aliases: insert-image-symbolic
+- [x] `actions/insert-link` (`actions/24/insert-link.svg`); aliases: gnumeric-link-add, gnumeric-link-add-symbolic, insert-link-symbolic
+- [x] `actions/insert-math-expression` (`actions/24/insert-math-expression.svg`); aliases: displaymathmode, displaymathmode-symbolic, insert-math-expression-symbolic, mathmode, mathmode-symbolic
+- [x] `actions/insert-more-mark` (`actions/24/insert-more-mark.svg`); aliases: insert-more-mark-symbolic
+- [x] `actions/insert-page-break` (`actions/24/insert-page-break.svg`); aliases: insert-page-break-symbolic
+- [x] `actions/insert-table` (`actions/24/insert-table.svg`); aliases: insert-table-symbolic, labplot-spreadsheet-new, labplot-spreadsheet-new-symbolic, spreadsheetshape, spreadsheetshape-symbolic
+- [x] `actions/insert-table-of-contents` (`actions/24/insert-table-of-contents.svg`); aliases: insert-table-of-contents-symbolic
+- [x] `actions/insert-text` (`actions/24/insert-text.svg`); aliases: insert-text-symbolic, kdenlive-add-text-clip, kdenlive-add-text-clip-symbolic
+- [x] `actions/insert-text-frame` (`actions/24/insert-text-frame.svg`); aliases: insert-text-frame-symbolic
+- [x] `actions/insertcellcopy` (`actions/16/insertcellcopy.svg`); aliases: insertcellcopy-symbolic
+- [x] `actions/key-enter` (`actions/24/key-enter.svg`); aliases: key-enter-symbolic
+- [x] `actions/newline` (`actions/24/newline.svg`); aliases: newline-symbolic, smartnewline, smartnewline-symbolic
+- [x] `actions/password-copy` (`actions/24/password-copy.svg`); aliases: password-copy-symbolic
+- [x] `actions/special_paste` (`actions/24/special_paste.svg`); aliases: special_paste-symbolic
+- [x] `actions/symbols` (`actions/16/symbols.svg`); aliases: symbols-symbolic
+- [x] `actions/username-copy` (`actions/24/username-copy.svg`); aliases: username-copy-symbolic
+- [x] `actions/xml-element-new` (`actions/24/xml-element-new.svg`); aliases: xml-element-new-symbolic
+- [x] `actions/xml-node-delete` (`actions/24/xml-node-delete.svg`); aliases: xml-node-delete-symbolic
+- [x] `actions/xml-node-duplicate` (`actions/24/xml-node-duplicate.svg`); aliases: xml-node-duplicate-symbolic
+- [x] `actions/xml-text-new` (`actions/24/xml-text-new.svg`); aliases: xml-text-new-symbolic
 
 ## D09: Windows, session, system and notifications
 

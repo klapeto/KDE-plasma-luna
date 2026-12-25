@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="cursor30-linearGradient1304">
+   <stop style="stop-color:#a1d2ff;stop-opacity:1" offset="0" id="cursor30-stop1300" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="cursor30-stop1302" />
+  </linearGradient>
+  <linearGradient xlink:href="#cursor30-linearGradient1304" id="cursor30-linearGradient1306" x1="-5.432291" y1="11.5" x2="-5.432291" y2="45.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(5.612135,0,0,5.612135,225.34467,-13.560247)" />
+ </defs>
+ <g id="path">
+  <path d="M2 13 C2 6 6 2 13 2" style="fill:none;stroke:#0066cc;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="0.5" y="11.5" width="3.0" height="3.0" rx="0" style="fill:#ffffff;stroke:#000000;stroke-width:1" />
+  <rect x="11.5" y="0.5" width="3.0" height="3.0" rx="0" style="fill:#ffffff;stroke:#000000;stroke-width:1" />
+  <rect x="3.0" y="4.0" width="3.0" height="3.0" rx="0" style="fill:#ffffff;stroke:#000000;stroke-width:1" />
+ </g>
+ <g id="cursor">
+  <g transform="translate(11.1715,10.0000) scale(0.04903,0.04903) translate(-165.5467,-141.6533)">
+   <g transform="translate(-12.567709)" id="cursor30-layer1">
+    <path id="cursor30-path1298" d="m 102.25768,42.023469 c 19.73721,10.732988 120.40648,84.646661 151.52764,106.630571 -13.38439,-0.41688 -33.61305,3.55829 -47.70314,11.7619 l 44.89707,55.58371 -28.06068,25.2546 -47.70314,-61.73347 c -13.75847,10.36036 -20.46723,23.35092 -25.08389,39.542 -5.75472,-21.78276 -42.8867,-151.911201 -47.87386,-177.039311 z" style="fill:url(#cursor30-linearGradient1306);fill-opacity:1;stroke:#7075ad;stroke-width:6.1187;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:5;stroke-dasharray:none;stroke-opacity:1" />
+   </g>
+  </g>
+ </g>
+</svg>
