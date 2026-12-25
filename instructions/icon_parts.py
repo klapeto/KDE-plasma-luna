@@ -58,6 +58,7 @@ BAKED_SHADOWS = {
     'speedometer': {'path1058'},
     'actions/network/connect': {'path2238'},
     'mime/zip-file': {'path925', 'path32954'},
+    'actions/shared': {'path1455'},
     'actions/cut': {'path911'},
     'actions/cut.16': {'path1238'},
     'actions/graphs/labplot-xy-plot-two-axes': {'rect9057'},

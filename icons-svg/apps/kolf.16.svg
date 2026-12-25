@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99d6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0073e6;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="j" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffe680;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff9900;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="i" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#f2f5f9;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99a6b3;stop-opacity:1" />
+  </radialGradient>
+  <linearGradient id="g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="golf-ball">
+  <g transform="translate(0.15,0.15) scale(0.31957)">
+   <circle cx="23" cy="23" r="21.8" style="fill:url(#w);stroke:#003380;stroke-width:3.036" />
+   <path d="M2.4 30 C12 24 34 24 43.6 30 A21.8 21.8 0 0 1 2.4 30 z" style="fill:url(#g);stroke:#004d00;stroke-width:2.280;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M18.6 32 H27.4 L24.4 40 H21.6 z" style="fill:url(#j);stroke:#804d00;stroke-width:1.900;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="23" cy="20.6" r="12.4" style="fill:url(#i);stroke:#4d5966;stroke-width:2.470" />
+  </g>
+ </g>
+</svg>

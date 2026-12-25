@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffc299;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff7733;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b33c00;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="ring-with-squares">
+  <path d="M24 1.4 A20 21.6 0 1 0 24 44.6 A20 21.6 0 1 0 24 1.4 z M24 7.8 A14 15.2 0 1 1 24 38.2 A14 15.2 0 1 1 24 7.8 z" style="fill:url(#h);fill-rule:evenodd;stroke:#003380;stroke-width:1.30" />
+  <rect x="1" y="16.6" width="13" height="13" rx="1" style="fill:url(#w);stroke:#662200;stroke-width:1.4" />
+  <rect x="32" y="3.4" width="9" height="9" rx="1" style="fill:url(#w);stroke:#662200;stroke-width:1.4" />
+  <rect x="34" y="32" width="11" height="11" rx="1" style="fill:url(#w);stroke:#662200;stroke-width:1.4" />
+ </g>
+</svg>

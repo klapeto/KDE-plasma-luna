@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="envelope19-e1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="27.599999999999998" y2="46">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#ffe3a0" />
+  </linearGradient>
+  <linearGradient id="envelope19-e2" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="27">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#ffd27a" />
+  </linearGradient>
+ </defs>
+ <g id="envelope">
+  <g transform="translate(21.0000,16.0835) scale(0.91304,0.91304) translate(-23.0000,-23.0000)">
+   <g id="envelope19-envelope" transform="matrix(1.00000,0,0,1.00000,0,0)">
+    <rect x="0.5" y="7" width="45.0" height="32" rx="1.5" fill="url(#envelope19-e1)" stroke="#cc8020" stroke-width="1.0" />
+    <path d="M1.5,38 L17,22.5 M44.5,38 L29,22.5" stroke="#e0a850" stroke-width="1.0" fill="none" />
+    <path d="M1.5,7.5 H44.5 L25,26.5 Q23,28 21,26.5 Z" fill="url(#envelope19-e2)" stroke="#cc8020" stroke-width="1.0" stroke-linejoin="round" />
+   </g>
+  </g>
+ </g>
+ <g id="cube">
+  <g transform="translate(20.6,20) scale(1.15)">
+   <path d="M0 5.4 L10.5 0 L21 5.4 L10.5 10.8 z" style="fill:#ccffee;stroke:#004d40;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M0 5.4 L10.5 10.8 V22 L0 16.6 z" style="fill:#33cc99;stroke:#004d40;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M21 5.4 L10.5 10.8 V22 L21 16.6 z" style="fill:#008060;stroke:#004d40;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

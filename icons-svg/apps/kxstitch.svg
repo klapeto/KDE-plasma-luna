@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#d9e0eb;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#808080;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="stitched-heart">
+  <rect x="1" y="1" width="44" height="44" rx="1.5" style="fill:url(#w);stroke:#667a99;stroke-width:1.5" />
+  <path d="M4.6 2 V44 M2 4.6 H44 M12.0 2 V44 M2 12.0 H44 M19.4 2 V44 M2 19.4 H44 M26.8 2 V44 M2 26.8 H44 M34.2 2 V44 M2 34.2 H44 M41.6 2 V44 M2 41.6 H44" style="fill:none;stroke:#b3c2d9;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M12.8 6.0 L18.4 11.6 M18.4 6.0 L12.8 11.6" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M27.6 6.0 L33.2 11.6 M33.2 6.0 L27.6 11.6" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M5.4 13.4 L11.0 19.0 M11.0 13.4 L5.4 19.0" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M12.8 13.4 L18.4 19.0 M18.4 13.4 L12.8 19.0" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M20.200000000000003 13.4 L25.800000000000004 19.0 M25.800000000000004 13.4 L20.200000000000003 19.0" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M27.6 13.4 L33.2 19.0 M33.2 13.4 L27.6 19.0" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M35.0 13.4 L40.6 19.0 M40.6 13.4 L35.0 19.0" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M5.4 20.8 L11.0 26.4 M11.0 20.8 L5.4 26.4" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M12.8 20.8 L18.4 26.4 M18.4 20.8 L12.8 26.4" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M20.200000000000003 20.8 L25.800000000000004 26.4 M25.800000000000004 20.8 L20.200000000000003 26.4" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M27.6 20.8 L33.2 26.4 M33.2 20.8 L27.6 26.4" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M35.0 20.8 L40.6 26.4 M40.6 20.8 L35.0 26.4" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M12.8 28.200000000000003 L18.4 33.800000000000004 M18.4 28.200000000000003 L12.8 33.800000000000004" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M20.200000000000003 28.200000000000003 L25.800000000000004 33.800000000000004 M25.800000000000004 28.200000000000003 L20.200000000000003 33.800000000000004" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M27.6 28.200000000000003 L33.2 33.800000000000004 M33.2 28.200000000000003 L27.6 33.800000000000004" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M20.200000000000003 35.6 L25.800000000000004 41.2 M25.800000000000004 35.6 L20.200000000000003 41.2" style="fill:none;stroke:#d90000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="needle">
+  <path d="M45 22 L41 20 L21 42 L19.6 45 L23 44 z" style="fill:url(#s);stroke:#333340;stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M42 23 L39.6 25.6" style="fill:none;stroke:#333340;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

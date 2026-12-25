@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#6699ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0033b3;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="r" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ffcccc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff6666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="playing-cards">
+  <g transform="translate(0.3,0.5) scale(0.31317)">
+   <g transform="rotate(-9 15 22)">
+    <rect x="2.6" y="3" width="24" height="36" rx="2.4" style="fill:#ffffff;stroke:#333333;stroke-width:2.470" />
+    <rect x="5" y="5.6" width="19" height="30.8" rx="0" style="fill:url(#w);stroke:none;stroke-width:0" />
+    <path d="M9.6 12 H19.4 V30 H9.6 z" style="fill:none;stroke:#cce0ff;stroke-width:2.000;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <g transform="rotate(7 31 25)">
+    <rect x="18.4" y="6.6" width="24.6" height="36.4" rx="2.4" style="fill:#ffffff;stroke:#333333;stroke-width:2.470" />
+    <path d="M30.7 15 L38 25 L30.7 35 L23.4 25 z" style="fill:url(#r);stroke:#990000;stroke-width:1.710;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M 208.98437,-35.644531 V 0 H 9.765625 V -35.644531 L 58.59375,-48.828125 291.50391,-660.15625 h 141.60156 l 231.93359,611.328125 49.80469,13.183594 V 0 H 423.33984 v -35.644531 l 75.6836,-13.183594 -62.5,-169.433595 H 185.05859 L 125,-48.828125 Z M 312.98828,-561.52344 205.07812,-271.97266 h 212.89063 z" transform="matrix(0.007091,0,0,0.007091,20.531,13.941)" style="fill:#cc0000;stroke:none" />
+    <g transform="rotate(180 38 38)">
+     <path d="M 208.98437,-35.644531 V 0 H 9.765625 V -35.644531 L 58.59375,-48.828125 291.50391,-660.15625 h 141.60156 l 231.93359,611.328125 49.80469,13.183594 V 0 H 423.33984 v -35.644531 l 75.6836,-13.183594 -62.5,-169.433595 H 185.05859 L 125,-48.828125 Z M 312.98828,-561.52344 205.07812,-271.97266 h 212.89063 z" transform="matrix(0.007091,0,0,0.007091,35.331,40.341)" style="fill:#cc0000;stroke:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="i" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#a6a6b3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#4d4d59;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#808080;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="stopwatch">
+  <rect x="19.4" y="1" width="7.2" height="5" rx="1" style="fill:url(#s);stroke:#333340;stroke-width:1.1" />
+  <g transform="rotate(42 23 26)">
+   <rect x="20" y="2.6" width="6" height="5" rx="1" style="fill:url(#s);stroke:#333340;stroke-width:1.1" />
+  </g>
+  <circle cx="23" cy="26" r="19" style="fill:url(#i);stroke:#333340;stroke-width:1.5" />
+  <circle cx="23" cy="26" r="14.6" style="fill:#0d1a33;stroke:#000000;stroke-width:1" />
+  <path d="m 459.96094,-365.23437 q 0,-136.71875 -25.87891,-192.38282 -25.39062,-56.15234 -85.9375,-56.15234 -60.54687,0 -86.42578,56.15234 -25.87891,55.66407 -25.87891,192.38282 0,138.18359 25.87891,194.82421 25.87891,56.64063 86.42578,56.64063 60.05859,0 85.9375,-56.64063 25.87891,-56.64062 25.87891,-194.82421 z m 187.98828,1.46484 q 0,181.15234 -78.125,279.785155 -78.125,98.144531 -221.67969,98.144531 -144.04297,0 -222.16797,-98.144531 -78.124998,-98.632815 -78.124998,-279.785155 0,-181.64063 78.124998,-279.78516 78.125,-98.63281 222.16797,-98.63281 143.55469,0 221.67969,98.63281 78.125,98.14453 78.125,279.78516 z" transform="matrix(0.010998,0,0,0.010998,11.074,30.104)" style="fill:#4dd2ff;stroke:none" />
+  <path d="m 459.96094,-365.23437 q 0,-136.71875 -25.87891,-192.38282 -25.39062,-56.15234 -85.9375,-56.15234 -60.54687,0 -86.42578,56.15234 -25.87891,55.66407 -25.87891,192.38282 0,138.18359 25.87891,194.82421 25.87891,56.64063 86.42578,56.64063 60.05859,0 85.9375,-56.64063 25.87891,-56.64062 25.87891,-194.82421 z m 187.98828,1.46484 q 0,181.15234 -78.125,279.785155 -78.125,98.144531 -221.67969,98.144531 -144.04297,0 -222.16797,-98.144531 -78.124998,-98.632815 -78.124998,-279.785155 0,-181.64063 78.124998,-279.78516 78.125,-98.63281 222.16797,-98.63281 143.55469,0 221.67969,98.63281 78.125,98.14453 78.125,279.78516 z" transform="matrix(0.010998,0,0,0.010998,27.674,30.104)" style="fill:#4dd2ff;stroke:none" />
+  <path d="m 117.1875,-129.88281 h 166.01562 v -471.19141 l -170.41015,35.15625 v -127.92969 l 169.43359,-35.15625 H 460.9375 v 599.1211 H 626.95312 V 0 H 117.1875 Z" transform="matrix(0.012059,0,0,0.012059,20.040,30.495)" style="fill:#4dd2ff;stroke:none" />
+  <circle cx="19.9" cy="23.8" r="1" style="fill:#4dd2ff;stroke:none;stroke-width:0" />
+  <circle cx="19.9" cy="28.6" r="1" style="fill:#4dd2ff;stroke:none;stroke-width:0" />
+ </g>
+</svg>

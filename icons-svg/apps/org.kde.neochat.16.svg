@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#b3fff2;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#33ccb3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#008073;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="o" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66b3ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0052a3;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="two-balloons">
+  <g transform="translate(0.15,0.15) scale(0.31957)">
+   <path d="M17 1.4 H40 Q45 1.4 45 6.4 V20.4 Q45 25.4 40 25.4  H17 Q12 25.4 12 20.4 V6.4 Q12 1.4 17 1.4 z" style="fill:url(#o);stroke:#002e66;stroke-width:2.850;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M6.2 9.4 H31.200000000000003 Q36.2 9.4 36.2 14.4 V31.0 Q36.2 36.0 31.200000000000003 36.0 H19.2 L9.2 45.0 V36.0 H6.2 Q1.2 36.0 1.2 31.0 V14.4 Q1.2 9.4 6.2 9.4 z" style="fill:url(#w);stroke:#004d45;stroke-width:2.850;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M8 17.4 H29.6 M8 23 H25 M8 28.6 H28" style="fill:none;stroke:#ffffff;stroke-width:2.800;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

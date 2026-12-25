@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="envelope16-e1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="27.599999999999998" y2="46">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#ffe3a0" />
+  </linearGradient>
+  <linearGradient id="envelope16-e2" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="27">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#ffd27a" />
+  </linearGradient>
+  <linearGradient id="clip18-c" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="46" y2="46">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="0.5" stop-color="#ccccff" />
+   <stop offset="1" stop-color="#9999cc" />
+  </linearGradient>
+ </defs>
+ <g id="envelope">
+  <g transform="translate(6.9000,5.6739) scale(0.91918,0.91918) translate(-7.5067,-7.4933)">
+   <g id="envelope16-envelope" transform="matrix(0.32609,0,0,0.32609,0,0)">
+    <rect x="0.92" y="7" width="44.16" height="32" rx="1.5" fill="url(#envelope16-e1)" stroke="#cc8020" stroke-width="1.84" />
+    <path d="M1.5,38 L17,22.5 M44.5,38 L29,22.5" stroke="#e0a850" stroke-width="1.84" fill="none" />
+    <path d="M1.5,7.5 H44.5 L25,26.5 Q23,28 21,26.5 Z" fill="url(#envelope16-e2)" stroke="#cc8020" stroke-width="1.84" stroke-linejoin="round" />
+   </g>
+  </g>
+ </g>
+ <g id="clip">
+  <g transform="translate(11.8000,9.9870) scale(0.67989,0.67989) translate(-7.3733,-7.5067)">
+   <g id="clip18-clip" transform="matrix(0.32609,0,0,0.32609,0,0)">
+    <path d="M11,17 V33.5 A11.6,9.3 0 0 0 34.2,33.5 V11 A8,7.8 0 0 0 18.2,11 V31 A4.4,4 0 0 0 27,31 V15" fill="none" stroke="#50508c" stroke-linecap="round" style="stroke-width:4.5105" />
+    <path d="M11,17 V33.5 A11.6,9.3 0 0 0 34.2,33.5 V11 A8,7.8 0 0 0 18.2,11 V31 A4.4,4 0 0 0 27,31 V15" fill="none" stroke="url(#clip18-c)" stroke-width="2.4" stroke-linecap="round" />
+   </g>
+  </g>
+ </g>
+</svg>

@@ -77,7 +77,7 @@ Missing names per Breeze context:
 | D14 (done) | File types (4 of 4) | 36 | 93 |
 | D15 (done) | Applications (1 of 4) | 42 | 67 |
 | D16 (done) | Applications (2 of 4) | 42 | 66 |
-| D17 | Applications (3 of 4) | 42 | 78 |
+| D17 (done) | Applications (3 of 4) | 42 | 78 |
 | D18 | Applications (4 of 4) | 41 | 58 |
 | D19 | Plasma applets and user pictures | 56 | 59 |
 | D20 | Window effects | 41 | 43 |
@@ -857,48 +857,48 @@ Missing names per Breeze context:
 
 ## D17: Applications (3 of 4)
 
-- [ ] `apps/kolf` (`apps/48/kolf.svg`); aliases: org.kde.kolf
-- [ ] `apps/kolourpaint` (`apps/48/kolourpaint.svg`); aliases: org.kde.kolourpaint
-- [ ] `apps/konversation` (`apps/48/konversation.svg`); aliases: konversation-symbolic, org.kde.konversation
-- [ ] `apps/kopete` (`apps/48/kopete.svg`); aliases: kopete-symbolic, org.kde.kopete
-- [ ] `apps/korg-todo` (`apps/48/korg-todo.svg`)
-- [ ] `apps/kpat` (`apps/48/kpat.svg`); aliases: org.kde.kpat
-- [ ] `apps/kphotoalbum` (`apps/48/kphotoalbum.svg`); aliases: org.kde.kphotoalbum
-- [ ] `apps/krdc` (`apps/48/krdc.svg`); aliases: org.kde.krdc
-- [ ] `apps/krename` (`apps/48/krename.svg`); aliases: org.kde.krename
-- [ ] `apps/krfb` (`apps/48/krfb.svg`); aliases: krfb-symbolic
-- [ ] `apps/kronometer` (`apps/48/kronometer.svg`); aliases: ktimer, org.kde.kronometer
-- [ ] `apps/kruler` (`apps/48/kruler.svg`); aliases: kruler-symbolic, org.kde.kruler
-- [ ] `apps/krusader_root` (`apps/48/krusader_root.svg`)
-- [ ] `apps/krusader_user` (`apps/48/krusader_user.svg`)
-- [ ] `apps/kshisen` (`apps/48/kshisen.svg`)
-- [ ] `apps/ksirk` (`apps/48/ksirk.svg`); aliases: org.kde.ksirk
-- [ ] `apps/kstars` (`apps/48/kstars.svg`); aliases: org.kde.kstars
-- [ ] `apps/kteatime` (`apps/48/kteatime.svg`); aliases: kteatime-symbolic, org.kde.kteatime
-- [ ] `apps/ktimetracker` (`apps/48/ktimetracker.svg`); aliases: org.kde.ktimetracker
-- [ ] `apps/ktnef` (`apps/48/ktnef.svg`)
-- [ ] `apps/ktouch` (`apps/48/ktouch.svg`); aliases: org.kde.ktouch
-- [ ] `apps/ktrip` (`apps/48/ktrip.svg`); aliases: org.kde.ktrip
-- [ ] `apps/kube-mail` (`apps/48/kube-mail.svg`)
-- [ ] `apps/kuiviewer` (`apps/48/kuiviewer.svg`); aliases: org.kde.kuiviewer
-- [ ] `apps/kuser` (`apps/48/kuser.svg`)
-- [ ] `apps/kwave` (`apps/48/kwave.svg`)
-- [ ] `apps/kxstitch` (`apps/48/kxstitch.svg`); aliases: org.kde.kxstitch
-- [ ] `apps/labplot` (`apps/48/labplot.svg`); aliases: labplot2, org.kde.labplot2
-- [ ] `apps/latte-dock` (`apps/48/latte-dock.svg`)
-- [ ] `apps/lokalize` (`apps/48/lokalize.svg`); aliases: org.kde.lokalize
-- [ ] `apps/massif-visualizer` (`apps/48/massif-visualizer.svg`); aliases: org.kde.massif-visualizer, actions/financial-investments
-- [ ] `apps/minuet` (`apps/48/minuet.svg`); aliases: org.kde.minuet
-- [ ] `apps/nota` (`apps/48/nota.svg`); aliases: org.kde.nota
-- [ ] `apps/ntfs-config` (`apps/48/ntfs-config.svg`)
-- [ ] `apps/octave` (`apps/48/octave.svg`); aliases: octavebackend
-- [ ] `apps/okteta` (`apps/48/okteta.svg`); aliases: org.kde.okteta
-- [ ] `apps/okular` (`apps/48/okular.svg`); aliases: graphics-viewer-document, graphics-viewer-document-symbolic, org.kde.okular
-- [ ] `apps/org.fedoraproject.AnacondaInstaller` (`apps/48/org.fedoraproject.AnacondaInstaller.svg`)
-- [ ] `apps/org.kde.Ikona` (`apps/48/org.kde.Ikona.svg`)
-- [ ] `apps/org.kde.kongress` (`apps/48/org.kde.kongress.svg`)
-- [ ] `apps/org.kde.kontrast` (`apps/48/org.kde.kontrast.svg`)
-- [ ] `apps/org.kde.neochat` (`apps/48/org.kde.neochat.svg`)
+- [x] `apps/kolf` (`apps/48/kolf.svg`); aliases: org.kde.kolf
+- [x] `apps/kolourpaint` (`apps/48/kolourpaint.svg`); aliases: org.kde.kolourpaint
+- [x] `apps/konversation` (`apps/48/konversation.svg`); aliases: konversation-symbolic, org.kde.konversation
+- [x] `apps/kopete` (`apps/48/kopete.svg`); aliases: kopete-symbolic, org.kde.kopete
+- [x] `apps/korg-todo` (`apps/48/korg-todo.svg`)
+- [x] `apps/kpat` (`apps/48/kpat.svg`); aliases: org.kde.kpat
+- [x] `apps/kphotoalbum` (`apps/48/kphotoalbum.svg`); aliases: org.kde.kphotoalbum
+- [x] `apps/krdc` (`apps/48/krdc.svg`); aliases: org.kde.krdc
+- [x] `apps/krename` (`apps/48/krename.svg`); aliases: org.kde.krename
+- [x] `apps/krfb` (`apps/48/krfb.svg`); aliases: krfb-symbolic
+- [x] `apps/kronometer` (`apps/48/kronometer.svg`); aliases: ktimer, org.kde.kronometer
+- [x] `apps/kruler` (`apps/48/kruler.svg`); aliases: kruler-symbolic, org.kde.kruler
+- [x] `apps/krusader_root` (`apps/48/krusader_root.svg`)
+- [x] `apps/krusader_user` (`apps/48/krusader_user.svg`)
+- [x] `apps/kshisen` (`apps/48/kshisen.svg`)
+- [x] `apps/ksirk` (`apps/48/ksirk.svg`); aliases: org.kde.ksirk
+- [x] `apps/kstars` (`apps/48/kstars.svg`); aliases: org.kde.kstars
+- [x] `apps/kteatime` (`apps/48/kteatime.svg`); aliases: kteatime-symbolic, org.kde.kteatime
+- [x] `apps/ktimetracker` (`apps/48/ktimetracker.svg`); aliases: org.kde.ktimetracker
+- [x] `apps/ktnef` (`apps/48/ktnef.svg`)
+- [x] `apps/ktouch` (`apps/48/ktouch.svg`); aliases: org.kde.ktouch
+- [x] `apps/ktrip` (`apps/48/ktrip.svg`); aliases: org.kde.ktrip
+- [x] `apps/kube-mail` (`apps/48/kube-mail.svg`)
+- [x] `apps/kuiviewer` (`apps/48/kuiviewer.svg`); aliases: org.kde.kuiviewer
+- [x] `apps/kuser` (`apps/48/kuser.svg`)
+- [x] `apps/kwave` (`apps/48/kwave.svg`)
+- [x] `apps/kxstitch` (`apps/48/kxstitch.svg`); aliases: org.kde.kxstitch
+- [x] `apps/labplot` (`apps/48/labplot.svg`); aliases: labplot2, org.kde.labplot2
+- [x] `apps/latte-dock` (`apps/48/latte-dock.svg`)
+- [x] `apps/lokalize` (`apps/48/lokalize.svg`); aliases: org.kde.lokalize
+- [x] `apps/massif-visualizer` (`apps/48/massif-visualizer.svg`); aliases: org.kde.massif-visualizer, actions/financial-investments
+- [x] `apps/minuet` (`apps/48/minuet.svg`); aliases: org.kde.minuet
+- [x] `apps/nota` (`apps/48/nota.svg`); aliases: org.kde.nota
+- [x] `apps/ntfs-config` (`apps/48/ntfs-config.svg`)
+- [x] `apps/octave` (`apps/48/octave.svg`); aliases: octavebackend
+- [x] `apps/okteta` (`apps/48/okteta.svg`); aliases: org.kde.okteta
+- [x] `apps/okular` (`apps/48/okular.svg`); aliases: graphics-viewer-document, graphics-viewer-document-symbolic, org.kde.okular
+- [x] `apps/org.fedoraproject.AnacondaInstaller` (`apps/48/org.fedoraproject.AnacondaInstaller.svg`)
+- [x] `apps/org.kde.Ikona` (`apps/48/org.kde.Ikona.svg`)
+- [x] `apps/org.kde.kongress` (`apps/48/org.kde.kongress.svg`)
+- [x] `apps/org.kde.kontrast` (`apps/48/org.kde.kontrast.svg`)
+- [x] `apps/org.kde.neochat` (`apps/48/org.kde.neochat.svg`)
 
 ## D18: Applications (4 of 4)
 

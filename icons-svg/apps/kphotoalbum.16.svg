@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#d9a666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#804d1a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="u" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#4da6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e6f5ff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="framed-photo">
+  <g transform="translate(0.15,0.15) scale(0.31957)">
+   <rect x="1" y="3" width="44" height="40" rx="1.5" style="fill:url(#w);stroke:#4d2600;stroke-width:3.036" />
+   <rect x="5.6" y="7.6" width="34.8" height="30.8" rx="0" style="fill:#ffffff;stroke:#4d2600;stroke-width:1.710" />
+   <rect x="9.4" y="11.4" width="27.2" height="23.2" rx="0" style="fill:url(#u);stroke:none;stroke-width:0" />
+   <circle cx="30.07" cy="17.43" r="2.552" style="fill:#ffee66;stroke:none;stroke-width:0" />
+   <path d="M9.4 26.71 L17.56 19.29 L23.54 25.32 L27.9 22.07 L36.6 29.03 V34.6 H9.4 z" style="fill:#339966;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M9.4 30.42 C17.56 26.71 28.44 32.74 36.6 29.5 V34.6 H9.4 z" style="fill:#66cc33;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="9.4" y="11.4" width="27.2" height="23.2" rx="0" style="fill:none;stroke:#335c80;stroke-width:2.432" />
+  </g>
+ </g>
+</svg>

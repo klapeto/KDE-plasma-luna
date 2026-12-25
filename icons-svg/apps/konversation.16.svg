@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="channel-balloon">
+  <g transform="translate(0.15,0.15) scale(0.31957)">
+   <path d="M6 1.4 H40 Q45 1.4 45 6.4 V30.4 Q45 35.4 40 35.4 H19 L9 44.4 V35.4 H6 Q1 35.4 1 30.4 V6.4 Q1 1.4 6 1.4 z" style="fill:url(#h);stroke:#003399;stroke-width:2.850;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="m 444.82422,-717.77344 -46.875,187.98828 h 128.90625 l 47.36328,-187.98828 h 107.91016 l -47.36329,187.98828 h 135.25391 v 104.00391 H 608.88672 l -33.69141,133.78906 h 138.67188 v 104.98047 H 549.80469 L 502.92969,0 H 395.01953 l 46.875,-187.01172 H 312.98828 L 266.11328,0 H 157.22656 l 46.875,-187.01172 H 67.871094 V -291.99219 H 228.02734 l 34.17969,-133.78906 H 124.02344 V -529.78516 H 289.0625 l 46.875,-187.98828 z M 500,-425.78125 H 371.09375 l -34.17969,133.78906 h 128.90625 z" transform="matrix(0.034830,0,0,0.034830,8.408,31.000)" style="fill:#ffffff;stroke:none" />
+  </g>
+ </g>
+</svg>

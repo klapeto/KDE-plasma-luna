@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="k" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#666666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a1a1a;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="rainbow-keys">
+  <g transform="translate(0.15,0.15) scale(0.32436)">
+   <rect x="1.2" y="4" width="6.23" height="38" rx="0" style="fill:#ff4d4d;stroke:none;stroke-width:0" />
+   <rect x="7.43" y="4" width="6.23" height="38" rx="0" style="fill:#ff9933;stroke:none;stroke-width:0" />
+   <rect x="13.66" y="4" width="6.23" height="38" rx="0" style="fill:#ffdd33;stroke:none;stroke-width:0" />
+   <rect x="19.89" y="4" width="6.23" height="38" rx="0" style="fill:#66cc33;stroke:none;stroke-width:0" />
+   <rect x="26.12" y="4" width="6.23" height="38" rx="0" style="fill:#33b3ff;stroke:none;stroke-width:0" />
+   <rect x="32.35" y="4" width="6.23" height="38" rx="0" style="fill:#5c6bff;stroke:none;stroke-width:0" />
+   <rect x="38.58" y="4" width="6.23" height="38" rx="0" style="fill:#b34dff;stroke:none;stroke-width:0" />
+   <path d="M5.33 4 h4.2 V26 h-4.2 z" style="fill:url(#k);stroke:#000000;stroke-width:1.520;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M17.79 4 h4.2 V26 h-4.2 z" style="fill:url(#k);stroke:#000000;stroke-width:1.520;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M30.25 4 h4.2 V26 h-4.2 z" style="fill:url(#k);stroke:#000000;stroke-width:1.520;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="1.2" y="4" width="43.6" height="38" rx="0" style="fill:none;stroke:#333333;stroke-width:2.280" />
+  </g>
+ </g>
+</svg>

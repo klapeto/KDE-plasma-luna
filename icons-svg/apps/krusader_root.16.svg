@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="r" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ffcccc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff6666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#fff2a6;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc8800;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="two-panes">
+  <g transform="translate(0.15,0.15) scale(0.31957)">
+   <rect x="1" y="2" width="40" height="36" rx="1.5" style="fill:#ffffff;stroke:#990000;stroke-width:3.036" />
+   <rect x="1.8" y="2.8" width="38.4" height="6.4" rx="0" style="fill:url(#r);stroke:none;stroke-width:0" />
+   <rect x="1.8" y="9.2" width="38.4" height="0.9" rx="0" style="fill:#990000;stroke:none;stroke-width:0" />
+   <path d="M21 10 V37" style="fill:none;stroke:#990000;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M4 12.6 H7 L8 13.799999999999999 H12 V19.0 H4 z" style="fill:#ffcc33;stroke:#997300;stroke-width:0.797;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M4 20.6 H7 L8 21.8 H12 V27.0 H4 z" style="fill:#ffcc33;stroke:#997300;stroke-width:0.797;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M4 28.6 H7 L8 29.8 H12 V35.0 H4 z" style="fill:#ffcc33;stroke:#997300;stroke-width:0.797;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M24 12.6 H27 L28 13.799999999999999 H32 V19.0 H24 z" style="fill:#ffcc33;stroke:#997300;stroke-width:0.797;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M24 20.6 H27 L28 21.8 H32 V27.0 H24 z" style="fill:#ffcc33;stroke:#997300;stroke-width:0.797;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M24 28.6 H27 L28 29.8 H32 V35.0 H24 z" style="fill:#ffcc33;stroke:#997300;stroke-width:0.797;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="crown">
+  <g transform="translate(0.15,0.15) scale(0.31957)">
+   <path d="M21 26 L26.4 31.4 L29.6 23 L33.4 30.6 L37.4 23 L40.4 31.4 L45.4 26 L42.8 45 H23.6 z" style="fill:url(#w);stroke:#805500;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M24 41 H42.4" style="fill:none;stroke:#805500;stroke-width:2.280;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="33.4" cy="37" r="1.9" style="fill:#e62e2e;stroke:#800000;stroke-width:1.330" />
+  </g>
+ </g>
+</svg>
