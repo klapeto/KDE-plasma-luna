@@ -74,7 +74,7 @@ Missing names per Breeze context:
 | D11 (done) | File types (1 of 4) | 39 | 104 |
 | D12 (done) | File types (2 of 4) | 39 | 54 |
 | D13 (done) | File types (3 of 4) | 39 | 82 |
-| D14 | File types (4 of 4) | 36 | 93 |
+| D14 (done) | File types (4 of 4) | 36 | 93 |
 | D15 | Applications (1 of 4) | 42 | 67 |
 | D16 | Applications (2 of 4) | 42 | 66 |
 | D17 | Applications (3 of 4) | 42 | 78 |
@@ -728,42 +728,42 @@ Missing names per Breeze context:
 
 ## D14: File types (4 of 4)
 
-- [ ] `mimetypes/text-x-haskell` (`mimetypes/64/text-x-haskell.svg`)
-- [ ] `mimetypes/text-x-hex` (`mimetypes/64/text-x-hex.svg`)
-- [ ] `mimetypes/text-x-install` (`mimetypes/64/text-x-install.svg`)
-- [ ] `mimetypes/text-x-kotlin` (`mimetypes/64/text-x-kotlin.svg`)
-- [ ] `mimetypes/text-x-lua` (`mimetypes/64/text-x-lua.svg`)
-- [ ] `mimetypes/text-x-markdown` (`mimetypes/64/text-x-markdown.svg`); aliases: text-markdown
-- [ ] `mimetypes/text-x-nim` (`mimetypes/64/text-x-nim.svg`)
-- [ ] `mimetypes/text-x-pascal` (`mimetypes/64/text-x-pascal.svg`)
-- [ ] `mimetypes/text-x-po` (`mimetypes/64/text-x-po.svg`)
-- [ ] `mimetypes/text-x-python` (`mimetypes/64/text-x-python.svg`); aliases: text-x-python2, text-x-python3
-- [ ] `mimetypes/text-x-qml` (`mimetypes/64/text-x-qml.svg`)
-- [ ] `mimetypes/text-x-r` (`mimetypes/64/text-x-r.svg`)
-- [ ] `mimetypes/text-x-rpm-spec` (`mimetypes/64/text-x-rpm-spec.svg`)
-- [ ] `mimetypes/text-x-scala` (`mimetypes/64/text-x-scala.svg`)
-- [ ] `mimetypes/text-x-tcl` (`mimetypes/64/text-x-tcl.svg`)
-- [ ] `mimetypes/text-x-texinfo` (`mimetypes/64/text-x-texinfo.svg`); aliases: text-x-nfo, text-x-readme
-- [ ] `mimetypes/video-mp4` (`mimetypes/64/video-mp4.svg`)
-- [ ] `mimetypes/video-webm` (`mimetypes/64/video-webm.svg`); aliases: video-mlt-playlist
-- [ ] `mimetypes/video-x-matroska` (`mimetypes/64/video-x-matroska.svg`)
-- [ ] `mimetypes/video-x-theora+ogg` (`mimetypes/64/video-x-theora+ogg.svg`); aliases: video-x-ogm+ogg
-- [ ] `mimetypes/video-x-wmv` (`mimetypes/64/video-x-wmv.svg`); aliases: video-x-ms-wmp, video-x-ms-wmv, video-x-msvideo
-- [ ] `mimetypes/virtualbox-hdd` (`mimetypes/64/virtualbox-hdd.svg`)
-- [ ] `mimetypes/virtualbox-ova` (`mimetypes/64/virtualbox-ova.svg`)
-- [ ] `mimetypes/virtualbox-ovf` (`mimetypes/64/virtualbox-ovf.svg`)
-- [ ] `mimetypes/virtualbox-vbox` (`mimetypes/64/virtualbox-vbox.svg`)
-- [ ] `mimetypes/virtualbox-vbox-extpack` (`mimetypes/64/virtualbox-vbox-extpack.svg`)
-- [ ] `mimetypes/virtualbox-vdi` (`mimetypes/64/virtualbox-vdi.svg`); aliases: application-x-vdi-disk
-- [ ] `mimetypes/virtualbox-vmdk` (`mimetypes/64/virtualbox-vmdk.svg`)
-- [ ] `mimetypes/x-media-podcast` (`mimetypes/64/x-media-podcast.svg`); aliases: podcast
-- [ ] `mimetypes/x-office-address-book` (`mimetypes/64/x-office-address-book.svg`)
-- [ ] `mimetypes/x-office-calendar` (`mimetypes/64/x-office-calendar.svg`); aliases: text-calendar, text-vcalendar
-- [ ] `mimetypes/x-office-contact` (`mimetypes/64/x-office-contact.svg`); aliases: application-x-nzb, text-directory, text-x-ldif, text-x-vcard, x-mail-distribution-list
-- [ ] `mimetypes/x-office-document` (`mimetypes/64/x-office-document.svg`); aliases: application-sxw, application-vnd.oasis.opendocument.text, application-vnd.oasis.opendocument.text-master, application-vnd.sun.xml.writer, application-vnd.sun.xml.writer.global, application-vnd.wordperfect, application-x-abiword, application-x-applix-word, application-x-kword, application-x-mswrite, libreoffice-master-document, libreoffice-oasis-master-document, libreoffice-oasis-text, libreoffice-text, odf
-- [ ] `mimetypes/x-office-drawing` (`mimetypes/64/x-office-drawing.svg`); aliases: application-vnd.oasis.opendocument.drawing, application-vnd.oasis.opendocument.graphics, application-vnd.stardivision.draw, application-vnd.sun.xml.draw, application-x-kontour, application-x-tgif, image-svg+xml, image-x-svg+xml, image-x-xfig, libreoffice-drawing, libreoffice-oasis-drawing
-- [ ] `mimetypes/x-office-presentation` (`mimetypes/64/x-office-presentation.svg`); aliases: application-vnd.oasis.opendocument.presentation, application-vnd.sun.xml.impress, libreoffice-oasis-presentation, libreoffice-presentation
-- [ ] `mimetypes/x-office-spreadsheet` (`mimetypes/64/x-office-spreadsheet.svg`); aliases: application-vnd.oasis.opendocument.spreadsheet, application-vnd.stardivision.calc, application-vnd.sun.xml.calc, application-x-applix-spreadsheet, application-x-gnumeric, application-x-quattropro, libreoffice-oasis-spreadsheet, libreoffice-spreadsheet
+- [x] `mimetypes/text-x-haskell` (`mimetypes/64/text-x-haskell.svg`)
+- [x] `mimetypes/text-x-hex` (`mimetypes/64/text-x-hex.svg`)
+- [x] `mimetypes/text-x-install` (`mimetypes/64/text-x-install.svg`)
+- [x] `mimetypes/text-x-kotlin` (`mimetypes/64/text-x-kotlin.svg`)
+- [x] `mimetypes/text-x-lua` (`mimetypes/64/text-x-lua.svg`)
+- [x] `mimetypes/text-x-markdown` (`mimetypes/64/text-x-markdown.svg`); aliases: text-markdown
+- [x] `mimetypes/text-x-nim` (`mimetypes/64/text-x-nim.svg`)
+- [x] `mimetypes/text-x-pascal` (`mimetypes/64/text-x-pascal.svg`)
+- [x] `mimetypes/text-x-po` (`mimetypes/64/text-x-po.svg`)
+- [x] `mimetypes/text-x-python` (`mimetypes/64/text-x-python.svg`); aliases: text-x-python2, text-x-python3
+- [x] `mimetypes/text-x-qml` (`mimetypes/64/text-x-qml.svg`)
+- [x] `mimetypes/text-x-r` (`mimetypes/64/text-x-r.svg`)
+- [x] `mimetypes/text-x-rpm-spec` (`mimetypes/64/text-x-rpm-spec.svg`)
+- [x] `mimetypes/text-x-scala` (`mimetypes/64/text-x-scala.svg`)
+- [x] `mimetypes/text-x-tcl` (`mimetypes/64/text-x-tcl.svg`)
+- [x] `mimetypes/text-x-texinfo` (`mimetypes/64/text-x-texinfo.svg`); aliases: text-x-nfo, text-x-readme
+- [x] `mimetypes/video-mp4` (`mimetypes/64/video-mp4.svg`)
+- [x] `mimetypes/video-webm` (`mimetypes/64/video-webm.svg`); aliases: video-mlt-playlist
+- [x] `mimetypes/video-x-matroska` (`mimetypes/64/video-x-matroska.svg`)
+- [x] `mimetypes/video-x-theora+ogg` (`mimetypes/64/video-x-theora+ogg.svg`); aliases: video-x-ogm+ogg
+- [x] `mimetypes/video-x-wmv` (`mimetypes/64/video-x-wmv.svg`); aliases: video-x-ms-wmp, video-x-ms-wmv, video-x-msvideo
+- [x] `mimetypes/virtualbox-hdd` (`mimetypes/64/virtualbox-hdd.svg`)
+- [x] `mimetypes/virtualbox-ova` (`mimetypes/64/virtualbox-ova.svg`)
+- [x] `mimetypes/virtualbox-ovf` (`mimetypes/64/virtualbox-ovf.svg`)
+- [x] `mimetypes/virtualbox-vbox` (`mimetypes/64/virtualbox-vbox.svg`)
+- [x] `mimetypes/virtualbox-vbox-extpack` (`mimetypes/64/virtualbox-vbox-extpack.svg`)
+- [x] `mimetypes/virtualbox-vdi` (`mimetypes/64/virtualbox-vdi.svg`); aliases: application-x-vdi-disk
+- [x] `mimetypes/virtualbox-vmdk` (`mimetypes/64/virtualbox-vmdk.svg`)
+- [x] `mimetypes/x-media-podcast` (`mimetypes/64/x-media-podcast.svg`); aliases: podcast
+- [x] `mimetypes/x-office-address-book` (`mimetypes/64/x-office-address-book.svg`)
+- [x] `mimetypes/x-office-calendar` (`mimetypes/64/x-office-calendar.svg`); aliases: text-calendar, text-vcalendar
+- [x] `mimetypes/x-office-contact` (`mimetypes/64/x-office-contact.svg`); aliases: application-x-nzb, text-directory, text-x-ldif, text-x-vcard, x-mail-distribution-list
+- [x] `mimetypes/x-office-document` (`mimetypes/64/x-office-document.svg`); aliases: application-sxw, application-vnd.oasis.opendocument.text, application-vnd.oasis.opendocument.text-master, application-vnd.sun.xml.writer, application-vnd.sun.xml.writer.global, application-vnd.wordperfect, application-x-abiword, application-x-applix-word, application-x-kword, application-x-mswrite, libreoffice-master-document, libreoffice-oasis-master-document, libreoffice-oasis-text, libreoffice-text, odf
+- [x] `mimetypes/x-office-drawing` (`mimetypes/64/x-office-drawing.svg`); aliases: application-vnd.oasis.opendocument.drawing, application-vnd.oasis.opendocument.graphics, application-vnd.stardivision.draw, application-vnd.sun.xml.draw, application-x-kontour, application-x-tgif, image-svg+xml, image-x-svg+xml, image-x-xfig, libreoffice-drawing, libreoffice-oasis-drawing
+- [x] `mimetypes/x-office-presentation` (`mimetypes/64/x-office-presentation.svg`); aliases: application-vnd.oasis.opendocument.presentation, application-vnd.sun.xml.impress, libreoffice-oasis-presentation, libreoffice-presentation
+- [x] `mimetypes/x-office-spreadsheet` (`mimetypes/64/x-office-spreadsheet.svg`); aliases: application-vnd.oasis.opendocument.spreadsheet, application-vnd.stardivision.calc, application-vnd.sun.xml.calc, application-x-applix-spreadsheet, application-x-gnumeric, application-x-quattropro, libreoffice-oasis-spreadsheet, libreoffice-spreadsheet
 
 ## D15: Applications (1 of 4)
 
