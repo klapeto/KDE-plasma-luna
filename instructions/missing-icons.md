@@ -100,14 +100,14 @@ Missing names per Breeze context:
 | D38 (done) | Other actions (2 of 2) | 30 | 73 |
 | D39 (done) | Emotes | 33 | 33 |
 | A01 (done) | Aliases: `actions/activities` to `actions/bordertool` | 0 | 150 |
-| A02 | Aliases: `actions/bqm-remove` to `actions/dialog-cancel` | 0 | 152 |
-| A03 | Aliases: `actions/dialog-messages` to `actions/edit-delete` | 0 | 159 |
-| A04 | Aliases: `actions/edit-download` to `actions/go-up` | 0 | 150 |
-| A05 | Aliases: `actions/go-up-skip` to `actions/show-menu` | 0 | 152 |
-| A06 | Aliases: `actions/swap-panels` to `actions/window-pin` | 0 | 150 |
+| A02 (done) | Aliases: `actions/bqm-remove` to `actions/dialog-cancel` | 0 | 152 |
+| A03 (done) | Aliases: `actions/dialog-messages` to `actions/edit-delete` | 0 | 159 |
+| A04 (done) | Aliases: `actions/edit-download` to `actions/go-up` | 0 | 150 |
+| A05 (done) | Aliases: `actions/go-up-skip` to `actions/show-menu` | 0 | 152 |
+| A06 (done) | Aliases: `actions/swap-panels` to `actions/window-pin` | 0 | 150 |
 | A07 | Aliases: `actions/zoom-fit-best` to `mimetypes/image-x-generic` | 0 | 151 |
-| A08 | Aliases: `mimetypes/text-x-chdr` to `status/audio-volume-muted` | 0 | 150 |
-| A09 | Aliases: `status/battery-profile-balanced` to `status/video-off` | 0 | 107 |
+| A08 (done) | Aliases: `mimetypes/text-x-chdr` to `status/audio-volume-muted` | 0 | 150 |
+| A09 (done) | Aliases: `status/battery-profile-balanced` to `status/video-off` | 0 | 107 |
 
 ## D01: Places
 
@@ -1832,363 +1832,363 @@ Missing names per Breeze context:
 
 ## A02: Aliases
 
-- [ ] `actions/bqm-remove` <- bqm-remove-symbolic, edit-delete-remove, edit-delete-remove-symbolic, im-ban-user-symbolic, kt-remove-symbolic, list-remove-all-symbolic, list-remove-symbolic, media-track-remove-amarok-symbolic, paint-none, paint-none-symbolic, project_remove-symbolic, remove-symbolic
-- [ ] `actions/brightness-high` <- brightness-high-symbolic, high-brightness, high-brightness-symbolic
-- [ ] `actions/brightness-low` <- brightness-low-symbolic, low-brightness, low-brightness-symbolic
-- [ ] `actions/bwtonal` <- bwtonal-symbolic
-- [ ] `actions/call-start` <- call-start-symbolic
-- [ ] `actions/call-stop` <- call-end-symbolic, call-stop-symbolic
-- [ ] `actions/call-voicemail` <- call-voicemail-symbolic
-- [ ] `actions/category` <- category-symbolic
-- [ ] `actions/category2parent` <- category2parent-symbolic
-- [ ] `actions/cell_edit` <- cell_edit-symbolic, checkbox-checked-symbolic, document-edit-symbolic, document-sign-symbolic, edit-entry-symbolic, edit-map-symbolic, edit-rename-symbolic, edit-symbolic, editimage-symbolic, editor-symbolic, edittext-symbolic, entry-edit-symbolic, gnumeric-comment-edit-symbolic, gnumeric-link-edit-symbolic, group-edit-symbolic, gtk-edit-symbolic, layer-rename, layer-rename-symbolic, media-track-edit-amarok-symbolic, open-for-editing-symbolic **[choose]** or `actions/document-edit`, `actions/edit-rename`
-- [ ] `actions/channelmixer` <- channelmixer-symbolic
-- [ ] `actions/character-set` <- character-set-symbolic
-- [ ] `actions/charcoaltool` <- charcoaltool-symbolic
-- [ ] `actions/check_constraint` <- check_constraint-symbolic
-- [ ] `actions/child2category` <- child2category-symbolic
-- [ ] `actions/choice-rhomb` <- branch-symbolic, choice-rhomb-symbolic **[choose]** or `actions/branch`
-- [ ] `actions/choice-round` <- choice-round-symbolic
-- [ ] `actions/chronometer` <- chronometer-lap-symbolic, chronometer-symbolic **[choose]** or `actions/chronometer-lap`
-- [ ] `actions/chronometer-pause` <- chronometer-pause-symbolic
-- [ ] `actions/chronometer-start` <- chronometer-start-symbolic, player-time, player-time-symbolic
-- [ ] `actions/circular-arrow-shape` <- circular-arrow-shape-symbolic (target has only 9 sizes, see P)
-- [ ] `actions/code-block` <- beamerblock-symbolic, class-or-package-symbolic, code-block-symbolic, package-symbolic
-- [ ] `actions/code-class` <- class-symbolic, code-class-symbolic, diag_class-symbolic, umbrello_diagram_class-symbolic
-- [ ] `actions/code-context` <- code-context-symbolic, verb-symbolic, verbatim-symbolic
-- [ ] `actions/code-function` <- code-function-symbolic
-- [ ] `actions/code-typedef` <- code-typedef-symbolic, datatype, datatype-symbolic
-- [ ] `actions/code-variable` <- code-variable-symbolic, enum, enum-symbolic
-- [ ] `actions/collapse-all` <- collapse-all-symbolic, window-shade, window-shade-symbolic
-- [ ] `actions/color-gradient` <- color-gradient-symbolic, gradient-symbolic
-- [ ] `actions/color-management` <- color-management-symbolic, color-profile, color-profile-symbolic, colormanagement-symbolic
-- [ ] `actions/color-mode-black-white` <- color-mode-black-white-symbolic
-- [ ] `actions/color-mode-hue-shift-negative` <- color-mode-hue-shift-negative-symbolic
-- [ ] `actions/color-mode-hue-shift-positive` <- color-mode-hue-shift-positive-symbolic
-- [ ] `actions/color-mode-invert-image` <- color-mode-invert-image-symbolic
-- [ ] `actions/color-mode-invert-text` <- color-mode-invert-text-symbolic
-- [ ] `actions/color-picker` <- color-picker-symbolic, color-select-symbolic, gtk-color-picker, gtk-color-picker-symbolic, gtk-select-color, gtk-select-color-symbolic, kstars_colors, kstars_colors-symbolic, tool_color_picker, tool_color_picker-symbolic
-- [ ] `actions/color-picker-grey` <- color-picker-grey-symbolic
-- [ ] `actions/color-picker-white` <- color-picker-white-symbolic
-- [ ] `actions/colorfx` <- colorfx-symbolic
-- [ ] `actions/colorneg` <- colorneg-symbolic
-- [ ] `actions/colors-chromablue` <- colors-chromablue-symbolic
-- [ ] `actions/colors-chromagreen` <- colors-chromagreen-symbolic
-- [ ] `actions/colors-chromared` <- colors-chromared-symbolic
-- [ ] `actions/combined_fragment` <- combined_fragment-symbolic
-- [ ] `actions/compass` <- compass-symbolic
-- [ ] `actions/composite-track-off` <- composite-track-off-symbolic (target has only 4 sizes, see P)
-- [ ] `actions/composite-track-on` <- composite-track-on-symbolic (target has only 4 sizes, see P)
-- [ ] `actions/composite-track-preview` <- composite-track-preview-symbolic
-- [ ] `actions/composition` <- composition-symbolic
-- [ ] `actions/configure` <- albumfolder-properties-symbolic, configure-symbolic, configure-toolbars-symbolic, configure_kile-symbolic, configure_project-symbolic, games-config-custom-symbolic, games-config-options-symbolic, gtk-preferences-symbolic, preferences-system-symbolic, settings-configure-symbolic, step_object_Controller-symbolic
-- [ ] `actions/contrast` <- contrast-symbolic
-- [ ] `actions/copy-coordinates` <- copy-coordinates-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/dashboard-show` <- dashboard-show-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/database-change-key` <- database-change-key-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/database-index` <- database-index-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/dblatex` <- dblatex-symbolic, places/network-server-database, places/network-server-database-symbolic, places/repository, places/repository-symbolic, places/server-database, places/server-database-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/deep-history` <- deep-history-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/delete-comment` <- delete-comment-symbolic, gnumeric-comment-delete, gnumeric-comment-delete-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/dialog-cancel` <- action-unavailable-symbolic, cards-block-symbolic, dialog-cancel-symbolic, edit-none-symbolic, end_of_life-symbolic, error-symbolic, filename-ignore-amarok-symbolic, gtk-cancel-symbolic, gtk-stop-symbolic, mail-thread-ignored-symbolic **[choose]** or `actions/gtk-stop`, `status/dialog-error`
+- [x] `actions/bqm-remove` <- bqm-remove-symbolic, edit-delete-remove, edit-delete-remove-symbolic, im-ban-user-symbolic, kt-remove-symbolic, list-remove-all-symbolic, list-remove-symbolic, media-track-remove-amarok-symbolic, paint-none, paint-none-symbolic, project_remove-symbolic, remove-symbolic
+- [x] `actions/brightness-high` <- brightness-high-symbolic, high-brightness, high-brightness-symbolic
+- [x] `actions/brightness-low` <- brightness-low-symbolic, low-brightness, low-brightness-symbolic
+- [x] `actions/bwtonal` <- bwtonal-symbolic
+- [x] `actions/call-start` <- call-start-symbolic
+- [x] `actions/call-stop` <- call-end-symbolic, call-stop-symbolic
+- [x] `actions/call-voicemail` <- call-voicemail-symbolic
+- [x] `actions/category` <- category-symbolic
+- [x] `actions/category2parent` <- category2parent-symbolic
+- [x] `actions/cell_edit` <- cell_edit-symbolic, checkbox-checked-symbolic, document-edit-symbolic, document-sign-symbolic, edit-entry-symbolic, edit-map-symbolic, edit-rename-symbolic, edit-symbolic, editimage-symbolic, editor-symbolic, edittext-symbolic, entry-edit-symbolic, gnumeric-comment-edit-symbolic, gnumeric-link-edit-symbolic, group-edit-symbolic, gtk-edit-symbolic, layer-rename, layer-rename-symbolic, media-track-edit-amarok-symbolic, open-for-editing-symbolic **[choose]** or `actions/document-edit`, `actions/edit-rename`
+- [x] `actions/channelmixer` <- channelmixer-symbolic
+- [x] `actions/character-set` <- character-set-symbolic
+- [x] `actions/charcoaltool` <- charcoaltool-symbolic
+- [x] `actions/check_constraint` <- check_constraint-symbolic
+- [x] `actions/child2category` <- child2category-symbolic
+- [x] `actions/choice-rhomb` <- branch-symbolic, choice-rhomb-symbolic **[choose]** or `actions/branch`
+- [x] `actions/choice-round` <- choice-round-symbolic
+- [x] `actions/chronometer` <- chronometer-lap-symbolic, chronometer-symbolic **[choose]** or `actions/chronometer-lap`
+- [x] `actions/chronometer-pause` <- chronometer-pause-symbolic
+- [x] `actions/chronometer-start` <- chronometer-start-symbolic, player-time, player-time-symbolic
+- [x] `actions/circular-arrow-shape` <- circular-arrow-shape-symbolic (target has only 9 sizes, see P)
+- [x] `actions/code-block` <- beamerblock-symbolic, class-or-package-symbolic, code-block-symbolic, package-symbolic
+- [x] `actions/code-class` <- class-symbolic, code-class-symbolic, diag_class-symbolic, umbrello_diagram_class-symbolic
+- [x] `actions/code-context` <- code-context-symbolic, verb-symbolic, verbatim-symbolic
+- [x] `actions/code-function` <- code-function-symbolic
+- [x] `actions/code-typedef` <- code-typedef-symbolic, datatype, datatype-symbolic
+- [x] `actions/code-variable` <- code-variable-symbolic, enum, enum-symbolic
+- [x] `actions/collapse-all` <- collapse-all-symbolic, window-shade, window-shade-symbolic
+- [x] `actions/color-gradient` <- color-gradient-symbolic, gradient-symbolic
+- [x] `actions/color-management` <- color-management-symbolic, color-profile, color-profile-symbolic, colormanagement-symbolic
+- [x] `actions/color-mode-black-white` <- color-mode-black-white-symbolic
+- [x] `actions/color-mode-hue-shift-negative` <- color-mode-hue-shift-negative-symbolic
+- [x] `actions/color-mode-hue-shift-positive` <- color-mode-hue-shift-positive-symbolic
+- [x] `actions/color-mode-invert-image` <- color-mode-invert-image-symbolic
+- [x] `actions/color-mode-invert-text` <- color-mode-invert-text-symbolic
+- [x] `actions/color-picker` <- color-picker-symbolic, color-select-symbolic, gtk-color-picker, gtk-color-picker-symbolic, gtk-select-color, gtk-select-color-symbolic, kstars_colors, kstars_colors-symbolic, tool_color_picker, tool_color_picker-symbolic
+- [x] `actions/color-picker-grey` <- color-picker-grey-symbolic
+- [x] `actions/color-picker-white` <- color-picker-white-symbolic
+- [x] `actions/colorfx` <- colorfx-symbolic
+- [x] `actions/colorneg` <- colorneg-symbolic
+- [x] `actions/colors-chromablue` <- colors-chromablue-symbolic
+- [x] `actions/colors-chromagreen` <- colors-chromagreen-symbolic
+- [x] `actions/colors-chromared` <- colors-chromared-symbolic
+- [x] `actions/combined_fragment` <- combined_fragment-symbolic
+- [x] `actions/compass` <- compass-symbolic
+- [x] `actions/composite-track-off` <- composite-track-off-symbolic (target has only 4 sizes, see P)
+- [x] `actions/composite-track-on` <- composite-track-on-symbolic (target has only 4 sizes, see P)
+- [x] `actions/composite-track-preview` <- composite-track-preview-symbolic
+- [x] `actions/composition` <- composition-symbolic
+- [x] `actions/configure` <- albumfolder-properties-symbolic, configure-symbolic, configure-toolbars-symbolic, configure_kile-symbolic, configure_project-symbolic, games-config-custom-symbolic, games-config-options-symbolic, gtk-preferences-symbolic, preferences-system-symbolic, settings-configure-symbolic, step_object_Controller-symbolic
+- [x] `actions/contrast` <- contrast-symbolic
+- [x] `actions/copy-coordinates` <- copy-coordinates-symbolic (target has only 3 sizes, see P)
+- [x] `actions/dashboard-show` <- dashboard-show-symbolic (target has only 3 sizes, see P)
+- [x] `actions/database-change-key` <- database-change-key-symbolic (target has only 3 sizes, see P)
+- [x] `actions/database-index` <- database-index-symbolic (target has only 3 sizes, see P)
+- [x] `actions/dblatex` <- dblatex-symbolic, places/network-server-database, places/network-server-database-symbolic, places/repository, places/repository-symbolic, places/server-database, places/server-database-symbolic (target has only 3 sizes, see P)
+- [x] `actions/deep-history` <- deep-history-symbolic (target has only 3 sizes, see P)
+- [x] `actions/delete-comment` <- delete-comment-symbolic, gnumeric-comment-delete, gnumeric-comment-delete-symbolic (target has only 3 sizes, see P)
+- [x] `actions/dialog-cancel` <- action-unavailable-symbolic, cards-block-symbolic, dialog-cancel-symbolic, edit-none-symbolic, end_of_life-symbolic, error-symbolic, filename-ignore-amarok-symbolic, gtk-cancel-symbolic, gtk-stop-symbolic, mail-thread-ignored-symbolic **[choose]** or `actions/gtk-stop`, `status/dialog-error`
 
 ## A03: Aliases
 
-- [ ] `actions/dialog-messages` <- callout-shape-symbolic, comment-symbolic, dialog-messages-symbolic, edit-comment-symbolic, filename-comment-amarok-symbolic, gnumeric-comment-add-symbolic, imagecomment-symbolic, kmouth-phrase-symbolic, message-new, message-new-symbolic, output_win-symbolic, pdf-annotations-symbolic, preferences-indicator-amarok-symbolic, tool_review-symbolic, view-conversation-balloon-symbolic, viewlog-symbolic **[choose]** or `actions/edit-comment`, `apps/utilities-log-viewer`
-- [ ] `actions/dialog-ok-apply` <- answer-correct-symbolic, answer-symbolic, checkbox-symbolic, checkmark, checkmark-symbolic, dialog-ok-apply-symbolic, dialog-ok-symbolic, games-endturn-symbolic, gtk-apply-symbolic, gtk-ok-symbolic, gtk-yes-symbolic, kt-check-data-symbolic, object-select-symbolic, emblems/emblem-default-symbolic, emblems/emblem-ok-symbolic
-- [ ] `actions/dialog-scripts` <- amarok_scripts-symbolic, dialog-scripts-symbolic, new-command-alarm-symbolic, scriptnew-symbolic, view-services-scripted-amarok-symbolic, apps/utilities-terminal-symbolic, places/folder-script, places/folder-script-symbolic **[choose]** or `actions/scriptnew`
-- [ ] `actions/document-close` <- document-close-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/document-edit-sign` <- document-edit-sign-symbolic, filename-composer-amarok, filename-composer-amarok-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/document-export` <- document-export-ocal-symbolic, document-export-symbolic, document-export-table-symbolic, export-symbolic (target has only 4 sizes, see P)
-- [ ] `actions/document-import` <- albumfolder-importimages, albumfolder-importimages-symbolic, document-import-ocal-symbolic, document-import-symbolic, media-import-audio-cd, media-import-audio-cd-symbolic (target has only 4 sizes, see P)
-- [ ] `actions/document-new` <- document-new-symbolic, document-single, document-single-symbolic
-- [ ] `actions/document-open` <- document-open-symbolic
-- [ ] `actions/document-open-folder` <- document-open-data-symbolic, document-open-folder-symbolic, scriptopen, scriptopen-symbolic, tag-folder, tag-folder-symbolic, apps/system-file-manager-symbolic
-- [ ] `actions/document-open-recent` <- document-open-recent-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/document-open-remote` <- document-open-remote-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/document-preview-archive` <- dialog-icon-preview, dialog-icon-preview-symbolic, document-edit-verify-symbolic, document-preview-archive-symbolic, document-preview-symbolic, document-print-preview-symbolic, preview-symbolic, project_show-symbolic, wizard_pdftools-symbolic
-- [ ] `actions/document-print` <- document-print-frame-symbolic, document-print-symbolic, dvips-symbolic, pdftex-symbolic, viewps-symbolic, wizard_pstools-symbolic, places/folder-print, places/folder-print-symbolic **[choose]** or `devices/printer`
-- [ ] `actions/document-print-direct` <- document-print-direct-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/document-properties` <- dialog-object-properties, dialog-object-properties-symbolic, document-properties-symbolic, gtk-properties-symbolic, kstars_advanced, kstars_advanced-symbolic, practice-setup, practice-setup-symbolic, tag-properties, tag-properties-symbolic
-- [ ] `actions/document-save` <- document-save-symbolic, gtk-floppy, gtk-floppy-symbolic, modified, modified-symbolic, system-save-session, system-save-session-symbolic **[choose]** or `devices/media-floppy`
-- [ ] `actions/document-save-all` <- document-save-all-symbolic, geany-save-all, geany-save-all-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/document-save-as` <- document-save-as-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/document-send` <- document-send-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/document-share` <- document-share-symbolic, send-to-symbolic, umbrello_diagram_collaboration, umbrello_diagram_collaboration-symbolic, emblems/emblem-shared-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/download-later` <- download-later-symbolic, mail-download-later, mail-download-later-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/draw-calligraphic` <- calligraphy-symbolic, draw-calligraphic-symbolic
-- [ ] `actions/draw-freehand` <- draw-freehand-symbolic, tool_pen, tool_pen-symbolic
-- [ ] `actions/draw-path` <- createpath-symbolic, draw-path-symbolic, mpost, mpost-symbolic, path-mode-bezier, path-mode-bezier-symbolic
-- [ ] `actions/draw-rectangle` <- box-symbolic, draw-rectangle-symbolic, object-stroke, object-stroke-symbolic, object_node, object_node-symbolic, rectangle-shape-symbolic, step_object_Box-symbolic, tool_rectangle-symbolic **[choose]** or `actions/box`
-- [ ] `actions/edit-clear` <- document-cleanup, document-cleanup-symbolic, edit-clear-list-symbolic, edit-clear-locationbar-rtl-symbolic, edit-clear-rtl-symbolic, edit-clear-symbolic, edit-clear-symbolic-rtl, gtk-clear-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/edit-clear-history` <- edit-clear-all-symbolic, edit-clear-history-symbolic **[choose]** or `actions/edit-clear-all` (target has only 3 sizes, see P)
-- [ ] `actions/edit-cut` <- edit-cut-symbolic (target has only 4 sizes, see P)
-- [ ] `actions/edit-delete` <- albumfolder-user-trash-symbolic, bqm-rmqueue-symbolic, delete-symbolic, draw-eraser-delete-objects, draw-eraser-delete-objects-symbolic, edit-delete-symbolic, entry-delete-symbolic, group-delete-symbolic, knotes_delete-symbolic, mail-deleted-symbolic, remove-amarok, remove-amarok-symbolic, usermenu-delete, usermenu-delete-symbolic
+- [x] `actions/dialog-messages` <- callout-shape-symbolic, comment-symbolic, dialog-messages-symbolic, edit-comment-symbolic, filename-comment-amarok-symbolic, gnumeric-comment-add-symbolic, imagecomment-symbolic, kmouth-phrase-symbolic, message-new, message-new-symbolic, output_win-symbolic, pdf-annotations-symbolic, preferences-indicator-amarok-symbolic, tool_review-symbolic, view-conversation-balloon-symbolic, viewlog-symbolic **[choose]** or `actions/edit-comment`, `apps/utilities-log-viewer`
+- [x] `actions/dialog-ok-apply` <- answer-correct-symbolic, answer-symbolic, checkbox-symbolic, checkmark, checkmark-symbolic, dialog-ok-apply-symbolic, dialog-ok-symbolic, games-endturn-symbolic, gtk-apply-symbolic, gtk-ok-symbolic, gtk-yes-symbolic, kt-check-data-symbolic, object-select-symbolic, emblems/emblem-default-symbolic, emblems/emblem-ok-symbolic
+- [x] `actions/dialog-scripts` <- amarok_scripts-symbolic, dialog-scripts-symbolic, new-command-alarm-symbolic, scriptnew-symbolic, view-services-scripted-amarok-symbolic, apps/utilities-terminal-symbolic, places/folder-script, places/folder-script-symbolic **[choose]** or `actions/scriptnew`
+- [x] `actions/document-close` <- document-close-symbolic (target has only 3 sizes, see P)
+- [x] `actions/document-edit-sign` <- document-edit-sign-symbolic, filename-composer-amarok, filename-composer-amarok-symbolic (target has only 3 sizes, see P)
+- [x] `actions/document-export` <- document-export-ocal-symbolic, document-export-symbolic, document-export-table-symbolic, export-symbolic (target has only 4 sizes, see P)
+- [x] `actions/document-import` <- albumfolder-importimages, albumfolder-importimages-symbolic, document-import-ocal-symbolic, document-import-symbolic, media-import-audio-cd, media-import-audio-cd-symbolic (target has only 4 sizes, see P)
+- [x] `actions/document-new` <- document-new-symbolic, document-single, document-single-symbolic
+- [x] `actions/document-open` <- document-open-symbolic
+- [x] `actions/document-open-folder` <- document-open-data-symbolic, document-open-folder-symbolic, scriptopen, scriptopen-symbolic, tag-folder, tag-folder-symbolic, apps/system-file-manager-symbolic
+- [x] `actions/document-open-recent` <- document-open-recent-symbolic (target has only 3 sizes, see P)
+- [x] `actions/document-open-remote` <- document-open-remote-symbolic (target has only 3 sizes, see P)
+- [x] `actions/document-preview-archive` <- dialog-icon-preview, dialog-icon-preview-symbolic, document-edit-verify-symbolic, document-preview-archive-symbolic, document-preview-symbolic, document-print-preview-symbolic, preview-symbolic, project_show-symbolic, wizard_pdftools-symbolic
+- [x] `actions/document-print` <- document-print-frame-symbolic, document-print-symbolic, dvips-symbolic, pdftex-symbolic, viewps-symbolic, wizard_pstools-symbolic, places/folder-print, places/folder-print-symbolic **[choose]** or `devices/printer`
+- [x] `actions/document-print-direct` <- document-print-direct-symbolic (target has only 3 sizes, see P)
+- [x] `actions/document-properties` <- dialog-object-properties, dialog-object-properties-symbolic, document-properties-symbolic, gtk-properties-symbolic, kstars_advanced, kstars_advanced-symbolic, practice-setup, practice-setup-symbolic, tag-properties, tag-properties-symbolic
+- [x] `actions/document-save` <- document-save-symbolic, gtk-floppy, gtk-floppy-symbolic, modified, modified-symbolic, system-save-session, system-save-session-symbolic **[choose]** or `devices/media-floppy`
+- [x] `actions/document-save-all` <- document-save-all-symbolic, geany-save-all, geany-save-all-symbolic (target has only 3 sizes, see P)
+- [x] `actions/document-save-as` <- document-save-as-symbolic (target has only 3 sizes, see P)
+- [x] `actions/document-send` <- document-send-symbolic (target has only 3 sizes, see P)
+- [x] `actions/document-share` <- document-share-symbolic, send-to-symbolic, umbrello_diagram_collaboration, umbrello_diagram_collaboration-symbolic, emblems/emblem-shared-symbolic (target has only 3 sizes, see P)
+- [x] `actions/download-later` <- download-later-symbolic, mail-download-later, mail-download-later-symbolic (target has only 3 sizes, see P)
+- [x] `actions/draw-calligraphic` <- calligraphy-symbolic, draw-calligraphic-symbolic
+- [x] `actions/draw-freehand` <- draw-freehand-symbolic, tool_pen, tool_pen-symbolic
+- [x] `actions/draw-path` <- createpath-symbolic, draw-path-symbolic, mpost, mpost-symbolic, path-mode-bezier, path-mode-bezier-symbolic
+- [x] `actions/draw-rectangle` <- box-symbolic, draw-rectangle-symbolic, object-stroke, object-stroke-symbolic, object_node, object_node-symbolic, rectangle-shape-symbolic, step_object_Box-symbolic, tool_rectangle-symbolic **[choose]** or `actions/box`
+- [x] `actions/edit-clear` <- document-cleanup, document-cleanup-symbolic, edit-clear-list-symbolic, edit-clear-locationbar-rtl-symbolic, edit-clear-rtl-symbolic, edit-clear-symbolic, edit-clear-symbolic-rtl, gtk-clear-symbolic (target has only 3 sizes, see P)
+- [x] `actions/edit-clear-history` <- edit-clear-all-symbolic, edit-clear-history-symbolic **[choose]** or `actions/edit-clear-all` (target has only 3 sizes, see P)
+- [x] `actions/edit-cut` <- edit-cut-symbolic (target has only 4 sizes, see P)
+- [x] `actions/edit-delete` <- albumfolder-user-trash-symbolic, bqm-rmqueue-symbolic, delete-symbolic, draw-eraser-delete-objects, draw-eraser-delete-objects-symbolic, edit-delete-symbolic, entry-delete-symbolic, group-delete-symbolic, knotes_delete-symbolic, mail-deleted-symbolic, remove-amarok, remove-amarok-symbolic, usermenu-delete, usermenu-delete-symbolic
 
 ## A04: Aliases
 
-- [ ] `actions/edit-download` <- cloud-download-symbolic, download-amarok, download-amarok-symbolic, download-symbolic, edit-download-symbolic, get-hot-new-stuff-symbolic, kt-set-max-download-speed-symbolic, mail-download-now, mail-download-now-symbolic **[choose]** or `actions/download`
-- [ ] `actions/edit-find` <- edit-find-mail-symbolic, edit-find-project, edit-find-project-symbolic, edit-find-symbolic, edit-find-user-symbolic, file-search-symbolic, filegrep, filegrep-symbolic, preferences-system-search-symbolic, projectgrep, projectgrep-symbolic, search-symbolic, system-search-symbolic, transsearch-symbolic, places/folder-saved-search-symbolic **[choose]** or `actions/edit-find-mail`, `actions/edit-find-user`
-- [ ] `actions/edit-find-replace` <- edit-find-replace-symbolic
-- [ ] `actions/edit-move` <- edit-move-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/edit-paste` <- edit-paste-symbolic
-- [ ] `actions/edit-redo` <- edit-redo-symbolic, edit-undo-rtl-symbolic, edit-undo-symbolic-rtl, gtk-undelete-rtl, gtk-undelete-rtl-symbolic
-- [ ] `actions/edit-reset` <- edit-reset-symbolic
-- [ ] `actions/edit-select` <- arrow-symbolic, cursor-arrow-symbolic, edit-select-symbolic, followmouse-symbolic, kmousetool_on-symbolic, labplot-cursor-arrow-symbolic, pointer-symbolic, preview_sel-symbolic, select-symbolic, selection-symbolic, tool-pointer-symbolic
-- [ ] `actions/edit-select-all` <- edit-select-all-symbolic, region, region-symbolic (target has only 4 sizes, see P)
-- [ ] `actions/edit-select-invert` <- edit-select-invert-symbolic, image-invert-symbolic, invertimage, invertimage-symbolic, tag-reset, tag-reset-symbolic (target has only 4 sizes, see P)
-- [ ] `actions/edit-select-lasso` <- edit-select-lasso-symbolic, tool_free_form_selection-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/edit-select-none` <- edit-select-none-symbolic (target has only 4 sizes, see P)
-- [ ] `actions/edit-select-text` <- edit-select-text-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/edit-undo` <- edit-redo-rtl-symbolic, edit-redo-symbolic-rtl, edit-undo-symbolic, gtk-undelete-ltr, gtk-undelete-ltr-symbolic
-- [ ] `actions/fill-color` <- color-fill-symbolic, dialog-fill-and-stroke, dialog-fill-and-stroke-symbolic, fill-color-symbolic, format-fill-color-symbolic, tool_flood_fill-symbolic
-- [ ] `actions/folder-new` <- action-albumfolder-importdir2-symbolic, albumfolder-importdir, albumfolder-importdir-symbolic, albumfolder-new-symbolic, archive-insert-directory-symbolic, folder-new-symbolic, group-new-symbolic, project_archive, project_archive-symbolic **[choose]** or `actions/archive-insert-directory`
-- [ ] `actions/fork` <- activity-fork-symbolic, fork-symbolic
-- [ ] `actions/format-line-spacing-triple` <- bigskip-symbolic, format-line-spacing-triple-symbolic
-- [ ] `actions/format-text-bold` <- format-text-bold-symbolic, gtk-bold, gtk-bold-symbolic, strong, strong-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/format-text-code` <- format-text-code-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/format-text-italic` <- artistictext-tool-symbolic, emph, emph-symbolic, format-text-italic-symbolic, slanted-symbolic
-- [ ] `actions/format-text-underline` <- format-text-underline-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/generalise` <- containment-symbolic, generalisation, generalisation-symbolic, generalise-symbolic
-- [ ] `actions/gnumeric-graphguru` <- gnumeric-graphguru-symbolic, office-chart-line-symbolic, step_object_Graph-symbolic, view-media-chart-symbolic **[choose]** or `actions/office-chart-line`
-- [ ] `actions/go-down` <- arrow-down-symbolic, bqm-update, bqm-update-symbolic, draw-arrow-down-symbolic, expand-symbolic, go-down-search-symbolic, go-down-symbolic, usermenu-down, usermenu-down-symbolic, window-minimize-symbolic **[choose]** or `actions/expand`, `actions/window-minimize`
-- [ ] `actions/go-down-skip` <- arrow-down-double-symbolic, go-down-skip-symbolic, window-keep-below, window-keep-below-symbolic
-- [ ] `actions/go-home` <- akonadi-phone-home-symbolic, go-home-large-symbolic, go-home-symbolic, lastfm-neighbour, lastfm-neighbour-symbolic, places/user-home, places/user-home-symbolic
-- [ ] `actions/go-next` <- arrow-right-symbolic, draw-arrow-forward-symbolic, go-next-symbolic, go-next-view-page-symbolic, go-next-view-symbolic, go-previous-rtl-symbolic, go-previous-symbolic-rtl
-- [ ] `actions/go-next-skip` <- arrow-right-double-symbolic, go-next-skip-symbolic
-- [ ] `actions/go-previous` <- arrow-left-symbolic, draw-arrow-back-symbolic, go-next-rtl-symbolic, go-next-symbolic-rtl, go-previous-symbolic, go-previous-view-page-symbolic, go-previous-view-symbolic
-- [ ] `actions/go-previous-skip` <- arrow-left-double-symbolic, go-previous-skip-symbolic
-- [ ] `actions/go-up` <- arrow-up-symbolic, bqm-commit, bqm-commit-symbolic, collapse-symbolic, draw-arrow-up-symbolic, go-up-search-symbolic, go-up-symbolic, usermenu-up, usermenu-up-symbolic, window-maximize-symbolic **[choose]** or `actions/collapse`, `actions/window-maximize`
+- [x] `actions/edit-download` <- cloud-download-symbolic, download-amarok, download-amarok-symbolic, download-symbolic, edit-download-symbolic, get-hot-new-stuff-symbolic, kt-set-max-download-speed-symbolic, mail-download-now, mail-download-now-symbolic **[choose]** or `actions/download`
+- [x] `actions/edit-find` <- edit-find-mail-symbolic, edit-find-project, edit-find-project-symbolic, edit-find-symbolic, edit-find-user-symbolic, file-search-symbolic, filegrep, filegrep-symbolic, preferences-system-search-symbolic, projectgrep, projectgrep-symbolic, search-symbolic, system-search-symbolic, transsearch-symbolic, places/folder-saved-search-symbolic **[choose]** or `actions/edit-find-mail`, `actions/edit-find-user`
+- [x] `actions/edit-find-replace` <- edit-find-replace-symbolic
+- [x] `actions/edit-move` <- edit-move-symbolic (target has only 3 sizes, see P)
+- [x] `actions/edit-paste` <- edit-paste-symbolic
+- [x] `actions/edit-redo` <- edit-redo-symbolic, edit-undo-rtl-symbolic, edit-undo-symbolic-rtl, gtk-undelete-rtl, gtk-undelete-rtl-symbolic
+- [x] `actions/edit-reset` <- edit-reset-symbolic
+- [x] `actions/edit-select` <- arrow-symbolic, cursor-arrow-symbolic, edit-select-symbolic, followmouse-symbolic, kmousetool_on-symbolic, labplot-cursor-arrow-symbolic, pointer-symbolic, preview_sel-symbolic, select-symbolic, selection-symbolic, tool-pointer-symbolic
+- [x] `actions/edit-select-all` <- edit-select-all-symbolic, region, region-symbolic (target has only 4 sizes, see P)
+- [x] `actions/edit-select-invert` <- edit-select-invert-symbolic, image-invert-symbolic, invertimage, invertimage-symbolic, tag-reset, tag-reset-symbolic (target has only 4 sizes, see P)
+- [x] `actions/edit-select-lasso` <- edit-select-lasso-symbolic, tool_free_form_selection-symbolic (target has only 3 sizes, see P)
+- [x] `actions/edit-select-none` <- edit-select-none-symbolic (target has only 4 sizes, see P)
+- [x] `actions/edit-select-text` <- edit-select-text-symbolic (target has only 3 sizes, see P)
+- [x] `actions/edit-undo` <- edit-redo-rtl-symbolic, edit-redo-symbolic-rtl, edit-undo-symbolic, gtk-undelete-ltr, gtk-undelete-ltr-symbolic
+- [x] `actions/fill-color` <- color-fill-symbolic, dialog-fill-and-stroke, dialog-fill-and-stroke-symbolic, fill-color-symbolic, format-fill-color-symbolic, tool_flood_fill-symbolic
+- [x] `actions/folder-new` <- action-albumfolder-importdir2-symbolic, albumfolder-importdir, albumfolder-importdir-symbolic, albumfolder-new-symbolic, archive-insert-directory-symbolic, folder-new-symbolic, group-new-symbolic, project_archive, project_archive-symbolic **[choose]** or `actions/archive-insert-directory`
+- [x] `actions/fork` <- activity-fork-symbolic, fork-symbolic
+- [x] `actions/format-line-spacing-triple` <- bigskip-symbolic, format-line-spacing-triple-symbolic
+- [x] `actions/format-text-bold` <- format-text-bold-symbolic, gtk-bold, gtk-bold-symbolic, strong, strong-symbolic (target has only 3 sizes, see P)
+- [x] `actions/format-text-code` <- format-text-code-symbolic (target has only 3 sizes, see P)
+- [x] `actions/format-text-italic` <- artistictext-tool-symbolic, emph, emph-symbolic, format-text-italic-symbolic, slanted-symbolic
+- [x] `actions/format-text-underline` <- format-text-underline-symbolic (target has only 3 sizes, see P)
+- [x] `actions/generalise` <- containment-symbolic, generalisation, generalisation-symbolic, generalise-symbolic
+- [x] `actions/gnumeric-graphguru` <- gnumeric-graphguru-symbolic, office-chart-line-symbolic, step_object_Graph-symbolic, view-media-chart-symbolic **[choose]** or `actions/office-chart-line`
+- [x] `actions/go-down` <- arrow-down-symbolic, bqm-update, bqm-update-symbolic, draw-arrow-down-symbolic, expand-symbolic, go-down-search-symbolic, go-down-symbolic, usermenu-down, usermenu-down-symbolic, window-minimize-symbolic **[choose]** or `actions/expand`, `actions/window-minimize`
+- [x] `actions/go-down-skip` <- arrow-down-double-symbolic, go-down-skip-symbolic, window-keep-below, window-keep-below-symbolic
+- [x] `actions/go-home` <- akonadi-phone-home-symbolic, go-home-large-symbolic, go-home-symbolic, lastfm-neighbour, lastfm-neighbour-symbolic, places/user-home, places/user-home-symbolic
+- [x] `actions/go-next` <- arrow-right-symbolic, draw-arrow-forward-symbolic, go-next-symbolic, go-next-view-page-symbolic, go-next-view-symbolic, go-previous-rtl-symbolic, go-previous-symbolic-rtl
+- [x] `actions/go-next-skip` <- arrow-right-double-symbolic, go-next-skip-symbolic
+- [x] `actions/go-previous` <- arrow-left-symbolic, draw-arrow-back-symbolic, go-next-rtl-symbolic, go-next-symbolic-rtl, go-previous-symbolic, go-previous-view-page-symbolic, go-previous-view-symbolic
+- [x] `actions/go-previous-skip` <- arrow-left-double-symbolic, go-previous-skip-symbolic
+- [x] `actions/go-up` <- arrow-up-symbolic, bqm-commit, bqm-commit-symbolic, collapse-symbolic, draw-arrow-up-symbolic, go-up-search-symbolic, go-up-symbolic, usermenu-up, usermenu-up-symbolic, window-maximize-symbolic **[choose]** or `actions/collapse`, `actions/window-maximize`
 
 ## A05: Aliases
 
-- [ ] `actions/go-up-skip` <- arrow-up-double-symbolic, go-up-skip-symbolic, window-keep-above, window-keep-above-symbolic
-- [ ] `actions/gtk-no` <- dialog-close-symbolic, geany-close-all-symbolic, gtk-close-symbolic, gtk-no-symbolic, kontes_close-symbolic, tab-close-other-symbolic, window-close-symbolic **[choose]** or `actions/application-exit`
-- [ ] `actions/help-about` <- documentinfo-symbolic, exifinfo-symbolic, help-about-symbolic, help-contextual-symbolic, help-feedback-symbolic, help-hint-symbolic, help-latex-symbolic, info, info-symbolic, kdocumentinfo-symbolic, kt-info-widget-symbolic **[choose]** or `actions/help-contents`, `status/dialog-information`
-- [ ] `actions/help-contents` <- help-contents-symbolic
-- [ ] `actions/help-donate` <- donate, donate-symbolic, help-donate-symbolic, lastfm-recommended, lastfm-recommended-symbolic, like, like-symbolic, love, love-amarok, love-amarok-symbolic, love-symbolic, emblems/emblem-favorite-symbolic
-- [ ] `actions/help-whatsthis` <- help-whatsthis-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/im-user` <- actor-symbolic, amarok_artist-symbolic, filename-artist-amarok-symbolic, gearhead-shape-symbolic, im-user-symbolic, lastfm-personal, lastfm-personal-symbolic, math9, math9-symbolic, presence_unknown-symbolic, social-symbolic, umbrello_diagram_usecase-symbolic, user-identity-symbolic, user-symbolic, view-media-artist-symbolic, view-process-own-symbolic, x-clementine-artist-symbolic, applets/user-identity, places/folder-image-people, places/folder-image-people-symbolic, places/user-identity, places/user-identity-symbolic
-- [ ] `actions/kdenlive-select-images` <- edit-image-symbolic, kdenlive-select-images-symbolic, tool_imageeffects-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/kt-add-filters` <- kt-add-filters-symbolic
-- [ ] `actions/kt-chunks` <- kt-chunks-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/kt-magnet` <- kt-magnet-symbolic
-- [ ] `actions/kt-queue-manager` <- kt-queue-manager-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/kt-set-max-upload-speed` <- cloud-upload-symbolic, kt-set-max-upload-speed-symbolic
-- [ ] `actions/kt-stop-all` <- kt-stop-all-symbolic
-- [ ] `actions/labplot-xy-plot-two-axes` <- labplot-xy-plot-two-axes-symbolic (target has only 4 sizes, see P)
-- [ ] `actions/link` <- edit-link-symbolic, link-symbolic, tag-assigned-symbolic, mimetypes/application-x-ms-shortcut (target has only 3 sizes, see P)
-- [ ] `actions/list-add` <- bqm-add, bqm-add-symbolic, bqm-addqueue, bqm-addqueue-symbolic, contact-new-symbolic, gtk-add-symbolic, im-irc-symbolic, irc-join-channel-symbolic, lighttableadd-symbolic, list-add-symbolic, media-track-add-amarok-symbolic, project_add-symbolic, spinbox-increase, value-increase, value-increase-symbolic, zoom-in-map, zoom-in-map-symbolic
-- [ ] `actions/media-playback-pause` <- kt-pause-symbolic, media-playback-pause-symbolic
-- [ ] `actions/media-playback-start` <- kt-start-symbolic, media-playback-start-symbolic, practice-start-symbolic, preferences-media-playback-amarok-symbolic, umbrello_diagram_state-symbolic
-- [ ] `actions/media-playback-stop` <- kt-stop-symbolic, media-playback-stop-symbolic, practice-stop-symbolic
-- [ ] `actions/media-skip-backward` <- initial_state-symbolic, media-skip-backward-symbolic
-- [ ] `actions/media-skip-forward` <- end_state-symbolic, media-skip-forward-symbolic
-- [ ] `actions/network-connect` <- gtk-connect, gtk-connect-symbolic, network-connect-symbolic, offline-settings-symbolic, online-symbolic, relationship, relationship-symbolic
-- [ ] `actions/network-disconnect` <- gtk-disconnect, gtk-disconnect-symbolic, network-disconnect-symbolic, offline-symbolic
-- [ ] `actions/notification-inactive` <- notification-inactive-symbolic
-- [ ] `actions/notifications` <- notifications-symbolic
-- [ ] `actions/object-rotate-left` <- image-rotate-left-symbolic, object-rotate-left-symbolic (target has only 4 sizes, see P)
-- [ ] `actions/object-rotate-right` <- image-rotate-right-symbolic, object-rotate-right-symbolic (target has only 4 sizes, see P)
-- [ ] `actions/plugins` <- extension-symbolic, kt-plugins-symbolic, libpeas-plugin, libpeas-plugin-symbolic, plugins-symbolic, subsystem-symbolic, apps/preferences-plugin-symbolic
-- [ ] `actions/process-stop` <- irc-close-channel, irc-close-channel-symbolic, process-stop-symbolic
-- [ ] `actions/project-open` <- project-open-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/quickopen` <- quickopen-symbolic
-- [ ] `actions/resource-group-new` <- resource-group-new-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/run-build` <- Info-amarok, Info-amarok-symbolic, bqm-diff-symbolic, geany-build-symbolic, project_rebuild-symbolic, run-build-symbolic, emblems/emblem-system-symbolic
-- [ ] `actions/select-rectangular` <- inpainting, inpainting-symbolic, kdenlive-select-rects, kdenlive-select-rects-symbolic, select-rectangular-symbolic, tool_rect_selection-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/show-menu` <- kt-show-statusbar, kt-show-statusbar-symbolic, show-dialogs, show-dialogs-symbolic, show-menu-symbolic
+- [x] `actions/go-up-skip` <- arrow-up-double-symbolic, go-up-skip-symbolic, window-keep-above, window-keep-above-symbolic
+- [x] `actions/gtk-no` <- dialog-close-symbolic, geany-close-all-symbolic, gtk-close-symbolic, gtk-no-symbolic, kontes_close-symbolic, tab-close-other-symbolic, window-close-symbolic **[choose]** or `actions/application-exit`
+- [x] `actions/help-about` <- documentinfo-symbolic, exifinfo-symbolic, help-about-symbolic, help-contextual-symbolic, help-feedback-symbolic, help-hint-symbolic, help-latex-symbolic, info, info-symbolic, kdocumentinfo-symbolic, kt-info-widget-symbolic **[choose]** or `actions/help-contents`, `status/dialog-information`
+- [x] `actions/help-contents` <- help-contents-symbolic
+- [x] `actions/help-donate` <- donate, donate-symbolic, help-donate-symbolic, lastfm-recommended, lastfm-recommended-symbolic, like, like-symbolic, love, love-amarok, love-amarok-symbolic, love-symbolic, emblems/emblem-favorite-symbolic
+- [x] `actions/help-whatsthis` <- help-whatsthis-symbolic (target has only 3 sizes, see P)
+- [x] `actions/im-user` <- actor-symbolic, amarok_artist-symbolic, filename-artist-amarok-symbolic, gearhead-shape-symbolic, im-user-symbolic, lastfm-personal, lastfm-personal-symbolic, math9, math9-symbolic, presence_unknown-symbolic, social-symbolic, umbrello_diagram_usecase-symbolic, user-identity-symbolic, user-symbolic, view-media-artist-symbolic, view-process-own-symbolic, x-clementine-artist-symbolic, applets/user-identity, places/folder-image-people, places/folder-image-people-symbolic, places/user-identity, places/user-identity-symbolic
+- [x] `actions/kdenlive-select-images` <- edit-image-symbolic, kdenlive-select-images-symbolic, tool_imageeffects-symbolic (target has only 3 sizes, see P)
+- [x] `actions/kt-add-filters` <- kt-add-filters-symbolic
+- [x] `actions/kt-chunks` <- kt-chunks-symbolic (target has only 3 sizes, see P)
+- [x] `actions/kt-magnet` <- kt-magnet-symbolic
+- [x] `actions/kt-queue-manager` <- kt-queue-manager-symbolic (target has only 3 sizes, see P)
+- [x] `actions/kt-set-max-upload-speed` <- cloud-upload-symbolic, kt-set-max-upload-speed-symbolic
+- [x] `actions/kt-stop-all` <- kt-stop-all-symbolic
+- [x] `actions/labplot-xy-plot-two-axes` <- labplot-xy-plot-two-axes-symbolic (target has only 4 sizes, see P)
+- [x] `actions/link` <- edit-link-symbolic, link-symbolic, tag-assigned-symbolic, mimetypes/application-x-ms-shortcut (target has only 3 sizes, see P)
+- [x] `actions/list-add` <- bqm-add, bqm-add-symbolic, bqm-addqueue, bqm-addqueue-symbolic, contact-new-symbolic, gtk-add-symbolic, im-irc-symbolic, irc-join-channel-symbolic, lighttableadd-symbolic, list-add-symbolic, media-track-add-amarok-symbolic, project_add-symbolic, spinbox-increase, value-increase, value-increase-symbolic, zoom-in-map, zoom-in-map-symbolic
+- [x] `actions/media-playback-pause` <- kt-pause-symbolic, media-playback-pause-symbolic
+- [x] `actions/media-playback-start` <- kt-start-symbolic, media-playback-start-symbolic, practice-start-symbolic, preferences-media-playback-amarok-symbolic, umbrello_diagram_state-symbolic
+- [x] `actions/media-playback-stop` <- kt-stop-symbolic, media-playback-stop-symbolic, practice-stop-symbolic
+- [x] `actions/media-skip-backward` <- initial_state-symbolic, media-skip-backward-symbolic
+- [x] `actions/media-skip-forward` <- end_state-symbolic, media-skip-forward-symbolic
+- [x] `actions/network-connect` <- gtk-connect, gtk-connect-symbolic, network-connect-symbolic, offline-settings-symbolic, online-symbolic, relationship, relationship-symbolic
+- [x] `actions/network-disconnect` <- gtk-disconnect, gtk-disconnect-symbolic, network-disconnect-symbolic, offline-symbolic
+- [x] `actions/notification-inactive` <- notification-inactive-symbolic
+- [x] `actions/notifications` <- notifications-symbolic
+- [x] `actions/object-rotate-left` <- image-rotate-left-symbolic, object-rotate-left-symbolic (target has only 4 sizes, see P)
+- [x] `actions/object-rotate-right` <- image-rotate-right-symbolic, object-rotate-right-symbolic (target has only 4 sizes, see P)
+- [x] `actions/plugins` <- extension-symbolic, kt-plugins-symbolic, libpeas-plugin, libpeas-plugin-symbolic, plugins-symbolic, subsystem-symbolic, apps/preferences-plugin-symbolic
+- [x] `actions/process-stop` <- irc-close-channel, irc-close-channel-symbolic, process-stop-symbolic
+- [x] `actions/project-open` <- project-open-symbolic (target has only 3 sizes, see P)
+- [x] `actions/quickopen` <- quickopen-symbolic
+- [x] `actions/resource-group-new` <- resource-group-new-symbolic (target has only 3 sizes, see P)
+- [x] `actions/run-build` <- Info-amarok, Info-amarok-symbolic, bqm-diff-symbolic, geany-build-symbolic, project_rebuild-symbolic, run-build-symbolic, emblems/emblem-system-symbolic
+- [x] `actions/select-rectangular` <- inpainting, inpainting-symbolic, kdenlive-select-rects, kdenlive-select-rects-symbolic, select-rectangular-symbolic, tool_rect_selection-symbolic (target has only 3 sizes, see P)
+- [x] `actions/show-menu` <- kt-show-statusbar, kt-show-statusbar-symbolic, show-dialogs, show-dialogs-symbolic, show-menu-symbolic
 
 ## A06: Aliases
 
-- [ ] `actions/swap-panels` <- swap-panels-symbolic
-- [ ] `actions/system-lock-screen` <- system-lock-screen-symbolic
-- [ ] `actions/system-log-out` <- math1, math1-symbolic, system-log-out-symbolic
-- [ ] `actions/system-shutdown` <- system-shutdown-symbolic
-- [ ] `actions/system-suspend` <- system-suspend-symbolic
-- [ ] `actions/system-suspend-hibernate` <- system-hibernate, system-hibernate-symbolic, system-suspend-hibernate-symbolic, xfsm-hibernate, xfsm-hibernate-symbolic
-- [ ] `actions/system-switch-user` <- system-switch-user-symbolic
-- [ ] `actions/tab-close` <- tab-close-symbolic (target has only 4 sizes, see P)
-- [ ] `actions/tab-detach` <- tab-detach-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/tab-duplicate` <- gtk-tab-duplicate-symbolic, tab-duplicate-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/tab-new` <- gtk-tab-new-symbolic, tab-new-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/tab-new-background` <- tab-new-background-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/table` <- cell_layout-symbolic, dissociatecell, dissociatecell-symbolic, labplot-spreadsheet-symbolic, table-symbolic, tool_cellformatting-symbolic, wizard_tabular-symbolic
-- [ ] `actions/tag` <- action-rss_tag-symbolic, gnumeric-object-label-symbolic, label-amarok-symbolic, label-symbolic, lastfm-tag, lastfm-tag-symbolic, tag-symbolic
-- [ ] `actions/tag-delete` <- tag-delete-symbolic, xml-attribute-delete, xml-attribute-delete-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/tag-edit` <- tag-edit-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/tag-new` <- tag-new-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/tool_elliptical_selection` <- tool_elliptical_selection-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/tools` <- tools-symbolic
-- [ ] `actions/tools-wizard` <- password-generate-symbolic, playlist-generator-symbolic, quickwizard-symbolic, special-effects-symbolic, tools-wizard-symbolic
-- [ ] `actions/torrents` <- torrents-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/trash-empty` <- trash-empty-symbolic
-- [ ] `actions/view-choose` <- view-choose-symbolic
-- [ ] `actions/view-filter` <- dialog-filters-symbolic, filter-symbolic, gnumeric-autofilter-symbolic, view-filter-symbolic
-- [ ] `actions/view-fullscreen` <- view-fullscreen-symbolic
-- [ ] `actions/view-group` <- view-group-symbolic
-- [ ] `actions/view-hidden` <- gnumeric-column-hide-symbolic, gnumeric-row-hide-symbolic, hide_table_column-symbolic, hide_table_row-symbolic, hint, hint-symbolic, password-show-off-symbolic, view-hidden-symbolic, view-visible-off, view-visible-off-symbolic
-- [ ] `actions/view-left-close` <- view-left-close-symbolic
-- [ ] `actions/view-left-new` <- view-left-new-symbolic
-- [ ] `actions/view-list-details` <- view-list-details-symbolic, view-process-all-symbolic, view-tasks-all-symbolic
-- [ ] `actions/view-list-icons` <- view-list-icons-symbolic
-- [ ] `actions/view-list-tree` <- structure, structure-symbolic, view-list-tree-symbolic, view-process-all-tree-symbolic, view-process-tree-symbolic
-- [ ] `actions/view-media-lyrics` <- amarok_lyrics-symbolic, view-media-lyrics-symbolic
-- [ ] `actions/view-media-playlist` <- amarok_playlist-symbolic, itemize-symbolic, source-playlist, source-playlist-symbolic, source-smart-playlist, source-smart-playlist-symbolic, view-media-playlist-symbolic
-- [ ] `actions/view-presentation` <- beamerframe-symbolic, view-presentation-symbolic
-- [ ] `actions/view-preview` <- convert-symbolic, dvipng-symbolic, fileview-preview-symbolic, games-config-background-symbolic, graphics-symbolic, photo-symbolic, photos-amarok-symbolic, selection-make-bitmap-copy, selection-make-bitmap-copy-symbolic, view-preview-symbolic, viewimage-symbolic, x-shape-image-symbolic **[choose]** or `actions/convert`
-- [ ] `actions/view-refresh` <- amarok_playlist_refresh-symbolic, chronometer-reset-symbolic, collection-rescan-amarok-symbolic, gtk-convert, gtk-convert-symbolic, kt-change-tracker-symbolic, refactor-symbolic, refreshstructure-symbolic, system-reboot-symbolic, view-refresh-symbolic **[choose]** or `actions/chronometer-reset`, `actions/convert`, `actions/system-reboot`
-- [ ] `actions/view-right-close` <- view-right-close-symbolic
-- [ ] `actions/view-right-new` <- view-right-new-symbolic
-- [ ] `actions/view-sidetree` <- view-sidetree-symbolic
-- [ ] `actions/view-sort` <- view-sort-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/view-sort-ascending` <- playlist-sort, playlist-sort-symbolic, sort_incr, sort_incr-symbolic, view-sort-ascending-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/view-sort-descending` <- view-sort-descending-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/view-split-left-right` <- view-split-left-right-symbolic
-- [ ] `actions/view-statistics` <- amarok_playcount-symbolic, dialog-memory, dialog-memory-symbolic, view-media-playcount-symbolic, view-statistics-symbolic
-- [ ] `actions/view-visible` <- gnumeric-column-unhide-symbolic, gnumeric-row-unhide-symbolic, gnumeric-visible-symbolic, mail-thread-watch-symbolic, password-show-on-symbolic, quickview-symbolic, show_table_column-symbolic, show_table_row-symbolic, view-visible-symbolic, visibility-symbolic
-- [ ] `actions/viewbib` <- mimetypes/text-x-bibtex, mimetypes/text-x-tex, mimetypes/viewbib (target has only 3 sizes, see P)
-- [ ] `actions/viewps` <- mimetypes/application-postscript, mimetypes/image-x-eps, mimetypes/viewps
-- [ ] `actions/window` <- project-development, project-development-symbolic, relation, relation-symbolic, window-symbolic
-- [ ] `actions/window-duplicate` <- window-duplicate-symbolic
-- [ ] `actions/window-new` <- window-new-symbolic
-- [ ] `actions/window-pin` <- pin-symbolic, window-pin-symbolic **[choose]** or `actions/pin`
+- [x] `actions/swap-panels` <- swap-panels-symbolic
+- [x] `actions/system-lock-screen` <- system-lock-screen-symbolic
+- [x] `actions/system-log-out` <- math1, math1-symbolic, system-log-out-symbolic
+- [x] `actions/system-shutdown` <- system-shutdown-symbolic
+- [x] `actions/system-suspend` <- system-suspend-symbolic
+- [x] `actions/system-suspend-hibernate` <- system-hibernate, system-hibernate-symbolic, system-suspend-hibernate-symbolic, xfsm-hibernate, xfsm-hibernate-symbolic
+- [x] `actions/system-switch-user` <- system-switch-user-symbolic
+- [x] `actions/tab-close` <- tab-close-symbolic (target has only 4 sizes, see P)
+- [x] `actions/tab-detach` <- tab-detach-symbolic (target has only 3 sizes, see P)
+- [x] `actions/tab-duplicate` <- gtk-tab-duplicate-symbolic, tab-duplicate-symbolic (target has only 3 sizes, see P)
+- [x] `actions/tab-new` <- gtk-tab-new-symbolic, tab-new-symbolic (target has only 3 sizes, see P)
+- [x] `actions/tab-new-background` <- tab-new-background-symbolic (target has only 3 sizes, see P)
+- [x] `actions/table` <- cell_layout-symbolic, dissociatecell, dissociatecell-symbolic, labplot-spreadsheet-symbolic, table-symbolic, tool_cellformatting-symbolic, wizard_tabular-symbolic
+- [x] `actions/tag` <- action-rss_tag-symbolic, gnumeric-object-label-symbolic, label-amarok-symbolic, label-symbolic, lastfm-tag, lastfm-tag-symbolic, tag-symbolic
+- [x] `actions/tag-delete` <- tag-delete-symbolic, xml-attribute-delete, xml-attribute-delete-symbolic (target has only 3 sizes, see P)
+- [x] `actions/tag-edit` <- tag-edit-symbolic (target has only 3 sizes, see P)
+- [x] `actions/tag-new` <- tag-new-symbolic (target has only 3 sizes, see P)
+- [x] `actions/tool_elliptical_selection` <- tool_elliptical_selection-symbolic (target has only 3 sizes, see P)
+- [x] `actions/tools` <- tools-symbolic
+- [x] `actions/tools-wizard` <- password-generate-symbolic, playlist-generator-symbolic, quickwizard-symbolic, special-effects-symbolic, tools-wizard-symbolic
+- [x] `actions/torrents` <- torrents-symbolic (target has only 3 sizes, see P)
+- [x] `actions/trash-empty` <- trash-empty-symbolic
+- [x] `actions/view-choose` <- view-choose-symbolic
+- [x] `actions/view-filter` <- dialog-filters-symbolic, filter-symbolic, gnumeric-autofilter-symbolic, view-filter-symbolic
+- [x] `actions/view-fullscreen` <- view-fullscreen-symbolic
+- [x] `actions/view-group` <- view-group-symbolic
+- [x] `actions/view-hidden` <- gnumeric-column-hide-symbolic, gnumeric-row-hide-symbolic, hide_table_column-symbolic, hide_table_row-symbolic, hint, hint-symbolic, password-show-off-symbolic, view-hidden-symbolic, view-visible-off, view-visible-off-symbolic
+- [x] `actions/view-left-close` <- view-left-close-symbolic
+- [x] `actions/view-left-new` <- view-left-new-symbolic
+- [x] `actions/view-list-details` <- view-list-details-symbolic, view-process-all-symbolic, view-tasks-all-symbolic
+- [x] `actions/view-list-icons` <- view-list-icons-symbolic
+- [x] `actions/view-list-tree` <- structure, structure-symbolic, view-list-tree-symbolic, view-process-all-tree-symbolic, view-process-tree-symbolic
+- [x] `actions/view-media-lyrics` <- amarok_lyrics-symbolic, view-media-lyrics-symbolic
+- [x] `actions/view-media-playlist` <- amarok_playlist-symbolic, itemize-symbolic, source-playlist, source-playlist-symbolic, source-smart-playlist, source-smart-playlist-symbolic, view-media-playlist-symbolic
+- [x] `actions/view-presentation` <- beamerframe-symbolic, view-presentation-symbolic
+- [x] `actions/view-preview` <- convert-symbolic, dvipng-symbolic, fileview-preview-symbolic, games-config-background-symbolic, graphics-symbolic, photo-symbolic, photos-amarok-symbolic, selection-make-bitmap-copy, selection-make-bitmap-copy-symbolic, view-preview-symbolic, viewimage-symbolic, x-shape-image-symbolic **[choose]** or `actions/convert`
+- [x] `actions/view-refresh` <- amarok_playlist_refresh-symbolic, chronometer-reset-symbolic, collection-rescan-amarok-symbolic, gtk-convert, gtk-convert-symbolic, kt-change-tracker-symbolic, refactor-symbolic, refreshstructure-symbolic, system-reboot-symbolic, view-refresh-symbolic **[choose]** or `actions/chronometer-reset`, `actions/convert`, `actions/system-reboot`
+- [x] `actions/view-right-close` <- view-right-close-symbolic
+- [x] `actions/view-right-new` <- view-right-new-symbolic
+- [x] `actions/view-sidetree` <- view-sidetree-symbolic
+- [x] `actions/view-sort` <- view-sort-symbolic (target has only 3 sizes, see P)
+- [x] `actions/view-sort-ascending` <- playlist-sort, playlist-sort-symbolic, sort_incr, sort_incr-symbolic, view-sort-ascending-symbolic (target has only 3 sizes, see P)
+- [x] `actions/view-sort-descending` <- view-sort-descending-symbolic (target has only 3 sizes, see P)
+- [x] `actions/view-split-left-right` <- view-split-left-right-symbolic
+- [x] `actions/view-statistics` <- amarok_playcount-symbolic, dialog-memory, dialog-memory-symbolic, view-media-playcount-symbolic, view-statistics-symbolic
+- [x] `actions/view-visible` <- gnumeric-column-unhide-symbolic, gnumeric-row-unhide-symbolic, gnumeric-visible-symbolic, mail-thread-watch-symbolic, password-show-on-symbolic, quickview-symbolic, show_table_column-symbolic, show_table_row-symbolic, view-visible-symbolic, visibility-symbolic
+- [x] `actions/viewbib` <- mimetypes/text-x-bibtex, mimetypes/text-x-tex, mimetypes/viewbib (target has only 3 sizes, see P)
+- [x] `actions/viewps` <- mimetypes/application-postscript, mimetypes/image-x-eps, mimetypes/viewps
+- [x] `actions/window` <- project-development, project-development-symbolic, relation, relation-symbolic, window-symbolic
+- [x] `actions/window-duplicate` <- window-duplicate-symbolic
+- [x] `actions/window-new` <- window-new-symbolic
+- [x] `actions/window-pin` <- pin-symbolic, window-pin-symbolic **[choose]** or `actions/pin`
 
 ## A07: Aliases
 
-- [ ] `actions/zoom-fit-best` <- auto-scale-all-symbolic, labplot-auto-scale-all-symbolic, labplot-zoom-select, labplot-zoom-select-symbolic, page-zoom, page-zoom-symbolic, sticky_zoom, sticky_zoom-symbolic, view-zoom-fit-symbolic, view_fit_to_page-symbolic, zoom-draw-symbolic, zoom-fit-best-symbolic, zoom-fit-drawing, zoom-fit-drawing-symbolic, zoom-fit-page-symbolic, zoom-fit-selection-symbolic, zoom-select-fit-symbolic, zoom-select-symbolic, zoom-selection, zoom-selection-symbolic
-- [ ] `actions/zoom-fit-height` <- auto-scale-y-symbolic, labplot-auto-scale-y-symbolic, labplot-zoom-select-y, labplot-zoom-select-y-symbolic, transform-scale-vertical, transform-scale-vertical-symbolic, view-zoom-fit-height-symbolic, zoom-fit-height-symbolic, zoom-select-y-symbolic
-- [ ] `actions/zoom-fit-width` <- auto-scale-x-symbolic, labplot-auto-scale-x-symbolic, labplot-zoom-select-x, labplot-zoom-select-x-symbolic, transform-scale-horizontal, transform-scale-horizontal-symbolic, view-zoom-fit-width-symbolic, zoom-fit-width-symbolic, zoom-select-x-symbolic
-- [ ] `actions/zoom-in` <- file-zoom-in, file-zoom-in-symbolic, view-zoom-in-symbolic, zoom-in-large, zoom-in-large-symbolic, zoom-in-symbolic (target has only 3 sizes, see P)
-- [ ] `actions/zoom-original` <- view-zoom-original-symbolic, zoom-all, zoom-all-symbolic, zoom-original-symbolic
-- [ ] `actions/zoom-out` <- file-zoom-out, file-zoom-out-symbolic, view-zoom-out-symbolic, zoom-out-large, zoom-out-large-symbolic, zoom-out-symbolic (target has only 3 sizes, see P)
-- [ ] `applets/weather-clouds-wind` <- actions/financial-forecast
-- [ ] `apps/ark` <- org.kde.ark
-- [ ] `apps/elisa` <- elisa-symbolic, org.kde.elisa
-- [ ] `apps/gwenview` <- org.kde.gwenview
-- [ ] `apps/kate` <- kate-symbolic
-- [ ] `apps/kdeapp` <- kde-symbolic
-- [ ] `apps/kdevelop` <- org.kde.kdevelop
-- [ ] `apps/kdiff3` <- org.kde.kdiff3
-- [ ] `apps/kfind` <- org.kde.kfind **[choose]** or `actions/search`
-- [ ] `apps/kget` <- kget-symbolic, org.kde.kget
-- [ ] `apps/kontact` <- org.kde.kontact
-- [ ] `apps/ksnapshot` <- accessories-screenshot-tool, org.xfce.screenshooter
-- [ ] `apps/ktorrent` <- ktorrent-symbolic, org.kde.ktorrent
-- [ ] `apps/kwalletmanager` <- org.kde.kwalletmanager5
-- [ ] `apps/kwrite` <- org.kde.kwrite
-- [ ] `apps/mail-client` <- internet-mail-symbolic, kmail-symbolic
-- [ ] `apps/plasma-mobile-phone` <- internet-telephony
-- [ ] `apps/system-run` <- actions/CVnamespace, actions/CVnamespace-symbolic, actions/gtk-execute, actions/gtk-execute-symbolic, actions/system-run-symbolic, actions/view-process-system-symbolic, places/folder-development, places/folder-development-symbolic **[choose]** or `actions/system-run`, `actions/view-process-system`
-- [ ] `apps/utilities-log-viewer` <- org.kde.kjournaldbrowser
-- [ ] `categories/applications-all` <- applications-all-symbolic
-- [ ] `categories/applications-development` <- applications-development-symbolic (target has only 4 sizes, see P)
+- [x] `actions/zoom-fit-best` <- auto-scale-all-symbolic, labplot-auto-scale-all-symbolic, labplot-zoom-select, labplot-zoom-select-symbolic, page-zoom, page-zoom-symbolic, sticky_zoom, sticky_zoom-symbolic, view-zoom-fit-symbolic, view_fit_to_page-symbolic, zoom-draw-symbolic, zoom-fit-best-symbolic, zoom-fit-drawing, zoom-fit-drawing-symbolic, zoom-fit-page-symbolic, zoom-fit-selection-symbolic, zoom-select-fit-symbolic, zoom-select-symbolic, zoom-selection, zoom-selection-symbolic
+- [x] `actions/zoom-fit-height` <- auto-scale-y-symbolic, labplot-auto-scale-y-symbolic, labplot-zoom-select-y, labplot-zoom-select-y-symbolic, transform-scale-vertical, transform-scale-vertical-symbolic, view-zoom-fit-height-symbolic, zoom-fit-height-symbolic, zoom-select-y-symbolic
+- [x] `actions/zoom-fit-width` <- auto-scale-x-symbolic, labplot-auto-scale-x-symbolic, labplot-zoom-select-x, labplot-zoom-select-x-symbolic, transform-scale-horizontal, transform-scale-horizontal-symbolic, view-zoom-fit-width-symbolic, zoom-fit-width-symbolic, zoom-select-x-symbolic
+- [x] `actions/zoom-in` <- file-zoom-in, file-zoom-in-symbolic, view-zoom-in-symbolic, zoom-in-large, zoom-in-large-symbolic, zoom-in-symbolic (target has only 3 sizes, see P)
+- [x] `actions/zoom-original` <- view-zoom-original-symbolic, zoom-all, zoom-all-symbolic, zoom-original-symbolic
+- [x] `actions/zoom-out` <- file-zoom-out, file-zoom-out-symbolic, view-zoom-out-symbolic, zoom-out-large, zoom-out-large-symbolic, zoom-out-symbolic (target has only 3 sizes, see P)
+- [x] `applets/weather-clouds-wind` <- actions/financial-forecast
+- [x] `apps/ark` <- org.kde.ark
+- [x] `apps/elisa` <- elisa-symbolic, org.kde.elisa
+- [x] `apps/gwenview` <- org.kde.gwenview
+- [x] `apps/kate` <- kate-symbolic
+- [x] `apps/kdeapp` <- kde-symbolic
+- [x] `apps/kdevelop` <- org.kde.kdevelop
+- [x] `apps/kdiff3` <- org.kde.kdiff3
+- [x] `apps/kfind` <- org.kde.kfind **[choose]** or `actions/search`
+- [x] `apps/kget` <- kget-symbolic, org.kde.kget
+- [x] `apps/kontact` <- org.kde.kontact
+- [x] `apps/ksnapshot` <- accessories-screenshot-tool, org.xfce.screenshooter
+- [x] `apps/ktorrent` <- ktorrent-symbolic, org.kde.ktorrent
+- [x] `apps/kwalletmanager` <- org.kde.kwalletmanager5
+- [x] `apps/kwrite` <- org.kde.kwrite
+- [x] `apps/mail-client` <- internet-mail-symbolic, kmail-symbolic
+- [x] `apps/plasma-mobile-phone` <- internet-telephony
+- [x] `apps/system-run` <- actions/CVnamespace, actions/CVnamespace-symbolic, actions/gtk-execute, actions/gtk-execute-symbolic, actions/system-run-symbolic, actions/view-process-system-symbolic, places/folder-development, places/folder-development-symbolic **[choose]** or `actions/system-run`, `actions/view-process-system`
+- [x] `apps/utilities-log-viewer` <- org.kde.kjournaldbrowser
+- [x] `categories/applications-all` <- applications-all-symbolic
+- [x] `categories/applications-development` <- applications-development-symbolic (target has only 4 sizes, see P)
 - [ ] `categories/applications-education` <- applications-education-symbolic (target has only 1 sizes, see P)
 - [ ] `categories/applications-education-language` <- applications-education-language-symbolic (target has only 1 sizes, see P)
 - [ ] `categories/applications-education-mathematics` <- applications-education-mathematics-symbolic (target has only 1 sizes, see P)
 - [ ] `categories/applications-engineering` <- applications-engineering-symbolic (target has only 1 sizes, see P)
-- [ ] `categories/applications-games` <- applications-games-symbolic **[choose]** or `preferences/preferences-desktop-gaming` (target has only 4 sizes, see P)
-- [ ] `categories/applications-graphics` <- applications-graphics-symbolic (target has only 4 sizes, see P)
-- [ ] `categories/applications-multimedia` <- applications-multimedia-symbolic (target has only 4 sizes, see P)
+- [x] `categories/applications-games` <- applications-games-symbolic **[choose]** or `preferences/preferences-desktop-gaming` (target has only 4 sizes, see P)
+- [x] `categories/applications-graphics` <- applications-graphics-symbolic (target has only 4 sizes, see P)
+- [x] `categories/applications-multimedia` <- applications-multimedia-symbolic (target has only 4 sizes, see P)
 - [ ] `categories/applications-office` <- applications-office-symbolic (target has only 1 sizes, see P)
 - [ ] `categories/applications-science` <- applications-science-symbolic (target has only 1 sizes, see P)
-- [ ] `categories/applications-utilities` <- applications-accessories-symbolic, applications-utilities-symbolic (target has only 4 sizes, see P)
-- [ ] `devices/audio-card` <- applets/internal
-- [ ] `devices/audio-headphones` <- actions/headphones, actions/headphones-symbolic, applets/headphone
-- [ ] `devices/audio-headset` <- applets/headset
-- [ ] `devices/audio-input-microphone` <- applets/microphone
-- [ ] `devices/camera-web` <- applets/webcam
-- [ ] `devices/drive-optical` <- actions/gtk-cdrom, actions/gtk-cdrom-symbolic, actions/step_object_Disk, actions/step_object_Disk-symbolic, actions/tools-media-optical-format, actions/tools-media-optical-format-symbolic **[choose]** or `devices/media-optical`, `devices/media-optical-dvd`
-- [ ] `devices/drive-partition` <- actions/financial-budget, actions/office-chart-pie, actions/office-chart-pie-symbolic
-- [ ] `devices/input-gamepad` <- places/folder-games, places/folder-games-symbolic
-- [ ] `devices/input-keyboard` <- actions/configure-shortcuts-symbolic, actions/help-keybord-shortcuts, actions/help-keybord-shortcuts-symbolic, actions/view-media-config, actions/view-media-config-symbolic
-- [ ] `devices/media-optical-audio` <- actions/tools-rip-audio-cd, actions/tools-rip-audio-cd-symbolic **[choose]** or `devices/media-optical-blu-ray`
-- [ ] `devices/media-optical-video` <- actions/tools-rip-video-cd, actions/tools-rip-video-cd-symbolic
-- [ ] `devices/media-write-cd` <- actions/tools-media-optical-burn, actions/tools-media-optical-burn-symbolic **[choose]** or `devices/media-write-dvd`
-- [ ] `devices/network-bluetooth` <- apps/preferences-system-bluetooth-symbolic
-- [ ] `devices/scanner` <- apps/scanner
-- [ ] `devices/smartphone` <- applets/handset
-- [ ] `devices/video-television` <- applets/tv
-- [ ] `emblems/rating` <- actions/star-new-symbolic
-- [ ] `mimetypes/application-vnd.sqlite3` <- application-sql, application-vnd.oasis.opendocument.database, application-x-kexiproject-sqlite, application-x-kexiproject-sqlite2, application-x-kexiproject-sqlite3, application-x-smb-server, libreoffice-database, libreoffice-oasis-database, text-x-sql
-- [ ] `mimetypes/application-x-cd-image` <- application-vnd.efi.iso, application-x-compressed-iso
-- [ ] `mimetypes/application-x-javascript` <- text-javascript, text-x-javascript
-- [ ] `mimetypes/audio-x-generic` <- audio-ac3, audio-x-aiff, audio-x-monkey
-- [ ] `mimetypes/image-png` <- video-x-mng
-- [ ] `mimetypes/image-x-generic` <- application-vnd.oasis.opendocument.image, application-x-egon
+- [x] `categories/applications-utilities` <- applications-accessories-symbolic, applications-utilities-symbolic (target has only 4 sizes, see P)
+- [x] `devices/audio-card` <- applets/internal
+- [x] `devices/audio-headphones` <- actions/headphones, actions/headphones-symbolic, applets/headphone
+- [x] `devices/audio-headset` <- applets/headset
+- [x] `devices/audio-input-microphone` <- applets/microphone
+- [x] `devices/camera-web` <- applets/webcam
+- [x] `devices/drive-optical` <- actions/gtk-cdrom, actions/gtk-cdrom-symbolic, actions/step_object_Disk, actions/step_object_Disk-symbolic, actions/tools-media-optical-format, actions/tools-media-optical-format-symbolic **[choose]** or `devices/media-optical`, `devices/media-optical-dvd`
+- [x] `devices/drive-partition` <- actions/financial-budget, actions/office-chart-pie, actions/office-chart-pie-symbolic
+- [x] `devices/input-gamepad` <- places/folder-games, places/folder-games-symbolic
+- [x] `devices/input-keyboard` <- actions/configure-shortcuts-symbolic, actions/help-keybord-shortcuts, actions/help-keybord-shortcuts-symbolic, actions/view-media-config, actions/view-media-config-symbolic
+- [x] `devices/media-optical-audio` <- actions/tools-rip-audio-cd, actions/tools-rip-audio-cd-symbolic **[choose]** or `devices/media-optical-blu-ray`
+- [x] `devices/media-optical-video` <- actions/tools-rip-video-cd, actions/tools-rip-video-cd-symbolic
+- [x] `devices/media-write-cd` <- actions/tools-media-optical-burn, actions/tools-media-optical-burn-symbolic **[choose]** or `devices/media-write-dvd`
+- [x] `devices/network-bluetooth` <- apps/preferences-system-bluetooth-symbolic
+- [x] `devices/scanner` <- apps/scanner
+- [x] `devices/smartphone` <- applets/handset
+- [x] `devices/video-television` <- applets/tv
+- [x] `emblems/rating` <- actions/star-new-symbolic
+- [x] `mimetypes/application-vnd.sqlite3` <- application-sql, application-vnd.oasis.opendocument.database, application-x-kexiproject-sqlite, application-x-kexiproject-sqlite2, application-x-kexiproject-sqlite3, application-x-smb-server, libreoffice-database, libreoffice-oasis-database, text-x-sql
+- [x] `mimetypes/application-x-cd-image` <- application-vnd.efi.iso, application-x-compressed-iso
+- [x] `mimetypes/application-x-javascript` <- text-javascript, text-x-javascript
+- [x] `mimetypes/audio-x-generic` <- audio-ac3, audio-x-aiff, audio-x-monkey
+- [x] `mimetypes/image-png` <- video-x-mng
+- [x] `mimetypes/image-x-generic` <- application-vnd.oasis.opendocument.image, application-x-egon
 
 ## A08: Aliases
 
-- [ ] `mimetypes/text-x-chdr` <- text-x-objchdr
-- [ ] `mimetypes/text-x-csharp` <- text-csharp
-- [ ] `mimetypes/text-x-csrc` <- text-x-objcsrc
-- [ ] `mimetypes/text-x-generic` <- text-x-katefilelist, text-x-lilypond, text-x-log, text-x-plain
-- [ ] `mimetypes/text-x-script` <- application-x-awk, text-x-generic.svapplication-x-awk, text-x-shellscript **[choose]** or `mimetypes/application-x-shellscript`
-- [ ] `mimetypes/text-x-scss` <- text-x-sass
-- [ ] `mimetypes/text-xml` <- application-vnd.google-earth.kml+xml, application-xslt+xml, text-rdf+xml, text-sgml, text-vnd.wap.wml, text-x-dtd, text-x-xslfo **[choose]** or `mimetypes/application-xsd`
-- [ ] `mimetypes/video-x-generic` <- application-vnd.rn-realmedia, application-x-mplayer2, audio-vn.rn-realmedia, audio-vnd.rn-realvideo, uri-mms, uri-mmst, uri-pnm, uri-rtspt, uri-rtspu, video-mp2t, video-vivo, video-vnd.rn-realvideo, video-wavelet, video-x-anim, video-x-flic, video-x-google-vlc-plugin, video-x-javafx
-- [ ] `mimetypes/viewpdf` <- actions/acrobat, actions/acrobat-symbolic, actions/dvipdf, actions/dvipdf-symbolic, actions/pdflatex, actions/pdflatex-symbolic, actions/ps2pdf, actions/ps2pdf-symbolic, actions/viewpdf, actions/viewpdf-symbolic
-- [ ] `mimetypes/x-kde-nsplugin-generated` <- application-vnd.openofficeorg.extension
-- [ ] `places/folder` <- folder-symbolic, stock_folder-symbolic, actions/folder-symbolic, mimetypes/inode-directory, mimetypes/inode-directory-symbolic
-- [ ] `places/folder-documents` <- document-multiple, document-multiple-symbolic, folder-documents-symbolic, actions/document-duplicate, actions/document-duplicate-symbolic, actions/document-multiple-symbolic, actions/edit-copy-symbolic, actions/edit-duplicate-symbolic, actions/msgid2msgstr-symbolic, actions/specific-setup-symbolic, emblems/emblem-documents-symbolic **[choose]** or `actions/document-multiple`, `actions/edit-copy`
-- [ ] `places/folder-download` <- folder-download-symbolic, folder-downloads-symbolic
-- [ ] `places/folder-favorites` <- favorites-symbolic, folder-favorites-symbolic, user-bookmarks-symbolic
-- [ ] `places/folder-flatpak` <- folder-flatpak-symbolic
-- [ ] `places/folder-music` <- folder-music-symbolic, folder-sound, folder-sound-symbolic, library-music, library-music-symbolic, emblems/emblem-music-symbolic
-- [ ] `places/folder-open` <- folder-open-symbolic
-- [ ] `places/folder-pictures` <- folder-image, folder-image-symbolic, folder-images, folder-images-symbolic, folder-picture, folder-picture-symbolic, folder-pictures-symbolic, emblems/emblem-photos-symbolic
-- [ ] `places/folder-publicshare` <- folder-public-symbolic, folder-publicshare-symbolic (target has only 4 sizes, see P)
-- [ ] `places/folder-remote` <- folder-html, folder-html-symbolic, folder-remote-symbolic, folder_html, folder_html-symbolic, actions/globe-symbolic, actions/internet-amarok-symbolic, actions/internet-services-symbolic, actions/kstars_xplanet-symbolic, actions/l2h, actions/l2h-symbolic, actions/tag-places, actions/tag-places-symbolic, actions/viewhtml, actions/viewhtml-symbolic, apps/internet-web-browser-symbolic, categories/applications-internet-symbolic, categories/applications-network-symbolic **[choose]** or `actions/globe`, `categories/applications-internet`, `categories/applications-network`, `mimetypes/text-html`, `preferences/preferences-system-network`
-- [ ] `places/folder-videos` <- folder-video, folder-video-symbolic, folder-videos-symbolic, emblems/emblem-videos-symbolic
-- [ ] `places/network-workgroup` <- network-server-symbolic, network-workgroup-symbolic **[choose]** or `places/network-server`
-- [ ] `places/start-here-kde` <- folder-activities, folder-activities-symbolic, start-here-kde-plasma-symbolic, start-here-kde-symbolic, start-here-symbolic
-- [ ] `places/user-desktop` <- desktop-symbolic, user-desktop-symbolic
-- [ ] `places/user-trash` <- user-trash-symbolic **[choose]** or `places/user-trash-full`
-- [ ] `places/user-trash-full` <- user-trash-full-symbolic
-- [ ] `preferences/financial-schedule` <- apps/calligraplan, apps/korganizer, apps/plan, apps/planner
-- [ ] `preferences/podcast-amarok` <- actions/podcast-amarok, actions/podcast-amarok-symbolic
-- [ ] `preferences/preferences-desktop-plasma` <- apps/plasma-symbolic
-- [ ] `preferences/preferences-desktop-theme-global-symbolic` <- actions/draw-brush-symbolic, actions/games-config-theme, actions/games-config-theme-symbolic, actions/gnumeric-brush, actions/gnumeric-brush-symbolic, actions/palette-symbolic, actions/tool_brush, actions/tool_brush-symbolic **[choose]** or `actions/draw-brush`
-- [ ] `preferences/preferences-kde-connect` <- apps/kdeconnect-symbolic
-- [ ] `preferences/preferences-other` <- categories/applications-other-symbolic **[choose]** or `categories/applications-all`
-- [ ] `preferences/preferences-system` <- apps/preferences-system **[choose]** or `preferences/preferences-desktop`
-- [ ] `preferences/preferences-system-backup` <- apps/kup-symbolic
-- [ ] `preferences/preferences-system-users-symbolic` <- actions/group-symbolic, actions/meeting-attending-symbolic, actions/resource-group-symbolic, actions/system-users-symbolic, actions/user-group-new-symbolic, actions/view-process-users-symbolic **[choose]** or `actions/system-users`, `actions/user-group-new` (target has only 4 sizes, see P)
-- [ ] `preferences/yast-users` <- actions/financial-payees (target has only 4 sizes, see P)
-- [ ] `status/audio-volume-high` <- actions/audio-symbolic, actions/player-volume, actions/player-volume-symbolic, applets/speaker
-- [ ] `status/audio-volume-muted` <- actions/player-volume-muted, actions/player-volume-muted-symbolic
+- [x] `mimetypes/text-x-chdr` <- text-x-objchdr
+- [x] `mimetypes/text-x-csharp` <- text-csharp
+- [x] `mimetypes/text-x-csrc` <- text-x-objcsrc
+- [x] `mimetypes/text-x-generic` <- text-x-katefilelist, text-x-lilypond, text-x-log, text-x-plain
+- [x] `mimetypes/text-x-script` <- application-x-awk, text-x-generic.svapplication-x-awk, text-x-shellscript **[choose]** or `mimetypes/application-x-shellscript`
+- [x] `mimetypes/text-x-scss` <- text-x-sass
+- [x] `mimetypes/text-xml` <- application-vnd.google-earth.kml+xml, application-xslt+xml, text-rdf+xml, text-sgml, text-vnd.wap.wml, text-x-dtd, text-x-xslfo **[choose]** or `mimetypes/application-xsd`
+- [x] `mimetypes/video-x-generic` <- application-vnd.rn-realmedia, application-x-mplayer2, audio-vn.rn-realmedia, audio-vnd.rn-realvideo, uri-mms, uri-mmst, uri-pnm, uri-rtspt, uri-rtspu, video-mp2t, video-vivo, video-vnd.rn-realvideo, video-wavelet, video-x-anim, video-x-flic, video-x-google-vlc-plugin, video-x-javafx
+- [x] `mimetypes/viewpdf` <- actions/acrobat, actions/acrobat-symbolic, actions/dvipdf, actions/dvipdf-symbolic, actions/pdflatex, actions/pdflatex-symbolic, actions/ps2pdf, actions/ps2pdf-symbolic, actions/viewpdf, actions/viewpdf-symbolic
+- [x] `mimetypes/x-kde-nsplugin-generated` <- application-vnd.openofficeorg.extension
+- [x] `places/folder` <- folder-symbolic, stock_folder-symbolic, actions/folder-symbolic, mimetypes/inode-directory, mimetypes/inode-directory-symbolic
+- [x] `places/folder-documents` <- document-multiple, document-multiple-symbolic, folder-documents-symbolic, actions/document-duplicate, actions/document-duplicate-symbolic, actions/document-multiple-symbolic, actions/edit-copy-symbolic, actions/edit-duplicate-symbolic, actions/msgid2msgstr-symbolic, actions/specific-setup-symbolic, emblems/emblem-documents-symbolic **[choose]** or `actions/document-multiple`, `actions/edit-copy`
+- [x] `places/folder-download` <- folder-download-symbolic, folder-downloads-symbolic
+- [x] `places/folder-favorites` <- favorites-symbolic, folder-favorites-symbolic, user-bookmarks-symbolic
+- [x] `places/folder-flatpak` <- folder-flatpak-symbolic
+- [x] `places/folder-music` <- folder-music-symbolic, folder-sound, folder-sound-symbolic, library-music, library-music-symbolic, emblems/emblem-music-symbolic
+- [x] `places/folder-open` <- folder-open-symbolic
+- [x] `places/folder-pictures` <- folder-image, folder-image-symbolic, folder-images, folder-images-symbolic, folder-picture, folder-picture-symbolic, folder-pictures-symbolic, emblems/emblem-photos-symbolic
+- [x] `places/folder-publicshare` <- folder-public-symbolic, folder-publicshare-symbolic (target has only 4 sizes, see P)
+- [x] `places/folder-remote` <- folder-html, folder-html-symbolic, folder-remote-symbolic, folder_html, folder_html-symbolic, actions/globe-symbolic, actions/internet-amarok-symbolic, actions/internet-services-symbolic, actions/kstars_xplanet-symbolic, actions/l2h, actions/l2h-symbolic, actions/tag-places, actions/tag-places-symbolic, actions/viewhtml, actions/viewhtml-symbolic, apps/internet-web-browser-symbolic, categories/applications-internet-symbolic, categories/applications-network-symbolic **[choose]** or `actions/globe`, `categories/applications-internet`, `categories/applications-network`, `mimetypes/text-html`, `preferences/preferences-system-network`
+- [x] `places/folder-videos` <- folder-video, folder-video-symbolic, folder-videos-symbolic, emblems/emblem-videos-symbolic
+- [x] `places/network-workgroup` <- network-server-symbolic, network-workgroup-symbolic **[choose]** or `places/network-server`
+- [x] `places/start-here-kde` <- folder-activities, folder-activities-symbolic, start-here-kde-plasma-symbolic, start-here-kde-symbolic, start-here-symbolic
+- [x] `places/user-desktop` <- desktop-symbolic, user-desktop-symbolic
+- [x] `places/user-trash` <- user-trash-symbolic **[choose]** or `places/user-trash-full`
+- [x] `places/user-trash-full` <- user-trash-full-symbolic
+- [x] `preferences/financial-schedule` <- apps/calligraplan, apps/korganizer, apps/plan, apps/planner
+- [x] `preferences/podcast-amarok` <- actions/podcast-amarok, actions/podcast-amarok-symbolic
+- [x] `preferences/preferences-desktop-plasma` <- apps/plasma-symbolic
+- [x] `preferences/preferences-desktop-theme-global-symbolic` <- actions/draw-brush-symbolic, actions/games-config-theme, actions/games-config-theme-symbolic, actions/gnumeric-brush, actions/gnumeric-brush-symbolic, actions/palette-symbolic, actions/tool_brush, actions/tool_brush-symbolic **[choose]** or `actions/draw-brush`
+- [x] `preferences/preferences-kde-connect` <- apps/kdeconnect-symbolic
+- [x] `preferences/preferences-other` <- categories/applications-other-symbolic **[choose]** or `categories/applications-all`
+- [x] `preferences/preferences-system` <- apps/preferences-system **[choose]** or `preferences/preferences-desktop`
+- [x] `preferences/preferences-system-backup` <- apps/kup-symbolic
+- [x] `preferences/preferences-system-users-symbolic` <- actions/group-symbolic, actions/meeting-attending-symbolic, actions/resource-group-symbolic, actions/system-users-symbolic, actions/user-group-new-symbolic, actions/view-process-users-symbolic **[choose]** or `actions/system-users`, `actions/user-group-new` (target has only 4 sizes, see P)
+- [x] `preferences/yast-users` <- actions/financial-payees (target has only 4 sizes, see P)
+- [x] `status/audio-volume-high` <- actions/audio-symbolic, actions/player-volume, actions/player-volume-symbolic, applets/speaker
+- [x] `status/audio-volume-muted` <- actions/player-volume-muted, actions/player-volume-muted-symbolic
 
 ## A09: Aliases
 
-- [ ] `status/battery-profile-balanced` <- actions/filename-bpm-amarok-symbolic, actions/kt-speed-limits-symbolic, actions/speedometer-symbolic **[choose]** or `actions/speedometer`
-- [ ] `status/changes-allow-symbolic` <- actions/document-decrypt-symbolic, actions/gpg-symbolic, actions/gpgsm-symbolic, actions/object-unlocked-symbolic, actions/unlock-symbolic, places/folder-unlocked, places/folder-unlocked-symbolic **[choose]** or `actions/document-decrypt`
-- [ ] `status/changes-prevent-symbolic` <- actions/document-encrypt-symbolic, actions/document-encrypted-symbolic, actions/gtk-authentication-symbolic, actions/kt-encrypted-symbolic, actions/lock-symbolic, actions/object-locked-symbolic **[choose]** or `actions/document-encrypted`, `actions/system-lock-screen`, `preferences/preferences-security`, `status/dialog-password`
-- [ ] `status/cloudstatus` <- places/folder-cloud, places/folder-cloud-symbolic, places/folder-dropbox, places/folder-dropbox-symbolic, places/folder-onedrive, places/folder-onedrive-symbolic, places/folder-owncloud, places/folder-owncloud-symbolic
-- [ ] `status/computer-fail-symbolic` <- actions/tools-report-bug-symbolic **[choose]** or `actions/tools-report-bug`, `status/script-error`
-- [ ] `status/content-loading-symbolic` <- actions/view-more-horizontal-symbolic
-- [ ] `status/crow-translate-tray` <- actions/language-chooser-symbolic, actions/set-language-symbolic, actions/translate, actions/translate-symbolic **[choose]** or `actions/language-chooser`, `actions/set-language`
-- [ ] `status/irc-channel-active` <- actions/irc-channel-active, actions/irc-channel-active-symbolic
-- [ ] `status/irc-channel-inactive` <- actions/irc-channel-inactive, actions/irc-channel-inactive-symbolic
-- [ ] `status/mail-attachment` <- actions/mail-attachment, actions/mail-attachment-symbolic, actions/mail-forward-attachment, actions/mail-forward-attachment-symbolic
-- [ ] `status/mail-read-symbolic` <- actions/mail-mark-read, actions/mail-mark-read-symbolic, actions/mail-read, actions/mail-read-symbolic
-- [ ] `status/mail-replied` <- actions/mail-replied, actions/mail-replied-symbolic
-- [ ] `status/mail-replied-symbolic` <- actions/mail-reply-sender, actions/mail-reply-sender-symbolic
-- [ ] `status/mail-unread` <- actions/gnumeric-link-email, actions/gnumeric-link-email-symbolic, actions/mail-mark-unread, actions/mail-mark-unread-symbolic, actions/mail-message, actions/mail-message-symbolic, actions/mail-unread, actions/mail-unread-symbolic, actions/postalcode, actions/postalcode-symbolic, actions/view-pim-mail, actions/view-pim-mail-symbolic
-- [ ] `status/mail-unread-new` <- actions/mail-mark-unread-new, actions/mail-mark-unread-new-symbolic, actions/mail-unread-new, actions/mail-unread-new-symbolic
-- [ ] `status/media-playlist-consecutive-symbolic` <- actions/media-playlist-repeat-amarok, actions/media-playlist-repeat-amarok-symbolic, actions/media-repeat-playlist-amarok, actions/media-repeat-playlist-amarok-symbolic **[choose]** or `status/media-playlist-consecutive-rtl`
-- [ ] `status/media-playlist-repeat` <- actions/media-playlist-repeat, actions/media-playlist-repeat-symbolic, actions/media-repeat-all, actions/media-repeat-all-symbolic, actions/start-over, actions/start-over-symbolic
-- [ ] `status/media-playlist-repeat-song` <- actions/media-playlist-repeat-song, actions/media-playlist-repeat-song-symbolic, actions/media-repeat-single, actions/media-repeat-single-symbolic, actions/media-repeat-track-amarok, actions/media-repeat-track-amarok-symbolic
-- [ ] `status/media-playlist-shuffle` <- actions/dynamic-amarok-symbolic, actions/media-playlist-shuffle-symbolic, actions/randomize-symbolic, actions/shuffle-symbolic, actions/x-clementine-shuffle-symbolic **[choose]** or `actions/media-playlist-shuffle`
-- [ ] `status/notification-active` <- actions/notification-active, actions/notification-active-symbolic
-- [ ] `status/notification-disabled` <- actions/notification-disabled, actions/notification-disabled-symbolic
-- [ ] `status/pidgin-tray-available` <- actions/im-user-online, actions/im-user-online-symbolic, actions/presence_online, actions/presence_online-symbolic
-- [ ] `status/pidgin-tray-away` <- actions/im-user-away, actions/im-user-away-symbolic, actions/presence_away, actions/presence_away-symbolic
-- [ ] `status/pidgin-tray-busy` <- actions/im-user-busy, actions/im-user-busy-symbolic
-- [ ] `status/pidgin-tray-invisible` <- actions/im-invisible-user, actions/im-invisible-user-symbolic
-- [ ] `status/pidgin-tray-offline` <- actions/im-user-offline, actions/im-user-offline-symbolic, actions/presence_offline, actions/presence_offline-symbolic
-- [ ] `status/process-working-symbolic` <- categories/applications-system-symbolic
-- [ ] `status/update-none` <- actions/system-upgrade-symbolic
-- [ ] `status/video-off` <- actions/kdenlive-hide-video, actions/kdenlive-hide-video-symbolic
+- [x] `status/battery-profile-balanced` <- actions/filename-bpm-amarok-symbolic, actions/kt-speed-limits-symbolic, actions/speedometer-symbolic **[choose]** or `actions/speedometer`
+- [x] `status/changes-allow-symbolic` <- actions/document-decrypt-symbolic, actions/gpg-symbolic, actions/gpgsm-symbolic, actions/object-unlocked-symbolic, actions/unlock-symbolic, places/folder-unlocked, places/folder-unlocked-symbolic **[choose]** or `actions/document-decrypt`
+- [x] `status/changes-prevent-symbolic` <- actions/document-encrypt-symbolic, actions/document-encrypted-symbolic, actions/gtk-authentication-symbolic, actions/kt-encrypted-symbolic, actions/lock-symbolic, actions/object-locked-symbolic **[choose]** or `actions/document-encrypted`, `actions/system-lock-screen`, `preferences/preferences-security`, `status/dialog-password`
+- [x] `status/cloudstatus` <- places/folder-cloud, places/folder-cloud-symbolic, places/folder-dropbox, places/folder-dropbox-symbolic, places/folder-onedrive, places/folder-onedrive-symbolic, places/folder-owncloud, places/folder-owncloud-symbolic
+- [x] `status/computer-fail-symbolic` <- actions/tools-report-bug-symbolic **[choose]** or `actions/tools-report-bug`, `status/script-error`
+- [x] `status/content-loading-symbolic` <- actions/view-more-horizontal-symbolic
+- [x] `status/crow-translate-tray` <- actions/language-chooser-symbolic, actions/set-language-symbolic, actions/translate, actions/translate-symbolic **[choose]** or `actions/language-chooser`, `actions/set-language`
+- [x] `status/irc-channel-active` <- actions/irc-channel-active, actions/irc-channel-active-symbolic
+- [x] `status/irc-channel-inactive` <- actions/irc-channel-inactive, actions/irc-channel-inactive-symbolic
+- [x] `status/mail-attachment` <- actions/mail-attachment, actions/mail-attachment-symbolic, actions/mail-forward-attachment, actions/mail-forward-attachment-symbolic
+- [x] `status/mail-read-symbolic` <- actions/mail-mark-read, actions/mail-mark-read-symbolic, actions/mail-read, actions/mail-read-symbolic
+- [x] `status/mail-replied` <- actions/mail-replied, actions/mail-replied-symbolic
+- [x] `status/mail-replied-symbolic` <- actions/mail-reply-sender, actions/mail-reply-sender-symbolic
+- [x] `status/mail-unread` <- actions/gnumeric-link-email, actions/gnumeric-link-email-symbolic, actions/mail-mark-unread, actions/mail-mark-unread-symbolic, actions/mail-message, actions/mail-message-symbolic, actions/mail-unread, actions/mail-unread-symbolic, actions/postalcode, actions/postalcode-symbolic, actions/view-pim-mail, actions/view-pim-mail-symbolic
+- [x] `status/mail-unread-new` <- actions/mail-mark-unread-new, actions/mail-mark-unread-new-symbolic, actions/mail-unread-new, actions/mail-unread-new-symbolic
+- [x] `status/media-playlist-consecutive-symbolic` <- actions/media-playlist-repeat-amarok, actions/media-playlist-repeat-amarok-symbolic, actions/media-repeat-playlist-amarok, actions/media-repeat-playlist-amarok-symbolic **[choose]** or `status/media-playlist-consecutive-rtl`
+- [x] `status/media-playlist-repeat` <- actions/media-playlist-repeat, actions/media-playlist-repeat-symbolic, actions/media-repeat-all, actions/media-repeat-all-symbolic, actions/start-over, actions/start-over-symbolic
+- [x] `status/media-playlist-repeat-song` <- actions/media-playlist-repeat-song, actions/media-playlist-repeat-song-symbolic, actions/media-repeat-single, actions/media-repeat-single-symbolic, actions/media-repeat-track-amarok, actions/media-repeat-track-amarok-symbolic
+- [x] `status/media-playlist-shuffle` <- actions/dynamic-amarok-symbolic, actions/media-playlist-shuffle-symbolic, actions/randomize-symbolic, actions/shuffle-symbolic, actions/x-clementine-shuffle-symbolic **[choose]** or `actions/media-playlist-shuffle`
+- [x] `status/notification-active` <- actions/notification-active, actions/notification-active-symbolic
+- [x] `status/notification-disabled` <- actions/notification-disabled, actions/notification-disabled-symbolic
+- [x] `status/pidgin-tray-available` <- actions/im-user-online, actions/im-user-online-symbolic, actions/presence_online, actions/presence_online-symbolic
+- [x] `status/pidgin-tray-away` <- actions/im-user-away, actions/im-user-away-symbolic, actions/presence_away, actions/presence_away-symbolic
+- [x] `status/pidgin-tray-busy` <- actions/im-user-busy, actions/im-user-busy-symbolic
+- [x] `status/pidgin-tray-invisible` <- actions/im-invisible-user, actions/im-invisible-user-symbolic
+- [x] `status/pidgin-tray-offline` <- actions/im-user-offline, actions/im-user-offline-symbolic, actions/presence_offline, actions/presence_offline-symbolic
+- [x] `status/process-working-symbolic` <- categories/applications-system-symbolic
+- [x] `status/update-none` <- actions/system-upgrade-symbolic
+- [x] `status/video-off` <- actions/kdenlive-hide-video, actions/kdenlive-hide-video-symbolic
 
 ## P: Existing names without all ten sizes
 
@@ -2203,113 +2203,113 @@ or redraw it if there is none, then complete the links.
 - [ ] `actions/archive-extract`: complete, but these links lack sizes: ktnef_extract_all_to, ktnef_extract_to
 - [ ] `actions/code-context`: complete, but these links lack sizes: format-text-code, verb, verbatim
 - [ ] `actions/combined_fragment`: complete, but these links lack sizes: kt-chunks
-- [ ] `actions/copy-coordinates`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/dashboard-show`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/database-change-key`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/database-index`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/dblatex`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/deep-history`: missing 512, 128, 96, 64, 24, 22, 16; links: shallow-history, view-history, edit-undo-history, edit-undo-history-symbolic, shallow-history-symbolic, view-history-symbolic
-- [ ] `actions/delete-comment`: missing 512, 128, 96, 64, 24, 22, 16
+- [ ] `actions/copy-coordinates`: missing 512, 128, 96, 64, 24, 22, 16; links: copy-coordinates-symbolic
+- [ ] `actions/dashboard-show`: missing 512, 128, 96, 64, 24, 22, 16; links: dashboard-show-symbolic
+- [ ] `actions/database-change-key`: missing 512, 128, 96, 64, 24, 22, 16; links: database-change-key-symbolic
+- [ ] `actions/database-index`: missing 512, 128, 96, 64, 24, 22, 16; links: database-index-symbolic
+- [ ] `actions/dblatex`: missing 512, 128, 96, 64, 24, 22, 16; links: dblatex-symbolic
+- [ ] `actions/deep-history`: missing 512, 128, 96, 64, 24, 22, 16; links: shallow-history, view-history, edit-undo-history, edit-undo-history-symbolic, shallow-history-symbolic, view-history-symbolic, deep-history-symbolic
+- [ ] `actions/delete-comment`: missing 512, 128, 96, 64, 24, 22, 16; links: delete-comment-symbolic, gnumeric-comment-delete, gnumeric-comment-delete-symbolic
 - [ ] `actions/dialog-messages`: complete, but these links lack sizes: imagecomment, output_win
-- [ ] `actions/document-close`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/document-decrypt`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/document-edit`: missing 512, 128, 96, 64, 24, 22, 16; links: document-edit-sign, document-sign
-- [ ] `actions/document-encrypted`: missing 512, 128, 96, 64, 24, 22, 16; links: document-encrypt
-- [ ] `actions/document-export`: missing 512, 128, 96, 64, 24, 22; links: document-export-ocal, document-export-table
-- [ ] `actions/document-import`: missing 512, 128, 96, 64, 24, 22; links: document-import-ocal
-- [ ] `actions/document-multiple`: missing 512, 128, 96, 64, 24, 22, 16; links: documentation, documentation-symbolic
-- [ ] `actions/document-open-recent`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/document-open-remote`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/document-print-direct`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/document-save-all`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/document-save-as`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/document-send`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/document-share`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/download`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/download-later`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/draw-brush`: missing 512, 128, 96, 64, 24, 22, 16
+- [ ] `actions/document-close`: missing 512, 128, 96, 64, 24, 22, 16; links: document-close-symbolic
+- [ ] `actions/document-decrypt`: missing 512, 128, 96, 64, 24, 22, 16; links: document-decrypt-symbolic
+- [ ] `actions/document-edit`: missing 512, 128, 96, 64, 24, 22, 16; links: document-edit-sign, document-sign, document-edit-sign-symbolic, document-edit-symbolic, document-sign-symbolic, filename-composer-amarok, filename-composer-amarok-symbolic
+- [ ] `actions/document-encrypted`: missing 512, 128, 96, 64, 24, 22, 16; links: document-encrypt, document-encrypt-symbolic, document-encrypted-symbolic
+- [ ] `actions/document-export`: missing 512, 128, 96, 64, 24, 22; links: document-export-ocal, document-export-table, document-export-ocal-symbolic, document-export-symbolic, document-export-table-symbolic, export-symbolic
+- [ ] `actions/document-import`: missing 512, 128, 96, 64, 24, 22; links: document-import-ocal, albumfolder-importimages, albumfolder-importimages-symbolic, document-import-ocal-symbolic, document-import-symbolic, media-import-audio-cd, media-import-audio-cd-symbolic
+- [ ] `actions/document-multiple`: missing 512, 128, 96, 64, 24, 22, 16; links: documentation, documentation-symbolic, document-multiple-symbolic, places/document-multiple, places/document-multiple-symbolic
+- [ ] `actions/document-open-recent`: missing 512, 128, 96, 64, 24, 22, 16; links: document-open-recent-symbolic
+- [ ] `actions/document-open-remote`: missing 512, 128, 96, 64, 24, 22, 16; links: document-open-remote-symbolic
+- [ ] `actions/document-print-direct`: missing 512, 128, 96, 64, 24, 22, 16; links: document-print-direct-symbolic
+- [ ] `actions/document-save-all`: missing 512, 128, 96, 64, 24, 22, 16; links: document-save-all-symbolic, geany-save-all, geany-save-all-symbolic
+- [ ] `actions/document-save-as`: missing 512, 128, 96, 64, 24, 22, 16; links: document-save-as-symbolic
+- [ ] `actions/document-send`: missing 512, 128, 96, 64, 24, 22, 16; links: document-send-symbolic
+- [ ] `actions/document-share`: missing 512, 128, 96, 64, 24, 22, 16; links: document-share-symbolic, send-to-symbolic, umbrello_diagram_collaboration, umbrello_diagram_collaboration-symbolic, emblems/emblem-shared-symbolic
+- [ ] `actions/download`: missing 512, 128, 96, 64, 24, 22, 16; links: download-symbolic
+- [ ] `actions/download-later`: missing 512, 128, 96, 64, 24, 22, 16; links: download-later-symbolic, mail-download-later, mail-download-later-symbolic
+- [ ] `actions/draw-brush`: missing 512, 128, 96, 64, 24, 22, 16; links: draw-brush-symbolic, gnumeric-brush, gnumeric-brush-symbolic, tool_brush, tool_brush-symbolic
 - [ ] `actions/draw-path`: complete, but these links lack sizes: createpath
 - [ ] `actions/draw-rectangle`: complete, but these links lack sizes: rectangle-shape, tool_rectangle
-- [ ] `actions/edit-clear-all`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-clear, edit-clear-list, edit-clear-locationbar-rtl, gtk-clear
-- [ ] `actions/edit-clear-history`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/edit-comment`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/edit-copy`: missing 512, 128, 96, 64, 24, 22; links: edit-duplicate, msgid2msgstr, specific-setup
-- [ ] `actions/edit-cut`: missing 512, 128, 96, 64, 24, 22
-- [ ] `actions/edit-find-mail`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/edit-find-user`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/edit-image`: missing 512, 128, 96, 64, 24, 22, 16; links: kdenlive-select-images, tool_imageeffects
-- [ ] `actions/edit-move`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/edit-rename`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-select-text
+- [ ] `actions/edit-clear-all`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-clear, edit-clear-list, edit-clear-locationbar-rtl, gtk-clear, document-cleanup, document-cleanup-symbolic, edit-clear-all-symbolic, edit-clear-list-symbolic, edit-clear-locationbar-rtl-symbolic, edit-clear-rtl-symbolic, edit-clear-symbolic, edit-clear-symbolic-rtl, gtk-clear-symbolic
+- [ ] `actions/edit-clear-history`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-clear-history-symbolic
+- [ ] `actions/edit-comment`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-comment-symbolic
+- [ ] `actions/edit-copy`: missing 512, 128, 96, 64, 24, 22; links: edit-duplicate, msgid2msgstr, specific-setup, edit-copy-symbolic, edit-duplicate-symbolic, msgid2msgstr-symbolic, specific-setup-symbolic
+- [ ] `actions/edit-cut`: missing 512, 128, 96, 64, 24, 22; links: edit-cut-symbolic
+- [ ] `actions/edit-find-mail`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-find-mail-symbolic
+- [ ] `actions/edit-find-user`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-find-user-symbolic
+- [ ] `actions/edit-image`: missing 512, 128, 96, 64, 24, 22, 16; links: kdenlive-select-images, tool_imageeffects, edit-image-symbolic, kdenlive-select-images-symbolic, tool_imageeffects-symbolic
+- [ ] `actions/edit-move`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-move-symbolic
+- [ ] `actions/edit-rename`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-select-text, edit-rename-symbolic, edit-select-text-symbolic
 - [ ] `actions/edit-reset`: complete, but these links lack sizes: circular-arrow-shape
-- [ ] `actions/edit-select-all`: missing 512, 128, 96, 64, 24, 22
-- [ ] `actions/edit-select-invert`: missing 512, 128, 96, 64, 24, 22
-- [ ] `actions/edit-select-lasso`: missing 512, 128, 96, 64, 24, 22, 16; links: tool_free_form_selection
-- [ ] `actions/edit-select-none`: missing 512, 128, 96, 64, 24, 22
-- [ ] `actions/expand`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/format-text-bold`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/format-text-underline`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/globe`: missing 512, 128, 96, 64, 24, 22, 16; links: internet-amarok, internet-services, kstars_xplanet
+- [ ] `actions/edit-select-all`: missing 512, 128, 96, 64, 24, 22; links: edit-select-all-symbolic, region, region-symbolic
+- [ ] `actions/edit-select-invert`: missing 512, 128, 96, 64, 24, 22; links: edit-select-invert-symbolic, tag-reset, tag-reset-symbolic
+- [ ] `actions/edit-select-lasso`: missing 512, 128, 96, 64, 24, 22, 16; links: tool_free_form_selection, edit-select-lasso-symbolic, tool_free_form_selection-symbolic
+- [ ] `actions/edit-select-none`: missing 512, 128, 96, 64, 24, 22; links: edit-select-none-symbolic
+- [ ] `actions/expand`: missing 512, 128, 96, 64, 24, 22, 16; links: expand-symbolic
+- [ ] `actions/format-text-bold`: missing 512, 128, 96, 64, 24, 22, 16; links: format-text-bold-symbolic, gtk-bold, gtk-bold-symbolic, strong, strong-symbolic
+- [ ] `actions/format-text-underline`: missing 512, 128, 96, 64, 24, 22, 16; links: format-text-underline-symbolic
+- [ ] `actions/globe`: missing 512, 128, 96, 64, 24, 22, 16; links: internet-amarok, internet-services, kstars_xplanet, globe-symbolic, internet-amarok-symbolic, internet-services-symbolic, kstars_xplanet-symbolic
 - [ ] `actions/help-contents`: complete, but these links lack sizes: help-contextual
-- [ ] `actions/help-whatsthis`: missing 512, 128, 96, 64, 24, 22, 16
+- [ ] `actions/help-whatsthis`: missing 512, 128, 96, 64, 24, 22, 16; links: help-whatsthis-symbolic
 - [ ] `actions/kdenlive-composite`: complete, but these links lack sizes: composite-track-on
 - [ ] `actions/kdenlive-no-composite`: complete, but these links lack sizes: composite-track-off
-- [ ] `actions/kt-queue-manager`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/labplot-xy-plot-two-axes`: missing 512, 128, 96, 64, 24, 22
-- [ ] `actions/language-chooser`: missing 512, 128, 96, 64, 24, 22, 16; links: languages, qa, languages-symbolic, qa-symbolic
-- [ ] `actions/link`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-link, tag-assigned
+- [ ] `actions/kt-queue-manager`: missing 512, 128, 96, 64, 24, 22, 16; links: kt-queue-manager-symbolic
+- [ ] `actions/labplot-xy-plot-two-axes`: missing 512, 128, 96, 64, 24, 22; links: labplot-xy-plot-two-axes-symbolic
+- [ ] `actions/language-chooser`: missing 512, 128, 96, 64, 24, 22, 16; links: languages, qa, languages-symbolic, qa-symbolic, language-chooser-symbolic
+- [ ] `actions/link`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-link, tag-assigned, edit-link-symbolic, link-symbolic, tag-assigned-symbolic, mimetypes/application-x-ms-shortcut
 - [ ] `actions/media-default-album`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16
-- [ ] `actions/media-playlist-shuffle`: missing 512, 128, 96, 64, 24, 22, 16; links: dynamic-amarok, randomize, shuffle, x-clementine-shuffle
-- [ ] `actions/object-rotate-left`: missing 512, 128, 96, 64, 24, 22
-- [ ] `actions/object-rotate-right`: missing 512, 128, 96, 64, 24, 22
-- [ ] `actions/office-chart-line`: missing 512, 128, 96, 64, 24, 22
-- [ ] `actions/project-open`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/scriptnew`: missing 512, 128, 96, 64, 24, 22, 16; links: new-command-alarm
-- [ ] `actions/select-rectangular`: missing 512, 128, 96, 64, 24, 22, 16; links: tool_rect_selection
-- [ ] `actions/set-language`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/speedometer`: missing 512, 128, 96, 64, 24, 22, 16; links: filename-bpm-amarok, kt-speed-limits
-- [ ] `actions/system-run`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/system-users`: missing 512, 128, 96, 64, 24, 22, 16; links: group, meeting-attending, resource-group, view-process-users
-- [ ] `actions/tab-detach`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/tab-duplicate`: missing 512, 128, 96, 64, 24, 22, 16; links: gtk-tab-duplicate
-- [ ] `actions/tab-new`: missing 512, 128, 96, 64, 24, 22, 16; links: gtk-tab-new
-- [ ] `actions/tab-new-background`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/tag-delete`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/tag-edit`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/tag-new`: missing 512, 128, 96, 64, 24, 22, 16
+- [ ] `actions/media-playlist-shuffle`: missing 512, 128, 96, 64, 24, 22, 16; links: dynamic-amarok, randomize, shuffle, x-clementine-shuffle, dynamic-amarok-symbolic, media-playlist-shuffle-symbolic, randomize-symbolic, shuffle-symbolic, x-clementine-shuffle-symbolic
+- [ ] `actions/object-rotate-left`: missing 512, 128, 96, 64, 24, 22; links: image-rotate-left-symbolic, object-rotate-left-symbolic
+- [ ] `actions/object-rotate-right`: missing 512, 128, 96, 64, 24, 22; links: image-rotate-right-symbolic, object-rotate-right-symbolic
+- [ ] `actions/office-chart-line`: missing 512, 128, 96, 64, 24, 22; links: office-chart-line-symbolic
+- [ ] `actions/project-open`: missing 512, 128, 96, 64, 24, 22, 16; links: project-open-symbolic
+- [ ] `actions/scriptnew`: missing 512, 128, 96, 64, 24, 22, 16; links: new-command-alarm, new-command-alarm-symbolic, scriptnew-symbolic
+- [ ] `actions/select-rectangular`: missing 512, 128, 96, 64, 24, 22, 16; links: tool_rect_selection, inpainting, inpainting-symbolic, kdenlive-select-rects, kdenlive-select-rects-symbolic, select-rectangular-symbolic, tool_rect_selection-symbolic
+- [ ] `actions/set-language`: missing 512, 128, 96, 64, 24, 22, 16; links: set-language-symbolic
+- [ ] `actions/speedometer`: missing 512, 128, 96, 64, 24, 22, 16; links: filename-bpm-amarok, kt-speed-limits, filename-bpm-amarok-symbolic, kt-speed-limits-symbolic, speedometer-symbolic
+- [ ] `actions/system-run`: missing 512, 128, 96, 64, 24, 22, 16; links: system-run-symbolic
+- [ ] `actions/system-users`: missing 512, 128, 96, 64, 24, 22, 16; links: group, meeting-attending, resource-group, view-process-users, group-symbolic, meeting-attending-symbolic, resource-group-symbolic, system-users-symbolic, view-process-users-symbolic
+- [ ] `actions/tab-detach`: missing 512, 128, 96, 64, 24, 22, 16; links: tab-detach-symbolic
+- [ ] `actions/tab-duplicate`: missing 512, 128, 96, 64, 24, 22, 16; links: gtk-tab-duplicate, gtk-tab-duplicate-symbolic, tab-duplicate-symbolic
+- [ ] `actions/tab-new`: missing 512, 128, 96, 64, 24, 22, 16; links: gtk-tab-new, gtk-tab-new-symbolic, tab-new-symbolic
+- [ ] `actions/tab-new-background`: missing 512, 128, 96, 64, 24, 22, 16; links: tab-new-background-symbolic
+- [ ] `actions/tag-delete`: missing 512, 128, 96, 64, 24, 22, 16; links: tag-delete-symbolic, xml-attribute-delete, xml-attribute-delete-symbolic
+- [ ] `actions/tag-edit`: missing 512, 128, 96, 64, 24, 22, 16; links: tag-edit-symbolic
+- [ ] `actions/tag-new`: missing 512, 128, 96, 64, 24, 22, 16; links: tag-new-symbolic
 - [ ] `actions/tool-animator`: missing 512, 128, 96, 64, 24, 22, 16; links: tool-animator-symbolic
-- [ ] `actions/tool_elliptical_selection`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/tools-report-bug`: missing 512, 128, 96, 64, 24, 22, 16
+- [ ] `actions/tool_elliptical_selection`: missing 512, 128, 96, 64, 24, 22, 16; links: tool_elliptical_selection-symbolic
+- [ ] `actions/tools-report-bug`: missing 512, 128, 96, 64, 24, 22, 16; links: tools-report-bug-symbolic
 - [ ] `actions/tools-wizard`: complete, but these links lack sizes: password-generate, playlist-generator, quickwizard
-- [ ] `actions/torrents`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/user-group-new`: missing 512, 128, 96, 64, 24, 22, 16; links: resource-group-new
+- [ ] `actions/torrents`: missing 512, 128, 96, 64, 24, 22, 16; links: torrents-symbolic
+- [ ] `actions/user-group-new`: missing 512, 128, 96, 64, 24, 22, 16; links: resource-group-new, resource-group-new-symbolic, user-group-new-symbolic
 - [ ] `actions/view-preview`: complete, but these links lack sizes: dvipng, fileview-preview, games-config-background, graphics, photo, photos-amarok, viewimage, x-shape-image
-- [ ] `actions/view-process-system`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/view-sort`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/view-sort-ascending`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/view-sort-descending`: missing 512, 128, 96, 64, 24, 22, 16
+- [ ] `actions/view-process-system`: missing 512, 128, 96, 64, 24, 22, 16; links: view-process-system-symbolic
+- [ ] `actions/view-sort`: missing 512, 128, 96, 64, 24, 22, 16; links: view-sort-symbolic
+- [ ] `actions/view-sort-ascending`: missing 512, 128, 96, 64, 24, 22, 16; links: playlist-sort, playlist-sort-symbolic, sort_incr, sort_incr-symbolic, view-sort-ascending-symbolic
+- [ ] `actions/view-sort-descending`: missing 512, 128, 96, 64, 24, 22, 16; links: view-sort-descending-symbolic
 - [ ] `actions/zoom-fit-best`: complete, but these links lack sizes: view_fit_to_page
-- [ ] `actions/zoom-in`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/zoom-out`: missing 512, 128, 96, 64, 24, 22, 16
+- [ ] `actions/zoom-in`: missing 512, 128, 96, 64, 24, 22, 16; links: file-zoom-in, file-zoom-in-symbolic, view-zoom-in-symbolic, zoom-in-large, zoom-in-large-symbolic, zoom-in-symbolic
+- [ ] `actions/zoom-out`: missing 512, 128, 96, 64, 24, 22, 16; links: file-zoom-out, file-zoom-out-symbolic, view-zoom-out-symbolic, zoom-out-large, zoom-out-large-symbolic, zoom-out-symbolic
 - [ ] `apps/office-address-book`: complete, but these links lack sizes: actions/tag-addressbook, actions/viewbib
 - [ ] `categories/applications-all`: complete, but these links lack sizes: applications-other
-- [ ] `categories/applications-education`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16
-- [ ] `categories/applications-education-language`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16
-- [ ] `categories/applications-education-mathematics`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16
-- [ ] `categories/applications-engineering`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16
-- [ ] `categories/applications-games`: missing 512, 128, 96, 64, 24, 22
-- [ ] `categories/applications-graphics`: missing 512, 128, 96, 64, 24, 22
-- [ ] `categories/applications-internet`: missing 512, 128, 96, 64, 24, 22
-- [ ] `categories/applications-multimedia`: missing 512, 128, 96, 64, 24, 22
-- [ ] `categories/applications-network`: missing 512, 128, 96, 64, 24, 22
-- [ ] `categories/applications-office`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16
-- [ ] `categories/applications-science`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16
-- [ ] `categories/applications-utilities`: missing 512, 128, 96, 64, 24, 22; links: applications-accessories, applications-development
+- [ ] `categories/applications-education`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-education-symbolic
+- [ ] `categories/applications-education-language`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-education-language-symbolic
+- [ ] `categories/applications-education-mathematics`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-education-mathematics-symbolic
+- [ ] `categories/applications-engineering`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-engineering-symbolic
+- [ ] `categories/applications-games`: missing 512, 128, 96, 64, 24, 22; links: applications-games-symbolic
+- [ ] `categories/applications-graphics`: missing 512, 128, 96, 64, 24, 22; links: applications-graphics-symbolic
+- [ ] `categories/applications-internet`: missing 512, 128, 96, 64, 24, 22; links: applications-internet-symbolic
+- [ ] `categories/applications-multimedia`: missing 512, 128, 96, 64, 24, 22; links: applications-multimedia-symbolic
+- [ ] `categories/applications-network`: missing 512, 128, 96, 64, 24, 22; links: applications-network-symbolic
+- [ ] `categories/applications-office`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-office-symbolic
+- [ ] `categories/applications-science`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-science-symbolic
+- [ ] `categories/applications-utilities`: missing 512, 128, 96, 64, 24, 22; links: applications-accessories, applications-development, applications-accessories-symbolic, applications-development-symbolic, applications-utilities-symbolic
 - [ ] `devices/scanner`: complete, but these links lack sizes: apps/org.kde.skanlite, apps/skanlite
 - [ ] `emblems/emblem-shared`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16
 - [ ] `mimetypes/application-x-executable`: complete, but these links lack sizes: apps/xorg
 - [ ] `mimetypes/text-html`: complete, but these links lack sizes: application-relaxng
 - [ ] `mimetypes/text-x-patch`: complete, but these links lack sizes: apps/kompare
-- [ ] `places/folder-publicshare`: missing 512, 128, 96, 64, 24, 22; links: folder-public
+- [ ] `places/folder-publicshare`: missing 512, 128, 96, 64, 24, 22; links: folder-public, folder-public-symbolic, folder-publicshare-symbolic
 - [ ] `preferences/preferences-cryptography`: missing 512, 128, 96, 64, 24, 22; links: preferences-desktop-cryptography
 - [ ] `preferences/preferences-desktop`: missing 512, 128, 96, 64, 24, 22; links: preferences
 - [ ] `preferences/preferences-desktop-accessibility`: missing 512, 128, 96, 64, 24, 22; links: kaccess, preferences-desktop-accessibility-symbolic
@@ -2331,4 +2331,4 @@ or redraw it if there is none, then complete the links.
 - [ ] `preferences/preferences-security-firewall`: complete, but these links lack sizes: yast-firewall
 - [ ] `preferences/preferences-system-network-sharing`: missing 512, 128, 96, 64, 24, 22; links: preferences-system-network-share, preferences-system-network-share-windows, yast-nfs, yast-samba-client
 - [ ] `preferences/preferences-system-power-management`: complete, but these links lack sizes: kded5
-- [ ] `preferences/system-users`: missing 512, 128, 96, 64, 24, 22; links: preferences-system-users, preferences-system-users-symbolic, yast-users
+- [ ] `preferences/system-users`: missing 512, 128, 96, 64, 24, 22; links: preferences-system-users, preferences-system-users-symbolic, yast-users, actions/financial-payees
