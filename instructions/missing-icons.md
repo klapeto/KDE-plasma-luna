@@ -92,7 +92,7 @@ Missing names per Breeze context:
 | D29 (done) | Drawing tools and paint (2 of 2) | 37 | 95 |
 | D30 (done) | Vector nodes, paths and objects (1 of 2) | 37 | 110 |
 | D31 (done) | Vector nodes, paths and objects (2 of 2) | 36 | 82 |
-| D32 | Alignment, distribution, snapping and transforms (1 of 2) | 36 | 82 |
+| D32 (done) | Alignment, distribution, snapping and transforms (1 of 2) | 36 | 82 |
 | D33 | Alignment, distribution, snapping and transforms (2 of 2) | 35 | 96 |
 | D34 | Photo and image effects | 35 | 75 |
 | D35 | Kdenlive, timeline and keyframes | 31 | 67 |
@@ -1468,42 +1468,42 @@ Missing names per Breeze context:
 
 ## D32: Alignment, distribution, snapping and transforms (1 of 2)
 
-- [ ] `actions/align-none` (`actions/24/align-none.svg`); aliases: align-none-symbolic
-- [ ] `actions/distribute-graph` (`actions/24/distribute-graph.svg`); aliases: distribute-graph-symbolic
-- [ ] `actions/distribute-graph-directed` (`actions/24/distribute-graph-directed.svg`); aliases: distribute-graph-directed-symbolic
-- [ ] `actions/distribute-horizontal` (`actions/24/distribute-horizontal.svg`); aliases: distribute-horizontal-gaps, distribute-horizontal-gaps-symbolic, distribute-horizontal-symbolic, distribute-horizontal-x, distribute-horizontal-x-symbolic
-- [ ] `actions/distribute-horizontal-baseline` (`actions/24/distribute-horizontal-baseline.svg`); aliases: distribute-horizontal-baseline-symbolic
-- [ ] `actions/distribute-horizontal-center` (`actions/24/distribute-horizontal-center.svg`); aliases: distribute-horizontal-center-symbolic
-- [ ] `actions/distribute-horizontal-equal` (`actions/24/distribute-horizontal-equal.svg`); aliases: distribute-horizontal-equal-symbolic
-- [ ] `actions/distribute-horizontal-left` (`actions/24/distribute-horizontal-left.svg`); aliases: distribute-horizontal-left-symbolic
-- [ ] `actions/distribute-horizontal-margin` (`actions/24/distribute-horizontal-margin.svg`); aliases: distribute-horizontal-margin-symbolic
-- [ ] `actions/distribute-horizontal-node` (`actions/24/distribute-horizontal-node.svg`); aliases: distribute-horizontal-node-symbolic
-- [ ] `actions/distribute-horizontal-page` (`actions/24/distribute-horizontal-page.svg`); aliases: distribute-horizontal-page-symbolic
-- [ ] `actions/distribute-horizontal-right` (`actions/24/distribute-horizontal-right.svg`); aliases: distribute-horizontal-right-symbolic
-- [ ] `actions/distribute-randomize` (`actions/24/distribute-randomize.svg`); aliases: distribute-randomize-symbolic
-- [ ] `actions/distribute-remove-overlaps` (`actions/24/distribute-remove-overlaps.svg`); aliases: distribute-remove-overlaps-symbolic
-- [ ] `actions/distribute-unclump` (`actions/24/distribute-unclump.svg`); aliases: distribute-unclump-symbolic
-- [ ] `actions/distribute-vertical` (`actions/24/distribute-vertical.svg`); aliases: distribute-vertical-gaps, distribute-vertical-gaps-symbolic, distribute-vertical-symbolic, distribute-vertical-y, distribute-vertical-y-symbolic
-- [ ] `actions/distribute-vertical-baseline` (`actions/24/distribute-vertical-baseline.svg`); aliases: distribute-vertical-baseline-symbolic
-- [ ] `actions/distribute-vertical-bottom` (`actions/24/distribute-vertical-bottom.svg`); aliases: distribute-vertical-bottom-symbolic
-- [ ] `actions/distribute-vertical-center` (`actions/24/distribute-vertical-center.svg`); aliases: distribute-vertical-center-symbolic
-- [ ] `actions/distribute-vertical-equal` (`actions/24/distribute-vertical-equal.svg`); aliases: distribute-vertical-equal-symbolic
-- [ ] `actions/distribute-vertical-margin` (`actions/24/distribute-vertical-margin.svg`); aliases: distribute-vertical-margin-symbolic
-- [ ] `actions/distribute-vertical-node` (`actions/24/distribute-vertical-node.svg`); aliases: distribute-vertical-node-symbolic
-- [ ] `actions/distribute-vertical-page` (`actions/24/distribute-vertical-page.svg`); aliases: distribute-vertical-page-symbolic
-- [ ] `actions/distribute-vertical-top` (`actions/24/distribute-vertical-top.svg`); aliases: distribute-vertical-top-symbolic
-- [ ] `actions/escape-direction-all` (`actions/24/escape-direction-all.svg`); aliases: escape-direction-all-symbolic
-- [ ] `actions/escape-direction-down` (`actions/24/escape-direction-down.svg`); aliases: escape-direction-down-symbolic
-- [ ] `actions/escape-direction-horizontal` (`actions/24/escape-direction-horizontal.svg`); aliases: escape-direction-horizontal-symbolic
-- [ ] `actions/escape-direction-left` (`actions/24/escape-direction-left.svg`); aliases: escape-direction-left-symbolic
-- [ ] `actions/escape-direction-right` (`actions/24/escape-direction-right.svg`); aliases: escape-direction-right-symbolic
-- [ ] `actions/escape-direction-up` (`actions/24/escape-direction-up.svg`); aliases: escape-direction-up-symbolic
-- [ ] `actions/escape-direction-vertical` (`actions/24/escape-direction-vertical.svg`); aliases: escape-direction-vertical-symbolic
-- [ ] `actions/snap` (`actions/24/snap.svg`); aliases: snap-symbolic
-- [ ] `actions/snap-angle` (`actions/24/snap-angle.svg`); aliases: snap-angle-symbolic
-- [ ] `actions/snap-bounding-box-center` (`actions/24/snap-bounding-box-center.svg`); aliases: snap-bounding-box-center-symbolic
-- [ ] `actions/snap-bounding-box-corners` (`actions/24/snap-bounding-box-corners.svg`); aliases: snap-bounding-box-corners-symbolic
-- [ ] `actions/snap-bounding-box-edges` (`actions/24/snap-bounding-box-edges.svg`); aliases: snap-bounding-box, snap-bounding-box-edges-symbolic, snap-bounding-box-symbolic
+- [x] `actions/align-none` (`actions/24/align-none.svg`); aliases: align-none-symbolic
+- [x] `actions/distribute-graph` (`actions/24/distribute-graph.svg`); aliases: distribute-graph-symbolic
+- [x] `actions/distribute-graph-directed` (`actions/24/distribute-graph-directed.svg`); aliases: distribute-graph-directed-symbolic
+- [x] `actions/distribute-horizontal` (`actions/24/distribute-horizontal.svg`); aliases: distribute-horizontal-gaps, distribute-horizontal-gaps-symbolic, distribute-horizontal-symbolic, distribute-horizontal-x, distribute-horizontal-x-symbolic
+- [x] `actions/distribute-horizontal-baseline` (`actions/24/distribute-horizontal-baseline.svg`); aliases: distribute-horizontal-baseline-symbolic
+- [x] `actions/distribute-horizontal-center` (`actions/24/distribute-horizontal-center.svg`); aliases: distribute-horizontal-center-symbolic
+- [x] `actions/distribute-horizontal-equal` (`actions/24/distribute-horizontal-equal.svg`); aliases: distribute-horizontal-equal-symbolic
+- [x] `actions/distribute-horizontal-left` (`actions/24/distribute-horizontal-left.svg`); aliases: distribute-horizontal-left-symbolic
+- [x] `actions/distribute-horizontal-margin` (`actions/24/distribute-horizontal-margin.svg`); aliases: distribute-horizontal-margin-symbolic
+- [x] `actions/distribute-horizontal-node` (`actions/24/distribute-horizontal-node.svg`); aliases: distribute-horizontal-node-symbolic
+- [x] `actions/distribute-horizontal-page` (`actions/24/distribute-horizontal-page.svg`); aliases: distribute-horizontal-page-symbolic
+- [x] `actions/distribute-horizontal-right` (`actions/24/distribute-horizontal-right.svg`); aliases: distribute-horizontal-right-symbolic
+- [x] `actions/distribute-randomize` (`actions/24/distribute-randomize.svg`); aliases: distribute-randomize-symbolic
+- [x] `actions/distribute-remove-overlaps` (`actions/24/distribute-remove-overlaps.svg`); aliases: distribute-remove-overlaps-symbolic
+- [x] `actions/distribute-unclump` (`actions/24/distribute-unclump.svg`); aliases: distribute-unclump-symbolic
+- [x] `actions/distribute-vertical` (`actions/24/distribute-vertical.svg`); aliases: distribute-vertical-gaps, distribute-vertical-gaps-symbolic, distribute-vertical-symbolic, distribute-vertical-y, distribute-vertical-y-symbolic
+- [x] `actions/distribute-vertical-baseline` (`actions/24/distribute-vertical-baseline.svg`); aliases: distribute-vertical-baseline-symbolic
+- [x] `actions/distribute-vertical-bottom` (`actions/24/distribute-vertical-bottom.svg`); aliases: distribute-vertical-bottom-symbolic
+- [x] `actions/distribute-vertical-center` (`actions/24/distribute-vertical-center.svg`); aliases: distribute-vertical-center-symbolic
+- [x] `actions/distribute-vertical-equal` (`actions/24/distribute-vertical-equal.svg`); aliases: distribute-vertical-equal-symbolic
+- [x] `actions/distribute-vertical-margin` (`actions/24/distribute-vertical-margin.svg`); aliases: distribute-vertical-margin-symbolic
+- [x] `actions/distribute-vertical-node` (`actions/24/distribute-vertical-node.svg`); aliases: distribute-vertical-node-symbolic
+- [x] `actions/distribute-vertical-page` (`actions/24/distribute-vertical-page.svg`); aliases: distribute-vertical-page-symbolic
+- [x] `actions/distribute-vertical-top` (`actions/24/distribute-vertical-top.svg`); aliases: distribute-vertical-top-symbolic
+- [x] `actions/escape-direction-all` (`actions/24/escape-direction-all.svg`); aliases: escape-direction-all-symbolic
+- [x] `actions/escape-direction-down` (`actions/24/escape-direction-down.svg`); aliases: escape-direction-down-symbolic
+- [x] `actions/escape-direction-horizontal` (`actions/24/escape-direction-horizontal.svg`); aliases: escape-direction-horizontal-symbolic
+- [x] `actions/escape-direction-left` (`actions/24/escape-direction-left.svg`); aliases: escape-direction-left-symbolic
+- [x] `actions/escape-direction-right` (`actions/24/escape-direction-right.svg`); aliases: escape-direction-right-symbolic
+- [x] `actions/escape-direction-up` (`actions/24/escape-direction-up.svg`); aliases: escape-direction-up-symbolic
+- [x] `actions/escape-direction-vertical` (`actions/24/escape-direction-vertical.svg`); aliases: escape-direction-vertical-symbolic
+- [x] `actions/snap` (`actions/24/snap.svg`); aliases: snap-symbolic
+- [x] `actions/snap-angle` (`actions/24/snap-angle.svg`); aliases: snap-angle-symbolic
+- [x] `actions/snap-bounding-box-center` (`actions/24/snap-bounding-box-center.svg`); aliases: snap-bounding-box-center-symbolic
+- [x] `actions/snap-bounding-box-corners` (`actions/24/snap-bounding-box-corners.svg`); aliases: snap-bounding-box-corners-symbolic
+- [x] `actions/snap-bounding-box-edges` (`actions/24/snap-bounding-box-edges.svg`); aliases: snap-bounding-box, snap-bounding-box-edges-symbolic, snap-bounding-box-symbolic
 
 ## D33: Alignment, distribution, snapping and transforms (2 of 2)
 
