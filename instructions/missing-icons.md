@@ -73,7 +73,7 @@ Missing names per Breeze context:
 | D10 (done) | Calendar, contacts and PIM | 39 | 119 |
 | D11 (done) | File types (1 of 4) | 39 | 104 |
 | D12 (done) | File types (2 of 4) | 39 | 54 |
-| D13 | File types (3 of 4) | 39 | 82 |
+| D13 (done) | File types (3 of 4) | 39 | 82 |
 | D14 | File types (4 of 4) | 36 | 93 |
 | D15 | Applications (1 of 4) | 42 | 67 |
 | D16 | Applications (2 of 4) | 42 | 66 |
@@ -686,45 +686,45 @@ Missing names per Breeze context:
 
 ## D13: File types (3 of 4)
 
-- [ ] `mimetypes/application-x-shockwave-flash` (`mimetypes/64/application-x-shockwave-flash.svg`); aliases: application-x-flash-video, video-x-flv
-- [ ] `mimetypes/application-x-skg` (`mimetypes/64/application-x-skg.svg`)
-- [ ] `mimetypes/application-x-skgc` (`mimetypes/64/application-x-skgc.svg`)
-- [ ] `mimetypes/application-x-smb-workgroup` (`mimetypes/64/application-x-smb-workgroup.svg`); aliases: virtualbox-vhd
-- [ ] `mimetypes/application-x-srt` (`mimetypes/64/application-x-srt.svg`); aliases: application-x-sami, application-x-srtrip, application-x-subrip, text-vtt, text-x-microdvd, text-x-mpsub, text-x-ssa, text-x-subviewer
-- [ ] `mimetypes/application-x-wmf` (`mimetypes/64/application-x-wmf.svg`); aliases: application-x-sif, image-x-emf, image-x-wmf
-- [ ] `mimetypes/application-x-xliff` (`mimetypes/64/application-x-xliff.svg`); aliases: text-vnd.trolltech.linguist, text-x-gettext-translation
-- [ ] `mimetypes/application-xmind` (`mimetypes/64/application-xmind.svg`)
-- [ ] `mimetypes/audio-midi` (`mimetypes/64/audio-midi.svg`); aliases: audio-prs.sid
-- [ ] `mimetypes/audio-x-flac` (`mimetypes/64/audio-x-flac.svg`); aliases: audio-flac
-- [ ] `mimetypes/audio-x-mpeg` (`mimetypes/64/audio-x-mpeg.svg`); aliases: audio-mp2, audio-mp3, audio-mp4, audio-mpeg, audio-x-mp2
-- [ ] `mimetypes/audio-x-wav` (`mimetypes/64/audio-x-wav.svg`); aliases: audio-vnd.wave, audio-x-adpcm
-- [ ] `mimetypes/image-bmp` (`mimetypes/64/image-bmp.svg`); aliases: image-x-portable-bitmap, image-x-win-bitmap, image-x-win-bmp
-- [ ] `mimetypes/image-svg+xml-compressed` (`mimetypes/64/image-svg+xml-compressed.svg`)
-- [ ] `mimetypes/image-vnd.dgn` (`mimetypes/64/image-vnd.dgn.svg`)
-- [ ] `mimetypes/image-vnd.djvu` (`mimetypes/64/image-vnd.djvu.svg`)
-- [ ] `mimetypes/image-vnd.dwg` (`mimetypes/64/image-vnd.dwg.svg`)
-- [ ] `mimetypes/image-x-adobe-dng` (`mimetypes/64/image-x-adobe-dng.svg`)
-- [ ] `mimetypes/image-x-ico` (`mimetypes/64/image-x-ico.svg`); aliases: image-ico, image-vnd.microsoft.icon, image-x-icon
-- [ ] `mimetypes/image-x-psd` (`mimetypes/64/image-x-psd.svg`); aliases: image-x-psdimage-x-psd
-- [ ] `mimetypes/image-x-tga` (`mimetypes/64/image-x-tga.svg`)
-- [ ] `mimetypes/image-x-vnd.trolltech.qpicture` (`mimetypes/64/image-x-vnd.trolltech.qpicture.svg`)
-- [ ] `mimetypes/image-x-xcf` (`mimetypes/64/image-x-xcf.svg`); aliases: image-x-compressed-xcf
-- [ ] `mimetypes/message-news` (`mimetypes/64/message-news.svg`)
-- [ ] `mimetypes/message-partial` (`mimetypes/64/message-partial.svg`)
-- [ ] `mimetypes/message-rfc822` (`mimetypes/64/message-rfc822.svg`); aliases: application-vnd.stardivision.mail, message, message-x-gnu-rmail
-- [ ] `mimetypes/text-csv` (`mimetypes/64/text-csv.svg`)
-- [ ] `mimetypes/text-dockerfile` (`mimetypes/64/text-dockerfile.svg`)
-- [ ] `mimetypes/text-fortran` (`mimetypes/32/text-fortran.svg`); aliases: text-x-fortran
-- [ ] `mimetypes/text-rtf` (`mimetypes/64/text-rtf.svg`); aliases: application-rtf, text-enriched, text-rdf
-- [ ] `mimetypes/text-rust` (`mimetypes/64/text-rust.svg`); aliases: text-x-rust
-- [ ] `mimetypes/text-vnd.abc` (`mimetypes/64/text-vnd.abc.svg`)
-- [ ] `mimetypes/text-vnd.typst` (`mimetypes/64/text-vnd.typst.svg`)
-- [ ] `mimetypes/text-wiki` (`mimetypes/64/text-wiki.svg`)
-- [ ] `mimetypes/text-x-adasrc` (`mimetypes/64/text-x-adasrc.svg`)
-- [ ] `mimetypes/text-x-authors` (`mimetypes/64/text-x-authors.svg`); aliases: text-x-copying, text-x-credits
-- [ ] `mimetypes/text-x-changelog` (`mimetypes/64/text-x-changelog.svg`)
-- [ ] `mimetypes/text-x-cmake` (`mimetypes/64/text-x-cmake.svg`)
-- [ ] `mimetypes/text-x-go` (`mimetypes/64/text-x-go.svg`)
+- [x] `mimetypes/application-x-shockwave-flash` (`mimetypes/64/application-x-shockwave-flash.svg`); aliases: application-x-flash-video, video-x-flv
+- [x] `mimetypes/application-x-skg` (`mimetypes/64/application-x-skg.svg`)
+- [x] `mimetypes/application-x-skgc` (`mimetypes/64/application-x-skgc.svg`)
+- [x] `mimetypes/application-x-smb-workgroup` (`mimetypes/64/application-x-smb-workgroup.svg`); aliases: virtualbox-vhd
+- [x] `mimetypes/application-x-srt` (`mimetypes/64/application-x-srt.svg`); aliases: application-x-sami, application-x-srtrip, application-x-subrip, text-vtt, text-x-microdvd, text-x-mpsub, text-x-ssa, text-x-subviewer
+- [x] `mimetypes/application-x-wmf` (`mimetypes/64/application-x-wmf.svg`); aliases: application-x-sif, image-x-emf, image-x-wmf
+- [x] `mimetypes/application-x-xliff` (`mimetypes/64/application-x-xliff.svg`); aliases: text-vnd.trolltech.linguist, text-x-gettext-translation
+- [x] `mimetypes/application-xmind` (`mimetypes/64/application-xmind.svg`)
+- [x] `mimetypes/audio-midi` (`mimetypes/64/audio-midi.svg`); aliases: audio-prs.sid
+- [x] `mimetypes/audio-x-flac` (`mimetypes/64/audio-x-flac.svg`); aliases: audio-flac
+- [x] `mimetypes/audio-x-mpeg` (`mimetypes/64/audio-x-mpeg.svg`); aliases: audio-mp2, audio-mp3, audio-mp4, audio-mpeg, audio-x-mp2
+- [x] `mimetypes/audio-x-wav` (`mimetypes/64/audio-x-wav.svg`); aliases: audio-vnd.wave, audio-x-adpcm
+- [x] `mimetypes/image-bmp` (`mimetypes/64/image-bmp.svg`); aliases: image-x-portable-bitmap, image-x-win-bitmap, image-x-win-bmp
+- [x] `mimetypes/image-svg+xml-compressed` (`mimetypes/64/image-svg+xml-compressed.svg`)
+- [x] `mimetypes/image-vnd.dgn` (`mimetypes/64/image-vnd.dgn.svg`)
+- [x] `mimetypes/image-vnd.djvu` (`mimetypes/64/image-vnd.djvu.svg`)
+- [x] `mimetypes/image-vnd.dwg` (`mimetypes/64/image-vnd.dwg.svg`)
+- [x] `mimetypes/image-x-adobe-dng` (`mimetypes/64/image-x-adobe-dng.svg`)
+- [x] `mimetypes/image-x-ico` (`mimetypes/64/image-x-ico.svg`); aliases: image-ico, image-vnd.microsoft.icon, image-x-icon
+- [x] `mimetypes/image-x-psd` (`mimetypes/64/image-x-psd.svg`); aliases: image-x-psdimage-x-psd
+- [x] `mimetypes/image-x-tga` (`mimetypes/64/image-x-tga.svg`)
+- [x] `mimetypes/image-x-vnd.trolltech.qpicture` (`mimetypes/64/image-x-vnd.trolltech.qpicture.svg`)
+- [x] `mimetypes/image-x-xcf` (`mimetypes/64/image-x-xcf.svg`); aliases: image-x-compressed-xcf
+- [x] `mimetypes/message-news` (`mimetypes/64/message-news.svg`)
+- [x] `mimetypes/message-partial` (`mimetypes/64/message-partial.svg`)
+- [x] `mimetypes/message-rfc822` (`mimetypes/64/message-rfc822.svg`); aliases: application-vnd.stardivision.mail, message, message-x-gnu-rmail
+- [x] `mimetypes/text-csv` (`mimetypes/64/text-csv.svg`)
+- [x] `mimetypes/text-dockerfile` (`mimetypes/64/text-dockerfile.svg`)
+- [x] `mimetypes/text-fortran` (`mimetypes/32/text-fortran.svg`); aliases: text-x-fortran
+- [x] `mimetypes/text-rtf` (`mimetypes/64/text-rtf.svg`); aliases: application-rtf, text-enriched, text-rdf
+- [x] `mimetypes/text-rust` (`mimetypes/64/text-rust.svg`); aliases: text-x-rust
+- [x] `mimetypes/text-vnd.abc` (`mimetypes/64/text-vnd.abc.svg`)
+- [x] `mimetypes/text-vnd.typst` (`mimetypes/64/text-vnd.typst.svg`)
+- [x] `mimetypes/text-wiki` (`mimetypes/64/text-wiki.svg`)
+- [x] `mimetypes/text-x-adasrc` (`mimetypes/64/text-x-adasrc.svg`)
+- [x] `mimetypes/text-x-authors` (`mimetypes/64/text-x-authors.svg`); aliases: text-x-copying, text-x-credits
+- [x] `mimetypes/text-x-changelog` (`mimetypes/64/text-x-changelog.svg`)
+- [x] `mimetypes/text-x-cmake` (`mimetypes/64/text-x-cmake.svg`)
+- [x] `mimetypes/text-x-go` (`mimetypes/64/text-x-go.svg`)
 
 ## D14: File types (4 of 4)
 

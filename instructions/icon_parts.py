@@ -57,6 +57,7 @@ BAKED_SHADOWS = {
     'devices/peripherials': {'path2579', 'path177769'},
     'speedometer': {'path1058'},
     'actions/network/connect': {'path2238'},
+    'mime/zip-file': {'path925', 'path32954'},
     'actions/cut': {'path911'},
     'actions/cut.16': {'path1238'},
     'actions/graphs/labplot-xy-plot-two-axes': {'rect9057'},
