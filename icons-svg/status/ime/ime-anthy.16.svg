@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="46">
+      <stop offset="0" stop-color="#ffff99" />
+      <stop offset="0.5" stop-color="#ffcc33" />
+      <stop offset="1" stop-color="#cc7a00" />
+    </linearGradient>
+  </defs>
+  <g id="crown" transform="matrix(0.97435,0,0,0.97435,0.1924,0.4157) matrix(0.32609,0,0,0.32609,0,0)">
+    <g fill="url(#g)" stroke="#804d00" stroke-width="1.84" stroke-linejoin="round">
+      <path d="M4.5,13 L14,25 L23,8 L32,25 L41.5,13 L38,42.5 H8 Z" />
+      <circle cx="4.3" cy="10.5" r="3.8" />
+      <circle cx="23" cy="6.3" r="4.2" />
+      <circle cx="41.7" cy="10.5" r="3.8" />
+    </g>
+    <path d="M7.4,35 H38.6" stroke="#804d00" stroke-width="1.84" />
+    <circle cx="14" cy="38.8" r="2" fill="#cc0000" />
+    <circle cx="23" cy="38.8" r="2" fill="#0055dd" />
+    <circle cx="32" cy="38.8" r="2" fill="#cc0000" />
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="38" y2="0">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#b3b3dd" />
+    </linearGradient>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="19" y1="0" x2="34" y2="0">
+      <stop offset="0" stop-color="#66ccff" />
+      <stop offset="1" stop-color="#0055dd" />
+    </linearGradient>
+  </defs>
+  <g id="thermometer" transform="matrix(1.00719,0,0,1.00719,0.0090,0.1979) matrix(0.32609,0,0,0.32609,0,0)">
+    <path d="M19,8 A8,7.5 0 0 1 35,8 V26.2 A10.7,10.7 0 1 1 19,26.2 Z" fill="url(#g)" stroke="#50508c" stroke-width="1.84" />
+    <path d="M23,24 H31 V28 A7.6,7.6 0 1 1 23,28 Z" fill="url(#m)" stroke="#003399" stroke-width="1.104" stroke-linejoin="round" />
+  </g>
+  <g id="scale" transform="matrix(1.00719,0,0,1.00719,0.0090,0.1979) matrix(0.32609,0,0,0.32609,0,0)">
+    <path d="M7,8 H14 M7,15.5 H14 M7,23 H14" stroke="#50508c" stroke-width="2.576" fill="none" />
+  </g>
+</svg>

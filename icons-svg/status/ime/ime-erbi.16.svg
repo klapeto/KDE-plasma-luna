@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="tkey" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="46">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#b8ccf5" />
+    </linearGradient>
+  </defs>
+  <g id="key" transform="matrix(0.32609,0,0,0.32609,0,0)">
+    <rect x="0.920" y="0.920" width="44.160" height="44.160" rx="5" fill="url(#tkey)" stroke="#3355aa" stroke-width="1.84" />
+  </g>
+  <g id="character" transform="matrix(0.32609,0,0,0.32609,0,0)">
+    <path transform="matrix(0.50676,0,0,0.50676,-7.446,-165.169)" d="m 31.28,344.24 v 6.48 H 88.8 v -6.48 z m -6.72,47.44 v 6.72 H 95.6 v -6.72 z" fill="#002288" />
+  </g>
+</svg>

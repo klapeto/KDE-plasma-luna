@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="p1-linearGradient1154">
+      <stop style="stop-color:#ffffff;stop-opacity:1;" offset="0" />
+      <stop style="stop-color:#7f7f7f;stop-opacity:1;" offset="0.5" />
+      <stop style="stop-color:#3f3f3f;stop-opacity:1;" offset="0.75" />
+      <stop style="stop-color:#000000;stop-opacity:1;" offset="1" />
+    </linearGradient>
+    <linearGradient id="p1-linearGradient7022">
+      <stop style="stop-color:#dedede;stop-opacity:1" offset="0" />
+      <stop style="stop-color:#666666;stop-opacity:1" offset="0.49999997" />
+      <stop style="stop-color:#9999ff;stop-opacity:1" offset="1" />
+    </linearGradient>
+    <radialGradient xlink:href="#p1-linearGradient7022" id="p1-radialGradient7024" cx="20.067709" cy="3.5" fx="20.067709" fy="3.5" r="4.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.6843438,0,0,2.6843439,-18.982621,9.3759531)" />
+    <linearGradient xlink:href="#p1-linearGradient1154" id="p1-linearGradient1156" x1="15.336085" y1="8.9014997" x2="16.651066" y2="10.380852" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.5354487,0,0,2.5354487,-15.673502,8.2865535)" />
+  </defs>
+  <g id="microphone-sensitivity-low" transform="matrix(-1.18818,0,0,1.18818,48.3764,-10.5094)">
+    <g transform="translate(-12.567709)">
+      <g transform="matrix(1.0345664,0,0,1.0345664,1.583949,-3.5943716)">
+        <path style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 17.598848,40.80033 c 0,0 -3.422093,1.326356 -3.803174,2.535448 -0.325911,1.034045 -0.210086,2.668395 -0.210086,2.668395" />
+        <path style="fill:url(#p1-linearGradient1156);fill-opacity:1;stroke:#333333;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 29.019256,22.610972 14.458441,39.191007 18.209262,43.358586 35.296336,28.77206" />
+        <circle style="fill:url(#p1-radialGradient7024);fill-opacity:1;fill-rule:evenodd;stroke:#333333;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" cx="36.968513" cy="20.853661" r="8.3300123" />
+      </g>
+    </g>
+  </g>
+  <g id="badge" transform="matrix(0.51111,0,0,0.51111,0.0000,23.0000)">
+    <g transform="translate(-12.567709)">
+      <g transform="matrix(1.0053781,0,0,1.0053781,102.38082,-1.0053781)">
+        <circle style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:11.685;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" cx="-67.310364" cy="22.756973" r="18.249216" />
+        <path d="m -66.691769,2.7592809 a 21.5,21.5 0 0 0 -21.5,21.5000001 21.5,21.5 0 0 0 21.5,21.5 21.5,21.5 0 0 0 21.5,-21.5 21.5,21.5 0 0 0 -21.5,-21.5000001 z m 0,5.5 a 16,16 0 0 1 16,16.0000001 16,16 0 0 1 -2.099609,7.921875 L -74.8988,10.524906 a 16,16 0 0 1 8.207031,-2.2656251 z M -79.40466,14.54639 -56.978878,36.972172 a 16,16 0 0 1 -9.712891,3.287109 16,16 0 0 1 -16,-16 16,16 0 0 1 3.287109,-9.712891 z" style="opacity:1;fill:#990000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:11.685;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+        <path style="opacity:1;fill:#ff3300;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:11.685;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" d="m -67.832682,1 a 21.5,21.5 0 0 0 -21.5,21.5 21.5,21.5 0 0 0 21.5,21.5 21.5,21.5 0 0 0 21.5,-21.5 21.5,21.5 0 0 0 -21.5,-21.5 z m 0,5.5 a 16,16 0 0 1 16,16 16,16 0 0 1 -2.099609,7.921875 L -76.039713,8.765625 A 16,16 0 0 1 -67.832682,6.5 Z m -12.712891,6.287109 22.425782,22.425782 A 16,16 0 0 1 -67.832682,38.5 a 16,16 0 0 1 -16,-16 16,16 0 0 1 3.287109,-9.712891 z" />
+      </g>
+    </g>
+  </g>
+</svg>

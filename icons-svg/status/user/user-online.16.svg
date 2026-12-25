@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+ <radialGradient spreadMethod="pad" r="819.20001" id="gradient0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.0208,0,0,0.0208,11.718027,21.957457)" cy="0" cx="0">
+<stop stop-color="#ccffcc" offset="0.0" />
+<stop stop-color="#009900" offset="1.0" />
+</radialGradient>
+<linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="gradient1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-7e-4,0.0077,0.0063,5e-4,13.318027,27.107457)">
+<stop stop-color="#99ccff" offset="0.0" />
+<stop stop-color="#99ccff" offset="0.09411764705882353" />
+<stop stop-color="#ffffff" offset="0.396078431372549" />
+<stop stop-color="#ccffff" offset="1.0" />
+</linearGradient>
+<radialGradient spreadMethod="pad" r="819.20001" id="gradient2" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.0277,0,0,0.0277,12.468027,2.257457)" cy="0" cx="0">
+<stop stop-color="#ffff99" offset="0.0" />
+<stop stop-color="#ffcc66" offset="0.24313725490196078" />
+<stop stop-color="#ff9933" offset="0.7137254901960784" />
+<stop stop-color="#996600" offset="1.0" />
+</radialGradient>
+<linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="gradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,0.0022,0.0096,0,14.168027,7.657457)">
+<stop stop-color="#ff9933" offset="0.0" />
+<stop stop-color="#ff9933" offset="0.48627450980392156" />
+<stop stop-color="#ffcc66" offset="1.0" />
+</linearGradient>
+<radialGradient spreadMethod="pad" r="819.20001" id="gradient4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.016,0,0,0.016,13.068027,1.307457)" cy="0" cx="0">
+<stop stop-color="#f0ddbd" offset="0.0" />
+<stop stop-color="#d8a650" offset="0.3803921568627451" />
+<stop stop-color="#996600" offset="0.8196078431372549" />
+<stop stop-color="#926821" offset="1.0" />
+</radialGradient>
+<linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="gradient5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.0075,0.0035,0.0026,0.0056,14.468027,6.057457)">
+<stop stop-color="#996600" offset="0.0" />
+<stop stop-color="#f0ddbd" offset="0.3411764705882353" />
+<stop stop-color="#d8a650" offset="0.6784313725490196" />
+<stop stop-color="#996600" offset="1.0" />
+</linearGradient> 
+<linearGradient id="badge" gradientUnits="userSpaceOnUse" x1="7.765" y1="7.765" x2="13.435" y2="13.435"><stop offset="0" stop-color="#66cc33"/><stop offset="0.4" stop-color="#009900"/><stop offset="1" stop-color="#006600"/></linearGradient>
+</defs>
+<g id="user" transform="matrix(0.4155,0,0,0.4155,0.05,0.02)">
+<path d="m 4.2180275,32.457457 q 3,1.05 7.6999995,1.4 4.3,0.4 7.85,0.05 3.7,-0.35 4.2,-1.2 1.25,-2.05 -0.1,-5.2 -1.25,-2.85 -3.65,-4.6 -5.55,-4.15 -13.5499995,-1.9 -3.6,1 -5,2.9 -1.45000003,1.95 -1.10000003,5.55 0.2,1.8 3.65000003,3" fill="url(#gradient0)" stroke="#006600" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="m 18.368027,21.957457 q -2.35,-1.4 -5.6,-1.4 l -3.2499995,-0.2 -1.45,0.2 q -0.95,5.6 2.3499995,12.45 4.2,-7.3 7.95,-11.05" fill="url(#gradient1)" stroke="#006600" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="m 12.368027,22.607457 q 3.4,0.45 6.25,-2.6 2.6,-2.8 3.5,-7.05 0.95,-4.4 -0.6,-7.7 -1.7,-3.75 -6.1,-4.50000003 -4.55,-0.8 -7.3499995,2.30000003 -2.55,2.7 -2.9,7.3 -0.35,4.5 1.5,8 2,3.8 5.6999995,4.25" fill="url(#gradient2)" stroke="#996600" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="m 22.518027,10.357457 q -0.05,-8.55 -7.5,-9.75000003 -6.0999995,-0.9 -8.8999995,5.65000003 1.1,1.35 3.75,1.85 1.3999995,0.3 2.5999995,-0.25 1.85,-0.85 3.95,-1.15 2.9,-0.4 4.7,1.3 1.35,1.2 1.4,2.35" fill="url(#gradient4)" stroke="#996600" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="tick">
+<circle cx="10.6" cy="10.6" r="4.05" fill="url(#badge)" stroke="#006600" stroke-width="0.7"/>
+<path d="M 8.5,10.6 10,12.1 12.7,9" fill="none" stroke="#ffffff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="g-face" gradientUnits="userSpaceOnUse" x1="2.495" y1="2.495" x2="12.504999999999999" y2="12.504999999999999">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.4" stop-color="#deffff" />
+      <stop offset="1" stop-color="#99ccff" />
+    </linearGradient>
+  </defs>
+  <g id="gauge">
+    <circle cx="7.5" cy="7.5" r="7.15" fill="url(#g-face)" stroke="#333333" stroke-width="0.7" />
+    <path d="M 4.37,10.63 A 4.43,4.43 0 1 1 10.63,10.63" fill="none" stroke="#ff9933" stroke-width="0.8" />
+    <path d="M 7.5,8.1 L 10.22,3.07" fill="none" stroke="#212121" stroke-width="0.9" stroke-linecap="round" />
+  </g>
+</svg>

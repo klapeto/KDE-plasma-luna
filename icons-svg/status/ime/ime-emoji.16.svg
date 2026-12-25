@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="y" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="46">
+      <stop offset="0" stop-color="#ffff99" />
+      <stop offset="1" stop-color="#ffaa00" />
+    </linearGradient>
+  </defs>
+  <g id="smiley" transform="matrix(0.32609,0,0,0.32609,0,0)">
+    <circle cx="23" cy="23" r="22.080" fill="url(#y)" stroke="#b36b00" stroke-width="1.84" />
+    <ellipse cx="15.5" cy="17" rx="2.8" ry="4.6" fill="#4d2600" />
+    <ellipse cx="30.5" cy="17" rx="2.8" ry="4.6" fill="#4d2600" />
+    <path d="M10,27 C14,38.5 32,38.5 36,27 C31,32.5 15,32.5 10,27 Z" fill="#4d2600" />
+  </g>
+</svg>

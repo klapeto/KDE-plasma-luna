@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="b" gradientUnits="userSpaceOnUse" x1="5" y1="0" x2="41" y2="0">
+      <stop offset="0" stop-color="#cc7a00" />
+      <stop offset="0.3" stop-color="#ffff99" />
+      <stop offset="0.6" stop-color="#ffcc33" />
+      <stop offset="1" stop-color="#b36b00" />
+    </linearGradient>
+    <linearGradient id="p1-linearGradient1024">
+      <stop style="stop-color:#003399;stop-opacity:1" offset="0" />
+      <stop style="stop-color:#096dd0;stop-opacity:1" offset="1" />
+    </linearGradient>
+    <linearGradient id="p1-linearGradient1018">
+      <stop style="stop-color:#0066cc;stop-opacity:1" offset="0" />
+      <stop offset="0.69999999" style="stop-color:#0076dc;stop-opacity:1" />
+      <stop style="stop-color:#5eb8ff;stop-opacity:1" offset="1" />
+    </linearGradient>
+    <linearGradient xlink:href="#p1-linearGradient1018" id="p1-linearGradient1492-3" x1="-0.98493528" y1="7.7993326" x2="-4.1303921" y2="3.9215407" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.6963548,0,0,2.6963548,29.104303,-7.7780662)" />
+    <linearGradient xlink:href="#p1-linearGradient1024" id="p1-linearGradient903-3" x1="28.650116" y1="12.930144" x2="18.283899" y2="1.4135063" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.97954576,0,0,0.97954576,0.3650129,-0.063619)" />
+  </defs>
+  <g id="bell" transform="matrix(0.91304,0,0,0.91304,0,0)">
+    <g fill="url(#b)" stroke="#804d00" stroke-width="1.095" stroke-linejoin="round">
+      <circle cx="21" cy="40" r="5.3" />
+      <circle cx="21" cy="3.6" r="3" />
+      <path d="M1,38.5 C8,33 9,27 9,20 C9,11 14,5.5 21,5.5 C28,5.5 33,11 33,20 C33,27 34,33 41,38.5 Z" />
+    </g>
+  </g>
+  <g id="badge" transform="matrix(0.51526,0,0,0.51526,23.0000,23.0000)">
+    <g transform="translate(-12.567709)">
+      <path d="M 30.324993,32.476542 V 11.796896 L 42.724292,22.82604 Z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.86253;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <g transform="matrix(2.8123981,0,0,2.8123981,-27.404092,-0.44851506)">
+        <circle r="7.6691608" cy="8.095315" cx="22.148548" style="fill:url(#p1-linearGradient1492-3);fill-opacity:1;stroke:url(#p1-linearGradient903-3);stroke-width:0.533353;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <g transform="translate(0.08083863,-0.40468502)">
+          <path d="M 20.31771,12 V 5.0000001" style="fill:none;stroke:#ffffff;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+          <path d="M 23.817709,12 V 5" style="fill:none;stroke:#ffffff;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="e1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="27.599999999999998" y2="46">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#ffe3a0" />
+    </linearGradient>
+    <linearGradient id="e2" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="27">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#ffd27a" />
+    </linearGradient>
+  </defs>
+  <g id="envelope" transform="matrix(0.99600,0,0,0.99600,0.0300,0.6733) matrix(0.30435,0,0,0.30435,0,1.5)">
+    <rect x="0.9855" y="7" width="44.028999999999996" height="32" rx="1.5" fill="url(#e1)" stroke="#cc8020" stroke-width="1.971" />
+    <path d="M1.5,38 L17,22.5 M44.5,38 L29,22.5" stroke="#e0a850" stroke-width="1.971" fill="none" />
+    <path d="M1.5,7.5 H44.5 L25,26.5 Q23,28 21,26.5 Z" fill="url(#e2)" stroke="#cc8020" stroke-width="1.971" stroke-linejoin="round" />
+  </g>
+  <g id="badge" transform="matrix(0.99600,0,0,0.99600,0.0300,0.6733) matrix(0.17778,0,0,0.17778,7.0000,0.0000)">
+    <g transform="translate(-12.567709)">
+      <g transform="matrix(8.0989875,0,0,8.0989875,40.424844,-21.428575)">
+        <rect ry="0.39687499" rx="0.39687499" y="0.26458335" x="2.6458335" height="0.79374999" width="5.5562501" style="fill:#ff3300;fill-opacity:1;stroke:none;stroke-width:0.229136;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" transform="rotate(90)" />
+        <rect ry="0.39687499" rx="0.39687499" y="3.9061642" x="0.72176301" height="0.79374999" width="5.2916665" style="fill:#ff3300;fill-opacity:1;stroke:none;stroke-width:0.229136;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" transform="rotate(45)" />
+        <rect style="fill:#ff3300;fill-opacity:1;stroke:none;stroke-width:0.229136;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" width="5.5562501" height="0.79374999" x="-3.4395831" y="5.0270834" rx="0.39687499" ry="0.39687499" />
+        <rect transform="matrix(-0.70710678,0.70710678,0.70710678,0.70710678,0,0)" style="fill:#ff3300;fill-opacity:1;stroke:none;stroke-width:0.229136;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" width="5.2916665" height="0.79374999" x="1.6572058" y="2.9707212" rx="0.39687499" ry="0.39687499" />
+        <g transform="translate(-1.1906254)">
+          <circle r="1.190625" cy="5.4239583" cx="0.52916735" style="fill:#ffcc00;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+          <circle style="fill:#ffff99;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" cx="0.52916735" cy="5.4239583" r="0.39687493" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- luna: stroke-exception: bent wire of a paper clip -->
+<defs>
+    <linearGradient id="c" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="46" y2="46">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.5" stop-color="#ccccff" />
+      <stop offset="1" stop-color="#9999cc" />
+    </linearGradient>
+  </defs>
+  <g id="clip" transform="matrix(0.32609,0,0,0.32609,0,0)">
+    <path d="M11,17 V33.5 A11.6,9.3 0 0 0 34.2,33.5 V11 A8,7.8 0 0 0 18.2,11 V31 A4.4,4 0 0 0 27,31 V15" fill="none" stroke="#50508c" stroke-width="5.6" stroke-linecap="round" />
+    <path d="M11,17 V33.5 A11.6,9.3 0 0 0 34.2,33.5 V11 A8,7.8 0 0 0 18.2,11 V31 A4.4,4 0 0 0 27,31 V15" fill="none" stroke="url(#c)" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+</svg>

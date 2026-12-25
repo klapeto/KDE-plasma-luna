@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="32.199999999999996" y2="46">
+      <stop offset="0" stop-color="#ffffcc" />
+      <stop offset="1" stop-color="#ffcc44" />
+    </linearGradient>
+  </defs>
+  <g id="moon" transform="matrix(0.99783,0,0,0.99783,-0.0124,-0.0747) matrix(1.00000,0,0,1.00000,0,0)">
+    <path d="M26,.9 A22.4,22.4 0 1 0 45.3,26.5 A18,18 0 1 1 26,.9 Z" fill="url(#m)" stroke="#b38600" stroke-width="1.0" stroke-linejoin="round" />
+  </g>
+</svg>

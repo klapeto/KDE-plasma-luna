@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="tkey" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="46">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#b8ccf5" />
+    </linearGradient>
+  </defs>
+  <g id="key" transform="matrix(1.00000,0,0,1.00000,0,0)">
+    <rect x="0.500" y="0.500" width="45.000" height="45.000" rx="5" fill="url(#tkey)" stroke="#3355aa" stroke-width="1.0" />
+    <rect x="1.500" y="1.500" width="43.000" height="43.000" rx="4" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width="1.0" />
+  </g>
+  <g id="character" transform="matrix(1.00000,0,0,1.00000,0,0)">
+    <path transform="matrix(0.41756,0,0,0.41756,-2.054,-47.719)" d="M 42.56,171.28 H 77.2 v 5.12 H 42.24 c 0.16,-1.76 0.24,-3.52 0.32,-5.12 z m 0,-3.92 v -4.72 H 77.2 v 4.72 z m -0.64,17.36 v 21.76 h 5.68 v -2.32 H 79.2 V 206 h 5.84 v -21.28 z m 5.68,14.72 v -9.84 h 31.6 v 9.84 z m -11.12,-41.2 v 11.36 c 0,9.6 -1.6,22.4 -12.64,31.52 1.36,0.8 3.68,2.96 4.56,4.24 8.16,-6.8 11.76,-16 13.28,-24.64 h 41.28 v -22.48 z m 24.56,-18.08 c 3.04,3.28 6.72,6.4 10.72,9.2 H 49.92 c 4.08,-2.8 7.84,-5.84 11.12,-9.2 z m -0.64,-7.92 c -7.6,10.56 -22.56,18.88 -37.28,23.12 1.44,1.36 2.96,3.6 3.92,5.2 7.28,-2.48 14.48,-5.84 20.96,-9.92 v 3.04 h 24.16 v -4.08 c 6.4,4.4 13.6,8.08 20.56,10.24 0.96,-1.6 2.8,-3.92 4.16,-5.2 C 84.8,151.52 71.6,144.24 64.32,136.48 l 1.28,-1.6 z" fill="#002288" />
+  </g>
+</svg>

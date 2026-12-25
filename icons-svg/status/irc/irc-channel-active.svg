@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="h" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#66ccff" />
+      <stop offset="0.5" stop-color="#0099ff" />
+      <stop offset="1" stop-color="#0033cc" />
+    </linearGradient>
+    <linearGradient id="p1-linearGradient1">
+      <stop style="stop-color:#009900;stop-opacity:1" offset="0" />
+      <stop style="stop-color:#006600;stop-opacity:1" offset="1" />
+    </linearGradient>
+    <linearGradient xlink:href="#p1-linearGradient1478" id="p1-linearGradient1492" x1="-0.79375196" y1="7.9375" x2="-4.233335" y2="3.8364582" gradientUnits="userSpaceOnUse" gradientTransform="matrix(7.665711,0,0,7.665711,54.842832,-22.627876)" />
+    <linearGradient id="p1-linearGradient1478">
+      <stop style="stop-color:#009900;stop-opacity:1" offset="0" />
+      <stop offset="0.78260881" style="stop-color:#66cc33;stop-opacity:1" />
+      <stop style="stop-color:#ccf4cc;stop-opacity:1" offset="1" />
+    </linearGradient>
+    <linearGradient xlink:href="#p1-linearGradient1" id="p1-linearGradient2" x1="23.637651" y1="3.9328227" x2="51.415421" y2="36.92701" gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g id="hash" transform="matrix(1.00000,0,0,1.00000,0,0)">
+    <path transform="matrix(0.81847,0,0,0.81847,-15.259,-1837.173)" d="m 55.507812,2266.3281 -2.695312,12.9688 h 8.398437 v 5.8203 H 51.601562 L 48.398437,2300 h -6.09375 l 3.125,-14.8828 H 33.4375 L 30.3125,2300 h -5.976563 l 3.085938,-14.8828 h -6.054688 v -5.8203 h 7.34375 l 2.734375,-12.9688 h -8.085937 v -5.7812 h 9.296875 l 3.28125,-15.0391 h 5.976562 l -3.203125,15.0391 h 11.992188 l 3.28125,-15.0391 h 6.09375 l -3.28125,15.0391 h 6.40625 v 5.7812 z m -17.96875,0 -2.8125,12.9688 h 12.070313 l 2.734375,-12.9688 z" fill="url(#h)" stroke="#003399" stroke-width="1.100" stroke-linejoin="round" />
+  </g>
+  <g id="badge" transform="matrix(0.49932,0,0,0.49932,23.0000,23.0000)">
+    <g transform="translate(-12.567709)">
+      <g transform="matrix(1.0219279,0,0,1.0219279,-0.23750519,0.03807831)">
+        <circle r="21.803354" cy="22.5" cx="35.067707" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.39329;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path style="fill:url(#p1-linearGradient1492);fill-opacity:1;stroke:none;stroke-width:1.39329;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 35.067709,0.69726562 A 21.803354,21.803354 0 0 0 13.264975,22.5 21.803354,21.803354 0 0 0 35.067709,44.302734 21.803354,21.803354 0 0 0 56.645834,25.625 a 21.997872,21.997872 0 0 0 0.0059,-0.06055 21.803354,21.803354 0 0 0 0.21875,-3.064453 21.997872,21.997872 0 0 0 -0.02539,-1.070312 21.803354,21.803354 0 0 0 0,-0.0098 21.997872,21.997872 0 0 0 -0.07813,-1.056641 21.803354,21.803354 0 0 0 -0.002,-0.01953 A 21.803354,21.803354 0 0 0 35.067709,0.69726562 Z M 41.513022,8.75 a 2.2192391,2.2192391 0 0 1 1.105468,0.3105469 2.2192391,2.2192391 0 0 1 0.773438,3.0410151 c -2.354542,3.959913 -4.801612,11.105018 -7.058594,21.183594 a 2.2194611,2.2194611 0 0 1 -3.960937,0.820313 l -0.470704,-0.650391 a 2.2194611,2.2194611 0 0 1 -0.03125,-0.04102 L 31.384115,32.70898 30.737631,31.900387 c -1.512905,-1.844478 -3.4523,-3.806177 -5.816406,-5.865235 A 2.2192391,2.2192391 0 0 1 24.706381,22.904297 2.2192391,2.2192391 0 0 1 27.83724,22.6875 c 2.002844,1.74441 3.740046,3.448835 5.234375,5.126953 1.991243,-7.97965 4.102093,-13.937768 6.50586,-17.9804686 A 2.2192391,2.2192391 0 0 1 41.513022,8.75 Z" />
+        <circle r="21.803354" cy="22.5" cx="35.067707" style="fill:none;fill-opacity:1;stroke:url(#p1-linearGradient2);stroke-width:1.46781;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+    </g>
+  </g>
+</svg>

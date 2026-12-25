@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="l" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="24">
+      <stop offset="0" stop-color="#99ccff" />
+      <stop offset="0.5" stop-color="#3377ee" />
+      <stop offset="1" stop-color="#003399" />
+    </linearGradient>
+    <linearGradient id="o" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="46">
+      <stop offset="0" stop-color="#66b3ff" />
+      <stop offset="1" stop-color="#0044cc" />
+    </linearGradient>
+  </defs>
+  <g id="loop" transform="matrix(0.86957,0,0,0.86957,0,0)">
+    <path d="M1,20.5 V16 Q1,7.5 9.5,7.5 H30 V.9 L45.2,11.3 L30,21.7 V15.2 H11 Q9,15.2 9,17.5 V20.5 Z" fill="url(#l)" stroke="#002277" stroke-width="1.15" stroke-linejoin="round" />
+    <path d="M1,20.5 V16 Q1,7.5 9.5,7.5 H30 V.9 L45.2,11.3 L30,21.7 V15.2 H11 Q9,15.2 9,17.5 V20.5 Z" fill="url(#l)" stroke="#002277" stroke-width="1.15" stroke-linejoin="round" transform="rotate(180 23 23)" />
+  </g>
+  <g id="one" transform="matrix(0.50000,0,0,0.50000,23,23)">
+    <circle cx="23" cy="23" r="22.0" fill="url(#o)" stroke="#ffffff" stroke-width="2.0" />
+    <path transform="matrix(0.54507,0,0,0.54507,-1.293,-1161.147)" d="m 25.039062,2200 v -8.1641 h 13.632813 v -37.539 l -13.203125,8.2422 v -8.6328 l 13.789062,-8.9454 h 10.390625 v 46.875 H 62.265625 V 2200 Z" fill="#ffffff" />
+  </g>
+</svg>

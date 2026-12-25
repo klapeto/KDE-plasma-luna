@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="p1-linearGradient1154">
+      <stop style="stop-color:#ffffff;stop-opacity:1;" offset="0" />
+      <stop style="stop-color:#7f7f7f;stop-opacity:1;" offset="0.5" />
+      <stop style="stop-color:#3f3f3f;stop-opacity:1;" offset="0.75" />
+      <stop style="stop-color:#000000;stop-opacity:1;" offset="1" />
+    </linearGradient>
+    <linearGradient id="p1-linearGradient7022">
+      <stop style="stop-color:#dedede;stop-opacity:1" offset="0" />
+      <stop style="stop-color:#666666;stop-opacity:1" offset="0.49999997" />
+      <stop style="stop-color:#9999ff;stop-opacity:1" offset="1" />
+    </linearGradient>
+    <radialGradient xlink:href="#p1-linearGradient7022" id="p1-radialGradient7024" cx="20.067709" cy="3.5" fx="20.067709" fy="3.5" r="4.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.037512,0,0,1.0375121,-1.3380893,2.0638094)" />
+    <linearGradient xlink:href="#p1-linearGradient1154" id="p1-linearGradient1156" x1="15.137547" y1="8.9753695" x2="16.854406" y2="10.692228" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.87368842,0,0,0.87368842,2.7460918,1.6583239)" />
+  </defs>
+  <g id="microphone-sensitivity-low" transform="matrix(-1.26316,0,0,1.26316,14.5669,-3.8279)">
+    <g transform="translate(-12.567709)">
+      <path style="fill:none;stroke:#000000;stroke-width:0.499999;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 14.211387,12.862222 c 0,0 -1.179217,0.457048 -1.310533,0.873689 -0.112305,0.35632 -0.07239,0.9195 -0.07239,0.9195" />
+      <path style="fill:url(#p1-linearGradient1156);fill-opacity:1;stroke:#333333;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 18.054194,6.3831832 -5.017501,5.7133018 1.593359,1.806894 5.888022,-5.0263605" />
+      <circle style="fill:url(#p1-radialGradient7024);fill-opacity:1;fill-rule:evenodd;stroke:#333333;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" cx="20.2873" cy="6.5" r="3.2195907" />
+    </g>
+  </g>
+</svg>

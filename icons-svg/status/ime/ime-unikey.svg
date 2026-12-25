@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="tkey" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="46">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#b8ccf5" />
+    </linearGradient>
+  </defs>
+  <g id="key" transform="matrix(0.47826,0,0,0.47826,0,0)">
+    <rect x="1.046" y="1.046" width="43.909" height="43.909" rx="5" fill="url(#tkey)" stroke="#3355aa" stroke-width="2.091" />
+    <rect x="3.137" y="3.137" width="39.727" height="39.727" rx="4" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width="2.091" />
+  </g>
+  <g id="character" transform="matrix(0.47826,0,0,0.47826,0,0)">
+    <path transform="matrix(0.39412,0,0,0.39412,3.748,-636.314)" d="m 48.242187,1700.7813 q -11.367187,0 -17.421875,-5.5469 -6.015625,-5.5469 -6.015625,-15.8594 v -34.4141 h 11.523438 v 33.5157 q 0,6.5234 3.085937,9.9218 3.125,3.3594 9.140625,3.3594 6.171875,0 9.492188,-3.5156 3.320312,-3.5547 3.320312,-10.1563 v -33.125 h 11.523438 v 33.8282 q 0,10.4687 -6.484375,16.25 -6.445313,5.7422 -18.164063,5.7422 z" fill="#002288" />
+  </g>
+  <g id="key" transform="matrix(0.47826,0,0,0.47826,24,0)">
+    <rect x="1.046" y="1.046" width="43.909" height="43.909" rx="5" fill="url(#tkey)" stroke="#3355aa" stroke-width="2.091" />
+    <rect x="3.137" y="3.137" width="39.727" height="39.727" rx="4" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width="2.091" />
+  </g>
+  <g id="character" transform="matrix(0.47826,0,0,0.47826,24,0)">
+    <path transform="matrix(0.39972,0,0,0.39972,10.564,-685.488)" d="m 25.351562,1800 v -55.0391 H 36.875 V 1800 Z" fill="#002288" />
+  </g>
+  <g id="key" transform="matrix(0.47826,0,0,0.47826,12,24)">
+    <rect x="1.046" y="1.046" width="43.909" height="43.909" rx="5" fill="url(#tkey)" stroke="#3355aa" stroke-width="2.091" />
+    <rect x="3.137" y="3.137" width="39.727" height="39.727" rx="4" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width="2.091" />
+  </g>
+  <g id="character" transform="matrix(0.47826,0,0,0.47826,12,24)">
+    <path transform="matrix(0.39972,0,0,0.39972,3.467,-725.460)" d="m 58.867187,1900 -23.984375,-42.3828 q 0.703125,6.1719 0.703125,9.9219 V 1900 H 25.351562 v -55.0391 h 13.164063 l 24.335937,42.7344 q -0.703125,-5.8984 -0.703125,-10.7422 v -31.9922 H 72.382812 V 1900 Z" fill="#002288" />
+  </g>
+</svg>

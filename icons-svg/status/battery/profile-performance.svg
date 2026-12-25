@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="r-body" gradientUnits="userSpaceOnUse" x1="-8" y1="0" x2="8" y2="0">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.45" stop-color="#eeeeee" />
+      <stop offset="1" stop-color="#9999cc" />
+    </linearGradient>
+    <linearGradient id="r-red" gradientUnits="userSpaceOnUse" x1="-13" y1="0" x2="13" y2="0">
+      <stop offset="0" stop-color="#ff794b" />
+      <stop offset="0.45" stop-color="#ff3300" />
+      <stop offset="1" stop-color="#990000" />
+    </linearGradient>
+    <linearGradient id="r-flame" gradientUnits="userSpaceOnUse" x1="0" y1="11" x2="0" y2="25">
+      <stop offset="0" stop-color="#ffff99" />
+      <stop offset="0.4" stop-color="#ffcc00" />
+      <stop offset="1" stop-color="#ff3300" />
+    </linearGradient>
+    <linearGradient id="r-glass" gradientUnits="userSpaceOnUse" x1="-4" y1="-9" x2="4" y2="-1">
+      <stop offset="0" stop-color="#deffff" />
+      <stop offset="1" stop-color="#0066cc" />
+    </linearGradient>
+  </defs>
+  <g id="rocket" transform="translate(24.834,21.166) rotate(45) scale(1.153)">
+    <path d="M -4.5,11 C -7,17 -2,19 0,26 C 2,19 7,17 4.5,11 Z" fill="url(#r-flame)" stroke="#cc3300" stroke-width="0.954" stroke-linejoin="round" />
+    <path d="M 8,-1 C 12.5,2.5 14.5,7 14,15.5 L 6,11 Z" fill="url(#r-red)" stroke="#990000" stroke-width="0.954" stroke-linejoin="round" />
+    <path d="M -8,-1 C -12.5,2.5 -14.5,7 -14,15.5 L -6,11 Z" fill="url(#r-red)" stroke="#990000" stroke-width="0.954" stroke-linejoin="round" />
+    <path d="M 0,-25 C 6,-19 8.5,-12 8.5,-4 C 8.5,2 7.5,7 6,11 H -6 C -7.5,7 -8.5,2 -8.5,-4 C -8.5,-12 -6,-19 0,-25 Z" fill="url(#r-body)" stroke="#333366" stroke-width="0.954" stroke-linejoin="round" />
+    <path d="M 0,-25 C 3.6,-21.4 6,-17.5 7.3,-13.2 Q 0,-10.6 -7.3,-13.2 C -6,-17.5 -3.6,-21.4 0,-25 Z" fill="url(#r-red)" stroke="#990000" stroke-width="0.954" stroke-linejoin="round" />
+    <circle cx="0" cy="-5" r="3.8" fill="url(#r-glass)" stroke="#333366" stroke-width="0.954" stroke-linejoin="round" />
+  </g>
+</svg>

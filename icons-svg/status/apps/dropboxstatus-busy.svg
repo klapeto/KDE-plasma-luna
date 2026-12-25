@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="d" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="46">
+      <stop offset="0" stop-color="#99ccff" />
+      <stop offset="1" stop-color="#0061dd" />
+    </linearGradient>
+  </defs>
+  <g id="box" transform="matrix(0.91304,0,0,0.91304,0,0)">
+    <g fill="url(#d)" stroke="#003399" stroke-width="1.095" stroke-linejoin="round">
+      <path d="M0.5999999999999996,8 L11.5,0.7999999999999998 L22.4,8 L11.5,15.2 Z" />
+      <path d="M23.6,8 L34.5,0.7999999999999998 L45.4,8 L34.5,15.2 Z" />
+      <path d="M0.5999999999999996,23 L11.5,15.8 L22.4,23 L11.5,30.2 Z" />
+      <path d="M23.6,23 L34.5,15.8 L45.4,23 L34.5,30.2 Z" />
+      <path d="M12.1,38 L23,30.8 L33.9,38 L23,45.2 Z" />
+    </g>
+  </g>
+  <g id="badge" transform="matrix(0.50000,0,0,0.50000,25.9978,23.0000)">
+    <g transform="translate(-12.567709)">
+      <g transform="matrix(0.2992156,0,0,0.2992156,-4.5815403,-15.584833)" style="fill:#009900">
+        <path style="fill:#009900;fill-opacity:1;stroke:none;stroke-width:10.6294px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 84.036304,133.14534 C 99.48626,93.276798 133.08927,79.634142 147.81248,95.942566 c -2.98972,11.202254 -9.24108,15.400984 -21.25869,21.258724 19.15456,5.89993 38.60688,6.68023 58.4615,5.31469 1.75611,-28.520048 4.49803,-51.205565 -4.18807,-70.430349 -3.50234,9.260505 -7.75358,16.031285 -11.75598,17.283523 -30.0946,-33.622826 -85.19406,9.056563 -85.034936,63.776186 z" />
+        <path d="m 190.98016,132.30897 c -15.07808,37.15737 -49.15423,37.64502 -61.51084,25.91926 5.20352,-5.54483 13.02393,-8.23411 26.27716,-11.96876 -18.52847,-5.70708 -43.4817,-6.64537 -62.687323,-5.32446 -3.513006,23.6316 -4.747041,49.66409 4.133045,64.88592 3.387888,-8.9578 7.405158,-15.94584 11.116088,-18.26505 29.11088,32.52378 84.20567,-2.61945 82.67187,-55.24691 z" style="fill:#009900;fill-opacity:1;stroke:none;stroke-width:10.2819px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      </g>
+    </g>
+  </g>
+</svg>

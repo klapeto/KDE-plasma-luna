@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="b" gradientUnits="userSpaceOnUse" x1="0" y1="22" x2="0" y2="46">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#a0a0cc" />
+    </linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="38">
+      <stop offset="0" stop-color="#ff8066" />
+      <stop offset="1" stop-color="#cc1100" />
+    </linearGradient>
+    <linearGradient id="k" gradientUnits="userSpaceOnUse" x1="0" y1="25" x2="0" y2="40">
+      <stop offset="0" stop-color="#50508c" />
+      <stop offset="1" stop-color="#8080b3" />
+    </linearGradient>
+  </defs>
+  <g id="tray" transform="matrix(1.00000,0,0,1.00000,0,0)">
+    <path d="M8,21 H38 L45.4,38 V45.4 H.6 V38 Z" fill="url(#b)" stroke="#50508c" stroke-width="1.0" stroke-linejoin="round" />
+    <path d="M12,25 H34 L38,37 H8 Z" fill="url(#k)" />
+  </g>
+  <g id="lever" transform="matrix(1.00000,0,0,1.00000,0,0)">
+    <path d="M12.5,.6 H33.5 Q35.5,.6 35.5,2.6 V6.4 Q35.5,8.4 33.5,8.4 H27 V22 H34 L23,35 L12,22 H19 V8.4 H12.5 Q10.5,8.4 10.5,6.4 V2.6 Q10.5,.6 12.5,.6 Z" fill="url(#r)" stroke="#800000" stroke-width="1.0" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -11,9 +11,11 @@ If something here is missing or wrong, that is a bug. Please open an issue.
 | Area | AI involvement |
 |---|---|
 | Plasma theme, Aurorae, Kvantum, colour scheme, look-and-feel, plasmoids | None |
-| Icons (`icons-svg/`, `home/dot-local/icons/Luna/`) | None. All icons are human-made. Every AI-made or AI-modified icon is listed, with tool and model, in [instructions/ai-icon-log.md](instructions/ai-icon-log.md). |
+| Icons (`icons-svg/`, `home/dot-local/icons/Luna/`) | Human-made, except the `status/user-*` status icons (`user-online`, `user-away`, `user-busy`, `user-idle`, `user-invisible`, `user-offline`, `user-not-tracked-symbolic`), 112 `status/network-*` icons (mobile technology, locked, limited, off, Bluetooth and wired states; listed in the log), 69 `battery-*` icons (power-profile combinations, `battery-profile-performance`, `battery-profile-balanced`, `battery-ups`), 125 further `status` icons (listed in the log), the modified `status/network-mobile-0-edge` and `status/network-mobile-0-edge-locked`, and the re-rendered `actions/view-hidden` and `actions/view-visible`, made with Claude Code, Claude Opus 5.6 (`claude-opus-5-6`), reusing human-made Luna artwork. Every AI-made or AI-modified icon is listed, with tool and model, in [instructions/ai-icon-log.md](instructions/ai-icon-log.md). |
 | Agent instructions and icon tooling | AI-written, directed and reviewed by the maintainer (see below). |
 | `external-docs/` | Third-party reference material (Microsoft Learn, *Creating Windows XP Icons*). Not AI-authored. Copyright remains with its owner. |
+
+> **Pending manual review:** the AI-made icons logged on 2026-12-25 (`user-*`, `view-hidden`/`view-visible`, `network-*`, `battery-*` and the other status icons) have only been checked by the AI agent and its scripts. The maintainer (klapeto) still needs to review them by hand and edit whatever needs editing.
 
 ## AI-authored files
 
@@ -25,7 +27,7 @@ unknown. It will not be guessed.
 | File | Tool | Model | What the AI did |
 |---|---|---|---|
 | `AGENTS.md`, `CLAUDE.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: entry point for AI agents. |
-| `AI-DISCLOSURE.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: this file. |
+| `AI-DISCLOSURE.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`); icon lists and review note: Claude Opus 5.6 (`claude-opus-5-6`) | Written by AI: this file. |
 | `instructions/icon-generation.md` | Claude Code | First version: not recorded. Rewrite and all later revisions: Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI, then rewritten by AI after checking it against the repository's scripts, `.asl` styles and existing icons. |
 | `instructions/windows-xp-icon-palette.gpl` | Claude Code | not recorded (disclosure comment added by Claude Opus 5.5 (`claude-opus-5-5`)) | Written by AI, transcribing Microsoft's published palette (Figure 6 of the guide). |
 | `instructions/luna-icons.gpl` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: Inkscape palette combining the XP colours with neutrals and extras measured from the existing icons. |
@@ -35,7 +37,7 @@ unknown. It will not be guessed.
 | `instructions/create-icon.md`, `instructions/remove-icon.md`, `instructions/remove-icon.sh` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: step-by-step procedures for creating and removing icons, and the removal helper script. |
 | `.claude/skills/generate-icon/SKILL.md`, `.claude/skills/remove-generated-icon/SKILL.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | Written by AI: Claude Code skill wrappers that point to the two procedures. |
 | `instructions/ai-icon-log.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) (template) | Template written by AI. Each entry names the tool and model of the agent that wrote it. |
-| `README.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`) | AI added the note pointing agents to `instructions/icon-generation.md` and the "AI usage" section. The rest is human-written. |
+| `README.md` | Claude Code | Claude Opus 5.5 (`claude-opus-5-5`); icon lists and review note: Claude Opus 5.6 (`claude-opus-5-6`) | AI added the note pointing agents to `instructions/icon-generation.md` and the "AI usage" section. The rest is human-written. |
 
 ## Commits
 

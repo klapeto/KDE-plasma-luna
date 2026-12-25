@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="d" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="46">
+      <stop offset="0" stop-color="#99ccff" />
+      <stop offset="1" stop-color="#0061dd" />
+    </linearGradient>
+    <linearGradient id="p1-linearGradient1053">
+      <stop style="stop-color:#fc4c4c;stop-opacity:1" offset="0" id="p1-stop1047" />
+      <stop id="p1-stop1049" offset="0.53080672" style="stop-color:#ce0000;stop-opacity:1" />
+      <stop style="stop-color:#9e0000;stop-opacity:1" offset="0.83750206" id="p1-stop1055" />
+      <stop style="stop-color:#770101;stop-opacity:1" offset="1" id="p1-stop1051" />
+    </linearGradient>
+    <linearGradient id="p1-linearGradient1045">
+      <stop id="p1-stop1037" offset="0" style="stop-color:#d10100;stop-opacity:0" />
+      <stop style="stop-color:#d10100;stop-opacity:0" offset="0.22104843" id="p1-stop1039" />
+      <stop id="p1-stop1041" offset="0.73682809" style="stop-color:#ff2121;stop-opacity:0.51653874" />
+      <stop id="p1-stop1043" offset="1" style="stop-color:#ffa0a0;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient xlink:href="#p1-linearGradient1053" id="p1-radialGradient892-1" cx="-73.449471" cy="6.6143513" fx="-73.449471" fy="6.6143513" r="22.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.8635202,9.282772,-7.848616,3.26662,431.96578,673.89845)" />
+    <radialGradient xlink:href="#p1-linearGradient1045" id="p1-radialGradient908-6" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.1491218,-0.58449829,0.25031403,0.92037085,-118.37948,168.04356)" cx="-47.658783" cy="15.382224" fx="-47.658783" fy="15.382224" r="22.5" />
+    <filter style="color-interpolation-filters:sRGB" id="p1-filter916-5" x="-0.048000657" width="1.0960013" y="-0.07938596" height="1.1587719">
+      <feGaussianBlur stdDeviation="0.81563614" id="p1-feGaussianBlur918-7" />
+    </filter>
+  </defs>
+  <g id="box" transform="matrix(0.98777,0,0,0.98777,0.1535,0.1329) matrix(0.30000,0,0,0.30000,0,0)">
+    <g fill="url(#d)" stroke="#003399" stroke-width="2.0" stroke-linejoin="round">
+      <path d="M0.5999999999999996,8 L11.5,0.7999999999999998 L22.4,8 L11.5,15.2 Z" />
+      <path d="M23.6,8 L34.5,0.7999999999999998 L45.4,8 L34.5,15.2 Z" />
+      <path d="M0.5999999999999996,23 L11.5,15.8 L22.4,23 L11.5,30.2 Z" />
+      <path d="M23.6,23 L34.5,15.8 L45.4,23 L34.5,30.2 Z" />
+      <path d="M12.1,38 L23,30.8 L33.9,38 L23,45.2 Z" />
+    </g>
+  </g>
+  <g id="badge" transform="matrix(0.98777,0,0,0.98777,0.1535,0.1329) matrix(0.19111,0,0,0.19111,6.4000,6.4000)">
+    <g id="p1-layer1" transform="translate(-12.567709)">
+      <g id="p1-g1131" transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">
+        <circle style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke-width:25.196;stroke-linecap:round;stop-color:#000000" id="p1-path855" cx="135.4584" cy="119.19077" r="100.98163" />
+        <path id="p1-path884-4" style="fill:url(#p1-radialGradient892-1);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:27.918;stroke-linecap:round;stop-color:#000000" d="M 133.5677,-3.613399e-6 A 121,121 0 0 0 12.567705,121 121,121 0 0 0 133.5677,242 a 121,121 0 0 0 121,-121 121,121 0 0 0 -121,-121.000003613399 z M 86.354581,52.286299 l 46.456849,46.456849 46.45684,-46.456849 24.2,24.2 -46.45685,46.456851 46.45685,46.45685 -24.2,24.2 -46.45684,-46.45685 -46.456849,46.45685 -24.2,-24.2 46.456849,-46.45685 -46.456849,-46.456851 z" />
+        <path transform="matrix(5.3777777,0,0,5.3777777,1299.9455,-989.37764)" id="p1-circle906-1" style="fill:url(#p1-radialGradient908-6);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.1914;stroke-linecap:round;filter:url(#p1-filter916-5);stop-color:#000000" d="m -216.88844,186.08456 c -11.26159,0 -20.39063,9.12904 -20.39063,20.39062 0,3.60563 2.91975,4.26773 6.71433,4.26773 l 9.03567,-3.9064 -8.63867,-8.63867 4.5,-4.5 8.63867,8.63867 8.63867,-8.63867 4.5,4.5 -8.63867,8.63867 11.54569,1.79035 c 2.88679,0 4.48556,-0.47198 4.48556,-2.15168 0,-11.26158 -9.12904,-20.39062 -20.39062,-20.39062 z" />
+      </g>
+    </g>
+  </g>
+</svg>

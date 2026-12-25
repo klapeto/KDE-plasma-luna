@@ -110,7 +110,10 @@ If anything goes wrong (like crashes) or you simply don't want it anymore do the
  - Emojis are removed from window titles. It causes crashes to Kwin. This a known QT [bug](https://bugreports.qt.io/browse/QTBUG-82311)
 
 # AI usage
-Parts of this repository were written with AI tools: the agent instructions and icon tooling under `instructions/`, plus `AGENTS.md` and `CLAUDE.md` (Claude Code, Claude Opus 5.5). No theme assets or icons are AI-generated so far.
+Parts of this repository were written with AI tools: the agent instructions and icon tooling under `instructions/`, plus `AGENTS.md` and `CLAUDE.md` (Claude Code, Claude Opus 5.5). The `status/user-*` status icons (online, away, busy, idle, invisible, offline, not-tracked), 112 `status/network-*` icons (mobile technology, locked, limited, off, Bluetooth and wired states), 69 `battery-*` icons (power profiles and UPS), 125 further status icons (input methods, updates, sync states, tray icons and others), the modified `network-mobile-0-edge` pair and the re-rendered `view-hidden` and `view-visible` were made with AI (Claude Code, Claude Opus 5.6 / claude-opus-5-6) from existing Luna artwork; all other icons and theme assets are human-made.
+
+> **Pending manual review:** the AI-made icons logged on 2026-12-25 (`user-*`, `view-hidden`/`view-visible`, `network-*`, `battery-*` and the other status icons) have only been checked by the AI agent and its scripts. The maintainer (klapeto) still needs to review them by hand and edit whatever needs editing.
+
 Every use of AI is listed in [AI-DISCLOSURE.md](AI-DISCLOSURE.md), and every AI-made or AI-modified icon is logged in [instructions/ai-icon-log.md](instructions/ai-icon-log.md).
 
 # Attributions
