@@ -94,7 +94,7 @@ Missing names per Breeze context:
 | D31 (done) | Vector nodes, paths and objects (2 of 2) | 36 | 82 |
 | D32 (done) | Alignment, distribution, snapping and transforms (1 of 2) | 36 | 82 |
 | D33 (done) | Alignment, distribution, snapping and transforms (2 of 2) | 35 | 96 |
-| D34 | Photo and image effects | 35 | 75 |
+| D34 (done) | Photo and image effects | 35 | 75 |
 | D35 | Kdenlive, timeline and keyframes | 31 | 67 |
 | D36 | KStars, maps, Step and Krusader | 48 | 104 |
 | D37 | Other actions (1 of 2) | 31 | 71 |
@@ -1545,41 +1545,41 @@ Missing names per Breeze context:
 
 ## D34: Photo and image effects
 
-- [ ] `actions/antivignetting` (`actions/24/antivignetting.svg`); aliases: antivignetting-symbolic
-- [ ] `actions/blur` (`actions/24/blur.svg`); aliases: blur-symbolic; **same-named SVG exists:** `icons-svg/actions/draw/blur.svg`
-- [ ] `actions/boost` (`actions/24/boost.svg`); aliases: boost-symbolic, retweet, retweet-symbolic
-- [ ] `actions/boost-boosted` (`actions/24/boost-boosted.svg`); aliases: boost-boosted-symbolic
-- [ ] `actions/color-picker-black` (`actions/32/color-picker-black.svg`); aliases: color-picker-black-symbolic; **same-named SVG exists:** `icons-svg/actions/draw/color-picker-black.svg`
-- [ ] `actions/colors-luma` (`actions/32/colors-luma.svg`); aliases: colors-luma-symbolic
-- [ ] `actions/depth16to8` (`actions/24/depth16to8.svg`); aliases: depth16to8-symbolic
-- [ ] `actions/depth8to16` (`actions/24/depth8to16.svg`); aliases: depth8to16-symbolic
-- [ ] `actions/embosstool` (`actions/24/embosstool.svg`); aliases: embosstool-symbolic
-- [ ] `actions/filmgrain` (`actions/24/filmgrain.svg`); aliases: filmgrain-symbolic
-- [ ] `actions/flash` (`actions/32/flash.svg`); aliases: flash-symbolic
-- [ ] `actions/hotpixels` (`actions/24/hotpixels.svg`); aliases: hotpixels-symbolic
-- [ ] `actions/lensautofix` (`actions/24/lensautofix.svg`); aliases: lensautofix-symbolic
-- [ ] `actions/lensdistortion` (`actions/24/lensdistortion.svg`); aliases: lensdistortion-symbolic
-- [ ] `actions/lighttable` (`actions/24/lighttable.svg`); aliases: lighttable-symbolic
-- [ ] `actions/linear` (`actions/24/linear.svg`); aliases: linear-symbolic
-- [ ] `actions/noisereduction` (`actions/24/noisereduction.svg`); aliases: noisereduction-symbolic
-- [ ] `actions/oilpaint` (`actions/24/oilpaint.svg`); aliases: oilpaint-symbolic
-- [ ] `actions/overexposure` (`actions/24/overexposure.svg`); aliases: overexposure-symbolic, step_object_Tracer, step_object_Tracer-symbolic
-- [ ] `actions/perspective` (`actions/24/perspective.svg`); aliases: perspective-symbolic
-- [ ] `actions/pixelart-trace` (`actions/16/pixelart-trace.svg`); aliases: pixelart-trace-symbolic
-- [ ] `actions/pixelate` (`actions/24/pixelate.svg`); aliases: pixelate-symbolic
-- [ ] `actions/preview-add-zone` (`actions/24/preview-add-zone.svg`); aliases: preview-add-zone-symbolic
-- [ ] `actions/preview-remove-all` (`actions/24/preview-remove-all.svg`); aliases: preview-remove-all-symbolic
-- [ ] `actions/preview-remove-zone` (`actions/24/preview-remove-zone.svg`); aliases: preview-remove-zone-symbolic
-- [ ] `actions/preview-render-off` (`actions/24/preview-render-off.svg`); aliases: preview-render-off-symbolic
-- [ ] `actions/preview-render-on` (`actions/24/preview-render-on.svg`); aliases: preview-render-on-symbolic
-- [ ] `actions/raindrop` (`actions/24/raindrop.svg`); aliases: raindrop-symbolic
-- [ ] `actions/redeyes` (`actions/24/redeyes.svg`); aliases: image-red-eye-symbolic, redeyes-symbolic
-- [ ] `actions/restoration` (`actions/24/restoration.svg`); aliases: restoration-symbolic
-- [ ] `actions/sharpenimage` (`actions/24/sharpenimage.svg`); aliases: sharpenimage-symbolic
-- [ ] `actions/smooth` (`actions/24/smooth.svg`); aliases: smooth-symbolic
-- [ ] `actions/texture` (`actions/24/texture.svg`); aliases: texture-symbolic
-- [ ] `actions/underexposure` (`actions/24/underexposure.svg`); aliases: underexposure-symbolic
-- [ ] `actions/whitebalance` (`actions/24/whitebalance.svg`); aliases: whitebalance-symbolic
+- [x] `actions/antivignetting` (`actions/24/antivignetting.svg`); aliases: antivignetting-symbolic
+- [x] `actions/blur` (`actions/24/blur.svg`); aliases: blur-symbolic; **same-named SVG exists:** `icons-svg/actions/draw/blur.svg`
+- [x] `actions/boost` (`actions/24/boost.svg`); aliases: boost-symbolic, retweet, retweet-symbolic
+- [x] `actions/boost-boosted` (`actions/24/boost-boosted.svg`); aliases: boost-boosted-symbolic
+- [x] `actions/color-picker-black` (`actions/32/color-picker-black.svg`); aliases: color-picker-black-symbolic; **same-named SVG exists:** `icons-svg/actions/draw/color-picker-black.svg`
+- [x] `actions/colors-luma` (`actions/32/colors-luma.svg`); aliases: colors-luma-symbolic
+- [x] `actions/depth16to8` (`actions/24/depth16to8.svg`); aliases: depth16to8-symbolic
+- [x] `actions/depth8to16` (`actions/24/depth8to16.svg`); aliases: depth8to16-symbolic
+- [x] `actions/embosstool` (`actions/24/embosstool.svg`); aliases: embosstool-symbolic
+- [x] `actions/filmgrain` (`actions/24/filmgrain.svg`); aliases: filmgrain-symbolic
+- [x] `actions/flash` (`actions/32/flash.svg`); aliases: flash-symbolic
+- [x] `actions/hotpixels` (`actions/24/hotpixels.svg`); aliases: hotpixels-symbolic
+- [x] `actions/lensautofix` (`actions/24/lensautofix.svg`); aliases: lensautofix-symbolic
+- [x] `actions/lensdistortion` (`actions/24/lensdistortion.svg`); aliases: lensdistortion-symbolic
+- [x] `actions/lighttable` (`actions/24/lighttable.svg`); aliases: lighttable-symbolic
+- [x] `actions/linear` (`actions/24/linear.svg`); aliases: linear-symbolic
+- [x] `actions/noisereduction` (`actions/24/noisereduction.svg`); aliases: noisereduction-symbolic
+- [x] `actions/oilpaint` (`actions/24/oilpaint.svg`); aliases: oilpaint-symbolic
+- [x] `actions/overexposure` (`actions/24/overexposure.svg`); aliases: overexposure-symbolic, step_object_Tracer, step_object_Tracer-symbolic
+- [x] `actions/perspective` (`actions/24/perspective.svg`); aliases: perspective-symbolic
+- [x] `actions/pixelart-trace` (`actions/16/pixelart-trace.svg`); aliases: pixelart-trace-symbolic
+- [x] `actions/pixelate` (`actions/24/pixelate.svg`); aliases: pixelate-symbolic
+- [x] `actions/preview-add-zone` (`actions/24/preview-add-zone.svg`); aliases: preview-add-zone-symbolic
+- [x] `actions/preview-remove-all` (`actions/24/preview-remove-all.svg`); aliases: preview-remove-all-symbolic
+- [x] `actions/preview-remove-zone` (`actions/24/preview-remove-zone.svg`); aliases: preview-remove-zone-symbolic
+- [x] `actions/preview-render-off` (`actions/24/preview-render-off.svg`); aliases: preview-render-off-symbolic
+- [x] `actions/preview-render-on` (`actions/24/preview-render-on.svg`); aliases: preview-render-on-symbolic
+- [x] `actions/raindrop` (`actions/24/raindrop.svg`); aliases: raindrop-symbolic
+- [x] `actions/redeyes` (`actions/24/redeyes.svg`); aliases: image-red-eye-symbolic, redeyes-symbolic
+- [x] `actions/restoration` (`actions/24/restoration.svg`); aliases: restoration-symbolic
+- [x] `actions/sharpenimage` (`actions/24/sharpenimage.svg`); aliases: sharpenimage-symbolic
+- [x] `actions/smooth` (`actions/24/smooth.svg`); aliases: smooth-symbolic
+- [x] `actions/texture` (`actions/24/texture.svg`); aliases: texture-symbolic
+- [x] `actions/underexposure` (`actions/24/underexposure.svg`); aliases: underexposure-symbolic
+- [x] `actions/whitebalance` (`actions/24/whitebalance.svg`); aliases: whitebalance-symbolic
 
 ## D35: Kdenlive, timeline and keyframes
 

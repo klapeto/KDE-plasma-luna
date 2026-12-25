@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="digits-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="digits">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <rect x="0.0" y="0.0" width="3.067" height="3.067" rx="0" style="fill:#cc0000;stroke:none;stroke-width:0" />
+   <rect x="3.067" y="0.0" width="3.067" height="3.067" rx="0" style="fill:#cc0000;stroke:none;stroke-width:0" />
+   <rect x="6.133" y="0.0" width="3.067" height="3.067" rx="0" style="fill:#cc0000;stroke:none;stroke-width:0" />
+   <rect x="0.0" y="3.067" width="3.067" height="3.067" rx="0" style="fill:#cc0000;stroke:none;stroke-width:0" />
+   <rect x="6.133" y="3.067" width="3.067" height="3.067" rx="0" style="fill:#cc0000;stroke:none;stroke-width:0" />
+   <rect x="0.0" y="6.133" width="3.067" height="3.067" rx="0" style="fill:#cc0000;stroke:none;stroke-width:0" />
+   <rect x="3.067" y="6.133" width="3.067" height="3.067" rx="0" style="fill:#cc0000;stroke:none;stroke-width:0" />
+   <rect x="6.133" y="6.133" width="3.067" height="3.067" rx="0" style="fill:#cc0000;stroke:none;stroke-width:0" />
+   <rect x="0.0" y="9.2" width="3.067" height="3.067" rx="0" style="fill:#cc0000;stroke:none;stroke-width:0" />
+   <rect x="6.133" y="9.2" width="3.067" height="3.067" rx="0" style="fill:#cc0000;stroke:none;stroke-width:0" />
+   <rect x="0.0" y="12.267" width="3.067" height="3.067" rx="0" style="fill:#cc0000;stroke:none;stroke-width:0" />
+   <rect x="3.067" y="12.267" width="3.067" height="3.067" rx="0" style="fill:#cc0000;stroke:none;stroke-width:0" />
+   <rect x="6.133" y="12.267" width="3.067" height="3.067" rx="0" style="fill:#cc0000;stroke:none;stroke-width:0" />
+   <rect x="30.667" y="30.667" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="27.6" y="33.734" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="30.667" y="33.734" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="30.667" y="36.8" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="30.667" y="39.867" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="30.667" y="42.934" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="36.8" y="30.667" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="39.867" y="30.667" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="42.934" y="30.667" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="36.8" y="33.734" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="36.8" y="36.8" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="39.867" y="36.8" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="42.934" y="36.8" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="36.8" y="39.867" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="42.934" y="39.867" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="36.8" y="42.934" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="39.867" y="42.934" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <rect x="42.934" y="42.934" width="3.067" height="3.067" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
+   <path d="M21.47 3.07 L36.80 3.07 L36.80 13.80 L42.93 13.80 L32.20 25.76 L21.47 13.80 L27.60 13.80 L27.60 12.27 L21.47 12.27 z" style="fill:url(#digits-g);stroke:#006600;stroke-width:2.280;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

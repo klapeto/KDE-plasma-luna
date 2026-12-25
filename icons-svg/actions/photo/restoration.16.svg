@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="torn-picture-u" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#4da6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e6f5ff;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="torn-picture-tl">
+   <path d="M-2.00 -1.00 L24.40 -1.00 L19.40 8.00 L25.40 16.00 L18.40 24.00 L24.40 32.00 L18.40 40.00 L22.40 47.00 L-2.00 47.00 z" />
+  </clipPath>
+  <clipPath id="torn-picture-tr">
+   <path d="M48.00 -1.00 L27.60 -1.00 L22.60 8.00 L28.60 16.00 L21.60 24.00 L27.60 32.00 L21.60 40.00 L25.60 47.00 L48.00 47.00 z" />
+  </clipPath>
+ </defs>
+ <g id="torn-picture">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <g transform="translate(23,23) scale(1.035) translate(-23,-23)">
+    <g clip-path="url(#torn-picture-tl)">
+     <g transform="rotate(-4 10 23)">
+      <rect x="3.133" y="4.6" width="41.334" height="36.8" rx="0" style="fill:url(#torn-picture-u);stroke:none;stroke-width:0" />
+      <circle cx="34.55" cy="14.17" r="4.048" style="fill:#ffee66;stroke:none;stroke-width:0" />
+      <path d="M3.13 28.89 L15.53 17.11 L24.63 26.68 L31.24 21.53 L44.47 32.57 V41.4 H3.13 z" style="fill:#339966;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M3.13 34.78 C15.53 28.89 32.07 38.46 44.47 33.3 V41.4 H3.13 z" style="fill:#66cc33;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+      <rect x="3.133" y="4.6" width="41.334" height="36.8" rx="0" style="fill:none;stroke:#335c80;stroke-width:3.036" />
+      <path d="M3.133 4.6 H44.467 V41.4 H3.133 z" style="fill:none;stroke:#335c80;stroke-width:3.036" />
+     </g>
+    </g>
+    <g clip-path="url(#torn-picture-tr)">
+     <g transform="rotate(4 36 23)">
+      <rect x="1.533" y="4.6" width="41.334" height="36.8" rx="0" style="fill:url(#torn-picture-u);stroke:none;stroke-width:0" />
+      <circle cx="32.95" cy="14.17" r="4.048" style="fill:#ffee66;stroke:none;stroke-width:0" />
+      <path d="M1.53 28.89 L13.93 17.11 L23.03 26.68 L29.64 21.53 L42.87 32.57 V41.4 H1.53 z" style="fill:#339966;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M1.53 34.78 C13.93 28.89 30.47 38.46 42.87 33.3 V41.4 H1.53 z" style="fill:#66cc33;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+      <rect x="1.533" y="4.6" width="41.334" height="36.8" rx="0" style="fill:none;stroke:#335c80;stroke-width:3.036" />
+      <path d="M1.533 4.6 H42.867 V41.4 H1.533 z" style="fill:none;stroke:#335c80;stroke-width:3.036" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

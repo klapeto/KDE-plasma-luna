@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="ruler-yl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="play-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="ruler">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <path d="M1.533 1.533 H44.467 V16.867 H1.533 z" style="fill:url(#ruler-yl);stroke:#996600;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M4.6 16.867 V7.667 M13.8 16.867 V12.267 M23.0 16.867 V7.667 M32.2 16.867 V12.267 M41.4 16.867 V7.667" style="fill:none;stroke:#664400;stroke-width:2.900;stroke-linejoin:round;stroke-linecap:butt" />
+  </g>
+ </g>
+ <g id="play">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <path d="M13 20.6 L37 32.8 L13 45 z" style="fill:url(#play-g);stroke:#006600;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>
