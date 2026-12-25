@@ -71,7 +71,7 @@ Missing names per Breeze context:
 | D08 (done) | Editing and inserting | 53 | 150 |
 | D09 (done) | Windows, session, system and notifications | 56 | 119 |
 | D10 (done) | Calendar, contacts and PIM | 39 | 119 |
-| D11 | File types (1 of 4) | 39 | 104 |
+| D11 (done) | File types (1 of 4) | 39 | 104 |
 | D12 | File types (2 of 4) | 39 | 54 |
 | D13 | File types (3 of 4) | 39 | 82 |
 | D14 | File types (4 of 4) | 36 | 93 |
@@ -602,45 +602,45 @@ Missing names per Breeze context:
 
 ## D11: File types (1 of 4)
 
-- [ ] `mimetypes/android-package-archive` (`mimetypes/64/android-package-archive.svg`); aliases: application-vnd.android.package-archive
-- [ ] `mimetypes/apple-vnd.apple.pkpasses` (`mimetypes/32/apple-vnd.apple.pkpasses.svg`)
-- [ ] `mimetypes/application-atom+xml` (`mimetypes/64/application-atom+xml.svg`); aliases: application-rss+xml, text-x-opml, text-x-opml+xml
-- [ ] `mimetypes/application-dicom` (`mimetypes/64/application-dicom.svg`)
-- [ ] `mimetypes/application-epub+zip` (`mimetypes/64/application-epub+zip.svg`); aliases: application-x-troff-man, audiobook, text-troff
-- [ ] `mimetypes/application-illustrator` (`mimetypes/64/application-illustrator.svg`)
-- [ ] `mimetypes/application-msonenote` (`mimetypes/64/application-msonenote.svg`)
-- [ ] `mimetypes/application-msoutlook` (`mimetypes/64/application-msoutlook.svg`)
-- [ ] `mimetypes/application-msword-template` (`mimetypes/64/application-msword-template.svg`); aliases: application-vnd.ms-word.template.macroenabled.12, application-wps-office.dot, application-wps-office.dotx
-- [ ] `mimetypes/application-ogg` (`mimetypes/64/application-ogg.svg`); aliases: audio-ogg, audio-x-flac+ogg, audio-x-speex+ogg, audio-x-vorbis+ogg
-- [ ] `mimetypes/application-pgp-encrypted` (`mimetypes/64/application-pgp-encrypted.svg`); aliases: encrypted
-- [ ] `mimetypes/application-toml` (`mimetypes/64/application-toml.svg`)
-- [ ] `mimetypes/application-vnd.android.app-bundle` (`mimetypes/64/application-vnd.android.app-bundle.svg`)
-- [ ] `mimetypes/application-vnd.apple.pkpass` (`mimetypes/64/application-vnd.apple.pkpass.svg`)
-- [ ] `mimetypes/application-vnd.apple.pkpasses` (`mimetypes/64/application-vnd.apple.pkpasses.svg`)
-- [ ] `mimetypes/application-vnd.flatpak.ref` (`mimetypes/64/application-vnd.flatpak.ref.svg`)
-- [ ] `mimetypes/application-vnd.ms-access` (`mimetypes/64/application-vnd.ms-access.svg`)
-- [ ] `mimetypes/application-vnd.ms-excel.addin.macroenabled.12` (`mimetypes/64/application-vnd.ms-excel.addin.macroenabled.12.svg`); aliases: application-vnd.ms-excel, application-vnd.ms-excel.sheet.binary.macroenabled.12, application-vnd.ms-excel.sheet.macroenabled.12, application-vnd.openxmlformats-officedocument.spreadsheetml.sheet, application-wps-office.xls, application-wps-office.xlsx
-- [ ] `mimetypes/application-vnd.ms-excel.template.macroenabled.12` (`mimetypes/64/application-vnd.ms-excel.template.macroenabled.12.svg`); aliases: application-wps-office.xlt, application-wps-office.xltx
-- [ ] `mimetypes/application-vnd.ms-infopath` (`mimetypes/64/application-vnd.ms-infopath.svg`)
-- [ ] `mimetypes/application-vnd.ms-powerpoint.addin.macroenabled.12` (`mimetypes/64/application-vnd.ms-powerpoint.addin.macroenabled.12.svg`); aliases: application-vnd.ms-powerpoint, application-vnd.ms-powerpoint.presentation.macroenabled.12, application-vnd.ms-powerpoint.slide.macroenabled.12, application-vnd.ms-powerpoint.slideshow.macroenabled.12, application-wps-office.ppt, application-wps-office.pptx
-- [ ] `mimetypes/application-vnd.ms-powerpoint.template.macroenabled.12` (`mimetypes/64/application-vnd.ms-powerpoint.template.macroenabled.12.svg`); aliases: application-wps-office.pot, application-wps-office.potx
-- [ ] `mimetypes/application-vnd.ms-publisher` (`mimetypes/64/application-vnd.ms-publisher.svg`); aliases: application-vnd.scribus, vnd.ms-publisher
-- [ ] `mimetypes/application-vnd.nokia.xml.qt.resource` (`mimetypes/64/application-vnd.nokia.xml.qt.resource.svg`)
-- [ ] `mimetypes/application-vnd.oasis.opendocument.chart` (`mimetypes/64/application-vnd.oasis.opendocument.chart.svg`)
-- [ ] `mimetypes/application-vnd.oasis.opendocument.formula` (`mimetypes/64/application-vnd.oasis.opendocument.formula.svg`); aliases: application-mathml+xml, application-vnd.stardivision.math, application-vnd.sun.xml.math, application-x-kformula, libreoffice-formula, libreoffice-oasis-formula
-- [ ] `mimetypes/application-vnd.oasis.opendocument.formula-template` (`mimetypes/64/application-vnd.oasis.opendocument.formula-template.svg`); aliases: application-vnd.oasis.opendocument.draw.template, application-vnd.oasis.opendocument.drawing.template, application-vnd.sun.xml.draw.template, libreoffice-drawing-template, libreoffice-oasis-drawing-template
-- [ ] `mimetypes/application-vnd.oasis.opendocument.presentation-template` (`mimetypes/64/application-vnd.oasis.opendocument.presentation-template.svg`); aliases: application-vnd.sun.xml.impress.template, libreoffice-oasis-presentation-template, libreoffice-presentation-template
-- [ ] `mimetypes/application-vnd.oasis.opendocument.spreadsheet-template` (`mimetypes/64/application-vnd.oasis.opendocument.spreadsheet-template.svg`); aliases: application-vnd.sun.xml.calc.template, application-x-siag, libreoffice-oasis-spreadsheet-template, libreoffice-spreadsheet-template
-- [ ] `mimetypes/application-vnd.oasis.opendocument.text-template` (`mimetypes/64/application-vnd.oasis.opendocument.text-template.svg`); aliases: application-vnd.sun.xml.writer.template, libreoffice-oasis-text-template, libreoffice-text-template
-- [ ] `mimetypes/application-vnd.oasis.opendocument.web-template` (`mimetypes/64/application-vnd.oasis.opendocument.web-template.svg`); aliases: libreoffice-oasis-web-template
-- [ ] `mimetypes/application-vnd.snap` (`mimetypes/64/application-vnd.snap.svg`)
-- [ ] `mimetypes/application-vnd.visio` (`mimetypes/64/application-vnd.visio.svg`)
-- [ ] `mimetypes/application-x-apple-diskimage` (`mimetypes/64/application-x-apple-diskimage.svg`); aliases: application-vnd.nintendo.snes.rom, application-x-gameboy-rom, application-x-gamecube-rom, application-x-gba-rom, application-x-n64-rom, application-x-nes-rom, application-x-nintendo-ds-rom
-- [ ] `mimetypes/application-x-ar` (`mimetypes/64/application-x-ar.svg`)
-- [ ] `mimetypes/application-x-audacity-project` (`mimetypes/64/application-x-audacity-project.svg`); aliases: application-x-audacity-project+sqlite3
-- [ ] `mimetypes/application-x-blender` (`mimetypes/64/application-x-blender.svg`)
-- [ ] `mimetypes/application-x-bzdvi` (`mimetypes/64/application-x-bzdvi.svg`); aliases: viewdvi
-- [ ] `mimetypes/application-x-cda` (`mimetypes/64/application-x-cda.svg`); aliases: text-xmcd
+- [x] `mimetypes/android-package-archive` (`mimetypes/64/android-package-archive.svg`); aliases: application-vnd.android.package-archive
+- [x] `mimetypes/apple-vnd.apple.pkpasses` (`mimetypes/32/apple-vnd.apple.pkpasses.svg`)
+- [x] `mimetypes/application-atom+xml` (`mimetypes/64/application-atom+xml.svg`); aliases: application-rss+xml, text-x-opml, text-x-opml+xml
+- [x] `mimetypes/application-dicom` (`mimetypes/64/application-dicom.svg`)
+- [x] `mimetypes/application-epub+zip` (`mimetypes/64/application-epub+zip.svg`); aliases: application-x-troff-man, audiobook, text-troff
+- [x] `mimetypes/application-illustrator` (`mimetypes/64/application-illustrator.svg`)
+- [x] `mimetypes/application-msonenote` (`mimetypes/64/application-msonenote.svg`)
+- [x] `mimetypes/application-msoutlook` (`mimetypes/64/application-msoutlook.svg`)
+- [x] `mimetypes/application-msword-template` (`mimetypes/64/application-msword-template.svg`); aliases: application-vnd.ms-word.template.macroenabled.12, application-wps-office.dot, application-wps-office.dotx
+- [x] `mimetypes/application-ogg` (`mimetypes/64/application-ogg.svg`); aliases: audio-ogg, audio-x-flac+ogg, audio-x-speex+ogg, audio-x-vorbis+ogg
+- [x] `mimetypes/application-pgp-encrypted` (`mimetypes/64/application-pgp-encrypted.svg`); aliases: encrypted
+- [x] `mimetypes/application-toml` (`mimetypes/64/application-toml.svg`)
+- [x] `mimetypes/application-vnd.android.app-bundle` (`mimetypes/64/application-vnd.android.app-bundle.svg`)
+- [x] `mimetypes/application-vnd.apple.pkpass` (`mimetypes/64/application-vnd.apple.pkpass.svg`)
+- [x] `mimetypes/application-vnd.apple.pkpasses` (`mimetypes/64/application-vnd.apple.pkpasses.svg`)
+- [x] `mimetypes/application-vnd.flatpak.ref` (`mimetypes/64/application-vnd.flatpak.ref.svg`)
+- [x] `mimetypes/application-vnd.ms-access` (`mimetypes/64/application-vnd.ms-access.svg`)
+- [x] `mimetypes/application-vnd.ms-excel.addin.macroenabled.12` (`mimetypes/64/application-vnd.ms-excel.addin.macroenabled.12.svg`); aliases: application-vnd.ms-excel, application-vnd.ms-excel.sheet.binary.macroenabled.12, application-vnd.ms-excel.sheet.macroenabled.12, application-vnd.openxmlformats-officedocument.spreadsheetml.sheet, application-wps-office.xls, application-wps-office.xlsx
+- [x] `mimetypes/application-vnd.ms-excel.template.macroenabled.12` (`mimetypes/64/application-vnd.ms-excel.template.macroenabled.12.svg`); aliases: application-wps-office.xlt, application-wps-office.xltx
+- [x] `mimetypes/application-vnd.ms-infopath` (`mimetypes/64/application-vnd.ms-infopath.svg`)
+- [x] `mimetypes/application-vnd.ms-powerpoint.addin.macroenabled.12` (`mimetypes/64/application-vnd.ms-powerpoint.addin.macroenabled.12.svg`); aliases: application-vnd.ms-powerpoint, application-vnd.ms-powerpoint.presentation.macroenabled.12, application-vnd.ms-powerpoint.slide.macroenabled.12, application-vnd.ms-powerpoint.slideshow.macroenabled.12, application-wps-office.ppt, application-wps-office.pptx
+- [x] `mimetypes/application-vnd.ms-powerpoint.template.macroenabled.12` (`mimetypes/64/application-vnd.ms-powerpoint.template.macroenabled.12.svg`); aliases: application-wps-office.pot, application-wps-office.potx
+- [x] `mimetypes/application-vnd.ms-publisher` (`mimetypes/64/application-vnd.ms-publisher.svg`); aliases: application-vnd.scribus, vnd.ms-publisher
+- [x] `mimetypes/application-vnd.nokia.xml.qt.resource` (`mimetypes/64/application-vnd.nokia.xml.qt.resource.svg`)
+- [x] `mimetypes/application-vnd.oasis.opendocument.chart` (`mimetypes/64/application-vnd.oasis.opendocument.chart.svg`)
+- [x] `mimetypes/application-vnd.oasis.opendocument.formula` (`mimetypes/64/application-vnd.oasis.opendocument.formula.svg`); aliases: application-mathml+xml, application-vnd.stardivision.math, application-vnd.sun.xml.math, application-x-kformula, libreoffice-formula, libreoffice-oasis-formula
+- [x] `mimetypes/application-vnd.oasis.opendocument.formula-template` (`mimetypes/64/application-vnd.oasis.opendocument.formula-template.svg`); aliases: application-vnd.oasis.opendocument.draw.template, application-vnd.oasis.opendocument.drawing.template, application-vnd.sun.xml.draw.template, libreoffice-drawing-template, libreoffice-oasis-drawing-template
+- [x] `mimetypes/application-vnd.oasis.opendocument.presentation-template` (`mimetypes/64/application-vnd.oasis.opendocument.presentation-template.svg`); aliases: application-vnd.sun.xml.impress.template, libreoffice-oasis-presentation-template, libreoffice-presentation-template
+- [x] `mimetypes/application-vnd.oasis.opendocument.spreadsheet-template` (`mimetypes/64/application-vnd.oasis.opendocument.spreadsheet-template.svg`); aliases: application-vnd.sun.xml.calc.template, application-x-siag, libreoffice-oasis-spreadsheet-template, libreoffice-spreadsheet-template
+- [x] `mimetypes/application-vnd.oasis.opendocument.text-template` (`mimetypes/64/application-vnd.oasis.opendocument.text-template.svg`); aliases: application-vnd.sun.xml.writer.template, libreoffice-oasis-text-template, libreoffice-text-template
+- [x] `mimetypes/application-vnd.oasis.opendocument.web-template` (`mimetypes/64/application-vnd.oasis.opendocument.web-template.svg`); aliases: libreoffice-oasis-web-template
+- [x] `mimetypes/application-vnd.snap` (`mimetypes/64/application-vnd.snap.svg`)
+- [x] `mimetypes/application-vnd.visio` (`mimetypes/64/application-vnd.visio.svg`)
+- [x] `mimetypes/application-x-apple-diskimage` (`mimetypes/64/application-x-apple-diskimage.svg`); aliases: application-vnd.nintendo.snes.rom, application-x-gameboy-rom, application-x-gamecube-rom, application-x-gba-rom, application-x-n64-rom, application-x-nes-rom, application-x-nintendo-ds-rom
+- [x] `mimetypes/application-x-ar` (`mimetypes/64/application-x-ar.svg`)
+- [x] `mimetypes/application-x-audacity-project` (`mimetypes/64/application-x-audacity-project.svg`); aliases: application-x-audacity-project+sqlite3
+- [x] `mimetypes/application-x-blender` (`mimetypes/64/application-x-blender.svg`)
+- [x] `mimetypes/application-x-bzdvi` (`mimetypes/64/application-x-bzdvi.svg`); aliases: viewdvi
+- [x] `mimetypes/application-x-cda` (`mimetypes/64/application-x-cda.svg`); aliases: text-xmcd
 
 ## D12: File types (2 of 4)
 
