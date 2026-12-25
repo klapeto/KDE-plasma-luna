@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b4d9ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="flow-arrow11-b" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#2da8ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="frame">
+  <rect x="1" y="1" width="36" height="44" style="fill:url(#a);stroke:#0066cc;stroke-width:1.8" />
+ </g>
+ <g id="lines">
+  <path d="M5 8 H33 M5 15 H33 M5 22 H27 M5 29 H33 M5 36 H33" style="fill:none;stroke:#000000;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
+ </g>
+ <g id="flow-arrow">
+  <g transform="translate(32.0000,33.6345) scale(0.28426,0.28426) translate(-50.7500,-53.0000)">
+   <path d="M4 12 H50 C74 12 84 26 84 48 V58 H98 L74 94 L50 58 H64 V48 C64 36 60 32 50 32 H4 z" style="fill:url(#flow-arrow11-b);stroke:#003399;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

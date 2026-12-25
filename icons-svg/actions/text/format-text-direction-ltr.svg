@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="b" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#2da8ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="pilcrow">
+  <path d="m 457.03125,-607.91016 v 733.88672 h -68.35938 v -733.88672 h -65.91796 v 733.88672 h -68.35938 v -392.08984 q -94.72656,-3.41797 -150.8789,-55.66406 -56.152349,-52.73438 -56.152349,-143.06641 0,-90.82031 55.175779,-140.13672 55.17578,-49.80469 156.73828,-49.80469 h 238.28125 v 35.64454 z" transform="matrix(0.048868,0,0,0.048868,-2.315,35.921)" style="fill:#000000;stroke:none" />
+ </g>
+ <g id="arrow">
+  <g transform="rotate(90 34.5 23)">
+   <path d="M34.5 12.5 L44.5 23.5 H38.5 V33.5 H30.5 V23.5 H24.5 z" style="fill:url(#b);stroke:#003399;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

@@ -67,7 +67,7 @@ Missing names per Breeze context:
 | D04 (done) | Navigation, pan and view controls (2 of 2) | 35 | 100 |
 | D05 (done) | Documents, folders, lists and tags | 47 | 116 |
 | D06 (done) | Media playback and audio | 53 | 139 |
-| D07 | Text formatting | 58 | 165 |
+| D07 (done) | Text formatting | 58 | 165 |
 | D08 | Editing and inserting | 53 | 150 |
 | D09 | Windows, session, system and notifications | 56 | 119 |
 | D10 | Calendar, contacts and PIM | 39 | 119 |
@@ -384,64 +384,64 @@ Missing names per Breeze context:
 
 ## D07: Text formatting
 
-- [ ] `actions/font-disable` (`actions/24/font-disable.svg`); aliases: font-disable-symbolic
-- [ ] `actions/font-enable` (`actions/24/font-enable.svg`); aliases: font-enable-symbolic
-- [ ] `actions/format-align-vertical-bottom` (`actions/24/format-align-vertical-bottom.svg`); aliases: format-align-vertical-bottom-symbolic
-- [ ] `actions/format-align-vertical-center` (`actions/24/format-align-vertical-center.svg`); aliases: format-align-vertical-center-symbolic
-- [ ] `actions/format-align-vertical-top` (`actions/24/format-align-vertical-top.svg`); aliases: format-align-vertical-top-symbolic
-- [ ] `actions/format-currency` (`actions/24/format-currency.svg`); aliases: format-currency-symbolic
-- [ ] `actions/format-font-size-less` (`actions/24/format-font-size-less.svg`); aliases: font-size-down, font-size-down-symbolic, format-font-size-less-symbolic
-- [ ] `actions/format-font-size-more` (`actions/24/format-font-size-more.svg`); aliases: font-size-up, font-size-up-symbolic, format-font-size-more-symbolic
-- [ ] `actions/format-indent-less` (`actions/24/format-indent-less.svg`); aliases: format-indent-less-symbolic, format-indent-more-rtl-symbolic, format-indent-more-symbolic-rtl
-- [ ] `actions/format-indent-more` (`actions/24/format-indent-more.svg`); aliases: format-indent-less-rtl-symbolic, format-indent-less-symbolic-rtl, format-indent-more-symbolic
-- [ ] `actions/format-justify-center` (`actions/24/format-justify-center.svg`); aliases: format-justify-center-symbolic
-- [ ] `actions/format-justify-fill` (`actions/24/format-justify-fill.svg`); aliases: format-justify-fill-symbolic
-- [ ] `actions/format-justify-left` (`actions/24/format-justify-left.svg`); aliases: format-justify-left-symbolic
-- [ ] `actions/format-justify-right` (`actions/24/format-justify-right.svg`); aliases: format-justify-right-symbolic
-- [ ] `actions/format-line-spacing-double` (`actions/24/format-line-spacing-double.svg`); aliases: format-line-spacing-double-symbolic, medskip, medskip-symbolic
-- [ ] `actions/format-line-spacing-normal` (`actions/24/format-line-spacing-normal.svg`); aliases: format-line-spacing-normal-symbolic, smallskip, smallskip-symbolic
-- [ ] `actions/format-list-ordered` (`actions/24/format-list-ordered.svg`); aliases: enumerate, enumerate-symbolic, format-list-ordered-symbolic, makeidx, makeidx-symbolic, media-standard-track-progression-amarok, media-standard-track-progression-amarok-symbolic
-- [ ] `actions/format-list-unordered` (`actions/24/format-list-unordered.svg`); aliases: format-list-unordered-symbolic
-- [ ] `actions/format-number-percent` (`actions/24/format-number-percent.svg`); aliases: format-number-percent-symbolic
-- [ ] `actions/format-precision-less` (`actions/24/format-precision-less.svg`); aliases: format-precision-less-symbolic
-- [ ] `actions/format-precision-more` (`actions/24/format-precision-more.svg`); aliases: format-precision-more-symbolic
-- [ ] `actions/format-text-blockquote` (`actions/24/format-text-blockquote.svg`); aliases: format-text-blockquote-symbolic
-- [ ] `actions/format-text-capitalize` (`actions/24/format-text-capitalize.svg`); aliases: format-text-capitalize-symbolic
-- [ ] `actions/format-text-color` (`actions/24/format-text-color.svg`); aliases: format-text-color-symbolic
-- [ ] `actions/format-text-direction-horizontal` (`actions/24/format-text-direction-horizontal.svg`); aliases: format-text-direction-horizontal-symbolic
-- [ ] `actions/format-text-direction-ltr` (`actions/24/format-text-direction-ltr.svg`); aliases: format-text-direction-ltr-symbolic, format-text-direction-symbolic
-- [ ] `actions/format-text-direction-rtl` (`actions/24/format-text-direction-rtl.svg`); aliases: format-text-direction-rtl-symbolic, format-text-direction-symbolic-rtl
-- [ ] `actions/format-text-direction-vertical` (`actions/24/format-text-direction-vertical.svg`); aliases: format-text-direction-vertical-symbolic
-- [ ] `actions/format-text-lowercase` (`actions/24/format-text-lowercase.svg`); aliases: format-text-lowercase-symbolic
-- [ ] `actions/format-text-strikethrough` (`actions/24/format-text-strikethrough.svg`); aliases: format-text-strikethrough-symbolic
-- [ ] `actions/format-text-subscript` (`actions/24/format-text-subscript.svg`); aliases: format-text-subscript-symbolic, gnumeric-subscript, gnumeric-subscript-symbolic
-- [ ] `actions/format-text-superscript` (`actions/24/format-text-superscript.svg`); aliases: format-text-superscript-symbolic, gnumeric-superscript, gnumeric-superscript-symbolic
-- [ ] `actions/format-text-symbol` (`actions/24/format-text-symbol.svg`); aliases: format-text-symbol-symbolic, labplot-format-text-symbol, labplot-format-text-symbol-symbolic, math0, math0-symbolic, math7, math7-symbolic, preview_math, preview_math-symbolic, wizard_math, wizard_math-symbolic
-- [ ] `actions/format-text-underline-squiggle` (`actions/24/format-text-underline-squiggle.svg`); aliases: format-text-underline-squiggle-symbolic
-- [ ] `actions/format-text-uppercase` (`actions/24/format-text-uppercase.svg`); aliases: format-text-uppercase-symbolic
-- [ ] `actions/gtk-select-font` (`actions/24/gtk-select-font.svg`); aliases: dialog-text-and-font, dialog-text-and-font-symbolic, font-face, font-face-symbolic, font-select-symbolic, gtk-select-font-symbolic
-- [ ] `actions/text-field` (`actions/24/text-field.svg`); aliases: text-field-frameless, text-field-frameless-symbolic, text-field-symbolic, tool-text, tool-text-symbolic, tool_text, tool_text-symbolic
-- [ ] `actions/text-field-framed` (`actions/24/text-field-framed.svg`); aliases: text-field-framed-symbolic
-- [ ] `actions/text-flow-into-frame` (`actions/24/text-flow-into-frame.svg`); aliases: text-flow-into-frame-symbolic
-- [ ] `actions/text-frame-link` (`actions/24/text-frame-link.svg`); aliases: text-frame-link-symbolic, tool_references, tool_references-symbolic
-- [ ] `actions/text-frame-unlink` (`actions/24/text-frame-unlink.svg`); aliases: text-frame-unlink-symbolic
-- [ ] `actions/text-put-on-path` (`actions/16/text-put-on-path.svg`); aliases: text-put-on-path-symbolic
-- [ ] `actions/text-remove-from-path` (`actions/16/text-remove-from-path.svg`); aliases: text-remove-from-path-symbolic
-- [ ] `actions/text-speak` (`actions/24/text-speak.svg`); aliases: text-speak-symbolic
-- [ ] `actions/text-unflow` (`actions/24/text-unflow.svg`); aliases: text-unflow-symbolic
-- [ ] `actions/text-unkern` (`actions/16/text-unkern.svg`); aliases: text-unkern-symbolic
-- [ ] `actions/text-wrap` (`actions/24/text-wrap.svg`); aliases: multirow, multirow-symbolic, text-wrap-symbolic
-- [ ] `actions/text_horz_kern` (`actions/24/text_horz_kern.svg`); aliases: text_horz_kern-symbolic
-- [ ] `actions/text_letter_spacing` (`actions/24/text_letter_spacing.svg`); aliases: text_letter_spacing-symbolic
-- [ ] `actions/text_line_spacing` (`actions/24/text_line_spacing.svg`); aliases: text_line_spacing-symbolic
-- [ ] `actions/text_remove_kerns` (`actions/24/text_remove_kerns.svg`); aliases: text_remove_kerns-symbolic
-- [ ] `actions/text_rotation` (`actions/24/text_rotation.svg`); aliases: text_rotation-symbolic
-- [ ] `actions/text_subscript` (`actions/24/text_subscript.svg`); aliases: text_subscript-symbolic
-- [ ] `actions/text_superscript` (`actions/24/text_superscript.svg`); aliases: text_superscript-symbolic
-- [ ] `actions/text_vert_kern` (`actions/24/text_vert_kern.svg`); aliases: text_vert_kern-symbolic
-- [ ] `actions/text_word_spacing` (`actions/24/text_word_spacing.svg`); aliases: text_word_spacing-symbolic
-- [ ] `actions/tools-check-spelling` (`actions/24/tools-check-spelling.svg`); aliases: tools-check-spelling-symbolic
-- [ ] `actions/typewriter` (`actions/24/typewriter.svg`); aliases: typewriter-symbolic
+- [x] `actions/font-disable` (`actions/24/font-disable.svg`); aliases: font-disable-symbolic
+- [x] `actions/font-enable` (`actions/24/font-enable.svg`); aliases: font-enable-symbolic
+- [x] `actions/format-align-vertical-bottom` (`actions/24/format-align-vertical-bottom.svg`); aliases: format-align-vertical-bottom-symbolic
+- [x] `actions/format-align-vertical-center` (`actions/24/format-align-vertical-center.svg`); aliases: format-align-vertical-center-symbolic
+- [x] `actions/format-align-vertical-top` (`actions/24/format-align-vertical-top.svg`); aliases: format-align-vertical-top-symbolic
+- [x] `actions/format-currency` (`actions/24/format-currency.svg`); aliases: format-currency-symbolic
+- [x] `actions/format-font-size-less` (`actions/24/format-font-size-less.svg`); aliases: font-size-down, font-size-down-symbolic, format-font-size-less-symbolic
+- [x] `actions/format-font-size-more` (`actions/24/format-font-size-more.svg`); aliases: font-size-up, font-size-up-symbolic, format-font-size-more-symbolic
+- [x] `actions/format-indent-less` (`actions/24/format-indent-less.svg`); aliases: format-indent-less-symbolic, format-indent-more-rtl-symbolic, format-indent-more-symbolic-rtl
+- [x] `actions/format-indent-more` (`actions/24/format-indent-more.svg`); aliases: format-indent-less-rtl-symbolic, format-indent-less-symbolic-rtl, format-indent-more-symbolic
+- [x] `actions/format-justify-center` (`actions/24/format-justify-center.svg`); aliases: format-justify-center-symbolic
+- [x] `actions/format-justify-fill` (`actions/24/format-justify-fill.svg`); aliases: format-justify-fill-symbolic
+- [x] `actions/format-justify-left` (`actions/24/format-justify-left.svg`); aliases: format-justify-left-symbolic
+- [x] `actions/format-justify-right` (`actions/24/format-justify-right.svg`); aliases: format-justify-right-symbolic
+- [x] `actions/format-line-spacing-double` (`actions/24/format-line-spacing-double.svg`); aliases: format-line-spacing-double-symbolic, medskip, medskip-symbolic
+- [x] `actions/format-line-spacing-normal` (`actions/24/format-line-spacing-normal.svg`); aliases: format-line-spacing-normal-symbolic, smallskip, smallskip-symbolic
+- [x] `actions/format-list-ordered` (`actions/24/format-list-ordered.svg`); aliases: enumerate, enumerate-symbolic, format-list-ordered-symbolic, makeidx, makeidx-symbolic, media-standard-track-progression-amarok, media-standard-track-progression-amarok-symbolic
+- [x] `actions/format-list-unordered` (`actions/24/format-list-unordered.svg`); aliases: format-list-unordered-symbolic
+- [x] `actions/format-number-percent` (`actions/24/format-number-percent.svg`); aliases: format-number-percent-symbolic
+- [x] `actions/format-precision-less` (`actions/24/format-precision-less.svg`); aliases: format-precision-less-symbolic
+- [x] `actions/format-precision-more` (`actions/24/format-precision-more.svg`); aliases: format-precision-more-symbolic
+- [x] `actions/format-text-blockquote` (`actions/24/format-text-blockquote.svg`); aliases: format-text-blockquote-symbolic
+- [x] `actions/format-text-capitalize` (`actions/24/format-text-capitalize.svg`); aliases: format-text-capitalize-symbolic
+- [x] `actions/format-text-color` (`actions/24/format-text-color.svg`); aliases: format-text-color-symbolic
+- [x] `actions/format-text-direction-horizontal` (`actions/24/format-text-direction-horizontal.svg`); aliases: format-text-direction-horizontal-symbolic
+- [x] `actions/format-text-direction-ltr` (`actions/24/format-text-direction-ltr.svg`); aliases: format-text-direction-ltr-symbolic, format-text-direction-symbolic
+- [x] `actions/format-text-direction-rtl` (`actions/24/format-text-direction-rtl.svg`); aliases: format-text-direction-rtl-symbolic, format-text-direction-symbolic-rtl
+- [x] `actions/format-text-direction-vertical` (`actions/24/format-text-direction-vertical.svg`); aliases: format-text-direction-vertical-symbolic
+- [x] `actions/format-text-lowercase` (`actions/24/format-text-lowercase.svg`); aliases: format-text-lowercase-symbolic
+- [x] `actions/format-text-strikethrough` (`actions/24/format-text-strikethrough.svg`); aliases: format-text-strikethrough-symbolic
+- [x] `actions/format-text-subscript` (`actions/24/format-text-subscript.svg`); aliases: format-text-subscript-symbolic, gnumeric-subscript, gnumeric-subscript-symbolic
+- [x] `actions/format-text-superscript` (`actions/24/format-text-superscript.svg`); aliases: format-text-superscript-symbolic, gnumeric-superscript, gnumeric-superscript-symbolic
+- [x] `actions/format-text-symbol` (`actions/24/format-text-symbol.svg`); aliases: format-text-symbol-symbolic, labplot-format-text-symbol, labplot-format-text-symbol-symbolic, math0, math0-symbolic, math7, math7-symbolic, preview_math, preview_math-symbolic, wizard_math, wizard_math-symbolic
+- [x] `actions/format-text-underline-squiggle` (`actions/24/format-text-underline-squiggle.svg`); aliases: format-text-underline-squiggle-symbolic
+- [x] `actions/format-text-uppercase` (`actions/24/format-text-uppercase.svg`); aliases: format-text-uppercase-symbolic
+- [x] `actions/gtk-select-font` (`actions/24/gtk-select-font.svg`); aliases: dialog-text-and-font, dialog-text-and-font-symbolic, font-face, font-face-symbolic, font-select-symbolic, gtk-select-font-symbolic
+- [x] `actions/text-field` (`actions/24/text-field.svg`); aliases: text-field-frameless, text-field-frameless-symbolic, text-field-symbolic, tool-text, tool-text-symbolic, tool_text, tool_text-symbolic
+- [x] `actions/text-field-framed` (`actions/24/text-field-framed.svg`); aliases: text-field-framed-symbolic
+- [x] `actions/text-flow-into-frame` (`actions/24/text-flow-into-frame.svg`); aliases: text-flow-into-frame-symbolic
+- [x] `actions/text-frame-link` (`actions/24/text-frame-link.svg`); aliases: text-frame-link-symbolic, tool_references, tool_references-symbolic
+- [x] `actions/text-frame-unlink` (`actions/24/text-frame-unlink.svg`); aliases: text-frame-unlink-symbolic
+- [x] `actions/text-put-on-path` (`actions/16/text-put-on-path.svg`); aliases: text-put-on-path-symbolic
+- [x] `actions/text-remove-from-path` (`actions/16/text-remove-from-path.svg`); aliases: text-remove-from-path-symbolic
+- [x] `actions/text-speak` (`actions/24/text-speak.svg`); aliases: text-speak-symbolic
+- [x] `actions/text-unflow` (`actions/24/text-unflow.svg`); aliases: text-unflow-symbolic
+- [x] `actions/text-unkern` (`actions/16/text-unkern.svg`); aliases: text-unkern-symbolic
+- [x] `actions/text-wrap` (`actions/24/text-wrap.svg`); aliases: multirow, multirow-symbolic, text-wrap-symbolic
+- [x] `actions/text_horz_kern` (`actions/24/text_horz_kern.svg`); aliases: text_horz_kern-symbolic
+- [x] `actions/text_letter_spacing` (`actions/24/text_letter_spacing.svg`); aliases: text_letter_spacing-symbolic
+- [x] `actions/text_line_spacing` (`actions/24/text_line_spacing.svg`); aliases: text_line_spacing-symbolic
+- [x] `actions/text_remove_kerns` (`actions/24/text_remove_kerns.svg`); aliases: text_remove_kerns-symbolic
+- [x] `actions/text_rotation` (`actions/24/text_rotation.svg`); aliases: text_rotation-symbolic
+- [x] `actions/text_subscript` (`actions/24/text_subscript.svg`); aliases: text_subscript-symbolic
+- [x] `actions/text_superscript` (`actions/24/text_superscript.svg`); aliases: text_superscript-symbolic
+- [x] `actions/text_vert_kern` (`actions/24/text_vert_kern.svg`); aliases: text_vert_kern-symbolic
+- [x] `actions/text_word_spacing` (`actions/24/text_word_spacing.svg`); aliases: text_word_spacing-symbolic
+- [x] `actions/tools-check-spelling` (`actions/24/tools-check-spelling.svg`); aliases: tools-check-spelling-symbolic
+- [x] `actions/typewriter` (`actions/24/typewriter.svg`); aliases: typewriter-symbolic
 
 ## D08: Editing and inserting
 
