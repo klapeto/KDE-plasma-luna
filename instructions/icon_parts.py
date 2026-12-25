@@ -56,6 +56,11 @@ BAKED_SHADOWS = {
     'actions/sort/queue': {'path2340'},
     'devices/peripherials': {'path2579', 'path177769'},
     'speedometer': {'path1058'},
+    'actions/network/connect': {'path2238'},
+    'actions/cut': {'path911'},
+    'actions/cut.16': {'path1238'},
+    'actions/graphs/labplot-xy-plot-two-axes': {'rect9057'},
+    'actions/localization/set-language': {'path1749', 'path1189'},
     'categories/education-': {'path1394'},
     'categories/education-language': {'path1394'},
 }

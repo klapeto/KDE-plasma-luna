@@ -72,7 +72,7 @@ Missing names per Breeze context:
 | D09 (done) | Windows, session, system and notifications | 56 | 119 |
 | D10 (done) | Calendar, contacts and PIM | 39 | 119 |
 | D11 (done) | File types (1 of 4) | 39 | 104 |
-| D12 | File types (2 of 4) | 39 | 54 |
+| D12 (done) | File types (2 of 4) | 39 | 54 |
 | D13 | File types (3 of 4) | 39 | 82 |
 | D14 | File types (4 of 4) | 36 | 93 |
 | D15 | Applications (1 of 4) | 42 | 67 |
@@ -644,45 +644,45 @@ Missing names per Breeze context:
 
 ## D12: File types (2 of 4)
 
-- [ ] `mimetypes/application-x-chm` (`mimetypes/64/application-x-chm.svg`)
-- [ ] `mimetypes/application-x-designer` (`mimetypes/64/application-x-designer.svg`)
-- [ ] `mimetypes/application-x-desktop` (`mimetypes/64/application-x-desktop.svg`)
-- [ ] `mimetypes/application-x-fictionbook+xml` (`mimetypes/64/application-x-fictionbook+xml.svg`); aliases: application-x-zip-compressed-fb2
-- [ ] `mimetypes/application-x-font-afm` (`mimetypes/64/application-x-font-afm.svg`)
-- [ ] `mimetypes/application-x-font-bdf` (`mimetypes/64/application-x-font-bdf.svg`); aliases: application-x-font-pcf, application-x-font-snf, application-x-font-ttx
-- [ ] `mimetypes/application-x-font-otf` (`mimetypes/64/application-x-font-otf.svg`); aliases: font-otf
-- [ ] `mimetypes/application-x-font-ttf` (`mimetypes/64/application-x-font-ttf.svg`); aliases: font-ttf, fonts-package
-- [ ] `mimetypes/application-x-font-type1` (`mimetypes/64/application-x-font-type1.svg`)
-- [ ] `mimetypes/application-x-gdscript` (`mimetypes/64/application-x-gdscript.svg`)
-- [ ] `mimetypes/application-x-gettext-translation` (`mimetypes/64/application-x-gettext-translation.svg`)
-- [ ] `mimetypes/application-x-godot-project` (`mimetypes/64/application-x-godot-project.svg`)
-- [ ] `mimetypes/application-x-godot-resource` (`mimetypes/64/application-x-godot-resource.svg`)
-- [ ] `mimetypes/application-x-godot-scene` (`mimetypes/64/application-x-godot-scene.svg`)
-- [ ] `mimetypes/application-x-godot-shader` (`mimetypes/64/application-x-godot-shader.svg`)
-- [ ] `mimetypes/application-x-gzpostscript` (`mimetypes/64/application-x-gzpostscript.svg`)
-- [ ] `mimetypes/application-x-java` (`mimetypes/64/application-x-java.svg`); aliases: application-x-java-applet, text-x-java, text-x-java-source
-- [ ] `mimetypes/application-x-java-archive` (`mimetypes/64/application-x-java-archive.svg`); aliases: application-x-jar
-- [ ] `mimetypes/application-x-kdenlive` (`mimetypes/64/application-x-kdenlive.svg`)
-- [ ] `mimetypes/application-x-kdenlivetitle` (`mimetypes/64/application-x-kdenlivetitle.svg`)
-- [ ] `mimetypes/application-x-kexi-connectiondata` (`mimetypes/64/application-x-kexi-connectiondata.svg`)
-- [ ] `mimetypes/application-x-kexiproject-shortcut` (`mimetypes/64/application-x-kexiproject-shortcut.svg`)
-- [ ] `mimetypes/application-x-kmymoney` (`mimetypes/64/application-x-kmymoney.svg`)
-- [ ] `mimetypes/application-x-kplato` (`mimetypes/64/application-x-kplato.svg`)
-- [ ] `mimetypes/application-x-krita` (`mimetypes/64/application-x-krita.svg`); aliases: image-x-krita
-- [ ] `mimetypes/application-x-kvtml` (`mimetypes/64/application-x-kvtml.svg`)
-- [ ] `mimetypes/application-x-labplot2` (`mimetypes/64/application-x-labplot2.svg`)
-- [ ] `mimetypes/application-x-lyx` (`mimetypes/64/application-x-lyx.svg`)
-- [ ] `mimetypes/application-x-lzop` (`mimetypes/64/application-x-lzop.svg`)
-- [ ] `mimetypes/application-x-m4` (`mimetypes/64/application-x-m4.svg`); aliases: text-x-makefile
-- [ ] `mimetypes/application-x-macbinary` (`mimetypes/64/application-x-macbinary.svg`); aliases: application-mac-binhex40
-- [ ] `mimetypes/application-x-marble` (`mimetypes/64/application-x-marble.svg`)
-- [ ] `mimetypes/application-x-openvpn-profile` (`mimetypes/64/application-x-openvpn-profile.svg`); aliases: application-x-cisco-vpn-settings
-- [ ] `mimetypes/application-x-partial-download` (`mimetypes/64/application-x-partial-download.svg`)
-- [ ] `mimetypes/application-x-php` (`mimetypes/64/application-x-php.svg`)
-- [ ] `mimetypes/application-x-plasma` (`mimetypes/64/application-x-plasma.svg`)
-- [ ] `mimetypes/application-x-python-bytecode` (`mimetypes/64/application-x-python-bytecode.svg`)
-- [ ] `mimetypes/application-x-rdata` (`mimetypes/64/application-x-rdata.svg`)
-- [ ] `mimetypes/application-x-root` (`mimetypes/64/application-x-root.svg`)
+- [x] `mimetypes/application-x-chm` (`mimetypes/64/application-x-chm.svg`)
+- [x] `mimetypes/application-x-designer` (`mimetypes/64/application-x-designer.svg`)
+- [x] `mimetypes/application-x-desktop` (`mimetypes/64/application-x-desktop.svg`)
+- [x] `mimetypes/application-x-fictionbook+xml` (`mimetypes/64/application-x-fictionbook+xml.svg`); aliases: application-x-zip-compressed-fb2
+- [x] `mimetypes/application-x-font-afm` (`mimetypes/64/application-x-font-afm.svg`)
+- [x] `mimetypes/application-x-font-bdf` (`mimetypes/64/application-x-font-bdf.svg`); aliases: application-x-font-pcf, application-x-font-snf, application-x-font-ttx
+- [x] `mimetypes/application-x-font-otf` (`mimetypes/64/application-x-font-otf.svg`); aliases: font-otf
+- [x] `mimetypes/application-x-font-ttf` (`mimetypes/64/application-x-font-ttf.svg`); aliases: font-ttf, fonts-package
+- [x] `mimetypes/application-x-font-type1` (`mimetypes/64/application-x-font-type1.svg`)
+- [x] `mimetypes/application-x-gdscript` (`mimetypes/64/application-x-gdscript.svg`)
+- [x] `mimetypes/application-x-gettext-translation` (`mimetypes/64/application-x-gettext-translation.svg`)
+- [x] `mimetypes/application-x-godot-project` (`mimetypes/64/application-x-godot-project.svg`)
+- [x] `mimetypes/application-x-godot-resource` (`mimetypes/64/application-x-godot-resource.svg`)
+- [x] `mimetypes/application-x-godot-scene` (`mimetypes/64/application-x-godot-scene.svg`)
+- [x] `mimetypes/application-x-godot-shader` (`mimetypes/64/application-x-godot-shader.svg`)
+- [x] `mimetypes/application-x-gzpostscript` (`mimetypes/64/application-x-gzpostscript.svg`)
+- [x] `mimetypes/application-x-java` (`mimetypes/64/application-x-java.svg`); aliases: application-x-java-applet, text-x-java, text-x-java-source
+- [x] `mimetypes/application-x-java-archive` (`mimetypes/64/application-x-java-archive.svg`); aliases: application-x-jar
+- [x] `mimetypes/application-x-kdenlive` (`mimetypes/64/application-x-kdenlive.svg`)
+- [x] `mimetypes/application-x-kdenlivetitle` (`mimetypes/64/application-x-kdenlivetitle.svg`)
+- [x] `mimetypes/application-x-kexi-connectiondata` (`mimetypes/64/application-x-kexi-connectiondata.svg`)
+- [x] `mimetypes/application-x-kexiproject-shortcut` (`mimetypes/64/application-x-kexiproject-shortcut.svg`)
+- [x] `mimetypes/application-x-kmymoney` (`mimetypes/64/application-x-kmymoney.svg`)
+- [x] `mimetypes/application-x-kplato` (`mimetypes/64/application-x-kplato.svg`)
+- [x] `mimetypes/application-x-krita` (`mimetypes/64/application-x-krita.svg`); aliases: image-x-krita
+- [x] `mimetypes/application-x-kvtml` (`mimetypes/64/application-x-kvtml.svg`)
+- [x] `mimetypes/application-x-labplot2` (`mimetypes/64/application-x-labplot2.svg`)
+- [x] `mimetypes/application-x-lyx` (`mimetypes/64/application-x-lyx.svg`)
+- [x] `mimetypes/application-x-lzop` (`mimetypes/64/application-x-lzop.svg`)
+- [x] `mimetypes/application-x-m4` (`mimetypes/64/application-x-m4.svg`); aliases: text-x-makefile
+- [x] `mimetypes/application-x-macbinary` (`mimetypes/64/application-x-macbinary.svg`); aliases: application-mac-binhex40
+- [x] `mimetypes/application-x-marble` (`mimetypes/64/application-x-marble.svg`)
+- [x] `mimetypes/application-x-openvpn-profile` (`mimetypes/64/application-x-openvpn-profile.svg`); aliases: application-x-cisco-vpn-settings
+- [x] `mimetypes/application-x-partial-download` (`mimetypes/64/application-x-partial-download.svg`)
+- [x] `mimetypes/application-x-php` (`mimetypes/64/application-x-php.svg`)
+- [x] `mimetypes/application-x-plasma` (`mimetypes/64/application-x-plasma.svg`)
+- [x] `mimetypes/application-x-python-bytecode` (`mimetypes/64/application-x-python-bytecode.svg`)
+- [x] `mimetypes/application-x-rdata` (`mimetypes/64/application-x-rdata.svg`)
+- [x] `mimetypes/application-x-root` (`mimetypes/64/application-x-root.svg`)
 
 ## D13: File types (3 of 4)
 
