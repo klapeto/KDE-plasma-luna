@@ -83,7 +83,7 @@ Missing names per Breeze context:
 | D20 (done) | Window effects | 41 | 43 |
 | D21 (done) | Certificates and barcodes | 11 | 24 |
 | D22 (done) | Finance | 52 | 116 |
-| D23 | Version control and debugging | 28 | 62 |
+| D23 (done) | Version control and debugging | 28 | 62 |
 | D24 | Flags, games and messaging | 29 | 72 |
 | D25 | Tables, cells and borders (1 of 2) | 35 | 94 |
 | D26 | Tables, cells and borders (2 of 2) | 34 | 70 |
@@ -1118,34 +1118,34 @@ Missing names per Breeze context:
 
 ## D23: Version control and debugging
 
-- [ ] `actions/debug-execute-from-cursor` (`actions/24/debug-execute-from-cursor.svg`); aliases: debug-execute-from-cursor-symbolic
-- [ ] `actions/debug-execute-to-cursor` (`actions/24/debug-execute-to-cursor.svg`); aliases: debug-execute-to-cursor-symbolic
-- [ ] `actions/debug-run` (`actions/24/debug-run.svg`); aliases: debug-run-symbolic
-- [ ] `actions/debug-run-cursor` (`actions/24/debug-run-cursor.svg`); aliases: debug-run-cursor-symbolic
-- [ ] `actions/debug-step-instruction` (`actions/24/debug-step-instruction.svg`); aliases: debug-step-instruction-symbolic
-- [ ] `actions/debug-step-into` (`actions/24/debug-step-into.svg`); aliases: debug-step-into-symbolic
-- [ ] `actions/debug-step-into-instruction` (`actions/24/debug-step-into-instruction.svg`); aliases: debug-step-into-instruction-symbolic
-- [ ] `actions/debug-step-out` (`actions/24/debug-step-out.svg`); aliases: debug-step-out-symbolic
-- [ ] `actions/debug-step-over` (`actions/24/debug-step-over.svg`); aliases: debug-step-over-symbolic
-- [ ] `actions/merge` (`actions/24/merge.svg`); aliases: merge-symbolic
-- [ ] `actions/split` (`actions/24/split.svg`); aliases: split-symbolic
-- [ ] `actions/state-fork` (`actions/24/state-fork.svg`); aliases: state-fork-symbolic
-- [ ] `actions/stateshape` (`actions/24/stateshape.svg`); aliases: stateshape-symbolic, statetool, statetool-symbolic
-- [ ] `actions/vcs-branch` (`actions/24/vcs-branch.svg`); aliases: vcs-branch-symbolic
-- [ ] `actions/vcs-branch-delete` (`actions/24/vcs-branch-delete.svg`); aliases: vcs-branch-delete-symbolic
-- [ ] `actions/vcs-commit` (`actions/24/vcs-commit.svg`); aliases: svn-commit, svn-commit-symbolic, vcs-commit-symbolic
-- [ ] `actions/vcs-commit-cvs-cervisia` (`actions/24/vcs-commit-cvs-cervisia.svg`); aliases: vcs-commit-cvs-cervisia-symbolic
-- [ ] `actions/vcs-diff` (`actions/24/vcs-diff.svg`); aliases: vcs-diff-symbolic
-- [ ] `actions/vcs-diff-cvs-cervisia` (`actions/24/vcs-diff-cvs-cervisia.svg`); aliases: vcs-diff-cvs-cervisia-symbolic
-- [ ] `actions/vcs-merge` (`actions/24/vcs-merge.svg`); aliases: vcs-merge-symbolic
-- [ ] `actions/vcs-merge-request` (`actions/24/vcs-merge-request.svg`); aliases: vcs-merge-request-symbolic
-- [ ] `actions/vcs-pull` (`actions/24/vcs-pull.svg`); aliases: svn-update, svn-update-symbolic, vcs-pull-symbolic
-- [ ] `actions/vcs-push` (`actions/24/vcs-push.svg`); aliases: vcs-push-symbolic
-- [ ] `actions/vcs-remove-cvs-cervisia` (`actions/24/vcs-remove-cvs-cervisia.svg`); aliases: vcs-remove-cvs-cervisia-symbolic
-- [ ] `actions/vcs-stash` (`actions/24/vcs-stash.svg`); aliases: vcs-stash-symbolic
-- [ ] `actions/vcs-stash-pop` (`actions/24/vcs-stash-pop.svg`); aliases: vcs-stash-pop-symbolic
-- [ ] `actions/vcs-status-cvs-cervisia` (`actions/24/vcs-status-cvs-cervisia.svg`); aliases: vcs-status-cvs-cervisia-symbolic
-- [ ] `actions/vcs-update-cvs-cervisia` (`actions/24/vcs-update-cvs-cervisia.svg`); aliases: vcs-update-cvs-cervisia-symbolic
+- [x] `actions/debug-execute-from-cursor` (`actions/24/debug-execute-from-cursor.svg`); aliases: debug-execute-from-cursor-symbolic
+- [x] `actions/debug-execute-to-cursor` (`actions/24/debug-execute-to-cursor.svg`); aliases: debug-execute-to-cursor-symbolic
+- [x] `actions/debug-run` (`actions/24/debug-run.svg`); aliases: debug-run-symbolic
+- [x] `actions/debug-run-cursor` (`actions/24/debug-run-cursor.svg`); aliases: debug-run-cursor-symbolic
+- [x] `actions/debug-step-instruction` (`actions/24/debug-step-instruction.svg`); aliases: debug-step-instruction-symbolic
+- [x] `actions/debug-step-into` (`actions/24/debug-step-into.svg`); aliases: debug-step-into-symbolic
+- [x] `actions/debug-step-into-instruction` (`actions/24/debug-step-into-instruction.svg`); aliases: debug-step-into-instruction-symbolic
+- [x] `actions/debug-step-out` (`actions/24/debug-step-out.svg`); aliases: debug-step-out-symbolic
+- [x] `actions/debug-step-over` (`actions/24/debug-step-over.svg`); aliases: debug-step-over-symbolic
+- [x] `actions/merge` (`actions/24/merge.svg`); aliases: merge-symbolic
+- [x] `actions/split` (`actions/24/split.svg`); aliases: split-symbolic
+- [x] `actions/state-fork` (`actions/24/state-fork.svg`); aliases: state-fork-symbolic
+- [x] `actions/stateshape` (`actions/24/stateshape.svg`); aliases: stateshape-symbolic, statetool, statetool-symbolic
+- [x] `actions/vcs-branch` (`actions/24/vcs-branch.svg`); aliases: vcs-branch-symbolic
+- [x] `actions/vcs-branch-delete` (`actions/24/vcs-branch-delete.svg`); aliases: vcs-branch-delete-symbolic
+- [x] `actions/vcs-commit` (`actions/24/vcs-commit.svg`); aliases: svn-commit, svn-commit-symbolic, vcs-commit-symbolic
+- [x] `actions/vcs-commit-cvs-cervisia` (`actions/24/vcs-commit-cvs-cervisia.svg`); aliases: vcs-commit-cvs-cervisia-symbolic
+- [x] `actions/vcs-diff` (`actions/24/vcs-diff.svg`); aliases: vcs-diff-symbolic
+- [x] `actions/vcs-diff-cvs-cervisia` (`actions/24/vcs-diff-cvs-cervisia.svg`); aliases: vcs-diff-cvs-cervisia-symbolic
+- [x] `actions/vcs-merge` (`actions/24/vcs-merge.svg`); aliases: vcs-merge-symbolic
+- [x] `actions/vcs-merge-request` (`actions/24/vcs-merge-request.svg`); aliases: vcs-merge-request-symbolic
+- [x] `actions/vcs-pull` (`actions/24/vcs-pull.svg`); aliases: svn-update, svn-update-symbolic, vcs-pull-symbolic
+- [x] `actions/vcs-push` (`actions/24/vcs-push.svg`); aliases: vcs-push-symbolic
+- [x] `actions/vcs-remove-cvs-cervisia` (`actions/24/vcs-remove-cvs-cervisia.svg`); aliases: vcs-remove-cvs-cervisia-symbolic
+- [x] `actions/vcs-stash` (`actions/24/vcs-stash.svg`); aliases: vcs-stash-symbolic
+- [x] `actions/vcs-stash-pop` (`actions/24/vcs-stash-pop.svg`); aliases: vcs-stash-pop-symbolic
+- [x] `actions/vcs-status-cvs-cervisia` (`actions/24/vcs-status-cvs-cervisia.svg`); aliases: vcs-status-cvs-cervisia-symbolic
+- [x] `actions/vcs-update-cvs-cervisia` (`actions/24/vcs-update-cvs-cervisia.svg`); aliases: vcs-update-cvs-cervisia-symbolic
 
 ## D24: Flags, games and messaging
 

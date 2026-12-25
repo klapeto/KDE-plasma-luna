@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="arrow-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="repository-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="arrow">
+  <g transform="rotate(180 23 18.3)">
+   <path d="M23 1.1500000000000021 L38.4 17.750000000000004 H29.8 V35.45 H16.2 V17.750000000000004 H7.6 z" style="fill:url(#arrow-g);stroke:#006600;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="repository">
+  <rect x="2.6" y="37.4" width="40.8" height="7.6" rx="1.6" style="fill:url(#repository-h);stroke:#003399;stroke-width:1.5" />
+ </g>
+</svg>

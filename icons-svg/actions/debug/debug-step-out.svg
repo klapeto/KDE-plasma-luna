@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="step2-linearGradient40991">
+   <stop stop-color="#5080e0" offset="0" id="step2-stop2" />
+   <stop stop-color="#305090" offset="1" id="step2-stop4" />
+  </linearGradient>
+  <linearGradient id="step2-linearGradient40993" x1="-25.432" x2="-20.932" y1="-9.1114" y2="-5.6114" gradientUnits="userSpaceOnUse" xlink:href="#step2-linearGradient40991" />
+  <linearGradient xlink:href="#step2-linearGradient40991" id="step2-linearGradient1036" gradientUnits="userSpaceOnUse" x1="-25.432" y1="-9.1114" x2="-20.932" y2="-5.6114" />
+  <linearGradient xlink:href="#step2-linearGradient40991" id="step2-linearGradient1038" gradientUnits="userSpaceOnUse" x1="-25.432" y1="-9.1114" x2="-20.932" y2="-5.6114" />
+  <linearGradient xlink:href="#step2-linearGradient40991" id="step2-linearGradient1040" gradientUnits="userSpaceOnUse" x1="-25.432" y1="-9.1114" x2="-20.932" y2="-5.6114" />
+  <linearGradient xlink:href="#step2-linearGradient40991" id="step2-linearGradient1042" gradientUnits="userSpaceOnUse" x1="-25.432" y1="-9.1114" x2="-20.932" y2="-5.6114" />
+ </defs>
+ <g id="step">
+  <g transform="translate(23.0000,23.0000) scale(0.19218,0.19218) translate(-136.3200,-106.8800)">
+   <g stroke="#000000" stroke-width="1px" id="step2-g20" transform="matrix(15.829,0,0,15.829,436.962,231.21858)" style="fill:none;stroke-linecap:round">
+    <path d="m -11.932,-9.6114 h -7" id="step2-path10" />
+    <path d="m -11.932,-1.6114 h -7" id="step2-path12" />
+    <path d="m -11.932,-7.6114 h -4" id="step2-path14" />
+    <path d="m -11.932,-5.6114 h -4" id="step2-path16" />
+    <path d="m -11.932,-3.6114 h -4" id="step2-path18" />
+   </g>
+   <g stroke="url(#step2-linearGradient40993)" stroke-width="1.2" id="step2-g30" style="fill:none;stroke:url(#step2-linearGradient40993);stroke-linecap:round" transform="matrix(15.829,0,0,-15.829,436.962,-63.169178)">
+    <path d="m -18.932,-6.6114 h -5 c -1.108,0 -2,-0.892 -2,-2 v -1 c 0,-1.108 0.892,-2 2,-2 h 5" stop-color="#000000" stroke-linejoin="round" id="step2-path22" style="stroke:url(#step2-linearGradient1036)" />
+    <g id="step2-g28" style="stroke:url(#step2-linearGradient1042)">
+     <path d="m -18.932,-6.6114 -3.5,-2" id="step2-path24" style="stroke:url(#step2-linearGradient1038)" />
+     <path d="m -18.932,-6.6114 -3.5,2" id="step2-path26" style="stroke:url(#step2-linearGradient1040)" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
