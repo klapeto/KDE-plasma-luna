@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="c" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffcc;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ffd633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e69900;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="coin">
+  <circle cx="23" cy="23" r="22.2" style="fill:url(#c);stroke:#996600;stroke-width:1.6" />
+  <circle cx="23" cy="23" r="18.6" style="fill:none;stroke:#cc8800;stroke-width:1.4" />
+  <path d="M7 17 A17 17 0 0 1 24 5.6" style="fill:none;stroke:#ffffff;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="symbol">
+  <path d="M 669.92187,-40.039062 Q 618.16406,-13.183594 562.01172,0.48828125 505.85937,14.160156 444.82422,14.160156 262.69531,14.160156 156.25,-87.402344 49.804687,-189.45312 49.804687,-363.76953 q 0,-174.80469 106.445313,-276.36719 106.44531,-102.05078 288.57422,-102.05078 61.03515,0 117.1875,13.67188 56.15234,13.67187 107.91015,40.52734 v 150.87891 q -52.24609,-35.64454 -103.02734,-52.2461 -50.78125,-16.60156 -106.93359,-16.60156 -100.58594,0 -158.20313,64.45312 -57.61719,64.45313 -57.61719,177.73438 0,112.79297 57.61719,177.24609 57.61719,64.45313 158.20313,64.45313 56.15234,0 106.93359,-16.60156 50.78125,-16.60157 103.02734,-52.2461 z" transform="matrix(0.014527,0,0,0.014527,6.876,28.288)" style="fill:#663300;stroke:none" />
+  <path d="M 91.796875,-729.00391 H 279.78516 v 277.83204 H 557.12891 V -729.00391 H 745.11719 V 0 H 557.12891 V -309.08203 H 279.78516 V 0 H 91.796875 Z" transform="matrix(0.014527,0,0,0.014527,17.538,28.288)" style="fill:#663300;stroke:none" />
+  <path d="M 91.796875,-729.00391 H 599.12109 v 142.08985 H 279.78516 v 135.74219 h 300.29296 v 142.08984 H 279.78516 V 0 H 91.796875 Z" transform="matrix(0.014527,0,0,0.014527,29.696,28.288)" style="fill:#663300;stroke:none" />
+ </g>
+</svg>

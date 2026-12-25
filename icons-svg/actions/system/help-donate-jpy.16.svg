@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="c" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffcc;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ffd633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e69900;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="coin">
+  <circle cx="7.5" cy="7.5" r="7.05" style="fill:url(#c);stroke:#996600;stroke-width:0.9" />
+ </g>
+ <g id="symbol">
+  <path d="M 663.08594,-203.125 H 440.91797 V 0 H 254.88281 V -203.125 H 33.203125 v -94.72656 H 254.88281 v -32.22656 l -23.92578,-41.99219 H 33.203125 v -93.75 H 175.78125 L 12.207031,-729.00391 H 207.03125 l 141.11328,225.09766 140.625,-225.09766 h 195.3125 l -164.0625,263.1836 h 143.06641 v 93.75 H 464.84375 l -23.92578,41.99219 v 32.22656 h 222.16797 z" transform="matrix(0.012205,0,0,0.012205,3.251,11.949)" style="fill:#663300;stroke:none" />
+ </g>
+</svg>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="beam1-m" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffee66;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:0.25" />
+  </linearGradient>
+  <radialGradient id="flashlight3-k" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#666666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a1a1a;stop-opacity:1" />
+  </radialGradient>
+  <linearGradient id="flashlight3-r" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ffcccc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff6666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="flashlight3-s" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#808080;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="beam">
+  <g transform="translate(36.5000,23.0000) scale(0.20213,0.20213) translate(-50.0000,-50.0000)">
+   <path d="M4 32 L96 4 V96 L4 68 z" style="fill:url(#beam1-m);stroke:#ffcc00;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="flashlight">
+  <g transform="translate(16.5000,23.0000) scale(0.39839,0.39839) translate(-43.9167,-50.0000)">
+   <path d="M4 38 H50 L66 26 H78 V74 H66 L50 62 H4 z" style="fill:url(#flashlight3-k);stroke:#1a1a1a;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M66 26 H78 V74 H66 z" style="fill:url(#flashlight3-s);stroke:#4d4d4d;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M8 43 H49 L64 32" style="fill:none;stroke:#ffffff;stroke-width:3;stroke-linejoin:round;stroke-linecap:round;stroke-opacity:.55" />
+   <rect x="26" y="33" width="14" height="8" rx="2" style="fill:url(#flashlight3-r);stroke:#990000;stroke-width:2" />
+   <ellipse cx="80" cy="50" rx="4" ry="23" style="fill:#e6f2ff;stroke:#4d4d4d;stroke-width:2.4" />
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="c" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffcc;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ffd633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e69900;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="coin">
+  <circle cx="7.5" cy="7.5" r="7.05" style="fill:url(#c);stroke:#996600;stroke-width:0.9" />
+ </g>
+ <g id="symbol">
+  <path d="M 57.128906,-546.875 H 534.17969 v 122.07031 L 246.09375,-125 H 534.17969 V 0 H 44.921875 V -122.07031 L 333.00781,-421.875 H 57.128906 Z" transform="matrix(0.009740,0,0,0.009740,2.547,11.200)" style="fill:#663300;stroke:none" />
+  <path d="M 97.167969,-759.76562 H 272.94922 v 244.6289 l 62.98828,-42.96875 54.19922,75.19531 -117.1875,80.07813 V 0 H 97.167969 v -312.98828 l -61.035157,41.99219 -54.199218,-75.19532 115.234375,-79.58984 z" transform="matrix(0.009740,0,0,0.009740,8.216,11.200)" style="fill:#663300;stroke:none" />
+ </g>
+</svg>

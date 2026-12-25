@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="checklist69-task-list26-p" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b4e2ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="plus71-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="plus71-stop853" />
+   <stop id="plus71-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="plus71-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.0727345,23.294554,-23.221695,-0.07250649,2207.3412,-2095.1581)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="plus71-radialGradient920" xlink:href="#plus71-linearGradient855" />
+ </defs>
+ <g id="checklist">
+  <g transform="translate(19.0000,20.6997) scale(1.51757,1.51757) translate(-33.4800,-32.3600)">
+   <g id="checklist69-task-list">
+    <g transform="translate(33.5000,32.3722) scale(0.28195,0.28195) translate(-50.0000,-50.0000)">
+     <path d="M8 4 H72 L92 24 V96 H8 z" style="fill:url(#checklist69-task-list26-p);stroke:#333399;stroke-width:4.5;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M72 4 V24 H92 z" style="fill:#74c0ff;stroke:#333399;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M42 33.0 H78" style="fill:none;stroke:#333366;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M18 26.0 h14 v14 h-14 z" style="fill:#ffffff;stroke:#003399;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M19 31.0 L25 38.0 L36 21.0" style="fill:none;stroke:#009900;stroke-width:6.5;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M42 56.8 H78" style="fill:none;stroke:#333366;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M18 49.8 h14 v14 h-14 z" style="fill:#ffffff;stroke:#003399;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M19 54.8 L25 61.8 L36 44.8" style="fill:none;stroke:#009900;stroke-width:6.5;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M42 80.7 H78" style="fill:none;stroke:#333366;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M18 73.7 h14 v14 h-14 z" style="fill:#ffffff;stroke:#003399;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="plus">
+  <g transform="translate(34.5000,34.5000) scale(0.57500,0.57500) translate(-24.0000,-24.0000)">
+   <g transform="translate(-91.93755,-88.636871)" id="plus71-layer1">
+    <path d="m 110.93755,93.636871 v 13.999999 h -14 v 10 h 14 v 14.00496 l 10,-0.005 v -14 l 14,4e-5 v -10 l -14,-4e-5 V 93.636871 Z" style="fill:url(#plus71-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:2;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="plus71-rect849" />
+   </g>
+  </g>
+ </g>
+</svg>

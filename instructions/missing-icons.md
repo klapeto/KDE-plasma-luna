@@ -69,7 +69,7 @@ Missing names per Breeze context:
 | D06 (done) | Media playback and audio | 53 | 139 |
 | D07 (done) | Text formatting | 58 | 165 |
 | D08 (done) | Editing and inserting | 53 | 150 |
-| D09 | Windows, session, system and notifications | 56 | 119 |
+| D09 (done) | Windows, session, system and notifications | 56 | 119 |
 | D10 | Calendar, contacts and PIM | 39 | 119 |
 | D11 | File types (1 of 4) | 39 | 104 |
 | D12 | File types (2 of 4) | 39 | 54 |
@@ -501,62 +501,62 @@ Missing names per Breeze context:
 
 ## D09: Windows, session, system and notifications
 
-- [ ] `actions/fingerprint` (`actions/24/fingerprint.svg`); aliases: fingerprint-symbolic
-- [ ] `actions/flashlight-off` (`actions/32/flashlight-off.svg`); aliases: flashlight-off-symbolic
-- [ ] `actions/flashlight-on` (`actions/32/flashlight-on.svg`); aliases: flashlight-on-symbolic
-- [ ] `actions/help-donate-brl` (`actions/16/help-donate-brl.svg`); aliases: help-donate-brl-symbolic
-- [ ] `actions/help-donate-chf` (`actions/16/help-donate-chf.svg`); aliases: help-donate-chf-symbolic
-- [ ] `actions/help-donate-eur` (`actions/16/help-donate-eur.svg`); aliases: help-donate-eur-symbolic
-- [ ] `actions/help-donate-gbp` (`actions/16/help-donate-gbp.svg`); aliases: help-donate-gbp-symbolic
-- [ ] `actions/help-donate-inr` (`actions/16/help-donate-inr.svg`); aliases: help-donate-inr-symbolic
-- [ ] `actions/help-donate-jpy` (`actions/16/help-donate-jpy.svg`); aliases: help-donate-cny, help-donate-cny-symbolic, help-donate-jpy-symbolic
-- [ ] `actions/help-donate-pln` (`actions/16/help-donate-pln.svg`); aliases: help-donate-pln-symbolic
-- [ ] `actions/help-donate-rub` (`actions/16/help-donate-rub.svg`); aliases: help-donate-rub-symbolic
-- [ ] `actions/help-donate-sek` (`actions/16/help-donate-sek.svg`); aliases: help-donate-sek-symbolic
-- [ ] `actions/help-donate-try` (`actions/16/help-donate-try.svg`); aliases: help-donate-try-symbolic
-- [ ] `actions/help-donate-uah` (`actions/16/help-donate-uah.svg`); aliases: help-donate-uah-symbolic
-- [ ] `actions/help-donate-usd` (`actions/16/help-donate-usd.svg`); aliases: help-donate-ars, help-donate-ars-symbolic, help-donate-aud, help-donate-aud-symbolic, help-donate-cad, help-donate-cad-symbolic, help-donate-mxn, help-donate-mxn-symbolic, help-donate-usd-symbolic
-- [ ] `actions/input-keyboard-virtual-hide` (`actions/24/input-keyboard-virtual-hide.svg`); aliases: input-keyboard-virtual-hide-symbolic
-- [ ] `actions/input-keyboard-virtual-show` (`actions/24/input-keyboard-virtual-show.svg`); aliases: input-keyboard-virtual-show-symbolic
-- [ ] `actions/input-mouse-click-left` (`actions/24/input-mouse-click-left.svg`); aliases: input-mouse-click-left-symbolic
-- [ ] `actions/input-mouse-click-middle` (`actions/24/input-mouse-click-middle.svg`); aliases: input-mouse-click-middle-symbolic
-- [ ] `actions/input-mouse-click-right` (`actions/24/input-mouse-click-right.svg`); aliases: input-mouse-click-right-symbolic
-- [ ] `actions/mobile-close-app` (`actions/12/mobile-close-app.svg`)
-- [ ] `actions/mobile-task-switcher` (`actions/12/mobile-task-switcher.svg`)
-- [ ] `actions/notification-empty` (`actions/24/notification-empty.svg`)
-- [ ] `actions/notification-progress-active` (`actions/24/notification-progress-active.svg`)
-- [ ] `actions/notification-progress-inactive` (`actions/24/notification-progress-inactive.svg`)
-- [ ] `actions/notifications-disabled` (`actions/24/notifications-disabled.svg`); aliases: notifications-disabled-symbolic
-- [ ] `actions/run-build-clean` (`actions/24/run-build-clean.svg`); aliases: run-build-clean-symbolic, run-clean, run-clean-symbolic
-- [ ] `actions/run-build-configure` (`actions/24/run-build-configure.svg`); aliases: run-build-configure-symbolic
-- [ ] `actions/run-build-file` (`actions/24/run-build-file.svg`); aliases: run-build-file-symbolic
-- [ ] `actions/run-build-install` (`actions/24/run-build-install.svg`); aliases: run-build-install-symbolic, run-install, run-install-symbolic
-- [ ] `actions/run-build-install-root` (`actions/24/run-build-install-root.svg`); aliases: run-build-install-root-symbolic
-- [ ] `actions/run-build-prune` (`actions/24/run-build-prune.svg`); aliases: run-build-prune-symbolic
-- [ ] `actions/show-background` (`actions/16/show-background.svg`)
-- [ ] `actions/show-offline` (`actions/24/show-offline.svg`); aliases: meeting-attending-tentative, meeting-attending-tentative-symbolic, show-offline-symbolic
-- [ ] `actions/system-log-out-rtl` (`actions/32/system-log-out-rtl.svg`); aliases: system-log-out-rtl-symbolic
-- [ ] `actions/system-reboot-update` (`actions/32/system-reboot-update.svg`); aliases: system-reboot-update-symbolic
-- [ ] `actions/system-shutdown-update` (`actions/32/system-shutdown-update.svg`); aliases: system-shutdown-update-symbolic
-- [ ] `actions/system-user-list` (`actions/32/system-user-list.svg`)
-- [ ] `actions/system-user-prompt` (`actions/32/system-user-prompt.svg`)
-- [ ] `actions/task-new` (`actions/24/task-new.svg`); aliases: task-new-symbolic, view-task-add, view-task-add-symbolic
-- [ ] `actions/transport-mode-flight` (`actions/24/transport-mode-flight.svg`)
-- [ ] `actions/user-group-delete` (`actions/24/user-group-delete.svg`); aliases: user-group-delete-symbolic
-- [ ] `actions/user-group-properties` (`actions/24/user-group-properties.svg`); aliases: user-group-properties-symbolic, user-properties, user-properties-symbolic
-- [ ] `actions/user-others` (`actions/24/user-others.svg`); aliases: user-others-symbolic
-- [ ] `actions/virtual-desktops` (`actions/24/virtual-desktops.svg`); aliases: virtual-desktops-symbolic
-- [ ] `actions/wallet-closed` (`actions/24/wallet-closed.svg`); aliases: wallet-closed-symbolic
-- [ ] `actions/wallet-open` (`actions/24/wallet-open.svg`); aliases: wallet-open-symbolic
-- [ ] `actions/widget-alternatives` (`actions/24/widget-alternatives.svg`); aliases: widget-alternatives-symbolic
-- [ ] `actions/window-focus` (`actions/24/window-focus.svg`)
-- [ ] `actions/window-list` (`actions/32/window-list.svg`)
-- [ ] `actions/window-minimize-pip` (`actions/24/window-minimize-pip.svg`)
-- [ ] `actions/window-next` (`actions/16/window-next.svg`); aliases: window-next-symbolic
-- [ ] `actions/window-previous` (`actions/16/window-previous.svg`); aliases: window-previous-symbolic
-- [ ] `actions/window-restore` (`actions/24/window-restore.svg`); aliases: window-restore-symbolic
-- [ ] `actions/window-restore-pip` (`actions/24/window-restore-pip.svg`)
-- [ ] `actions/window-unpin` (`actions/24/window-unpin.svg`); aliases: window-unpin-symbolic
+- [x] `actions/fingerprint` (`actions/24/fingerprint.svg`); aliases: fingerprint-symbolic
+- [x] `actions/flashlight-off` (`actions/32/flashlight-off.svg`); aliases: flashlight-off-symbolic
+- [x] `actions/flashlight-on` (`actions/32/flashlight-on.svg`); aliases: flashlight-on-symbolic
+- [x] `actions/help-donate-brl` (`actions/16/help-donate-brl.svg`); aliases: help-donate-brl-symbolic
+- [x] `actions/help-donate-chf` (`actions/16/help-donate-chf.svg`); aliases: help-donate-chf-symbolic
+- [x] `actions/help-donate-eur` (`actions/16/help-donate-eur.svg`); aliases: help-donate-eur-symbolic
+- [x] `actions/help-donate-gbp` (`actions/16/help-donate-gbp.svg`); aliases: help-donate-gbp-symbolic
+- [x] `actions/help-donate-inr` (`actions/16/help-donate-inr.svg`); aliases: help-donate-inr-symbolic
+- [x] `actions/help-donate-jpy` (`actions/16/help-donate-jpy.svg`); aliases: help-donate-cny, help-donate-cny-symbolic, help-donate-jpy-symbolic
+- [x] `actions/help-donate-pln` (`actions/16/help-donate-pln.svg`); aliases: help-donate-pln-symbolic
+- [x] `actions/help-donate-rub` (`actions/16/help-donate-rub.svg`); aliases: help-donate-rub-symbolic
+- [x] `actions/help-donate-sek` (`actions/16/help-donate-sek.svg`); aliases: help-donate-sek-symbolic
+- [x] `actions/help-donate-try` (`actions/16/help-donate-try.svg`); aliases: help-donate-try-symbolic
+- [x] `actions/help-donate-uah` (`actions/16/help-donate-uah.svg`); aliases: help-donate-uah-symbolic
+- [x] `actions/help-donate-usd` (`actions/16/help-donate-usd.svg`); aliases: help-donate-ars, help-donate-ars-symbolic, help-donate-aud, help-donate-aud-symbolic, help-donate-cad, help-donate-cad-symbolic, help-donate-mxn, help-donate-mxn-symbolic, help-donate-usd-symbolic
+- [x] `actions/input-keyboard-virtual-hide` (`actions/24/input-keyboard-virtual-hide.svg`); aliases: input-keyboard-virtual-hide-symbolic
+- [x] `actions/input-keyboard-virtual-show` (`actions/24/input-keyboard-virtual-show.svg`); aliases: input-keyboard-virtual-show-symbolic
+- [x] `actions/input-mouse-click-left` (`actions/24/input-mouse-click-left.svg`); aliases: input-mouse-click-left-symbolic
+- [x] `actions/input-mouse-click-middle` (`actions/24/input-mouse-click-middle.svg`); aliases: input-mouse-click-middle-symbolic
+- [x] `actions/input-mouse-click-right` (`actions/24/input-mouse-click-right.svg`); aliases: input-mouse-click-right-symbolic
+- [x] `actions/mobile-close-app` (`actions/12/mobile-close-app.svg`)
+- [x] `actions/mobile-task-switcher` (`actions/12/mobile-task-switcher.svg`)
+- [x] `actions/notification-empty` (`actions/24/notification-empty.svg`)
+- [x] `actions/notification-progress-active` (`actions/24/notification-progress-active.svg`)
+- [x] `actions/notification-progress-inactive` (`actions/24/notification-progress-inactive.svg`)
+- [x] `actions/notifications-disabled` (`actions/24/notifications-disabled.svg`); aliases: notifications-disabled-symbolic
+- [x] `actions/run-build-clean` (`actions/24/run-build-clean.svg`); aliases: run-build-clean-symbolic, run-clean, run-clean-symbolic
+- [x] `actions/run-build-configure` (`actions/24/run-build-configure.svg`); aliases: run-build-configure-symbolic
+- [x] `actions/run-build-file` (`actions/24/run-build-file.svg`); aliases: run-build-file-symbolic
+- [x] `actions/run-build-install` (`actions/24/run-build-install.svg`); aliases: run-build-install-symbolic, run-install, run-install-symbolic
+- [x] `actions/run-build-install-root` (`actions/24/run-build-install-root.svg`); aliases: run-build-install-root-symbolic
+- [x] `actions/run-build-prune` (`actions/24/run-build-prune.svg`); aliases: run-build-prune-symbolic
+- [x] `actions/show-background` (`actions/16/show-background.svg`)
+- [x] `actions/show-offline` (`actions/24/show-offline.svg`); aliases: meeting-attending-tentative, meeting-attending-tentative-symbolic, show-offline-symbolic
+- [x] `actions/system-log-out-rtl` (`actions/32/system-log-out-rtl.svg`); aliases: system-log-out-rtl-symbolic
+- [x] `actions/system-reboot-update` (`actions/32/system-reboot-update.svg`); aliases: system-reboot-update-symbolic
+- [x] `actions/system-shutdown-update` (`actions/32/system-shutdown-update.svg`); aliases: system-shutdown-update-symbolic
+- [x] `actions/system-user-list` (`actions/32/system-user-list.svg`)
+- [x] `actions/system-user-prompt` (`actions/32/system-user-prompt.svg`)
+- [x] `actions/task-new` (`actions/24/task-new.svg`); aliases: task-new-symbolic, view-task-add, view-task-add-symbolic
+- [x] `actions/transport-mode-flight` (`actions/24/transport-mode-flight.svg`)
+- [x] `actions/user-group-delete` (`actions/24/user-group-delete.svg`); aliases: user-group-delete-symbolic
+- [x] `actions/user-group-properties` (`actions/24/user-group-properties.svg`); aliases: user-group-properties-symbolic, user-properties, user-properties-symbolic
+- [x] `actions/user-others` (`actions/24/user-others.svg`); aliases: user-others-symbolic
+- [x] `actions/virtual-desktops` (`actions/24/virtual-desktops.svg`); aliases: virtual-desktops-symbolic
+- [x] `actions/wallet-closed` (`actions/24/wallet-closed.svg`); aliases: wallet-closed-symbolic
+- [x] `actions/wallet-open` (`actions/24/wallet-open.svg`); aliases: wallet-open-symbolic
+- [x] `actions/widget-alternatives` (`actions/24/widget-alternatives.svg`); aliases: widget-alternatives-symbolic
+- [x] `actions/window-focus` (`actions/24/window-focus.svg`)
+- [x] `actions/window-list` (`actions/32/window-list.svg`)
+- [x] `actions/window-minimize-pip` (`actions/24/window-minimize-pip.svg`)
+- [x] `actions/window-next` (`actions/16/window-next.svg`); aliases: window-next-symbolic
+- [x] `actions/window-previous` (`actions/16/window-previous.svg`); aliases: window-previous-symbolic
+- [x] `actions/window-restore` (`actions/24/window-restore.svg`); aliases: window-restore-symbolic
+- [x] `actions/window-restore-pip` (`actions/24/window-restore-pip.svg`)
+- [x] `actions/window-unpin` (`actions/24/window-unpin.svg`); aliases: window-unpin-symbolic
 
 ## D10: Calendar, contacts and PIM
 

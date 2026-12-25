@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="c" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffcc;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ffd633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e69900;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="coin">
+  <circle cx="7.5" cy="7.5" r="7.05" style="fill:url(#c);stroke:#996600;stroke-width:0.9" />
+ </g>
+ <g id="symbol">
+  <path d="M 83.984375,-759.76562 H 258.78906 v 413.57421 L 459.96094,-546.875 h 203.125 L 395.99609,-295.89844 684.08203,0 H 472.16797 L 258.78906,-228.02734 V 0 H 83.984375 Z" transform="matrix(0.009740,0,0,0.009740,1.465,11.200)" style="fill:#663300;stroke:none" />
+  <path d="m 490.23437,-397.94922 q -22.94921,-10.74219 -45.89843,-15.625 -22.46094,-5.37109 -45.41016,-5.37109 -67.38281,0 -104.00391,43.45703 -36.13281,42.96875 -36.13281,123.53516 V 0 H 83.984375 V -546.875 H 258.78906 v 89.84375 q 33.69141,-53.71094 77.14844,-78.125 43.94531,-24.90234 104.98047,-24.90234 8.78906,0 19.04297,0.97656 10.2539,0.48828 29.78515,2.92969 z" transform="matrix(0.009740,0,0,0.009740,7.942,11.200)" style="fill:#663300;stroke:none" />
+ </g>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="0.5" y2="1">
+   <stop offset="0" style="stop-color:#ffcc99;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#d98040;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#8a3d00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="wallet">
+  <rect x="0.45" y="1.4" width="13.4" height="12.2" rx="1.4" style="fill:url(#w);stroke:#4d1f00;stroke-width:0.9" />
+  <rect x="8.6" y="5.5" width="5.9" height="4" rx="1" style="fill:url(#w);stroke:#4d1f00;stroke-width:0.8" />
+  <circle cx="10.6" cy="7.5" r="0.9" style="fill:#ffee99;stroke:none;stroke-width:0" />
+ </g>
+</svg>
