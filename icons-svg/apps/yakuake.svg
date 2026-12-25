@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient xlink:href="#console31-linearGradient3813" id="console31-linearGradient1119" gradientUnits="userSpaceOnUse" x1="-94.346573" y1="5.1000004" x2="-94.346573" y2="1.814286" gradientTransform="matrix(0.76086958,0,0,0.76086958,-28.12511,70.119565)" />
+  <linearGradient id="console31-linearGradient3813">
+   <stop style="stop-color:#0093f9;stop-opacity:1" offset="0" id="console31-stop3809" />
+   <stop style="stop-color:#0067cd;stop-opacity:1" offset="0.5" id="console31-stop3815" />
+   <stop style="stop-color:#2e85db;stop-opacity:1" offset="1" id="console31-stop3811" />
+  </linearGradient>
+  <linearGradient xlink:href="#console31-linearGradient25317" id="console31-linearGradient1121" gradientUnits="userSpaceOnUse" x1="-93.932289" y1="36" x2="-93.932289" y2="5.5" gradientTransform="matrix(0.76086958,0,0,0.76086958,-28.12511,70.119565)" />
+  <linearGradient id="console31-linearGradient25317">
+   <stop style="stop-color:#2652a4;stop-opacity:1" offset="0" id="console31-stop25313" />
+   <stop style="stop-color:#0572d6;stop-opacity:1" offset="1" id="console31-stop25315" />
+  </linearGradient>
+  <linearGradient xlink:href="#console31-linearGradient120820" id="console31-linearGradient1123" gradientUnits="userSpaceOnUse" x1="-93.932289" y1="4.5" x2="-93.932289" y2="0.5" gradientTransform="matrix(0.76086958,0,0,0.76086958,-28.12511,70.119565)" />
+  <linearGradient id="console31-linearGradient120820">
+   <stop style="stop-color:#015baa;stop-opacity:1" offset="0" id="console31-stop120816" />
+   <stop style="stop-color:#0274d6;stop-opacity:1" offset="1" id="console31-stop120818" />
+  </linearGradient>
+  <linearGradient id="g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#808080;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="console">
+  <g transform="translate(23.0000,22.0000) scale(0.91304,0.91304) translate(-23.0000,-24.5200)">
+   <g id="console31-layer1" transform="translate(-12.567709)">
+    <g id="console31-g35036" style="stroke-width:5.26087;stroke-dasharray:none" transform="matrix(0.19008265,0,0,0.19008265,10.02207,-0.05060345)">
+     <g id="console31-g33631" transform="matrix(6.9099936,0,0,6.9099936,806.7491,-452.69268)" style="stroke-width:0.761342;stroke-dasharray:none">
+      <path style="fill:#050101;fill-opacity:1;stroke:none;stroke-width:0.761342;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -114.43229,74.5 v 23.408318 h 34.000002 L -80.410488,74.5 Z" id="console31-path3642-2" />
+      <path style="fill:url(#console31-linearGradient1119);fill-opacity:1;stroke:none;stroke-width:0.761342;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M -114.43229,75 V 71.641304 L -112.91055,70.5 h 31.576087 l 1.141304,1.141304 V 75" id="console31-path3338-0" />
+      <path style="color:#000000;fill:#c7dcde;stroke-width:0.761342;stroke-miterlimit:4;stroke-dasharray:none" d="m -114.41055,74.5 v 0.76087 h 34 V 74.5 Z" id="console31-path3439-9" />
+      <path style="fill:none;stroke:url(#console31-linearGradient1121);stroke-width:0.761342;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -114.43229,74.5 0,23.408318 h 34.260397 l 0,-23.220936" id="console31-path1183-3" />
+      <path style="fill:none;stroke:url(#console31-linearGradient1123);stroke-width:0.761342;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -80.171893,74.687382 -9.45e-4,-2.665643 c 0,-0.76087 -0.760869,-1.521739 -1.521739,-1.521739 h -31.215973 c -0.76087,0 -1.52174,0.760869 -1.52174,1.521739 v 2.665643" id="console31-path116814-6" />
+      <path id="console31-rect162598-0" style="fill:#e37046;fill-rule:evenodd;stroke-width:0.761342;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" d="m -83.932291,71.5 h 2 v 2 h -2 z" />
+      <path id="console31-rect162602-6" style="fill:#7cbcf8;fill-rule:evenodd;stroke-width:0.761342;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" d="m -86.932291,71.5 h 2 v 2 h -2 z" />
+      <path id="console31-rect162604-2" style="fill:#7cbcf8;fill-rule:evenodd;stroke-width:0.761342;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" d="m -89.932291,71.5 h 2.02174 l -0.02174,2 h -2.021739 z" />
+     </g>
+    </g>
+    <path id="console31-path26711" style="color:#000000;font-weight:bold;font-size:12.3044px;font-family:'Times New Roman';-inkscape-font-specification:'Microsoft Sans Serif';text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#fdf7f7;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none" d="m 22.623172,20.117683 c -1.332931,0 -2.440083,0.442786 -3.251204,1.316717 -0.80809,0.871105 -1.205844,2.051798 -1.205844,3.49673 0,1.444933 0.398129,2.627712 1.205844,3.502668 v 0.002 c 0.811262,0.869826 1.918557,1.308797 3.251204,1.308797 1.066044,0 1.974102,-0.271943 2.692837,-0.823691 0.724271,-0.556003 1.138519,-1.361951 1.229597,-2.354253 l 0.02376,-0.269282 h -1.740448 l -0.0198,0.225721 c -0.05282,0.574775 -0.263814,0.979011 -0.643513,1.273158 -0.383004,0.296708 -0.891199,0.453427 -1.556295,0.453427 -0.848712,0 -1.476218,-0.276656 -1.960234,-0.841513 -0.480519,-0.56077 -0.736568,-1.37436 -0.736568,-2.477013 0,-1.106509 0.256941,-1.920635 0.740532,-2.477014 h 0.002 c 0.487797,-0.564886 1.122572,-0.839532 1.980032,-0.839532 0.635627,0 1.134566,0.149102 1.528579,0.441545 v 0.002 c 0.396203,0.291386 0.601503,0.656219 0.64549,1.154355 l 0.0198,0.225723 h 1.744401 l -0.02772,-0.271263 c -0.09225,-0.906972 -0.522418,-1.664995 -1.261277,-2.219612 -0.73601,-0.552477 -1.634011,-0.82765 -2.661157,-0.82765 z m 5.183711,2.591856 v 1.730543 h 1.770141 v -0.249483 -1.48106 z m 0,5.154012 v 1.730542 h 1.770141 v -0.249481 -1.481061 z" />
+    <path style="color:#000000;fill:#fdf7f7;fill-opacity:1;stroke-width:1;stroke-dasharray:none" d="m 33.033037,21.225395 -1.580263,0.939635 4.229871,7.346927 1.580263,-0.939636 z" id="console31-path26507" />
+    <path style="color:#000000;fill:#fdf7f7;fill-opacity:1;stroke-width:1;stroke-dasharray:none" d="M 39.20656,28.479338 V 30 h 11.151514 v -1.520662 z" id="console31-path26622" />
+   </g>
+  </g>
+ </g>
+ <g id="roller">
+  <rect x="1" y="1.4" width="44" height="6" rx="2" style="fill:url(#s);stroke:#333340;stroke-width:1.4" />
+  <g transform="rotate(180 33 34)">
+   <path d="M33 24.0 L42 34.0 H37 V44.0 H29 V34.0 H24 z" style="fill:url(#g);stroke:#006600;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

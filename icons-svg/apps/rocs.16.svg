@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="i" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#a6a6b3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#4d4d59;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="gear-graph">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <path d="M30.84 25.97 L34.92 26.30 L34.92 29.70 L30.84 30.03 L29.90 33.23 L33.15 35.72 L31.31 38.57 L27.70 36.65 L25.18 38.83 L26.57 42.68 L23.48 44.09 L21.48 40.52 L18.19 41.00 L17.27 44.98 L13.91 44.50 L14.16 40.42 L11.13 39.04 L8.21 41.89 L5.64 39.67 L8.05 36.37 L6.25 33.57 L2.25 34.39 L1.29 31.14 L5.11 29.67 L5.11 26.33 L1.29 24.86 L2.25 21.61 L6.25 22.43 L8.05 19.63 L5.64 16.33 L8.21 14.11 L11.13 16.96 L14.16 15.58 L13.91 11.50 L17.27 11.02 L18.19 15.00 L21.48 15.48 L23.48 11.91 L26.57 13.32 L25.18 17.17 L27.70 19.35 L31.31 17.43 L33.15 20.28 L29.90 22.77 z" style="fill:url(#i);stroke:#333340;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="18" cy="28" r="7" style="fill:#ffffff;stroke:#333340;stroke-width:2.280" />
+   <path d="M24 18 L30 5 L41 11 L41 25 L31 32 L24 18 L41 11 M24 18 L41 25" style="fill:none;stroke:#262d33;stroke-width:2.182;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="24" cy="18" r="4.2" style="fill:url(#h);stroke:#003380;stroke-width:1.900" />
+   <circle cx="30" cy="5" r="4.2" style="fill:url(#g);stroke:#004d00;stroke-width:1.900" />
+   <circle cx="41" cy="11" r="4.2" style="fill:url(#h);stroke:#003380;stroke-width:1.900" />
+   <circle cx="41" cy="25" r="4.2" style="fill:url(#g);stroke:#004d00;stroke-width:1.900" />
+   <circle cx="31" cy="32" r="4.2" style="fill:url(#h);stroke:#003380;stroke-width:1.900" />
+  </g>
+ </g>
+</svg>

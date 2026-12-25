@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ccf2b3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#66bf40;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="r" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ffcccc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff6666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="map">
+  <rect x="1" y="1.4" width="44" height="43.4" rx="4" style="fill:url(#w);stroke:#2d6614;stroke-width:1.5" />
+  <path d="M1.8 30 C10 29 14 34 15 44.2 H5 C3 44.2 1.8 43 1.8 41 z" style="fill:#66b3ff;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M1.8 17 H44.2" style="fill:none;stroke:#cc8800;stroke-width:6.4;stroke-linejoin:round;stroke-linecap:round;stroke-linejoin:miter;stroke-linecap:butt" />
+  <path d="M1.8 17 H44.2" style="fill:none;stroke:#ffdd66;stroke-width:4;stroke-linejoin:round;stroke-linecap:round;stroke-linejoin:miter;stroke-linecap:butt" />
+  <path d="M15 41.2 L25.6 5" style="fill:none;stroke:#8c9999;stroke-width:5.8;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M15 41.2 L25.6 5" style="fill:none;stroke:#ffffff;stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M20 27 L42 36" style="fill:none;stroke:#ffffff;stroke-width:3;stroke-linejoin:round;stroke-linecap:round;stroke-linejoin:miter;stroke-linecap:butt" />
+ </g>
+ <g id="pin">
+  <path d="M33.4 43.6 C31 35 23.6 31 23.6 23.4 A9.8 9.8 0 0 1 43.2 23.4 C43.2 31 35.8 35 33.4 43.6 z" style="fill:url(#r);stroke:#800000;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="33.4" cy="23.4" r="3.8" style="fill:#ffffff;stroke:#800000;stroke-width:1" />
+ </g>
+</svg>

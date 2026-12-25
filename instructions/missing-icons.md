@@ -78,7 +78,7 @@ Missing names per Breeze context:
 | D15 (done) | Applications (1 of 4) | 42 | 67 |
 | D16 (done) | Applications (2 of 4) | 42 | 66 |
 | D17 (done) | Applications (3 of 4) | 42 | 78 |
-| D18 | Applications (4 of 4) | 41 | 58 |
+| D18 (done) | Applications (4 of 4) | 41 | 58 |
 | D19 | Plasma applets and user pictures | 56 | 59 |
 | D20 | Window effects | 41 | 43 |
 | D21 | Certificates and barcodes | 11 | 24 |
@@ -902,47 +902,47 @@ Missing names per Breeze context:
 
 ## D18: Applications (4 of 4)
 
-- [ ] `apps/parley` (`apps/48/parley.svg`)
-- [ ] `apps/phonon-gstreamer` (`apps/48/phonon-gstreamer.svg`)
-- [ ] `apps/photolayoutseditor` (`apps/48/photolayoutseditor.svg`)
-- [ ] `apps/planetkde` (`apps/48/planetkde.svg`)
-- [ ] `apps/plank` (`apps/48/plank.svg`)
-- [ ] `apps/planwork` (`apps/48/planwork.svg`); aliases: calligraplanwork, korgac, korgac-symbolic, kplato
-- [ ] `apps/plasma-browser-integration` (`apps/64/plasma-browser-integration.svg`); aliases: plasma-browser-integration-symbolic
-- [ ] `apps/plasma-media-center` (`apps/48/plasma-media-center.svg`)
-- [ ] `apps/plasma-nano` (`apps/48/plasma-nano.svg`)
-- [ ] `apps/plasmavault` (`apps/64/plasmavault.svg`); aliases: plasmavault-symbolic
-- [ ] `apps/preferences-desktop-font-installer` (`apps/48/preferences-desktop-font-installer.svg`)
-- [ ] `apps/puremaps` (`apps/48/puremaps.svg`)
-- [ ] `apps/quassel-symbolic` (`apps/32/quassel-symbolic.svg`)
-- [ ] `apps/qupzilla` (`apps/48/qupzilla.svg`)
-- [ ] `apps/rekonq` (`apps/48/rekonq.svg`)
-- [ ] `apps/rocs` (`apps/48/rocs.svg`)
-- [ ] `apps/sharedlib` (`apps/64/sharedlib.svg`)
-- [ ] `apps/sheets` (`apps/48/sheets.svg`); aliases: calligrasheets, kchart, kspread, actions/financial-report
-- [ ] `apps/showfoto` (`apps/48/showfoto.svg`)
-- [ ] `apps/skanpage` (`apps/48/skanpage.svg`)
-- [ ] `apps/skladnik` (`apps/48/skladnik.svg`)
-- [ ] `apps/skrooge` (`apps/48/skrooge.svg`); aliases: org.kde.skrooge, skrooge-initial
-- [ ] `apps/skrooge-black` (`apps/48/skrooge-black.svg`)
-- [ ] `apps/smb4k` (`apps/48/smb4k.svg`)
-- [ ] `apps/step` (`apps/48/step.svg`)
-- [ ] `apps/subtitlecomposer` (`apps/48/subtitlecomposer.svg`)
-- [ ] `apps/sweeper` (`apps/48/sweeper.svg`)
-- [ ] `apps/symboleditor` (`apps/48/symboleditor.svg`)
-- [ ] `apps/telepathy-kde` (`apps/48/telepathy-kde.svg`)
-- [ ] `apps/ubiquity-kde` (`apps/48/ubiquity-kde.svg`)
-- [ ] `apps/umbrello` (`apps/48/umbrello.svg`); aliases: org.kde.umbrello
-- [ ] `apps/usb-creator-kde` (`apps/48/usb-creator-kde.svg`)
-- [ ] `apps/utilities-energy-monitor` (`apps/48/utilities-energy-monitor.svg`)
-- [ ] `apps/virt-manager-symbolic` (`apps/24/virt-manager-symbolic.svg`)
-- [ ] `apps/vlc-symbolic` (`apps/24/vlc-symbolic.svg`)
-- [ ] `apps/vvave` (`apps/48/vvave.svg`); aliases: org.kde.vvave
-- [ ] `apps/wayland` (`apps/48/wayland.svg`)
-- [ ] `apps/wine-symbolic` (`apps/24/wine-symbolic.svg`)
-- [ ] `apps/words` (`apps/48/words.svg`); aliases: calligrawords, kword
-- [ ] `apps/yakuake` (`apps/48/yakuake.svg`); aliases: yakuake-symbolic
-- [ ] `apps/zanshin` (`apps/48/zanshin.svg`)
+- [x] `apps/parley` (`apps/48/parley.svg`)
+- [x] `apps/phonon-gstreamer` (`apps/48/phonon-gstreamer.svg`)
+- [x] `apps/photolayoutseditor` (`apps/48/photolayoutseditor.svg`)
+- [x] `apps/planetkde` (`apps/48/planetkde.svg`)
+- [x] `apps/plank` (`apps/48/plank.svg`)
+- [x] `apps/planwork` (`apps/48/planwork.svg`); aliases: calligraplanwork, korgac, korgac-symbolic, kplato
+- [x] `apps/plasma-browser-integration` (`apps/64/plasma-browser-integration.svg`); aliases: plasma-browser-integration-symbolic
+- [x] `apps/plasma-media-center` (`apps/48/plasma-media-center.svg`)
+- [x] `apps/plasma-nano` (`apps/48/plasma-nano.svg`)
+- [x] `apps/plasmavault` (`apps/64/plasmavault.svg`); aliases: plasmavault-symbolic
+- [x] `apps/preferences-desktop-font-installer` (`apps/48/preferences-desktop-font-installer.svg`)
+- [x] `apps/puremaps` (`apps/48/puremaps.svg`)
+- [x] `apps/quassel-symbolic` (`apps/32/quassel-symbolic.svg`)
+- [x] `apps/qupzilla` (`apps/48/qupzilla.svg`)
+- [x] `apps/rekonq` (`apps/48/rekonq.svg`)
+- [x] `apps/rocs` (`apps/48/rocs.svg`)
+- [x] `apps/sharedlib` (`apps/64/sharedlib.svg`)
+- [x] `apps/sheets` (`apps/48/sheets.svg`); aliases: calligrasheets, kchart, kspread, actions/financial-report
+- [x] `apps/showfoto` (`apps/48/showfoto.svg`)
+- [x] `apps/skanpage` (`apps/48/skanpage.svg`)
+- [x] `apps/skladnik` (`apps/48/skladnik.svg`)
+- [x] `apps/skrooge` (`apps/48/skrooge.svg`); aliases: org.kde.skrooge, skrooge-initial
+- [x] `apps/skrooge-black` (`apps/48/skrooge-black.svg`)
+- [x] `apps/smb4k` (`apps/48/smb4k.svg`)
+- [x] `apps/step` (`apps/48/step.svg`)
+- [x] `apps/subtitlecomposer` (`apps/48/subtitlecomposer.svg`)
+- [x] `apps/sweeper` (`apps/48/sweeper.svg`)
+- [x] `apps/symboleditor` (`apps/48/symboleditor.svg`)
+- [x] `apps/telepathy-kde` (`apps/48/telepathy-kde.svg`)
+- [x] `apps/ubiquity-kde` (`apps/48/ubiquity-kde.svg`)
+- [x] `apps/umbrello` (`apps/48/umbrello.svg`); aliases: org.kde.umbrello
+- [x] `apps/usb-creator-kde` (`apps/48/usb-creator-kde.svg`)
+- [x] `apps/utilities-energy-monitor` (`apps/48/utilities-energy-monitor.svg`)
+- [x] `apps/virt-manager-symbolic` (`apps/24/virt-manager-symbolic.svg`)
+- [x] `apps/vlc-symbolic` (`apps/24/vlc-symbolic.svg`)
+- [x] `apps/vvave` (`apps/48/vvave.svg`); aliases: org.kde.vvave
+- [x] `apps/wayland` (`apps/48/wayland.svg`)
+- [x] `apps/wine-symbolic` (`apps/24/wine-symbolic.svg`)
+- [x] `apps/words` (`apps/48/words.svg`); aliases: calligrawords, kword
+- [x] `apps/yakuake` (`apps/48/yakuake.svg`); aliases: yakuake-symbolic
+- [x] `apps/zanshin` (`apps/48/zanshin.svg`)
 
 ## D19: Plasma applets and user pictures
 

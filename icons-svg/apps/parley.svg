@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#b3dcff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a75d9;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="vocabulary-cards">
+  <g transform="rotate(-12 23 30)">
+   <rect x="5" y="7" width="33" height="26" rx="2" style="fill:#ffcc33;stroke:#805500;stroke-width:1.3" />
+  </g>
+  <g transform="rotate(-5 23 30)">
+   <rect x="5" y="8" width="36" height="27" rx="2" style="fill:#ffffff;stroke:#4d5966;stroke-width:1.3" />
+  </g>
+  <rect x="3" y="14" width="42.2" height="29" rx="2" style="fill:url(#w);stroke:#003380;stroke-width:1.5" />
+  <path d="m 425.29297,-460.9375 q 0,-78.125 -29.29688,-108.88672 -28.80859,-31.25 -102.05078,-31.25 h -38.57422 v 290.52735 h 40.52735 q 67.87109,0 98.63281,-34.17969 30.76172,-34.17969 30.76172,-116.21094 z m -169.92188,204.10156 v 208.007815 l 108.88672,13.183594 V 0 H 23.4375 v -35.644531 l 77.63672,-13.183594 V -606.44531 l -83.984376,-12.69531 v -35.64454 H 305.66406 q 139.16016,0 208.00781,46.875 68.84766,46.38672 68.84766,145.9961 0,205.07812 -239.25781,205.07812 z" transform="matrix(0.034515,0,0,0.034515,13.652,40.000)" style="fill:#ffffff;stroke:none" />
+ </g>
+</svg>

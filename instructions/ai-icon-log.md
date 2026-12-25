@@ -38,6 +38,25 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-25 — apps/* (batch D18 of missing-icons.md: 38 icons and aliases) — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D18", the eighteenth batch of `instructions/missing-icons.md` (Breeze names missing in Luna).
+- **Concept:** as in batches D15 to D17: one glossy object or emblem per application, Luna's own objects with a badge where they exist, simplified new drawings otherwise.
+- **Icons:** apps/parley, apps/phonon-gstreamer, apps/photolayoutseditor, apps/planetkde, apps/plank, apps/planwork, apps/plasma-browser-integration, apps/plasma-media-center, apps/plasma-nano, apps/plasmavault, apps/preferences-desktop-font-installer, apps/puremaps, apps/quassel-symbolic, apps/qupzilla, apps/rekonq, apps/rocs, apps/sharedlib, apps/sheets, apps/showfoto, apps/skladnik, apps/skrooge, apps/skrooge-black, apps/smb4k, apps/step, apps/subtitlecomposer, apps/sweeper, apps/symboleditor, apps/telepathy-kde, apps/ubiquity-kde, apps/umbrello, apps/usb-creator-kde, apps/utilities-energy-monitor, apps/vvave, apps/wayland, apps/wine-symbolic, apps/words, apps/yakuake, apps/zanshin
+- **Based on:** `actions/draw/pencil`, `actions/table`, `actions/unlock`, `apps/console`, `devices/hard-disk`, `devices/media-optical-data`, `devices/monitor`, `devices/usb-drive`, `mime/document`, `network/globe`, `places/folder-closed`, `places/folder-network`, `software`, with their 16 px variants where they exist. No existing master was edited. Letters are outlines of Liberation Serif Bold (SIL Open Font License) and DejaVu Sans Bold (Bitstream Vera licence), converted to paths with Inkscape. Newly drawn: vocabulary cards, loudspeaker, photo collage, gears, anchor, Gantt chart, Plasma mark, play disc, Nano mark, map and pin, ring, waves, graph, bars, aperture, gem, coins, Newton's cradle, subtitled film, recycling arrows, symbol tiles, balloon, arrows, UML boxes, energy disc, sound bars, W disc, wine glass, fountain pen, roller, water drop. From Breeze only the subjects were taken.
+- **SVG:** `icons-svg/apps/<icon>.svg` and `<icon>.16.svg` for each (76 files). The 16 px variants have heavier lines relative to their size and fewer details.
+- **PNGs:** the icons above (10 sizes each) · shadow navy · Krita 5.3.5 AppImage found in the maintainer's downloads folder, unpacked to a temporary directory by `batch-icons.py render`; `render-icon.sh` and `krita-shadow.py` were unchanged.
+- **Aliases:** apps/calligraplanwork.png -> planwork.png; apps/korgac.png -> planwork.png; apps/korgac-symbolic.png -> planwork.png; apps/kplato.png -> planwork.png; apps/plasma-browser-integration-symbolic.png -> plasma-browser-integration.png; apps/plasmavault-symbolic.png -> plasmavault.png; apps/calligrasheets.png -> sheets.png; apps/kchart.png -> sheets.png; apps/kspread.png -> sheets.png; actions/financial-report.png -> apps/sheets.png; apps/skanpage.png -> actions/document-scan.png; apps/org.kde.skrooge.png -> skrooge.png; apps/skrooge-initial.png -> skrooge.png; apps/org.kde.umbrello.png -> umbrello.png; apps/virt-manager-symbolic.png -> virt-manager.png; apps/vlc-symbolic.png -> vlc.png; apps/org.kde.vvave.png -> vvave.png; apps/calligrawords.png -> words.png; apps/kword.png -> words.png; apps/yakuake-symbolic.png -> yakuake.png
+- **Verification:** `check-icon.py --ai` on 76 SVGs: 0 errors. `--png` on all 58 names, aliases included: 0 errors. All icons were viewed together at 128, 32 and 16 px; review sheets were inspected for 10 (`parley`, `phonon-gstreamer`, `puremaps`, `quassel-symbolic`, `rekonq`, `rocs`, `step`, `sweeper`, `usb-creator-kde`, `words`):
+  - Silhouette: wine glass, gem, cradle, recycling arrows, gears and drop are readable as shapes; discs and tiles are told apart by their content.
+  - Look-alike: `skrooge` and `skrooge-black` differ in colour only, as in Breeze; `showfoto` is a lens like `digikam`; `ubiquity-kde` and `org.fedoraproject.AnacondaInstaller` share the hard disk.
+  - 16 px: readable in most. Weakest: `usb-creator-kde`, `step`, `umbrello`, `phonon-gstreamer`, `yakuake`.
+  - Colour: Luna blue, green, red, orange and yellow glossy gradients.
+  - Style: matches `apps/media-player` and the icons of batches D15 to D17.
+- **Deviations:** three names were not drawn but linked to Luna's icon for the same thing: `skanpage`, `virt-manager-symbolic`, `vlc-symbolic`. Breeze's symbolic icons `quassel-symbolic` and `wine-symbolic` are drawn in colour, like Luna's other symbolic names.
+- **Open issues:** manual review by the maintainer. Logos are free interpretations, not the projects' official artwork. The alias `actions/financial-report` shows the `sheets` icon, following Breeze.
+
 ### 2026-12-25 — apps/* (batch D17 of missing-icons.md: 39 icons and aliases) — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

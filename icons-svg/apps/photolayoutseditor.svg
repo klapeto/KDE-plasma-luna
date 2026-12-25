@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="u" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#4da6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e6f5ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="j" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffe680;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff9900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="r" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ffcccc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff6666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="k" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#666666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a1a1a;stop-opacity:1" />
+  </radialGradient>
+  <linearGradient id="h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="photo-collage">
+  <rect x="1" y="3" width="44" height="40" rx="2" style="fill:url(#k);stroke:#000000;stroke-width:1.5" />
+  <rect x="5" y="7" width="21.6" height="19.6" rx="0" style="fill:url(#u);stroke:none;stroke-width:0" />
+  <circle cx="21.42" cy="12.1" r="2.156" style="fill:#ffee66;stroke:none;stroke-width:0" />
+  <path d="M5.0 19.94 L11.48 13.66 L16.23 18.76 L19.69 16.02 L26.6 21.9 V26.6 H5.0 z" style="fill:#339966;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M5.0 23.07 C11.48 19.94 20.12 25.03 26.6 22.29 V26.6 H5.0 z" style="fill:#66cc33;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="5" y="7" width="21.6" height="19.6" rx="0" style="fill:none;stroke:#335c80;stroke-width:1.1199999999999999" />
+  <rect x="30" y="7" width="11" height="8.4" rx="0" style="fill:url(#r);stroke:#ffffff;stroke-width:1" />
+  <rect x="30" y="18.2" width="11" height="8.4" rx="0" style="fill:url(#g);stroke:#ffffff;stroke-width:1" />
+  <rect x="5" y="30" width="11" height="9" rx="0" style="fill:url(#j);stroke:#ffffff;stroke-width:1" />
+  <rect x="19.4" y="30" width="21.6" height="9" rx="0" style="fill:url(#h);stroke:#ffffff;stroke-width:1" />
+ </g>
+</svg>

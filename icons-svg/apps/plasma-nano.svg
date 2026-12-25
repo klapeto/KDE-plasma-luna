@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="j" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffe680;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff9900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="k" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#666666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a1a1a;stop-opacity:1" />
+  </radialGradient>
+  <linearGradient id="h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="nano-mark">
+  <path d="M23 1 L30.6 8.6 L15.8 23 L30.6 37.6 L23 45.2 L.8 23 z" style="fill:url(#k);stroke:#000000;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M37 7.6 L44.4 15 L37 22.4 L29.6 15 z" style="fill:url(#g);stroke:#004d00;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M37 23.6 L44.4 31 L37 38.4 L29.6 31 z" style="fill:url(#h);stroke:#003380;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M27.6 15.6 L35.0 23 L27.6 30.4 L20.200000000000003 23 z" style="fill:url(#j);stroke:#804d00;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

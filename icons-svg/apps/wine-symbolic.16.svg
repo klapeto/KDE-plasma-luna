@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b3d1f2;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="o" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#e6264d;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#730020;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="wine-glass">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <path d="M20.8 28 H25.2 V40 C25.6 41.4 33 41 34 44.8 H12 C13 41 20.4 41.4 20.8 40 z" style="fill:url(#w);stroke:#33475c;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M12.6 1.2 H33.4 C36.6 13 36 29 23 29 C10 29 9.4 13 12.6 1.2 z" style="fill:url(#w);stroke:#33475c;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M12.6 13 C18 10.6 27 15.6 33.4 13 C34 20 31.6 26.6 23 26.6 C14.4 26.6 12 20 12.6 13 z" style="fill:url(#o);stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M15.6 5 C14.8 9 14.8 11 15 14" style="fill:none;stroke:#ffffff;stroke-width:1.800;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

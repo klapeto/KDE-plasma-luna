@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#d99a4d;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#804d1a;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="o" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#b3bfcc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#4d5966;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="newton-cradle">
+  <path d="M5 38 V3.4 H41 V38" style="fill:none;stroke:#4d5966;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="1" y="37" width="44" height="8" rx="1.4" style="fill:url(#w);stroke:#4d2600;stroke-width:1.4" />
+  <path d="M14 4 V25 M21.4 4 V25 M28.8 4 V25 M34 4 L40 22" style="fill:none;stroke:#666f7a;stroke-width:1.0;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="14" cy="28" r="3.7" style="fill:url(#o);stroke:#26303a;stroke-width:1" />
+  <circle cx="21.4" cy="28" r="3.7" style="fill:url(#o);stroke:#26303a;stroke-width:1" />
+  <circle cx="28.8" cy="28" r="3.7" style="fill:url(#o);stroke:#26303a;stroke-width:1" />
+  <circle cx="40.8" cy="24.6" r="3.7" style="fill:url(#o);stroke:#26303a;stroke-width:1" />
+ </g>
+</svg>
