@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="drop-down-list-wt" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#dcdcd7;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="drop-down-list-xb" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#e1eafe;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#aec8f7;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="drop-down-list">
+  <rect x="0.9" y="18" width="40" height="27.2" rx="0" style="fill:#ffffff;stroke:#262659;stroke-width:1.5" />
+  <rect x="1.8" y="19" width="38.2" height="9" rx="0" style="fill:#316ac5;stroke:none;stroke-width:0" />
+  <path d="M5.6 23.5 H30" style="fill:none;stroke:#ffffff;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M5.6 33 H26" style="fill:none;stroke:#404d66;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M5.6 40 H32" style="fill:none;stroke:#404d66;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="0.9" y="1" width="44.2" height="17" rx="0" style="fill:#ffffff;stroke:#7f9db9;stroke-width:1.8" />
+  <path d="M5.6 9.5 H22" style="fill:none;stroke:#404d66;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="29" y="3" width="14" height="13" rx="1.6" style="fill:url(#drop-down-list-xb);stroke:#4d78cc;stroke-width:1.4" />
+  <path d="M31.0 6.9 L36.0 12.1 L41.0 6.9" style="fill:none;stroke:#26407a;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="spin-box-wt" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#dcdcd7;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="spin-box-xb" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#e1eafe;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#aec8f7;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="spin-box">
+  <rect x="0.9" y="8.4" width="44.2" height="29.2" rx="0" style="fill:#ffffff;stroke:#7f9db9;stroke-width:1.8" />
+  <path d="m 334.47266,-53.710937 113.76953,11.71875 V 0 H 80.078125 V -41.992187 L 193.35937,-53.710937 V -547.36328 l -112.792964,37.10937 v -41.5039 L 265.13672,-660.15625 h 69.33594 z" transform="matrix(0.024948,0,0,0.024948,2.002,31.074)" style="fill:#000000;stroke:none" />
+  <path d="m 461.91406,-330.07812 q 0,339.843745 -214.84375,339.843745 -103.51562,0 -156.249998,-86.914062 -52.734375,-86.914063 -52.734375,-252.929683 0,-162.59766 52.734375,-248.53516 52.734378,-86.42578 160.156248,-86.42578 103.51563,0 157.22656,85.44922 53.71094,84.96093 53.71094,249.51172 z m -143.0664,0 q 0,-152.34375 -17.08985,-218.75 -17.08984,-66.89454 -53.71094,-66.89454 -36.13281,0 -51.75781,64.45313 -15.13672,64.45312 -15.13672,221.19141 0,159.17968 15.625,225.09765 15.625,65.91797 51.26953,65.91797 36.13282,0 53.22266,-67.38281 17.57813,-67.8711 17.57813,-223.63281 z" transform="matrix(0.024948,0,0,0.024948,14.476,31.074)" style="fill:#000000;stroke:none" />
+  <rect x="28.6" y="10" width="14.8" height="12.4" rx="1.6" style="fill:url(#spin-box-xb);stroke:#4d78cc;stroke-width:1.4" />
+  <path d="M31.0 18.8 L36.0 13.6 L41.0 18.8" style="fill:none;stroke:#26407a;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="28.6" y="23.6" width="14.8" height="12.4" rx="1.6" style="fill:url(#spin-box-xb);stroke:#4d78cc;stroke-width:1.4" />
+  <path d="M31.0 27.2 L36.0 32.4 L41.0 27.2" style="fill:none;stroke:#26407a;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

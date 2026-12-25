@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="check-box-wt" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#dcdcd7;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="check-box-xb" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#e1eafe;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#aec8f7;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="check-box-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="check-box">
+  <rect x="1.5" y="1.5" width="43" height="43" rx="0" style="fill:url(#check-box-wt);stroke:#1c5180;stroke-width:3" />
+  <path d="M10.6 20 V30.4 L19 38.8 L36 21.8 V11.4 L19 28.4 z" style="fill:url(#check-box-g);stroke:#006600;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

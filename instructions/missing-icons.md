@@ -86,7 +86,7 @@ Missing names per Breeze context:
 | D23 (done) | Version control and debugging | 28 | 62 |
 | D24 (done) | Flags, games and messaging | 29 | 72 |
 | D25 (done) | Tables, cells and borders (1 of 2) | 35 | 94 |
-| D26 | Tables, cells and borders (2 of 2) | 34 | 70 |
+| D26 (done) | Tables, cells and borders (2 of 2) | 34 | 70 |
 | D27 | Charts and LabPlot | 50 | 109 |
 | D28 | Drawing tools and paint (1 of 2) | 37 | 124 |
 | D29 | Drawing tools and paint (2 of 2) | 37 | 95 |
@@ -1219,40 +1219,40 @@ Missing names per Breeze context:
 
 ## D26: Tables, cells and borders (2 of 2)
 
-- [ ] `actions/gnumeric-format-precision-decrease` (`actions/24/gnumeric-format-precision-decrease.svg`); aliases: gnumeric-format-precision-decrease-symbolic
-- [ ] `actions/gnumeric-format-precision-increase` (`actions/24/gnumeric-format-precision-increase.svg`); aliases: gnumeric-format-precision-increase-symbolic
-- [ ] `actions/gnumeric-format-thousand-separator` (`actions/24/gnumeric-format-thousand-separator.svg`); aliases: gnumeric-format-thousand-separator-symbolic
-- [ ] `actions/gnumeric-format-valign-bottom` (`actions/32/gnumeric-format-valign-bottom.svg`); aliases: gnumeric-format-valign-bottom-symbolic
-- [ ] `actions/gnumeric-format-valign-center` (`actions/32/gnumeric-format-valign-center.svg`); aliases: gnumeric-format-valign-center-symbolic
-- [ ] `actions/gnumeric-format-valign-distributed` (`actions/32/gnumeric-format-valign-distributed.svg`); aliases: gnumeric-format-valign-distributed-symbolic
-- [ ] `actions/gnumeric-format-valign-justify` (`actions/32/gnumeric-format-valign-justify.svg`); aliases: gnumeric-format-valign-justify-symbolic
-- [ ] `actions/gnumeric-format-valign-top` (`actions/32/gnumeric-format-valign-top.svg`); aliases: gnumeric-format-valign-top-symbolic
-- [ ] `actions/gnumeric-formulaguru` (`actions/24/gnumeric-formulaguru.svg`); aliases: gnumeric-formulaguru-symbolic, gnumeric-pagesetup-hf-cell, gnumeric-pagesetup-hf-cell-symbolic
-- [ ] `actions/gnumeric-link-external` (`actions/24/gnumeric-link-external.svg`); aliases: gnumeric-link-external-symbolic
-- [ ] `actions/gnumeric-link-internal` (`actions/24/gnumeric-link-internal.svg`); aliases: gnumeric-link-internal-symbolic
-- [ ] `actions/gnumeric-link-url` (`actions/24/gnumeric-link-url.svg`); aliases: gnumeric-link-url-symbolic
-- [ ] `actions/gnumeric-object-arrow` (`actions/24/gnumeric-object-arrow.svg`); aliases: gnumeric-object-arrow-symbolic
-- [ ] `actions/gnumeric-object-button` (`actions/24/gnumeric-object-button.svg`); aliases: gnumeric-object-button-symbolic
-- [ ] `actions/gnumeric-object-checkbox` (`actions/24/gnumeric-object-checkbox.svg`); aliases: gnumeric-object-checkbox-symbolic
-- [ ] `actions/gnumeric-object-combo` (`actions/24/gnumeric-object-combo.svg`); aliases: gnumeric-object-combo-symbolic
-- [ ] `actions/gnumeric-object-ellipse` (`actions/24/gnumeric-object-ellipse.svg`); aliases: gnumeric-object-ellipse-symbolic
-- [ ] `actions/gnumeric-object-list` (`actions/24/gnumeric-object-list.svg`); aliases: gnumeric-object-list-symbolic
-- [ ] `actions/gnumeric-object-rectangle` (`actions/24/gnumeric-object-rectangle.svg`); aliases: gnumeric-object-rectangle-symbolic
-- [ ] `actions/gnumeric-object-scrollbar` (`actions/24/gnumeric-object-scrollbar.svg`); aliases: gnumeric-object-scrollbar-symbolic
-- [ ] `actions/gnumeric-object-spinbutton` (`actions/24/gnumeric-object-spinbutton.svg`); aliases: gnumeric-object-spinbutton-symbolic
-- [ ] `actions/gnumeric-pagesetup-hf-page` (`actions/24/gnumeric-pagesetup-hf-page.svg`); aliases: gnumeric-pagesetup-hf-page-symbolic
-- [ ] `actions/gnumeric-pagesetup-hf-pages` (`actions/24/gnumeric-pagesetup-hf-pages.svg`); aliases: gnumeric-pagesetup-hf-pages-symbolic
-- [ ] `actions/gnumeric-pivottable` (`actions/16/gnumeric-pivottable.svg`); aliases: gnumeric-pivottable-symbolic
-- [ ] `actions/gnumeric-protection-no` (`actions/24/gnumeric-protection-no.svg`); aliases: gnumeric-protection-no-symbolic
-- [ ] `actions/gnumeric-protection-yes` (`actions/24/gnumeric-protection-yes.svg`); aliases: gnumeric-protection-yes-symbolic
-- [ ] `actions/gnumeric-row-size` (`actions/24/gnumeric-row-size.svg`); aliases: gnumeric-row-size-symbolic
-- [ ] `actions/mergecell` (`actions/16/mergecell.svg`); aliases: mergecell-symbolic
-- [ ] `actions/mergecell-horizontal` (`actions/16/mergecell-horizontal.svg`); aliases: mergecell-horizontal-symbolic
-- [ ] `actions/mergecell-vertical` (`actions/16/mergecell-vertical.svg`); aliases: mergecell-vertical-symbolic
-- [ ] `actions/primarykey_constraint` (`actions/24/primarykey_constraint.svg`); aliases: primarykey_constraint-symbolic
-- [ ] `actions/resizecol` (`actions/16/resizecol.svg`); aliases: resizecol-symbolic
-- [ ] `actions/resizerow` (`actions/16/resizerow.svg`); aliases: resizerow-symbolic
-- [ ] `actions/unique_constraint` (`actions/24/unique_constraint.svg`); aliases: unique_constraint-symbolic
+- [x] `actions/gnumeric-format-precision-decrease` (`actions/24/gnumeric-format-precision-decrease.svg`); aliases: gnumeric-format-precision-decrease-symbolic
+- [x] `actions/gnumeric-format-precision-increase` (`actions/24/gnumeric-format-precision-increase.svg`); aliases: gnumeric-format-precision-increase-symbolic
+- [x] `actions/gnumeric-format-thousand-separator` (`actions/24/gnumeric-format-thousand-separator.svg`); aliases: gnumeric-format-thousand-separator-symbolic
+- [x] `actions/gnumeric-format-valign-bottom` (`actions/32/gnumeric-format-valign-bottom.svg`); aliases: gnumeric-format-valign-bottom-symbolic
+- [x] `actions/gnumeric-format-valign-center` (`actions/32/gnumeric-format-valign-center.svg`); aliases: gnumeric-format-valign-center-symbolic
+- [x] `actions/gnumeric-format-valign-distributed` (`actions/32/gnumeric-format-valign-distributed.svg`); aliases: gnumeric-format-valign-distributed-symbolic
+- [x] `actions/gnumeric-format-valign-justify` (`actions/32/gnumeric-format-valign-justify.svg`); aliases: gnumeric-format-valign-justify-symbolic
+- [x] `actions/gnumeric-format-valign-top` (`actions/32/gnumeric-format-valign-top.svg`); aliases: gnumeric-format-valign-top-symbolic
+- [x] `actions/gnumeric-formulaguru` (`actions/24/gnumeric-formulaguru.svg`); aliases: gnumeric-formulaguru-symbolic, gnumeric-pagesetup-hf-cell, gnumeric-pagesetup-hf-cell-symbolic
+- [x] `actions/gnumeric-link-external` (`actions/24/gnumeric-link-external.svg`); aliases: gnumeric-link-external-symbolic
+- [x] `actions/gnumeric-link-internal` (`actions/24/gnumeric-link-internal.svg`); aliases: gnumeric-link-internal-symbolic
+- [x] `actions/gnumeric-link-url` (`actions/24/gnumeric-link-url.svg`); aliases: gnumeric-link-url-symbolic
+- [x] `actions/gnumeric-object-arrow` (`actions/24/gnumeric-object-arrow.svg`); aliases: gnumeric-object-arrow-symbolic
+- [x] `actions/gnumeric-object-button` (`actions/24/gnumeric-object-button.svg`); aliases: gnumeric-object-button-symbolic
+- [x] `actions/gnumeric-object-checkbox` (`actions/24/gnumeric-object-checkbox.svg`); aliases: gnumeric-object-checkbox-symbolic
+- [x] `actions/gnumeric-object-combo` (`actions/24/gnumeric-object-combo.svg`); aliases: gnumeric-object-combo-symbolic
+- [x] `actions/gnumeric-object-ellipse` (`actions/24/gnumeric-object-ellipse.svg`); aliases: gnumeric-object-ellipse-symbolic
+- [x] `actions/gnumeric-object-list` (`actions/24/gnumeric-object-list.svg`); aliases: gnumeric-object-list-symbolic
+- [x] `actions/gnumeric-object-rectangle` (`actions/24/gnumeric-object-rectangle.svg`); aliases: gnumeric-object-rectangle-symbolic
+- [x] `actions/gnumeric-object-scrollbar` (`actions/24/gnumeric-object-scrollbar.svg`); aliases: gnumeric-object-scrollbar-symbolic
+- [x] `actions/gnumeric-object-spinbutton` (`actions/24/gnumeric-object-spinbutton.svg`); aliases: gnumeric-object-spinbutton-symbolic
+- [x] `actions/gnumeric-pagesetup-hf-page` (`actions/24/gnumeric-pagesetup-hf-page.svg`); aliases: gnumeric-pagesetup-hf-page-symbolic
+- [x] `actions/gnumeric-pagesetup-hf-pages` (`actions/24/gnumeric-pagesetup-hf-pages.svg`); aliases: gnumeric-pagesetup-hf-pages-symbolic
+- [x] `actions/gnumeric-pivottable` (`actions/16/gnumeric-pivottable.svg`); aliases: gnumeric-pivottable-symbolic
+- [x] `actions/gnumeric-protection-no` (`actions/24/gnumeric-protection-no.svg`); aliases: gnumeric-protection-no-symbolic
+- [x] `actions/gnumeric-protection-yes` (`actions/24/gnumeric-protection-yes.svg`); aliases: gnumeric-protection-yes-symbolic
+- [x] `actions/gnumeric-row-size` (`actions/24/gnumeric-row-size.svg`); aliases: gnumeric-row-size-symbolic
+- [x] `actions/mergecell` (`actions/16/mergecell.svg`); aliases: mergecell-symbolic
+- [x] `actions/mergecell-horizontal` (`actions/16/mergecell-horizontal.svg`); aliases: mergecell-horizontal-symbolic
+- [x] `actions/mergecell-vertical` (`actions/16/mergecell-vertical.svg`); aliases: mergecell-vertical-symbolic
+- [x] `actions/primarykey_constraint` (`actions/24/primarykey_constraint.svg`); aliases: primarykey_constraint-symbolic
+- [x] `actions/resizecol` (`actions/16/resizecol.svg`); aliases: resizecol-symbolic
+- [x] `actions/resizerow` (`actions/16/resizerow.svg`); aliases: resizerow-symbolic
+- [x] `actions/unique_constraint` (`actions/24/unique_constraint.svg`); aliases: unique_constraint-symbolic
 
 ## D27: Charts and LabPlot
 

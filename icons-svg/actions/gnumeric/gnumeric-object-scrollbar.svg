@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="scroll-bar-wt" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#dcdcd7;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="scroll-bar-xb" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#e1eafe;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#aec8f7;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="scroll-bar">
+  <rect x="14.4" y="0.9" width="17.2" height="44.2" rx="0" style="fill:#eef1fa;stroke:#99aacc;stroke-width:1.4" />
+  <rect x="14.6" y="1.1" width="16.8" height="12.4" rx="1.6" style="fill:url(#scroll-bar-xb);stroke:#4d78cc;stroke-width:1.4" />
+  <path d="M18.0 9.9 L23.0 4.700000000000001 L28.0 9.9" style="fill:none;stroke:#26407a;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="14.6" y="32.5" width="16.8" height="12.4" rx="1.6" style="fill:url(#scroll-bar-xb);stroke:#4d78cc;stroke-width:1.4" />
+  <path d="M18.0 36.1 L23.0 41.300000000000004 L28.0 36.1" style="fill:none;stroke:#26407a;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="14.6" y="16" width="16.8" height="11.6" rx="1.6" style="fill:url(#scroll-bar-xb);stroke:#4d78cc;stroke-width:1.4" />
+  <path d="M19 20 H27 M19 23.6 H27" style="fill:none;stroke:#7a9be0;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>
