@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="minus-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#feed" /></g>
+  </mask>
+  <linearGradient id="feed37-f" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffb366;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff8000;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc5200;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="minus39-linearGradient855">
+   <stop id="minus39-stop853" offset="0" style="stop-color:#ff794b;stop-opacity:1" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="0.30000001" id="minus39-stop924" />
+   <stop id="minus39-stop851" offset="1" style="stop-color:#990000;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient xlink:href="#minus39-linearGradient855" id="minus39-radialGradient920" cx="94.334854" cy="90.472618" fx="94.334854" fy="90.472618" r="1.5875" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-9.0595913e-7,41.142916,-41.01426,0,3814.2181,-3782.7079)" />
+ </defs>
+ <g id="feed">
+  <g transform="translate(21.0000,21.0000) scale(0.91304,0.91304) translate(-23.0000,-23.0000)">
+   <g id="feed37-feed">
+    <g transform="scale(1)">
+     <rect x="0.9" y="0.9" width="44.2" height="44.2" rx="7" style="fill:url(#feed37-f);stroke:#993d00;stroke-width:1.8" />
+     <circle cx="12.6" cy="33.6" r="4.2" style="fill:#ffffff;stroke:none;stroke-width:0" />
+     <path d="M8.4 20.6 A17 17 0 0 1 25.6 37.8 M8.4 10 A27.6 27.6 0 0 1 36.2 37.8" style="fill:none;stroke:#ffffff;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="minus-shadow" mask="url(#minus-surface)">
+  <use xlink:href="#minus" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
+ <g id="minus">
+  <g transform="translate(33.0000,42.1000) scale(0.65000,0.65000) translate(-24.0000,-24.0000)">
+   <g id="minus39-layer1" transform="translate(-91.93755,-88.636871)">
+    <g transform="matrix(0.74497829,0,0,0.74497829,22.230598,22.560157)" id="minus39-g873" style="stroke-width:2.68464;stroke-dasharray:none">
+     <path d="m 100.28071,114.20026 v 13.42321 h 51.0082 v -13.42321 z" style="fill:url(#minus39-radialGradient920);fill-opacity:1;stroke:#990000;stroke-width:2.68464;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="minus39-rect849" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

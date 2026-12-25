@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="plus-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#feed" /></g>
+  </mask>
+  <linearGradient id="feed33-f" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffb366;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff8000;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc5200;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="plus35-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="plus35-stop853" />
+   <stop id="plus35-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="plus35-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.0727345,23.294554,-23.221695,-0.07250649,2207.3412,-2095.1581)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="plus35-radialGradient920" xlink:href="#plus35-linearGradient855" />
+ </defs>
+ <g id="feed">
+  <g transform="translate(21.0000,21.0000) scale(0.91304,0.91304) translate(-23.0000,-23.0000)">
+   <g id="feed33-feed">
+    <g transform="scale(1)">
+     <rect x="0.9" y="0.9" width="44.2" height="44.2" rx="7" style="fill:url(#feed33-f);stroke:#993d00;stroke-width:1.8" />
+     <circle cx="12.6" cy="33.6" r="4.2" style="fill:#ffffff;stroke:none;stroke-width:0" />
+     <path d="M8.4 20.6 A17 17 0 0 1 25.6 37.8 M8.4 10 A27.6 27.6 0 0 1 36.2 37.8" style="fill:none;stroke:#ffffff;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="plus-shadow" mask="url(#plus-surface)">
+  <use xlink:href="#plus" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
+ <g id="plus">
+  <g transform="translate(34.0000,34.0000) scale(0.60000,0.60000) translate(-24.0000,-24.0000)">
+   <g transform="translate(-91.93755,-88.636871)" id="plus35-layer1">
+    <path d="m 110.93755,93.636871 v 13.999999 h -14 v 10 h 14 v 14.00496 l 10,-0.005 v -14 l 14,4e-5 v -10 l -14,-4e-5 V 93.636871 Z" style="fill:url(#plus35-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:2;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="plus35-rect849" />
+   </g>
+  </g>
+ </g>
+</svg>

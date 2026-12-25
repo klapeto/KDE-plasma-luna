@@ -96,7 +96,7 @@ Missing names per Breeze context:
 | D33 (done) | Alignment, distribution, snapping and transforms (2 of 2) | 35 | 96 |
 | D34 (done) | Photo and image effects | 35 | 75 |
 | D35 (done) | Kdenlive, timeline and keyframes | 31 | 67 |
-| D36 | KStars, maps, Step and Krusader | 48 | 104 |
+| D36 (done) | KStars, maps, Step and Krusader | 48 | 104 |
 | D37 | Other actions (1 of 2) | 31 | 71 |
 | D38 | Other actions (2 of 2) | 30 | 73 |
 | D39 | Emotes | 33 | 33 |
@@ -1617,54 +1617,54 @@ Missing names per Breeze context:
 
 ## D36: KStars, maps, Step and Krusader
 
-- [ ] `actions/city` (`actions/24/city.svg`); aliases: city-symbolic
-- [ ] `actions/coordinate` (`actions/24/coordinate.svg`); aliases: coordinate-symbolic
-- [ ] `actions/country` (`actions/24/country.svg`); aliases: country-symbolic
-- [ ] `actions/country-state` (`actions/24/country-state.svg`); aliases: country-state-symbolic
-- [ ] `actions/earthquake` (`actions/24/earthquake.svg`); aliases: earthquake-symbolic
-- [ ] `actions/find-location` (`actions/24/find-location.svg`); aliases: find-location-symbolic
-- [ ] `actions/kr_combine` (`actions/24/kr_combine.svg`); aliases: kr_combine-symbolic
-- [ ] `actions/kr_comparedirs` (`actions/24/kr_comparedirs.svg`); aliases: document-equal, document-equal-symbolic, kr_comparedirs-symbolic
-- [ ] `actions/kr_diskusage` (`actions/24/kr_diskusage.svg`); aliases: kr_diskusage-symbolic
-- [ ] `actions/kr_mountman` (`actions/24/kr_mountman.svg`); aliases: kr_mountman-symbolic
-- [ ] `actions/kr_syncbrowse_off` (`actions/24/kr_syncbrowse_off.svg`); aliases: kr_syncbrowse_off-symbolic
-- [ ] `actions/kr_syncbrowse_on` (`actions/24/kr_syncbrowse_on.svg`); aliases: kr_syncbrowse_on-symbolic
-- [ ] `actions/kr_unselect` (`actions/24/kr_unselect.svg`); aliases: hidemouse, hidemouse-symbolic, kmousetool_off, kmousetool_off-symbolic, kr_unselect-symbolic
-- [ ] `actions/kruler-east` (`actions/16/kruler-east.svg`); aliases: kruler-east-symbolic
-- [ ] `actions/kruler-south` (`actions/16/kruler-south.svg`); aliases: kruler-south-symbolic
-- [ ] `actions/kruler-west` (`actions/16/kruler-west.svg`); aliases: kruler-west-symbolic
-- [ ] `actions/kstars_cbound` (`actions/24/kstars_cbound.svg`); aliases: kstars_cbound-symbolic
-- [ ] `actions/kstars_clines` (`actions/24/kstars_clines.svg`); aliases: kstars_clines-symbolic
-- [ ] `actions/kstars_cnames` (`actions/24/kstars_cnames.svg`); aliases: kstars_cnames-symbolic
-- [ ] `actions/kstars_constellationart` (`actions/24/kstars_constellationart.svg`); aliases: kstars_constellationart-symbolic
-- [ ] `actions/kstars_deepsky` (`actions/24/kstars_deepsky.svg`); aliases: kstars_deepsky-symbolic
-- [ ] `actions/kstars_ekos` (`actions/24/kstars_ekos.svg`); aliases: kstars_ekos-symbolic
-- [ ] `actions/kstars_fitsviewer` (`actions/24/kstars_fitsviewer.svg`); aliases: kstars_fitsviewer-symbolic
-- [ ] `actions/kstars_grid` (`actions/24/kstars_grid.svg`); aliases: kstars_grid-symbolic
-- [ ] `actions/kstars_hgrid` (`actions/24/kstars_hgrid.svg`); aliases: kstars_hgrid-symbolic
-- [ ] `actions/kstars_horizon` (`actions/24/kstars_horizon.svg`); aliases: kstars_horizon-symbolic
-- [ ] `actions/kstars_indi` (`actions/24/kstars_indi.svg`); aliases: kstars_indi-symbolic
-- [ ] `actions/kstars_mw` (`actions/24/kstars_mw.svg`); aliases: kstars_mw-symbolic
-- [ ] `actions/kstars_satellites` (`actions/24/kstars_satellites.svg`); aliases: kstars_satellites-symbolic
-- [ ] `actions/kstars_solarsystem` (`actions/24/kstars_solarsystem.svg`); aliases: kstars_planets, kstars_planets-symbolic, kstars_solarsystem-symbolic
-- [ ] `actions/kstars_stars` (`actions/24/kstars_stars.svg`); aliases: kstars_stars-symbolic
-- [ ] `actions/kstars_supernovae` (`actions/24/kstars_supernovae.svg`); aliases: kstars_supernovae-symbolic
-- [ ] `actions/kt-add-feeds` (`actions/24/kt-add-feeds.svg`); aliases: kt-add-feeds-symbolic
-- [ ] `actions/kt-remove-feeds` (`actions/24/kt-remove-feeds.svg`); aliases: kt-remove-feeds-symbolic
-- [ ] `actions/kt-remove-filters` (`actions/24/kt-remove-filters.svg`); aliases: kt-remove-filters-symbolic
-- [ ] `actions/kt-start-all` (`actions/24/kt-start-all.svg`); aliases: kt-start-all-symbolic
-- [ ] `actions/map-flat` (`actions/24/map-flat.svg`); aliases: map-flat-symbolic
-- [ ] `actions/map-globe` (`actions/24/map-globe.svg`); aliases: map-globe-symbolic
-- [ ] `actions/map-gnomonic` (`actions/24/map-gnomonic.svg`); aliases: map-gnomonic-symbolic
-- [ ] `actions/map-mercator` (`actions/24/map-mercator.svg`); aliases: map-mercator-symbolic
-- [ ] `actions/step_object_ChargedParticle` (`actions/24/step_object_ChargedParticle.svg`); aliases: step_object_ChargedParticle-symbolic
-- [ ] `actions/step_object_CircularMotor` (`actions/24/step_object_CircularMotor.svg`); aliases: step_object_CircularMotor-symbolic
-- [ ] `actions/step_object_CoulombForce` (`actions/24/step_object_CoulombForce.svg`); aliases: step_object_CoulombForce-symbolic
-- [ ] `actions/step_object_GravitationForce` (`actions/24/step_object_GravitationForce.svg`); aliases: step_object_GravitationForce-symbolic
-- [ ] `actions/step_object_LinearMotor` (`actions/24/step_object_LinearMotor.svg`); aliases: step_object_LinearMotor-symbolic
-- [ ] `actions/step_object_SoftBody` (`actions/24/step_object_SoftBody.svg`); aliases: step_object_SoftBody-symbolic
-- [ ] `actions/step_object_Spring` (`actions/24/step_object_Spring.svg`); aliases: step_object_Spring-symbolic
-- [ ] `actions/step_object_WeightForce` (`actions/24/step_object_WeightForce.svg`); aliases: step_object_WeightForce-symbolic
+- [x] `actions/city` (`actions/24/city.svg`); aliases: city-symbolic
+- [x] `actions/coordinate` (`actions/24/coordinate.svg`); aliases: coordinate-symbolic
+- [x] `actions/country` (`actions/24/country.svg`); aliases: country-symbolic
+- [x] `actions/country-state` (`actions/24/country-state.svg`); aliases: country-state-symbolic
+- [x] `actions/earthquake` (`actions/24/earthquake.svg`); aliases: earthquake-symbolic
+- [x] `actions/find-location` (`actions/24/find-location.svg`); aliases: find-location-symbolic
+- [x] `actions/kr_combine` (`actions/24/kr_combine.svg`); aliases: kr_combine-symbolic
+- [x] `actions/kr_comparedirs` (`actions/24/kr_comparedirs.svg`); aliases: document-equal, document-equal-symbolic, kr_comparedirs-symbolic
+- [x] `actions/kr_diskusage` (`actions/24/kr_diskusage.svg`); aliases: kr_diskusage-symbolic
+- [x] `actions/kr_mountman` (`actions/24/kr_mountman.svg`); aliases: kr_mountman-symbolic
+- [x] `actions/kr_syncbrowse_off` (`actions/24/kr_syncbrowse_off.svg`); aliases: kr_syncbrowse_off-symbolic
+- [x] `actions/kr_syncbrowse_on` (`actions/24/kr_syncbrowse_on.svg`); aliases: kr_syncbrowse_on-symbolic
+- [x] `actions/kr_unselect` (`actions/24/kr_unselect.svg`); aliases: hidemouse, hidemouse-symbolic, kmousetool_off, kmousetool_off-symbolic, kr_unselect-symbolic
+- [x] `actions/kruler-east` (`actions/16/kruler-east.svg`); aliases: kruler-east-symbolic
+- [x] `actions/kruler-south` (`actions/16/kruler-south.svg`); aliases: kruler-south-symbolic
+- [x] `actions/kruler-west` (`actions/16/kruler-west.svg`); aliases: kruler-west-symbolic
+- [x] `actions/kstars_cbound` (`actions/24/kstars_cbound.svg`); aliases: kstars_cbound-symbolic
+- [x] `actions/kstars_clines` (`actions/24/kstars_clines.svg`); aliases: kstars_clines-symbolic
+- [x] `actions/kstars_cnames` (`actions/24/kstars_cnames.svg`); aliases: kstars_cnames-symbolic
+- [x] `actions/kstars_constellationart` (`actions/24/kstars_constellationart.svg`); aliases: kstars_constellationart-symbolic
+- [x] `actions/kstars_deepsky` (`actions/24/kstars_deepsky.svg`); aliases: kstars_deepsky-symbolic
+- [x] `actions/kstars_ekos` (`actions/24/kstars_ekos.svg`); aliases: kstars_ekos-symbolic
+- [x] `actions/kstars_fitsviewer` (`actions/24/kstars_fitsviewer.svg`); aliases: kstars_fitsviewer-symbolic
+- [x] `actions/kstars_grid` (`actions/24/kstars_grid.svg`); aliases: kstars_grid-symbolic
+- [x] `actions/kstars_hgrid` (`actions/24/kstars_hgrid.svg`); aliases: kstars_hgrid-symbolic
+- [x] `actions/kstars_horizon` (`actions/24/kstars_horizon.svg`); aliases: kstars_horizon-symbolic
+- [x] `actions/kstars_indi` (`actions/24/kstars_indi.svg`); aliases: kstars_indi-symbolic
+- [x] `actions/kstars_mw` (`actions/24/kstars_mw.svg`); aliases: kstars_mw-symbolic
+- [x] `actions/kstars_satellites` (`actions/24/kstars_satellites.svg`); aliases: kstars_satellites-symbolic
+- [x] `actions/kstars_solarsystem` (`actions/24/kstars_solarsystem.svg`); aliases: kstars_planets, kstars_planets-symbolic, kstars_solarsystem-symbolic
+- [x] `actions/kstars_stars` (`actions/24/kstars_stars.svg`); aliases: kstars_stars-symbolic
+- [x] `actions/kstars_supernovae` (`actions/24/kstars_supernovae.svg`); aliases: kstars_supernovae-symbolic
+- [x] `actions/kt-add-feeds` (`actions/24/kt-add-feeds.svg`); aliases: kt-add-feeds-symbolic
+- [x] `actions/kt-remove-feeds` (`actions/24/kt-remove-feeds.svg`); aliases: kt-remove-feeds-symbolic
+- [x] `actions/kt-remove-filters` (`actions/24/kt-remove-filters.svg`); aliases: kt-remove-filters-symbolic
+- [x] `actions/kt-start-all` (`actions/24/kt-start-all.svg`); aliases: kt-start-all-symbolic
+- [x] `actions/map-flat` (`actions/24/map-flat.svg`); aliases: map-flat-symbolic
+- [x] `actions/map-globe` (`actions/24/map-globe.svg`); aliases: map-globe-symbolic
+- [x] `actions/map-gnomonic` (`actions/24/map-gnomonic.svg`); aliases: map-gnomonic-symbolic
+- [x] `actions/map-mercator` (`actions/24/map-mercator.svg`); aliases: map-mercator-symbolic
+- [x] `actions/step_object_ChargedParticle` (`actions/24/step_object_ChargedParticle.svg`); aliases: step_object_ChargedParticle-symbolic
+- [x] `actions/step_object_CircularMotor` (`actions/24/step_object_CircularMotor.svg`); aliases: step_object_CircularMotor-symbolic
+- [x] `actions/step_object_CoulombForce` (`actions/24/step_object_CoulombForce.svg`); aliases: step_object_CoulombForce-symbolic
+- [x] `actions/step_object_GravitationForce` (`actions/24/step_object_GravitationForce.svg`); aliases: step_object_GravitationForce-symbolic
+- [x] `actions/step_object_LinearMotor` (`actions/24/step_object_LinearMotor.svg`); aliases: step_object_LinearMotor-symbolic
+- [x] `actions/step_object_SoftBody` (`actions/24/step_object_SoftBody.svg`); aliases: step_object_SoftBody-symbolic
+- [x] `actions/step_object_Spring` (`actions/24/step_object_Spring.svg`); aliases: step_object_Spring-symbolic
+- [x] `actions/step_object_WeightForce` (`actions/24/step_object_WeightForce.svg`); aliases: step_object_WeightForce-symbolic
 
 ## D37: Other actions (1 of 2)
 

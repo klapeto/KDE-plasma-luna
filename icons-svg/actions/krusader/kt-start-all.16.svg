@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="disc-back46-linearGradient1478">
+   <stop id="disc-back46-stop1474" offset="0" style="stop-color:#009900;stop-opacity:1" />
+   <stop style="stop-color:#66cc33;stop-opacity:1" offset="0.69999999" id="disc-back46-stop1496" />
+   <stop id="disc-back46-stop1476" offset="1" style="stop-color:#ccf4cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="disc-back46-linearGradient1470">
+   <stop id="disc-back46-stop1466" offset="0" style="stop-color:#006600;stop-opacity:1" />
+   <stop id="disc-back46-stop1468" offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(2.7526583,0,0,2.7526583,28.339404,-7.8755353)" gradientUnits="userSpaceOnUse" y2="3.9215407" x2="-4.1303921" y1="7.7993326" x1="-0.98493528" id="disc-back46-linearGradient1492" xlink:href="#disc-back46-linearGradient1478" />
+  <linearGradient gradientTransform="translate(-1.0000006)" gradientUnits="userSpaceOnUse" y2="1.4135063" x2="18.283899" y1="12.930144" x1="28.650116" id="disc-back46-linearGradient903" xlink:href="#disc-back46-linearGradient1470" />
+  <linearGradient id="disc-front48-linearGradient1478">
+   <stop id="disc-front48-stop1474" offset="0" style="stop-color:#009900;stop-opacity:1" />
+   <stop style="stop-color:#66cc33;stop-opacity:1" offset="0.69999999" id="disc-front48-stop1496" />
+   <stop id="disc-front48-stop1476" offset="1" style="stop-color:#ccf4cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="disc-front48-linearGradient1470">
+   <stop id="disc-front48-stop1466" offset="0" style="stop-color:#006600;stop-opacity:1" />
+   <stop id="disc-front48-stop1468" offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(2.7526583,0,0,2.7526583,28.339404,-7.8755353)" gradientUnits="userSpaceOnUse" y2="3.9215407" x2="-4.1303921" y1="7.7993326" x1="-0.98493528" id="disc-front48-linearGradient1492" xlink:href="#disc-front48-linearGradient1478" />
+  <linearGradient gradientTransform="translate(-1.0000006)" gradientUnits="userSpaceOnUse" y2="1.4135063" x2="18.283899" y1="12.930144" x1="28.650116" id="disc-front48-linearGradient903" xlink:href="#disc-front48-linearGradient1470" />
+ </defs>
+ <g id="disc-back">
+  <g transform="translate(9.8000,5.2000) scale(0.23297,0.23297) translate(-22.3200,-22.3200)">
+   <g id="disc-back46-layer1" transform="translate(-12.567709)">
+    <g style="stroke-width:0.675495;stroke-miterlimit:4;stroke-dasharray:none" transform="matrix(2.7549725,0,0,2.7549725,-23.623998,-0.62748761)" id="disc-back46-g909">
+     <circle style="fill:url(#disc-back46-linearGradient1492);fill-opacity:1;stroke:url(#disc-back46-linearGradient903);stroke-width:0.54447;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="disc-back46-path1464" cx="21.238405" cy="8.3293037" r="7.8293033" />
+     <path style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.675495;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 19.570788,12 V 4.5000001 l 4.496921,4.0000001 z" id="disc-back46-path905" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="disc-front">
+  <g transform="translate(5.7000,9.3000) scale(0.25538,0.25538) translate(-22.3200,-22.3200)">
+   <g id="disc-front48-layer1" transform="translate(-12.567709)">
+    <g style="stroke-width:0.675495;stroke-miterlimit:4;stroke-dasharray:none" transform="matrix(2.7549725,0,0,2.7549725,-23.623998,-0.62748761)" id="disc-front48-g909">
+     <circle style="fill:url(#disc-front48-linearGradient1492);fill-opacity:1;stroke:url(#disc-front48-linearGradient903);stroke-width:0.54447;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="disc-front48-path1464" cx="21.238405" cy="8.3293037" r="7.8293033" />
+     <path style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.675495;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 19.570788,12 V 4.5000001 l 4.496921,4.0000001 z" id="disc-front48-path905" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

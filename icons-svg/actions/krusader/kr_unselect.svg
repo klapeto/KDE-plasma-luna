@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="cross-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#pointer" /></g>
+  </mask>
+  <linearGradient id="pointer29-p1-linearGradient1304">
+   <stop id="pointer29-p1-stop1300" offset="0" style="stop-color:#a1d2ff;stop-opacity:1" />
+   <stop id="pointer29-p1-stop1302" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(3.6363765,0,0,3.6363765,184.7163,40.514851)" gradientUnits="userSpaceOnUse" y2="45.5" x2="-5.432291" y1="11.5" x1="-5.432291" id="pointer29-p1-linearGradient1306" xlink:href="#pointer29-p1-linearGradient1304" />
+ </defs>
+ <g id="pointer">
+  <g transform="translate(14.5976,27.0000) scale(0.82753,0.82753) translate(-23.0800,-22.9600)">
+   <g id="pointer29-cursor" transform="matrix(0.34586,0,0,0.34586,-25.8822,-25.8246)">
+    <g id="pointer29-p1-layer1" transform="translate(-12.567709)">
+     <path id="pointer29-p1-path1298" d="m 104.96224,76.53029 c 12.7887,6.954421 78.01721,54.8467 98.18216,69.09116 -8.67238,-0.27018 -21.77952,2.30557 -30.9092,7.62107 l 29.09101,36.01544 -18.18189,16.3637 -30.90919,-40.00015 c -8.91479,6.71297 -13.26171,15.1302 -16.25308,25.6212 -3.72877,-14.11414 -27.78838,-98.430693 -31.01981,-114.71242 z" style="opacity:1;fill:url(#pointer29-p1-linearGradient1306);fill-opacity:1;stroke:#7075ad;stroke-width:3.63637;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:5;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="cross-shadow" mask="url(#cross-surface)">
+  <use xlink:href="#cross" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
+ <g id="cross">
+  <g transform="translate(35.0797,11.0000) scale(0.09341,0.09341) translate(-122.8800,-125.0133)">
+   <g id="cross31-layer1" transform="translate(-91.93755,-88.636871)">
+    <g transform="matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478)" id="cross31-g903">
+     <g transform="matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)" id="cross31-g887">
+      <path style="fill:#df0029;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 116.89755,98.905633 c 1.15707,0.97636 0.20884,1.235957 -0.36722,0.838765 -2.73123,-1.883167 -8.31026,-7.667944 -8.89799,-8.329206 -1.11491,-1.254407 0.49862,-2.006363 1.10785,-1.204199 1.71819,2.262336 4.57011,5.66767 8.15736,8.69464 z" id="cross31-path883" />
+      <path style="fill:#df0029;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 109.13547,100.01395 c 1.21708,-3.042704 5.42396,-6.349996 7.33047,-7.783505 0.65518,-0.492626 -0.0685,-1.055612 -0.62653,-0.607046 -2.86749,2.305139 -5.97055,4.467639 -8.09533,7.33124 -0.91818,1.237451 1.25909,1.390041 1.39139,1.059311 z" id="cross31-path885" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
