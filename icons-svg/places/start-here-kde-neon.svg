@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="n" x1="0" y1="0" x2="0.7" y2="1">
+   <stop offset="0" style="stop-color:#66e6b4;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#1abc9c;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:0.75" />
+   <stop offset="1" style="stop-color:#ffffff;stop-opacity:0" />
+  </linearGradient>
+ </defs>
+ <g id="neon-logo">
+  <circle cx="23" cy="23" r="22.50" style="fill:url(#n);stroke:#003366;stroke-width:1" />
+  <ellipse cx="23" cy="12" rx="17" ry="10.2" style="fill:url(#h)" />
+  <circle cx="23" cy="23" r="18.00" style="fill:none;stroke:#ffffff;stroke-width:1.4" />
+  <circle cx="23" cy="23" r="11.80" style="fill:none;stroke:#ffffff;stroke-width:1.4" />
+  <circle cx="23.00" cy="5.00" r="1.7" style="fill:#1a8fb4;stroke:#ffffff;stroke-width:1.1" />
+  <circle cx="35.73" cy="10.27" r="1.7" style="fill:#1a8fb4;stroke:#ffffff;stroke-width:1.1" />
+  <circle cx="41.00" cy="23.00" r="1.7" style="fill:#1a8fb4;stroke:#ffffff;stroke-width:1.1" />
+  <circle cx="35.73" cy="35.73" r="1.7" style="fill:#1a8fb4;stroke:#ffffff;stroke-width:1.1" />
+  <circle cx="23.00" cy="41.00" r="1.7" style="fill:#1a8fb4;stroke:#ffffff;stroke-width:1.1" />
+  <circle cx="10.27" cy="35.73" r="1.7" style="fill:#1a8fb4;stroke:#ffffff;stroke-width:1.1" />
+  <circle cx="5.00" cy="23.00" r="1.7" style="fill:#1a8fb4;stroke:#ffffff;stroke-width:1.1" />
+  <circle cx="10.27" cy="10.27" r="1.7" style="fill:#1a8fb4;stroke:#ffffff;stroke-width:1.1" />
+  <circle cx="23.00" cy="11.20" r="1.5" style="fill:#1a8fb4;stroke:#ffffff;stroke-width:1" />
+  <circle cx="33.22" cy="17.10" r="1.5" style="fill:#1a8fb4;stroke:#ffffff;stroke-width:1" />
+  <circle cx="33.22" cy="28.90" r="1.5" style="fill:#1a8fb4;stroke:#ffffff;stroke-width:1" />
+  <circle cx="23.00" cy="34.80" r="1.5" style="fill:#1a8fb4;stroke:#ffffff;stroke-width:1" />
+  <circle cx="12.78" cy="28.90" r="1.5" style="fill:#1a8fb4;stroke:#ffffff;stroke-width:1" />
+  <circle cx="12.78" cy="17.10" r="1.5" style="fill:#1a8fb4;stroke:#ffffff;stroke-width:1" />
+  <circle cx="23" cy="23" r="4.60" style="fill:#ffffff;stroke:#deffff;stroke-width:0.6" />
+ </g>
+</svg>

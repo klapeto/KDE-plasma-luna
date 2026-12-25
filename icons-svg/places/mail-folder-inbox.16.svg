@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="tf" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ccccff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#9999cc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666699;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="ts" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#666699;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#333366;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="ti" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#333366;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666699;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="ar" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="tray-back">
+  <path d="M3.5 7.5 H14.5 V9.5 L12.5 11.5 H.5 z" style="fill:url(#ti);stroke:#333366;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="arrow">
+  <path d="M7.5 9 L11.7 4.67 H9.2 V0.35 H5.8 V4.67 H3.3 z" style="fill:url(#ar);stroke:#006600;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="tray-front">
+  <path d="M12.5 10 L14.65 7.6 V12.4 L12.5 14.65 z" style="fill:url(#ts);stroke:#333366;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M.35 10 H4 C4 12 5 12.4 6.5 12.4 C8 12.4 9 12 9 10 H12.5 V14.65 H.35 z" style="fill:url(#tf);stroke:#333366;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

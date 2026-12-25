@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="n" x1="0" y1="0" x2="0.7" y2="1">
+   <stop offset="0" style="stop-color:#66e6b4;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#1abc9c;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:0.75" />
+   <stop offset="1" style="stop-color:#ffffff;stop-opacity:0" />
+  </linearGradient>
+ </defs>
+ <g id="neon-logo">
+  <circle cx="7.5" cy="7.5" r="7.15" style="fill:url(#n);stroke:#003366;stroke-width:0.7" />
+  <ellipse cx="7.5" cy="3.8" rx="5.2" ry="3" style="fill:url(#h);opacity:.6" />
+  <circle cx="7.5" cy="7.5" r="4.70" style="fill:none;stroke:#ffffff;stroke-width:0.85" />
+  <circle cx="7.50" cy="2.80" r=".95" style="fill:#ffffff" />
+  <circle cx="12.20" cy="7.50" r=".95" style="fill:#ffffff" />
+  <circle cx="7.50" cy="12.20" r=".95" style="fill:#ffffff" />
+  <circle cx="2.80" cy="7.50" r=".95" style="fill:#ffffff" />
+  <circle cx="7.5" cy="7.5" r="1.90" style="fill:#ffffff;stroke:#ffffff;stroke-width:0.3" />
+ </g>
+</svg>

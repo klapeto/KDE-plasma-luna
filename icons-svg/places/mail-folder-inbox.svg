@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="tf" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ccccff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#9999cc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666699;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="ts" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#666699;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#333366;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="ti" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#333366;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666699;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="ar" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="envelope148-e1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="27.599999999999998" y2="46">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#ffe3a0" />
+  </linearGradient>
+  <linearGradient id="envelope148-e2" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="27">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#ffd27a" />
+  </linearGradient>
+ </defs>
+ <g id="tray-back">
+  <path d="M10.5 21.5 L45.5 17.6 V28 L36.5 27 L.7 31.6 z" style="fill:url(#ti);stroke:#333366;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="envelope">
+  <g transform="translate(23.5000,20.3374) scale(0.56522) translate(-23.0000,-23.0000)">
+   <g id="envelope148-envelope" transform="matrix(1.00000,0,0,1.00000,0,0)">
+    <rect x="0.5" y="7" width="45.0" height="32" rx="1.5" fill="url(#envelope148-e1)" stroke="#cc8020" stroke-width="1.0" />
+    <path d="M1.5,38 L17,22.5 M44.5,38 L29,22.5" stroke="#e0a850" stroke-width="1.0" fill="none" />
+    <path d="M1.5,7.5 H44.5 L25,26.5 Q23,28 21,26.5 Z" fill="url(#envelope148-e2)" stroke="#cc8020" stroke-width="1.0" stroke-linejoin="round" />
+   </g>
+  </g>
+ </g>
+ <g id="arrow">
+  <path d="M23.2 19.5 L32.7 10.05 H27.799999999999997 V0.6 H18.6 V10.05 H13.7 z" style="fill:url(#ar);stroke:#006600;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="tray-front">
+  <path d="M36.6 26.9 L45.5 17.6 V29.2 L36.6 38.6 z" style="fill:url(#ts);stroke:#333366;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M.6 31.6 L11.5 30.2 C12.5 33.8 14.5 35 18.5 34.5 C22.5 34 24.6 32.2 25.4 28.4 L36.6 26.9 V38.6 L.6 45.5 z" style="fill:url(#tf);stroke:#333366;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M1.7 32.6 L10.7 31.4 M1.7 32.6 V44" style="fill:none;stroke:#ffffff;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>
