@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+<linearGradient id="p1-a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#74c0ff"/><stop offset="0.5" stop-color="#0099ff"/><stop offset="1" stop-color="#0066cc"/></linearGradient><linearGradient id="p1-s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffff99"/><stop offset="1" stop-color="#ffcc00"/></linearGradient>
+</defs>
+<g id="bubble" transform="matrix(0.32877,0,0,0.32877,-0.0616,0.2671)">
+<path d="M6,2 H40 Q45,2 45,7 V27 Q45,32 40,32 H21 L11,42 V32 H6 Q1,32 1,27 V7 Q1,2 6,2 Z" fill="url(#p1-a)" stroke="#003399" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6,3.8 H40 Q43.2,3.8 43.2,7 V13 Q23,18.5 2.8,13 V7 Q2.8,3.8 6,3.8Z" fill="#ffffff" fill-opacity=".35" /><path d="M12.50,8.00 L14.88,13.72 L21.06,14.22 L16.35,18.25 L17.79,24.28 L12.50,21.05 L7.21,24.28 L8.65,18.25 L3.94,14.22 L10.12,13.72 Z" fill="url(#p1-s)" stroke="#996600" stroke-width="1.17" stroke-linejoin="round" stroke-linecap="round" /><path d="M33.00,8.00 L35.38,13.72 L41.56,14.22 L36.85,18.25 L38.29,24.28 L33.00,21.05 L27.71,24.28 L29.15,18.25 L24.44,14.22 L30.62,13.72 Z" fill="url(#p1-s)" stroke="#996600" stroke-width="1.17" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</svg>
