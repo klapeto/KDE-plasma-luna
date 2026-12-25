@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs" />
+ <g id="paint">
+  <radialGradient id="pr" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ff4000;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </radialGradient>
+  <rect x="0.9" y="0.9" width="44.2" height="44.2" rx="0" style="fill:url(#pr);stroke:none;stroke-width:0" />
+  <rect x="0.9" y="0.9" width="44.2" height="44.2" rx="0" style="fill:none;stroke:#0052b3;stroke-width:1.8" />
+ </g>
+</svg>

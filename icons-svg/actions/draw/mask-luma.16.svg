@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs" />
+ <g id="paint">
+  <linearGradient id="ml" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#000000;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <rect x="0.5" y="0.5" width="14" height="14" rx="0" style="fill:url(#ml);stroke:none;stroke-width:0" />
+  <path d="M7.50 2.10 L8.42 4.06 L10.20 2.82 L10.02 4.98 L12.18 4.80 L10.94 6.58 L12.90 7.50 L10.94 8.42 L12.18 10.20 L10.02 10.02 L10.20 12.18 L8.42 10.94 L7.50 12.90 L6.58 10.94 L4.80 12.18 L4.98 10.02 L2.82 10.20 L4.06 8.42 L2.10 7.50 L4.06 6.58 L2.82 4.80 L4.98 4.98 L4.80 2.82 L6.58 4.06 z" style="fill:#ffcc00;stroke:#b36b00;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="7.5" cy="7.5" r="2.7" style="fill:#ffee66;stroke:none;stroke-width:0" />
+  <rect x="0.5" y="0.5" width="14" height="14" rx="0" style="fill:none;stroke:#0052b3;stroke-width:1" />
+ </g>
+</svg>

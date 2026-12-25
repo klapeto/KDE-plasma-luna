@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="layers-ln" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#e6f3ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="layers-ly" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow20-clip">
+   <path d="M7.500 0.326 L14.674 3.848 L7.500 6.848 L0.326 3.848 z M7.500 8.283 L14.674 11.870 L7.500 14.674 L0.326 11.870 z" />
+  </clipPath>
+  <filter id="shadow20-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="arrow-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="layers">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <path d="M23 25.30 L45.2 36.4 L23 45.72 L0.8000000000000007 36.4 z" style="fill:url(#layers-ln);stroke:#0052b3;stroke-width:2.850;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M23 0.70 L45.2 11.8 L23 21.12 L0.8000000000000007 11.8 z" style="fill:url(#layers-ly);stroke:#996600;stroke-width:2.850;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="arrow-shadow" clip-path="url(#shadow20-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow20-blur);opacity:0.5">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <g transform="rotate(0 23 24)">
+     <path d="M23 13.5 L35 24.0 H28.4 V34.5 H17.6 V24.0 H11 z" style="fill:#000000;stroke:#000000;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="arrow">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <g transform="rotate(0 23 24)">
+    <path d="M23 13.5 L35 24.0 H28.4 V34.5 H17.6 V24.0 H11 z" style="fill:url(#arrow-g);stroke:#006600;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="eraser34-eraser-e1" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="eraser34-eraser-e2" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffd9e0;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#f07f95;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="drop36-linearGradient1704">
+   <stop style="stop-color:#b4e2ff;stop-opacity:1" offset="0" id="drop36-stop1700" />
+   <stop style="stop-color:#0099ff;stop-opacity:1" offset="1" id="drop36-stop1702" />
+  </linearGradient>
+  <radialGradient xlink:href="#drop36-linearGradient1704" id="drop36-radialGradient1706" cx="176.69659" cy="266.75827" fx="176.69659" fy="266.75827" r="70.841019" gradientTransform="matrix(0.18199954,0,0,0.25912853,77.332016,56.764384)" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="eraser">
+  <g transform="translate(6.2000,6.1889) scale(0.83333,0.83333) translate(-7.6000,-7.4267)">
+   <g id="eraser34-eraser">
+    <g transform="translate(0.150,0.150) scale(0.31957)">
+     <g transform="translate(-.5,-.5) scale(1.022)">
+      <g transform="rotate(45 23 23)">
+       <path d="M13.6 30 H32.4 V41 Q32.4 45.6 28 45.6 H18 Q13.6 45.6 13.6 41 z" style="fill:url(#eraser34-eraser-e2);stroke:#993344;stroke-width:2.850;stroke-linejoin:round;stroke-linecap:round" />
+       <path d="M13.6 31 V3.4 Q13.6 .4 16.6 .4 H29.4 Q32.4 .4 32.4 3.4 V31 z" style="fill:url(#eraser34-eraser-e1);stroke:#003399;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+       <rect x="16.4" y="3.4" width="3" height="25" rx="0" style="fill-opacity:.6;fill:#ffffff;stroke:none;stroke-width:0" />
+       <rect x="14.4" y="24" width="17.2" height="3" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="drop">
+  <g transform="translate(11.6000,10.5000) scale(0.22410,0.22410) translate(-24.0000,-24.0000)">
+   <g transform="translate(-91.93755,-88.636871)" id="drop36-layer1">
+    <path id="drop36-path1335" style="fill:url(#drop36-radialGradient1706);fill-opacity:1;fill-rule:evenodd;stroke:#0066cc;stroke-width:1.3387;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 128.37558,119.74384 c 0,6.86934 -5.56869,12.43803 -12.43803,12.43803 -6.86934,0 -12.43803,-5.56869 -12.43803,-12.43803 0,-6.86934 9.49,-13.64662 12.43803,-26.652045 3.64733,12.676265 12.43803,19.782705 12.43803,26.652045 z" />
+   </g>
+  </g>
+ </g>
+</svg>

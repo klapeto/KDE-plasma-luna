@@ -89,7 +89,7 @@ Missing names per Breeze context:
 | D26 (done) | Tables, cells and borders (2 of 2) | 34 | 70 |
 | D27 (done) | Charts and LabPlot | 50 | 109 |
 | D28 (done) | Drawing tools and paint (1 of 2) | 37 | 124 |
-| D29 | Drawing tools and paint (2 of 2) | 37 | 95 |
+| D29 (done) | Drawing tools and paint (2 of 2) | 37 | 95 |
 | D30 | Vector nodes, paths and objects (1 of 2) | 37 | 110 |
 | D31 | Vector nodes, paths and objects (2 of 2) | 36 | 82 |
 | D32 | Alignment, distribution, snapping and transforms (1 of 2) | 36 | 82 |
@@ -1349,43 +1349,43 @@ Missing names per Breeze context:
 
 ## D29: Drawing tools and paint (2 of 2)
 
-- [ ] `actions/layer-bottom` (`actions/16/layer-bottom.svg`); aliases: layer-bottom-symbolic
-- [ ] `actions/layer-delete` (`actions/16/layer-delete.svg`); aliases: layer-delete-symbolic
-- [ ] `actions/layer-duplicate` (`actions/16/layer-duplicate.svg`); aliases: layer-duplicate-symbolic
-- [ ] `actions/layer-lower` (`actions/16/layer-lower.svg`); aliases: layer-lower-symbolic
-- [ ] `actions/layer-new` (`actions/16/layer-new.svg`); aliases: layer-new-symbolic
-- [ ] `actions/layer-next` (`actions/16/layer-next.svg`); aliases: layer-next-symbolic
-- [ ] `actions/layer-previous` (`actions/16/layer-previous.svg`); aliases: layer-previous-symbolic
-- [ ] `actions/layer-raise` (`actions/16/layer-raise.svg`); aliases: layer-raise-symbolic
-- [ ] `actions/layer-top` (`actions/16/layer-top.svg`); aliases: layer-top-symbolic
-- [ ] `actions/layer-visible-off` (`actions/24/layer-visible-off.svg`); aliases: layer-visible-off-symbolic, object-hidden, object-hidden-symbolic
-- [ ] `actions/layer-visible-on` (`actions/24/layer-visible-on.svg`); aliases: layer-visible-on-symbolic, object-visible, object-visible-symbolic
-- [ ] `actions/lines-connector` (`actions/24/lines-connector.svg`); aliases: lines-connector-symbolic
-- [ ] `actions/mask-alpha` (`actions/24/mask-alpha.svg`)
-- [ ] `actions/mask-invert` (`actions/24/mask-invert.svg`)
-- [ ] `actions/mask-luma` (`actions/24/mask-luma.svg`)
-- [ ] `actions/paint-gradient-conic` (`actions/24/paint-gradient-conic.svg`); aliases: paint-gradient-conic-symbolic
-- [ ] `actions/paint-gradient-linear` (`actions/16/paint-gradient-linear.svg`); aliases: object-fill, object-fill-symbolic, paint-gradient-linear-symbolic
-- [ ] `actions/paint-gradient-radial` (`actions/16/paint-gradient-radial.svg`); aliases: paint-gradient-radial-symbolic
-- [ ] `actions/paint-pattern` (`actions/16/paint-pattern.svg`); aliases: paint-pattern-symbolic, pattern, pattern-symbolic
-- [ ] `actions/paint-solid` (`actions/16/paint-solid.svg`); aliases: paint-solid-symbolic
-- [ ] `actions/paint-swatch` (`actions/16/paint-swatch.svg`); aliases: paint-swatch-symbolic
-- [ ] `actions/paint-unknown` (`actions/16/paint-unknown.svg`); aliases: paint-unknown-symbolic
-- [ ] `actions/shapes` (`actions/24/shapes.svg`); aliases: shape-choose, shape-choose-symbolic, shapes-symbolic
-- [ ] `actions/standard-connector` (`actions/24/standard-connector.svg`); aliases: standard-connector-symbolic
-- [ ] `actions/stroke-cap-butt` (`actions/24/stroke-cap-butt.svg`); aliases: stroke-cap-butt-symbolic
-- [ ] `actions/stroke-cap-round` (`actions/24/stroke-cap-round.svg`); aliases: stroke-cap-round-symbolic
-- [ ] `actions/stroke-cap-square` (`actions/24/stroke-cap-square.svg`); aliases: stroke-cap-square-symbolic
-- [ ] `actions/stroke-join-bevel` (`actions/24/stroke-join-bevel.svg`); aliases: stroke-cap-bevel, stroke-cap-bevel-symbolic, stroke-join-bevel-symbolic
-- [ ] `actions/stroke-join-miter` (`actions/24/stroke-join-miter.svg`); aliases: stroke-cap-miter, stroke-cap-miter-symbolic, stroke-join-miter-symbolic
-- [ ] `actions/stroke-join-round` (`actions/24/stroke-join-round.svg`); aliases: stroke-join-round-symbolic
-- [ ] `actions/stroke-to-path` (`actions/24/stroke-to-path.svg`); aliases: stroke-to-path-symbolic
-- [ ] `actions/tool-measure` (`actions/24/tool-measure.svg`); aliases: kruler-north, kruler-north-symbolic, measure, measure-symbolic, tool-measure-symbolic
-- [ ] `actions/tool-spray` (`actions/24/tool-spray.svg`); aliases: step_object_Gas, step_object_Gas-symbolic, step_object_GasParticle, step_object_GasParticle-symbolic, tool-spray-symbolic, tool_spraycan, tool_spraycan-symbolic
-- [ ] `actions/tool-tweak` (`actions/24/tool-tweak.svg`); aliases: tool-tweak-symbolic
-- [ ] `actions/tool_color_eraser` (`actions/24/tool_color_eraser.svg`); aliases: tool_color_eraser-symbolic
-- [ ] `actions/tool_curve` (`actions/24/tool_curve.svg`); aliases: tool_curve-symbolic
-- [ ] `actions/tool_polygon` (`actions/24/tool_polygon.svg`); aliases: tool_polygon-symbolic
+- [x] `actions/layer-bottom` (`actions/16/layer-bottom.svg`); aliases: layer-bottom-symbolic
+- [x] `actions/layer-delete` (`actions/16/layer-delete.svg`); aliases: layer-delete-symbolic
+- [x] `actions/layer-duplicate` (`actions/16/layer-duplicate.svg`); aliases: layer-duplicate-symbolic
+- [x] `actions/layer-lower` (`actions/16/layer-lower.svg`); aliases: layer-lower-symbolic
+- [x] `actions/layer-new` (`actions/16/layer-new.svg`); aliases: layer-new-symbolic
+- [x] `actions/layer-next` (`actions/16/layer-next.svg`); aliases: layer-next-symbolic
+- [x] `actions/layer-previous` (`actions/16/layer-previous.svg`); aliases: layer-previous-symbolic
+- [x] `actions/layer-raise` (`actions/16/layer-raise.svg`); aliases: layer-raise-symbolic
+- [x] `actions/layer-top` (`actions/16/layer-top.svg`); aliases: layer-top-symbolic
+- [x] `actions/layer-visible-off` (`actions/24/layer-visible-off.svg`); aliases: layer-visible-off-symbolic, object-hidden, object-hidden-symbolic
+- [x] `actions/layer-visible-on` (`actions/24/layer-visible-on.svg`); aliases: layer-visible-on-symbolic, object-visible, object-visible-symbolic
+- [x] `actions/lines-connector` (`actions/24/lines-connector.svg`); aliases: lines-connector-symbolic
+- [x] `actions/mask-alpha` (`actions/24/mask-alpha.svg`)
+- [x] `actions/mask-invert` (`actions/24/mask-invert.svg`)
+- [x] `actions/mask-luma` (`actions/24/mask-luma.svg`)
+- [x] `actions/paint-gradient-conic` (`actions/24/paint-gradient-conic.svg`); aliases: paint-gradient-conic-symbolic
+- [x] `actions/paint-gradient-linear` (`actions/16/paint-gradient-linear.svg`); aliases: object-fill, object-fill-symbolic, paint-gradient-linear-symbolic
+- [x] `actions/paint-gradient-radial` (`actions/16/paint-gradient-radial.svg`); aliases: paint-gradient-radial-symbolic
+- [x] `actions/paint-pattern` (`actions/16/paint-pattern.svg`); aliases: paint-pattern-symbolic, pattern, pattern-symbolic
+- [x] `actions/paint-solid` (`actions/16/paint-solid.svg`); aliases: paint-solid-symbolic
+- [x] `actions/paint-swatch` (`actions/16/paint-swatch.svg`); aliases: paint-swatch-symbolic
+- [x] `actions/paint-unknown` (`actions/16/paint-unknown.svg`); aliases: paint-unknown-symbolic
+- [x] `actions/shapes` (`actions/24/shapes.svg`); aliases: shape-choose, shape-choose-symbolic, shapes-symbolic
+- [x] `actions/standard-connector` (`actions/24/standard-connector.svg`); aliases: standard-connector-symbolic
+- [x] `actions/stroke-cap-butt` (`actions/24/stroke-cap-butt.svg`); aliases: stroke-cap-butt-symbolic
+- [x] `actions/stroke-cap-round` (`actions/24/stroke-cap-round.svg`); aliases: stroke-cap-round-symbolic
+- [x] `actions/stroke-cap-square` (`actions/24/stroke-cap-square.svg`); aliases: stroke-cap-square-symbolic
+- [x] `actions/stroke-join-bevel` (`actions/24/stroke-join-bevel.svg`); aliases: stroke-cap-bevel, stroke-cap-bevel-symbolic, stroke-join-bevel-symbolic
+- [x] `actions/stroke-join-miter` (`actions/24/stroke-join-miter.svg`); aliases: stroke-cap-miter, stroke-cap-miter-symbolic, stroke-join-miter-symbolic
+- [x] `actions/stroke-join-round` (`actions/24/stroke-join-round.svg`); aliases: stroke-join-round-symbolic
+- [x] `actions/stroke-to-path` (`actions/24/stroke-to-path.svg`); aliases: stroke-to-path-symbolic
+- [x] `actions/tool-measure` (`actions/24/tool-measure.svg`); aliases: kruler-north, kruler-north-symbolic, measure, measure-symbolic, tool-measure-symbolic
+- [x] `actions/tool-spray` (`actions/24/tool-spray.svg`); aliases: step_object_Gas, step_object_Gas-symbolic, step_object_GasParticle, step_object_GasParticle-symbolic, tool-spray-symbolic, tool_spraycan, tool_spraycan-symbolic
+- [x] `actions/tool-tweak` (`actions/24/tool-tweak.svg`); aliases: tool-tweak-symbolic
+- [x] `actions/tool_color_eraser` (`actions/24/tool_color_eraser.svg`); aliases: tool_color_eraser-symbolic
+- [x] `actions/tool_curve` (`actions/24/tool_curve.svg`); aliases: tool_curve-symbolic
+- [x] `actions/tool_polygon` (`actions/24/tool_polygon.svg`); aliases: tool_polygon-symbolic
 
 ## D30: Vector nodes, paths and objects (1 of 2)
 

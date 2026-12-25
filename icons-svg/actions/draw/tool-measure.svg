@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="arrow-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="ruler">
+  <linearGradient id="ru" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#fff0a0;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc33;stop-opacity:1" />
+  </linearGradient>
+  <rect x="0.8" y="5" width="44.4" height="18" rx="0" style="fill:url(#ru);stroke:#805500;stroke-width:1.6" />
+  <rect x="5.6" y="5.6" width="1.4" height="10" rx="0" style="fill:#663300;stroke:none;stroke-width:0" />
+  <rect x="9.95" y="5.6" width="1.4" height="6" rx="0" style="fill:#663300;stroke:none;stroke-width:0" />
+  <rect x="14.3" y="5.6" width="1.4" height="6" rx="0" style="fill:#663300;stroke:none;stroke-width:0" />
+  <rect x="18.65" y="5.6" width="1.4" height="6" rx="0" style="fill:#663300;stroke:none;stroke-width:0" />
+  <rect x="23.0" y="5.6" width="1.4" height="10" rx="0" style="fill:#663300;stroke:none;stroke-width:0" />
+  <rect x="27.35" y="5.6" width="1.4" height="6" rx="0" style="fill:#663300;stroke:none;stroke-width:0" />
+  <rect x="31.7" y="5.6" width="1.4" height="6" rx="0" style="fill:#663300;stroke:none;stroke-width:0" />
+  <rect x="36.05" y="5.6" width="1.4" height="6" rx="0" style="fill:#663300;stroke:none;stroke-width:0" />
+  <rect x="40.4" y="5.6" width="1.4" height="10" rx="0" style="fill:#663300;stroke:none;stroke-width:0" />
+ </g>
+ <g id="arrow">
+  <path d="M.8 34 L10.4 25.74 V30.54 H35.6 V25.74 L45.2 34 L35.6 42.26 V37.46 H10.4 V42.26 z" style="fill:url(#arrow-h);stroke:#003399;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>
