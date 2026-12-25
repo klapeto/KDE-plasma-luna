@@ -85,7 +85,7 @@ Missing names per Breeze context:
 | D22 (done) | Finance | 52 | 116 |
 | D23 (done) | Version control and debugging | 28 | 62 |
 | D24 (done) | Flags, games and messaging | 29 | 72 |
-| D25 | Tables, cells and borders (1 of 2) | 35 | 94 |
+| D25 (done) | Tables, cells and borders (1 of 2) | 35 | 94 |
 | D26 | Tables, cells and borders (2 of 2) | 34 | 70 |
 | D27 | Charts and LabPlot | 50 | 109 |
 | D28 | Drawing tools and paint (1 of 2) | 37 | 124 |
@@ -1181,41 +1181,41 @@ Missing names per Breeze context:
 
 ## D25: Tables, cells and borders (1 of 2)
 
-- [ ] `actions/adjustcol` (`actions/16/adjustcol.svg`); aliases: adjustcol-symbolic
-- [ ] `actions/adjustrow` (`actions/16/adjustrow.svg`); aliases: adjustrow-symbolic
-- [ ] `actions/deletecell` (`actions/16/deletecell.svg`); aliases: delete_table, delete_table-symbolic, deletecell-symbolic
-- [ ] `actions/foreign_green` (`actions/16/foreign_green.svg`); aliases: foreign_green-symbolic
-- [ ] `actions/foreign_red` (`actions/16/foreign_red.svg`); aliases: foreign_red-symbolic
-- [ ] `actions/foreignkey_constraint` (`actions/24/foreignkey_constraint.svg`); aliases: foreignkey_constraint-symbolic
-- [ ] `actions/format-border-set-all` (`actions/24/format-border-set-all.svg`); aliases: format-border-set-all-symbolic, gnumeric-format-border-all, gnumeric-format-border-all-symbolic
-- [ ] `actions/format-border-set-bottom` (`actions/24/format-border-set-bottom.svg`); aliases: format-border-set-bottom-symbolic, gnumeric-format-border-bottom, gnumeric-format-border-bottom-symbolic
-- [ ] `actions/format-border-set-diagonal-bl-tr` (`actions/24/format-border-set-diagonal-bl-tr.svg`); aliases: format-border-set-diagonal-bl-tr-symbolic, gnumeric-format-border-diag, gnumeric-format-border-diag-symbolic
-- [ ] `actions/format-border-set-diagonal-tl-br` (`actions/24/format-border-set-diagonal-tl-br.svg`); aliases: format-border-set-diagonal-tl-br-symbolic, gnumeric-format-border-rev-diag, gnumeric-format-border-rev-diag-symbolic
-- [ ] `actions/format-border-set-external` (`actions/24/format-border-set-external.svg`); aliases: format-border-set-external-symbolic, gnumeric-format-border-outside, gnumeric-format-border-outside-symbolic
-- [ ] `actions/format-border-set-internal` (`actions/24/format-border-set-internal.svg`); aliases: format-border-set-internal-symbolic
-- [ ] `actions/format-border-set-internal-horizontal` (`actions/24/format-border-set-internal-horizontal.svg`); aliases: format-border-set-internal-horizontal-symbolic, gnumeric-format-border-inside-horiz, gnumeric-format-border-inside-horiz-symbolic
-- [ ] `actions/format-border-set-internal-vertical` (`actions/24/format-border-set-internal-vertical.svg`); aliases: format-border-set-internal-vertical-symbolic
-- [ ] `actions/format-border-set-left` (`actions/24/format-border-set-left.svg`); aliases: format-border-set-left-symbolic, gnumeric-format-border-left, gnumeric-format-border-left-symbolic
-- [ ] `actions/format-border-set-none` (`actions/24/format-border-set-none.svg`); aliases: format-border-set-none-symbolic, gnumeric-format-border-none, gnumeric-format-border-none-symbolic
-- [ ] `actions/format-border-set-right` (`actions/24/format-border-set-right.svg`); aliases: format-border-set-right-symbolic, gnumeric-format-border-right, gnumeric-format-border-right-symbolic
-- [ ] `actions/format-border-set-top` (`actions/24/format-border-set-top.svg`); aliases: format-border-set-top-symbolic, gnumeric-format-border-top, gnumeric-format-border-top-symbolic
-- [ ] `actions/gnumeric-autofilter-delete` (`actions/24/gnumeric-autofilter-delete.svg`); aliases: gnumeric-autofilter-delete-symbolic
-- [ ] `actions/gnumeric-autosum` (`actions/24/gnumeric-autosum.svg`); aliases: gnumeric-autosum-symbolic
-- [ ] `actions/gnumeric-bucket` (`actions/24/gnumeric-bucket.svg`); aliases: gnumeric-bucket-symbolic
-- [ ] `actions/gnumeric-cells-merge` (`actions/24/gnumeric-cells-merge.svg`); aliases: gnumeric-cells-merge-symbolic
-- [ ] `actions/gnumeric-column-size` (`actions/24/gnumeric-column-size.svg`); aliases: gnumeric-column-size-symbolic
-- [ ] `actions/gnumeric-component-insert-shaped` (`actions/24/gnumeric-component-insert-shaped.svg`); aliases: gnumeric-component-insert-shaped-symbolic
-- [ ] `actions/gnumeric-data-slicer` (`actions/24/gnumeric-data-slicer.svg`); aliases: gnumeric-data-slicer-symbolic
-- [ ] `actions/gnumeric-font` (`actions/24/gnumeric-font.svg`); aliases: font, font-symbolic, gnumeric-font-symbolic
-- [ ] `actions/gnumeric-format-accounting` (`actions/24/gnumeric-format-accounting.svg`); aliases: gnumeric-format-accounting-symbolic
-- [ ] `actions/gnumeric-format-border-double-bottom` (`actions/24/gnumeric-format-border-double-bottom.svg`); aliases: gnumeric-format-border-double-bottom-symbolic
-- [ ] `actions/gnumeric-format-border-thick-bottom` (`actions/24/gnumeric-format-border-thick-bottom.svg`); aliases: gnumeric-format-border-thick-bottom-symbolic
-- [ ] `actions/gnumeric-format-border-thick-outside` (`actions/24/gnumeric-format-border-thick-outside.svg`); aliases: gnumeric-format-border-thick-outside-symbolic
-- [ ] `actions/gnumeric-format-border-top-n-bottom` (`actions/24/gnumeric-format-border-top-n-bottom.svg`); aliases: gnumeric-format-border-top-n-bottom-symbolic
-- [ ] `actions/gnumeric-format-border-top-n-double-bottom` (`actions/24/gnumeric-format-border-top-n-double-bottom.svg`); aliases: gnumeric-format-border-top-n-double-bottom-symbolic
-- [ ] `actions/gnumeric-format-border-top-n-thick-bottom` (`actions/24/gnumeric-format-border-top-n-thick-bottom.svg`); aliases: gnumeric-format-border-top-n-thick-bottom-symbolic
-- [ ] `actions/gnumeric-format-halign-distributed` (`actions/32/gnumeric-format-halign-distributed.svg`); aliases: gnumeric-format-halign-distributed-symbolic
-- [ ] `actions/gnumeric-format-percentage` (`actions/24/gnumeric-format-percentage.svg`); aliases: gnumeric-format-percentage-symbolic
+- [x] `actions/adjustcol` (`actions/16/adjustcol.svg`); aliases: adjustcol-symbolic
+- [x] `actions/adjustrow` (`actions/16/adjustrow.svg`); aliases: adjustrow-symbolic
+- [x] `actions/deletecell` (`actions/16/deletecell.svg`); aliases: delete_table, delete_table-symbolic, deletecell-symbolic
+- [x] `actions/foreign_green` (`actions/16/foreign_green.svg`); aliases: foreign_green-symbolic
+- [x] `actions/foreign_red` (`actions/16/foreign_red.svg`); aliases: foreign_red-symbolic
+- [x] `actions/foreignkey_constraint` (`actions/24/foreignkey_constraint.svg`); aliases: foreignkey_constraint-symbolic
+- [x] `actions/format-border-set-all` (`actions/24/format-border-set-all.svg`); aliases: format-border-set-all-symbolic, gnumeric-format-border-all, gnumeric-format-border-all-symbolic
+- [x] `actions/format-border-set-bottom` (`actions/24/format-border-set-bottom.svg`); aliases: format-border-set-bottom-symbolic, gnumeric-format-border-bottom, gnumeric-format-border-bottom-symbolic
+- [x] `actions/format-border-set-diagonal-bl-tr` (`actions/24/format-border-set-diagonal-bl-tr.svg`); aliases: format-border-set-diagonal-bl-tr-symbolic, gnumeric-format-border-diag, gnumeric-format-border-diag-symbolic
+- [x] `actions/format-border-set-diagonal-tl-br` (`actions/24/format-border-set-diagonal-tl-br.svg`); aliases: format-border-set-diagonal-tl-br-symbolic, gnumeric-format-border-rev-diag, gnumeric-format-border-rev-diag-symbolic
+- [x] `actions/format-border-set-external` (`actions/24/format-border-set-external.svg`); aliases: format-border-set-external-symbolic, gnumeric-format-border-outside, gnumeric-format-border-outside-symbolic
+- [x] `actions/format-border-set-internal` (`actions/24/format-border-set-internal.svg`); aliases: format-border-set-internal-symbolic
+- [x] `actions/format-border-set-internal-horizontal` (`actions/24/format-border-set-internal-horizontal.svg`); aliases: format-border-set-internal-horizontal-symbolic, gnumeric-format-border-inside-horiz, gnumeric-format-border-inside-horiz-symbolic
+- [x] `actions/format-border-set-internal-vertical` (`actions/24/format-border-set-internal-vertical.svg`); aliases: format-border-set-internal-vertical-symbolic
+- [x] `actions/format-border-set-left` (`actions/24/format-border-set-left.svg`); aliases: format-border-set-left-symbolic, gnumeric-format-border-left, gnumeric-format-border-left-symbolic
+- [x] `actions/format-border-set-none` (`actions/24/format-border-set-none.svg`); aliases: format-border-set-none-symbolic, gnumeric-format-border-none, gnumeric-format-border-none-symbolic
+- [x] `actions/format-border-set-right` (`actions/24/format-border-set-right.svg`); aliases: format-border-set-right-symbolic, gnumeric-format-border-right, gnumeric-format-border-right-symbolic
+- [x] `actions/format-border-set-top` (`actions/24/format-border-set-top.svg`); aliases: format-border-set-top-symbolic, gnumeric-format-border-top, gnumeric-format-border-top-symbolic
+- [x] `actions/gnumeric-autofilter-delete` (`actions/24/gnumeric-autofilter-delete.svg`); aliases: gnumeric-autofilter-delete-symbolic
+- [x] `actions/gnumeric-autosum` (`actions/24/gnumeric-autosum.svg`); aliases: gnumeric-autosum-symbolic
+- [x] `actions/gnumeric-bucket` (`actions/24/gnumeric-bucket.svg`); aliases: gnumeric-bucket-symbolic
+- [x] `actions/gnumeric-cells-merge` (`actions/24/gnumeric-cells-merge.svg`); aliases: gnumeric-cells-merge-symbolic
+- [x] `actions/gnumeric-column-size` (`actions/24/gnumeric-column-size.svg`); aliases: gnumeric-column-size-symbolic
+- [x] `actions/gnumeric-component-insert-shaped` (`actions/24/gnumeric-component-insert-shaped.svg`); aliases: gnumeric-component-insert-shaped-symbolic
+- [x] `actions/gnumeric-data-slicer` (`actions/24/gnumeric-data-slicer.svg`); aliases: gnumeric-data-slicer-symbolic
+- [x] `actions/gnumeric-font` (`actions/24/gnumeric-font.svg`); aliases: font, font-symbolic, gnumeric-font-symbolic
+- [x] `actions/gnumeric-format-accounting` (`actions/24/gnumeric-format-accounting.svg`); aliases: gnumeric-format-accounting-symbolic
+- [x] `actions/gnumeric-format-border-double-bottom` (`actions/24/gnumeric-format-border-double-bottom.svg`); aliases: gnumeric-format-border-double-bottom-symbolic
+- [x] `actions/gnumeric-format-border-thick-bottom` (`actions/24/gnumeric-format-border-thick-bottom.svg`); aliases: gnumeric-format-border-thick-bottom-symbolic
+- [x] `actions/gnumeric-format-border-thick-outside` (`actions/24/gnumeric-format-border-thick-outside.svg`); aliases: gnumeric-format-border-thick-outside-symbolic
+- [x] `actions/gnumeric-format-border-top-n-bottom` (`actions/24/gnumeric-format-border-top-n-bottom.svg`); aliases: gnumeric-format-border-top-n-bottom-symbolic
+- [x] `actions/gnumeric-format-border-top-n-double-bottom` (`actions/24/gnumeric-format-border-top-n-double-bottom.svg`); aliases: gnumeric-format-border-top-n-double-bottom-symbolic
+- [x] `actions/gnumeric-format-border-top-n-thick-bottom` (`actions/24/gnumeric-format-border-top-n-thick-bottom.svg`); aliases: gnumeric-format-border-top-n-thick-bottom-symbolic
+- [x] `actions/gnumeric-format-halign-distributed` (`actions/32/gnumeric-format-halign-distributed.svg`); aliases: gnumeric-format-halign-distributed-symbolic
+- [x] `actions/gnumeric-format-percentage` (`actions/24/gnumeric-format-percentage.svg`); aliases: gnumeric-format-percentage-symbolic
 
 ## D26: Tables, cells and borders (2 of 2)
 

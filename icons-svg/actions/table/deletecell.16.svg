@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="cells-cb" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#e6f3ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="cells-r" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ffcccc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff6666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow4-clip">
+   <path d="M0.326 0.326 L12.717 0.326 L12.717 12.717 L0.326 12.717 z" />
+  </clipPath>
+  <filter id="shadow4-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+ </defs>
+ <g id="cells">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <rect x="0.9" y="0.9" width="12.8" height="12.8" rx="0" style="fill:url(#cells-cb);stroke:#0066cc;stroke-width:3.036" />
+   <rect x="13.700000000000001" y="0.9" width="12.8" height="12.8" rx="0" style="fill:url(#cells-cb);stroke:#0066cc;stroke-width:3.036" />
+   <rect x="26.5" y="0.9" width="12.8" height="12.8" rx="0" style="fill:url(#cells-cb);stroke:#0066cc;stroke-width:3.036" />
+   <rect x="0.9" y="13.700000000000001" width="12.8" height="12.8" rx="0" style="fill:url(#cells-cb);stroke:#0066cc;stroke-width:3.036" />
+   <rect x="13.700000000000001" y="13.700000000000001" width="12.8" height="12.8" rx="0" style="fill:url(#cells-r);stroke:#0066cc;stroke-width:3.036" />
+   <rect x="26.5" y="13.700000000000001" width="12.8" height="12.8" rx="0" style="fill:url(#cells-cb);stroke:#0066cc;stroke-width:3.036" />
+   <rect x="0.9" y="26.5" width="12.8" height="12.8" rx="0" style="fill:url(#cells-cb);stroke:#0066cc;stroke-width:3.036" />
+   <rect x="13.700000000000001" y="26.5" width="12.8" height="12.8" rx="0" style="fill:url(#cells-cb);stroke:#0066cc;stroke-width:3.036" />
+   <rect x="26.5" y="26.5" width="12.8" height="12.8" rx="0" style="fill:url(#cells-cb);stroke:#0066cc;stroke-width:3.036" />
+   <rect x="13.7" y="13.7" width="12.8" height="12.8" rx="0" style="fill:url(#cells-r);stroke:#800000;stroke-width:3.036" />
+  </g>
+ </g>
+ <g id="cross-shadow" clip-path="url(#shadow4-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow4-blur);opacity:0.5">
+   <g transform="translate(10.5326,10.5000) scale(0.03821,0.03821) translate(-122.8800,-125.0133)">
+    <g id="shadow4-cross2-layer1" transform="translate(-91.93755,-88.636871)">
+     <g transform="matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478)" id="shadow4-cross2-g903">
+      <g transform="matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)" id="shadow4-cross2-g887">
+       <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 116.89755,98.905633 c 1.15707,0.97636 0.20884,1.235957 -0.36722,0.838765 -2.73123,-1.883167 -8.31026,-7.667944 -8.89799,-8.329206 -1.11491,-1.254407 0.49862,-2.006363 1.10785,-1.204199 1.71819,2.262336 4.57011,5.66767 8.15736,8.69464 z" id="shadow4-cross2-path883" />
+       <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 109.13547,100.01395 c 1.21708,-3.042704 5.42396,-6.349996 7.33047,-7.783505 0.65518,-0.492626 -0.0685,-1.055612 -0.62653,-0.607046 -2.86749,2.305139 -5.97055,4.467639 -8.09533,7.33124 -0.91818,1.237451 1.25909,1.390041 1.39139,1.059311 z" id="shadow4-cross2-path885" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="cross">
+  <g transform="translate(10.5326,10.5000) scale(0.03821,0.03821) translate(-122.8800,-125.0133)">
+   <g id="cross2-layer1" transform="translate(-91.93755,-88.636871)">
+    <g transform="matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478)" id="cross2-g903">
+     <g transform="matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)" id="cross2-g887">
+      <path style="fill:#df0029;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 116.89755,98.905633 c 1.15707,0.97636 0.20884,1.235957 -0.36722,0.838765 -2.73123,-1.883167 -8.31026,-7.667944 -8.89799,-8.329206 -1.11491,-1.254407 0.49862,-2.006363 1.10785,-1.204199 1.71819,2.262336 4.57011,5.66767 8.15736,8.69464 z" id="cross2-path883" />
+      <path style="fill:#df0029;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 109.13547,100.01395 c 1.21708,-3.042704 5.42396,-6.349996 7.33047,-7.783505 0.65518,-0.492626 -0.0685,-1.055612 -0.62653,-0.607046 -2.86749,2.305139 -5.97055,4.467639 -8.09533,7.33124 -0.91818,1.237451 1.25909,1.390041 1.39139,1.059311 z" id="cross2-path885" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

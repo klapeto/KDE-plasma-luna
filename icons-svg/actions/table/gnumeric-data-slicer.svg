@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="slicer-cb" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#e6f3ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="slicer-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b4d9ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="slicer-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow37-clip">
+   <path d="M1 1 L36 1 L36 45 L1 45 z" />
+  </clipPath>
+  <filter id="shadow37-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="funnel35-linearGradient1279">
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="0" id="funnel35-stop1275" />
+   <stop style="stop-color:#99ccff;stop-opacity:0" offset="1" id="funnel35-stop1277" />
+  </linearGradient>
+  <linearGradient id="funnel35-linearGradient1235">
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="0" id="funnel35-stop1231" />
+   <stop style="stop-color:#0099ff;stop-opacity:1" offset="1" id="funnel35-stop1233" />
+  </linearGradient>
+  <linearGradient id="funnel35-linearGradient1199">
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="0" id="funnel35-stop1195" />
+   <stop style="stop-color:#0083d7;stop-opacity:1" offset="1" id="funnel35-stop1197" />
+  </linearGradient>
+  <linearGradient id="funnel35-linearGradient1165">
+   <stop id="funnel35-stop1161" offset="0" style="stop-color:#0083d7;stop-opacity:1" />
+   <stop id="funnel35-stop1163" offset="1" style="stop-color:#003399;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="funnel35-linearGradient1149">
+   <stop id="funnel35-stop1145" offset="0" style="stop-color:#0099ff;stop-opacity:1" />
+   <stop id="funnel35-stop1147" offset="1" style="stop-color:#0083d7;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="translate(34.344482,1.1290436)" gradientUnits="userSpaceOnUse" y2="6.5" x2="31.001839" y1="6.5" x1="25.939085" id="funnel35-linearGradient1151" xlink:href="#funnel35-linearGradient1149" />
+  <linearGradient gradientTransform="matrix(1.0310408,0,0,1.0310408,33.601434,1.1069815)" gradientUnits="userSpaceOnUse" y2="3.0632393" x2="32.667599" y1="2.9742415" x1="19.601297" id="funnel35-linearGradient1167" xlink:href="#funnel35-linearGradient1165" />
+  <linearGradient gradientTransform="translate(34.344482,1.1290436)" y2="5.5558562" x2="25.149754" y1="6.350626" x1="24.270781" gradientUnits="userSpaceOnUse" id="funnel35-linearGradient1173" xlink:href="#funnel35-linearGradient1279" />
+  <linearGradient gradientTransform="translate(34.344482,1.1290436)" y2="1.7193983" x2="31.940958" y1="1.7193983" x1="20.754347" gradientUnits="userSpaceOnUse" id="funnel35-linearGradient1183" xlink:href="#funnel35-linearGradient1199" />
+  <linearGradient gradientTransform="translate(34.344482,1.1290436)" y2="9.3629217" x2="26.467699" y1="9.3629217" x1="25.075581" gradientUnits="userSpaceOnUse" id="funnel35-linearGradient1193" xlink:href="#funnel35-linearGradient1235" />
+ </defs>
+ <g id="slicer">
+  <rect x="0.9" y="0.9" width="35" height="44.2" rx="1.4" style="fill:url(#slicer-a);stroke:#016cd1;stroke-width:1.7" />
+  <rect x="1.6" y="1.6" width="33.6" height="7.4" rx="0" style="fill:#016cd1;stroke:none;stroke-width:0" />
+  <rect x="5.4" y="12.4" width="26" height="5.8" rx="1" style="fill:url(#slicer-h);stroke:#0052b3;stroke-width:1.1" />
+  <rect x="5.4" y="20.2" width="26" height="5.8" rx="1" style="fill:url(#slicer-cb);stroke:#0052b3;stroke-width:1.1" />
+  <rect x="5.4" y="28.0" width="26" height="5.8" rx="1" style="fill:url(#slicer-h);stroke:#0052b3;stroke-width:1.1" />
+  <rect x="5.4" y="35.8" width="26" height="5.8" rx="1" style="fill:url(#slicer-cb);stroke:#0052b3;stroke-width:1.1" />
+ </g>
+ <g id="funnel-shadow" clip-path="url(#shadow37-clip)">
+  <g transform="translate(1,0.75)" style="filter:url(#shadow37-blur);opacity:0.5">
+   <g transform="translate(34.0000,35.7917) scale(0.52083,0.52083) translate(-23.0400,-24.0000)">
+    <g transform="translate(-12.567709)" id="shadow37-funnel35-layer1">
+     <g style="stroke-width:0.282909;stroke-miterlimit:4;stroke-dasharray:none" transform="matrix(3.3609911,0,0,3.3609911,-167.67477,-2.2451297)" id="shadow37-funnel35-g1218">
+      <path id="shadow37-funnel35-path1169" d="m 53.912191,2.1290436 13.267881,0.00898 v 1.0310409 l -5.087694,5.0526525 -0.180187,5.276025 h -3 V 8.1290449 l -5,-5 z" style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.282909;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.282909;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 53.831332,2.1290436 h 4.857196 V 3.9742873 L 62.031039,8.332342 58.912191,8.349347 53.830813,3.129044 Z" id="shadow37-funnel35-path1171" />
+      <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.282909;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 53.912191,2.1290436 h 13.248984 l 0.0189,1.0400196 -0.395571,0.4599804 H 54.30354 L 53.912191,3.1290449 Z" id="shadow37-funnel35-path1181" />
+      <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.282909;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 61.912191,8.307773 v 5.189968 h -3 V 8.349347 Z" id="shadow37-funnel35-path1191" />
+      <path style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.297531;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 53.776542,2.1380223 h 13.40353 V 3.1690632 L 62.024868,8.3242673 V 13.479472 H 58.931746 V 8.3242673 L 53.776542,3.1690632 Z" id="shadow37-funnel35-path1143" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="funnel">
+  <g transform="translate(34.0000,35.7917) scale(0.52083,0.52083) translate(-23.0400,-24.0000)">
+   <g transform="translate(-12.567709)" id="funnel35-layer1">
+    <g style="stroke-width:0.282909;stroke-miterlimit:4;stroke-dasharray:none" transform="matrix(3.3609911,0,0,3.3609911,-167.67477,-2.2451297)" id="funnel35-g1218">
+     <path id="funnel35-path1169" d="m 53.912191,2.1290436 13.267881,0.00898 v 1.0310409 l -5.087694,5.0526525 -0.180187,5.276025 h -3 V 8.1290449 l -5,-5 z" style="fill:url(#funnel35-linearGradient1151);fill-opacity:1;stroke:none;stroke-width:0.282909;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path style="fill:url(#funnel35-linearGradient1173);fill-opacity:1;stroke:none;stroke-width:0.282909;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 53.831332,2.1290436 h 4.857196 V 3.9742873 L 62.031039,8.332342 58.912191,8.349347 53.830813,3.129044 Z" id="funnel35-path1171" />
+     <path style="fill:url(#funnel35-linearGradient1183);fill-opacity:1;stroke:none;stroke-width:0.282909;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 53.912191,2.1290436 h 13.248984 l 0.0189,1.0400196 -0.395571,0.4599804 H 54.30354 L 53.912191,3.1290449 Z" id="funnel35-path1181" />
+     <path style="fill:url(#funnel35-linearGradient1193);fill-opacity:1;stroke:none;stroke-width:0.282909;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 61.912191,8.307773 v 5.189968 h -3 V 8.349347 Z" id="funnel35-path1191" />
+     <path style="fill:none;fill-opacity:1;stroke:url(#funnel35-linearGradient1167);stroke-width:0.297531;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 53.776542,2.1380223 h 13.40353 V 3.1690632 L 62.024868,8.3242673 V 13.479472 H 58.931746 V 8.3242673 L 53.776542,3.1690632 Z" id="funnel35-path1143" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
