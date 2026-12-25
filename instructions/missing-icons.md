@@ -91,7 +91,7 @@ Missing names per Breeze context:
 | D28 (done) | Drawing tools and paint (1 of 2) | 37 | 124 |
 | D29 (done) | Drawing tools and paint (2 of 2) | 37 | 95 |
 | D30 (done) | Vector nodes, paths and objects (1 of 2) | 37 | 110 |
-| D31 | Vector nodes, paths and objects (2 of 2) | 36 | 82 |
+| D31 (done) | Vector nodes, paths and objects (2 of 2) | 36 | 82 |
 | D32 | Alignment, distribution, snapping and transforms (1 of 2) | 36 | 82 |
 | D33 | Alignment, distribution, snapping and transforms (2 of 2) | 35 | 96 |
 | D34 | Photo and image effects | 35 | 75 |
@@ -1429,42 +1429,42 @@ Missing names per Breeze context:
 
 ## D31: Vector nodes, paths and objects (2 of 2)
 
-- [ ] `actions/object-order-raise` (`actions/32/object-order-raise.svg`); aliases: object-order-raise-calligra, object-order-raise-calligra-symbolic, object-order-raise-symbolic, selection-raise, selection-raise-symbolic
-- [ ] `actions/object-rows` (`actions/24/object-rows.svg`); aliases: object-rows-symbolic
-- [ ] `actions/object-stroke-style` (`actions/16/object-stroke-style.svg`); aliases: object-stroke-style-symbolic
-- [ ] `actions/object-to-path` (`actions/24/object-to-path.svg`); aliases: object-to-path-symbolic
-- [ ] `actions/object-ungroup` (`actions/24/object-ungroup.svg`); aliases: gnumeric-ungroup, gnumeric-ungroup-symbolic, object-ungroup-calligra, object-ungroup-calligra-symbolic, object-ungroup-symbolic
-- [ ] `actions/object-width` (`actions/24/object-width.svg`); aliases: object-width-symbolic
-- [ ] `actions/path-break-apart` (`actions/16/path-break-apart.svg`); aliases: path-break-apart-symbolic
-- [ ] `actions/path-clip-edit` (`actions/24/path-clip-edit.svg`); aliases: path-clip-edit-symbolic
-- [ ] `actions/path-combine` (`actions/16/path-combine.svg`); aliases: path-combine-symbolic
-- [ ] `actions/path-cut` (`actions/16/path-cut.svg`); aliases: path-cut-symbolic
-- [ ] `actions/path-difference` (`actions/16/path-difference.svg`); aliases: path-difference-symbolic
-- [ ] `actions/path-division` (`actions/16/path-division.svg`); aliases: path-division-symbolic
-- [ ] `actions/path-effect-parameter-next` (`actions/24/path-effect-parameter-next.svg`); aliases: path-effect-parameter-next-symbolic
-- [ ] `actions/path-exclusion` (`actions/16/path-exclusion.svg`); aliases: path-exclusion-symbolic
-- [ ] `actions/path-inset` (`actions/16/path-inset.svg`); aliases: path-inset-symbolic
-- [ ] `actions/path-intersection` (`actions/16/path-intersection.svg`); aliases: path-intersection-symbolic
-- [ ] `actions/path-mask-edit` (`actions/24/path-mask-edit.svg`); aliases: highlight-pointer-spot, highlight-pointer-spot-symbolic, path-mask-edit-symbolic
-- [ ] `actions/path-mode-polyline` (`actions/24/path-mode-polyline.svg`); aliases: path-mode-polyline-symbolic
-- [ ] `actions/path-mode-polyline-paraxial` (`actions/24/path-mode-polyline-paraxial.svg`); aliases: path-mode-polyline-paraxial-symbolic
-- [ ] `actions/path-offset-dynamic` (`actions/16/path-offset-dynamic.svg`); aliases: path-offset-dynamic-symbolic
-- [ ] `actions/path-offset-linked` (`actions/16/path-offset-linked.svg`); aliases: path-offset-linked-symbolic
-- [ ] `actions/path-outset` (`actions/16/path-outset.svg`); aliases: path-outset-symbolic
-- [ ] `actions/path-reverse` (`actions/24/path-reverse.svg`); aliases: path-reverse-symbolic
-- [ ] `actions/path-simplify` (`actions/24/path-simplify.svg`); aliases: path-simplify-symbolic
-- [ ] `actions/path-union` (`actions/16/path-union.svg`); aliases: path-union-symbolic
-- [ ] `actions/pathshape` (`actions/24/pathshape.svg`); aliases: pathshape-symbolic
-- [ ] `actions/rectangle-make-corners-sharp` (`actions/16/rectangle-make-corners-sharp.svg`); aliases: rectangle-make-corners-sharp-symbolic
-- [ ] `actions/selection-end-symbolic` (`actions/16/selection-end-symbolic.svg`); aliases: selection-start-symbolic-rtl
-- [ ] `actions/selection-move-to-layer-above` (`actions/16/selection-move-to-layer-above.svg`); aliases: selection-move-to-layer-above-symbolic
-- [ ] `actions/selection-move-to-layer-below` (`actions/16/selection-move-to-layer-below.svg`); aliases: selection-move-to-layer-below-symbolic
-- [ ] `actions/selection-start-symbolic` (`actions/16/selection-start-symbolic.svg`); aliases: selection-end-symbolic-rtl
-- [ ] `actions/show-all-effects` (`actions/24/show-all-effects.svg`); aliases: show-all-effects-symbolic
-- [ ] `actions/show-gpu-effects` (`actions/24/show-gpu-effects.svg`); aliases: show-gpu-effects-symbolic
-- [ ] `actions/show-guides` (`actions/16/show-guides.svg`); aliases: show-guides-symbolic
-- [ ] `actions/show-node-handles` (`actions/24/show-node-handles.svg`); aliases: show-node-handles-symbolic
-- [ ] `actions/show-path-outline` (`actions/24/show-path-outline.svg`); aliases: show-path-outline-symbolic
+- [x] `actions/object-order-raise` (`actions/32/object-order-raise.svg`); aliases: object-order-raise-calligra, object-order-raise-calligra-symbolic, object-order-raise-symbolic, selection-raise, selection-raise-symbolic
+- [x] `actions/object-rows` (`actions/24/object-rows.svg`); aliases: object-rows-symbolic
+- [x] `actions/object-stroke-style` (`actions/16/object-stroke-style.svg`); aliases: object-stroke-style-symbolic
+- [x] `actions/object-to-path` (`actions/24/object-to-path.svg`); aliases: object-to-path-symbolic
+- [x] `actions/object-ungroup` (`actions/24/object-ungroup.svg`); aliases: gnumeric-ungroup, gnumeric-ungroup-symbolic, object-ungroup-calligra, object-ungroup-calligra-symbolic, object-ungroup-symbolic
+- [x] `actions/object-width` (`actions/24/object-width.svg`); aliases: object-width-symbolic
+- [x] `actions/path-break-apart` (`actions/16/path-break-apart.svg`); aliases: path-break-apart-symbolic
+- [x] `actions/path-clip-edit` (`actions/24/path-clip-edit.svg`); aliases: path-clip-edit-symbolic
+- [x] `actions/path-combine` (`actions/16/path-combine.svg`); aliases: path-combine-symbolic
+- [x] `actions/path-cut` (`actions/16/path-cut.svg`); aliases: path-cut-symbolic
+- [x] `actions/path-difference` (`actions/16/path-difference.svg`); aliases: path-difference-symbolic
+- [x] `actions/path-division` (`actions/16/path-division.svg`); aliases: path-division-symbolic
+- [x] `actions/path-effect-parameter-next` (`actions/24/path-effect-parameter-next.svg`); aliases: path-effect-parameter-next-symbolic
+- [x] `actions/path-exclusion` (`actions/16/path-exclusion.svg`); aliases: path-exclusion-symbolic
+- [x] `actions/path-inset` (`actions/16/path-inset.svg`); aliases: path-inset-symbolic
+- [x] `actions/path-intersection` (`actions/16/path-intersection.svg`); aliases: path-intersection-symbolic
+- [x] `actions/path-mask-edit` (`actions/24/path-mask-edit.svg`); aliases: highlight-pointer-spot, highlight-pointer-spot-symbolic, path-mask-edit-symbolic
+- [x] `actions/path-mode-polyline` (`actions/24/path-mode-polyline.svg`); aliases: path-mode-polyline-symbolic
+- [x] `actions/path-mode-polyline-paraxial` (`actions/24/path-mode-polyline-paraxial.svg`); aliases: path-mode-polyline-paraxial-symbolic
+- [x] `actions/path-offset-dynamic` (`actions/16/path-offset-dynamic.svg`); aliases: path-offset-dynamic-symbolic
+- [x] `actions/path-offset-linked` (`actions/16/path-offset-linked.svg`); aliases: path-offset-linked-symbolic
+- [x] `actions/path-outset` (`actions/16/path-outset.svg`); aliases: path-outset-symbolic
+- [x] `actions/path-reverse` (`actions/24/path-reverse.svg`); aliases: path-reverse-symbolic
+- [x] `actions/path-simplify` (`actions/24/path-simplify.svg`); aliases: path-simplify-symbolic
+- [x] `actions/path-union` (`actions/16/path-union.svg`); aliases: path-union-symbolic
+- [x] `actions/pathshape` (`actions/24/pathshape.svg`); aliases: pathshape-symbolic
+- [x] `actions/rectangle-make-corners-sharp` (`actions/16/rectangle-make-corners-sharp.svg`); aliases: rectangle-make-corners-sharp-symbolic
+- [x] `actions/selection-end-symbolic` (`actions/16/selection-end-symbolic.svg`); aliases: selection-start-symbolic-rtl
+- [x] `actions/selection-move-to-layer-above` (`actions/16/selection-move-to-layer-above.svg`); aliases: selection-move-to-layer-above-symbolic
+- [x] `actions/selection-move-to-layer-below` (`actions/16/selection-move-to-layer-below.svg`); aliases: selection-move-to-layer-below-symbolic
+- [x] `actions/selection-start-symbolic` (`actions/16/selection-start-symbolic.svg`); aliases: selection-end-symbolic-rtl
+- [x] `actions/show-all-effects` (`actions/24/show-all-effects.svg`); aliases: show-all-effects-symbolic
+- [x] `actions/show-gpu-effects` (`actions/24/show-gpu-effects.svg`); aliases: show-gpu-effects-symbolic
+- [x] `actions/show-guides` (`actions/16/show-guides.svg`); aliases: show-guides-symbolic
+- [x] `actions/show-node-handles` (`actions/24/show-node-handles.svg`); aliases: show-node-handles-symbolic
+- [x] `actions/show-path-outline` (`actions/24/show-path-outline.svg`); aliases: show-path-outline-symbolic
 
 ## D32: Alignment, distribution, snapping and transforms (1 of 2)
 
