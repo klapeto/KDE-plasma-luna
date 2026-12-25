@@ -138,11 +138,12 @@ renders 24, 22 and 16. Every variant carries the AI marker too.
 ```bash
 instructions/render-icon.sh <svg-dir>/<name> <context>/<icon-name>            # navy shadow (default)
 instructions/render-icon.sh --black <svg-dir>/<name> <context>/<icon-name>    # if the siblings use black
-instructions/render-icon.sh --no-shadow <svg-dir>/<name> <context>/<icon-name>  # only simple lines, like draw-arrow
+instructions/render-icon.sh --no-shadow-at 16,22,24,32 <svg-dir>/<name> <context>/<icon-name>  # if the shadow blurs it there
 ```
 
-- An icon made only of simple lines gets **no shadow**, because it turns
-  blurry at small sizes. Guide §7.3 says which icons that covers.
+- **Small sizes:** thin lines, letters and narrow gaps turn blurry under the
+  shadow. Leave it out at the sizes where that happens, and only there. Guide §7.3
+  says how to decide.
 - This runs `krita-shadow.py`, the **only** allowed way to make final
   shadows. It finds Krita or downloads it temporarily, and it cleans up
   Krita's `.png~` backups.
@@ -163,7 +164,7 @@ git status --short
 ```
 
 Open the rendered 48 and 16 PNGs and look at them: the shadow should be
-present (absent on simple line icons), nothing cut off, and the icon should match the preview.
+present (absent at the sizes you chose under §7.3), nothing cut off, and the icon should match the preview.
 `git status` must show only your SVG(s), the PNGs, any symlinks and the
 records from step 9.
 

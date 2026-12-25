@@ -57,7 +57,8 @@ option), and `<scratch>` a temporary directory outside the repository.
 5. **Install and render.** Copy the SVGs to `icons-svg/` with `cp -n` (first make
    sure that none exists there). Then `B render D03 --svg-dir actions/x`, with
    `--map <icon>=<svg>` where the names differ and `--flat <icon>` for each icon
-   made only of simple lines, which gets no shadow (guide 7.3). It takes about 4 s per icon:
+   that the shadow makes blurry at small sizes, such as thin lines and letters. It then
+   has no shadow at 16, 22, 24 and 32 px (guide 7.3). It takes about 4 s per icon:
    run it in the background, and run nothing else with Inkscape meanwhile.
 6. **Link.** `B link D03 -n`, read it, then `B link D03`. Use
    `--to <name>=<target>` where another icon fits better than Breeze's choice.

@@ -9,10 +9,11 @@ Usage (from the repository root; BATCH is an ID such as D03 or A01):
     batch-icons.py parts  WORD... -o SHEET.png  picture of the Luna masters whose path contains a word
     batch-icons.py sheet  DIR -o SHEET.png    all SVGs in DIR at 128, 32 (enlarged) and 16 px (enlarged)
     batch-icons.py check  SVG|DIR...          check-icon.py --ai on all of them, 4 at a time
-    batch-icons.py render BATCH --svg-dir D [--map ICON=SVG ...] [--flat ICON ...]
+    batch-icons.py render BATCH --svg-dir D [--map ICON=SVG ...] [--flat ICON[=SIZES] ...]
                                               render-icon.sh for each icon that has icons-svg/D/<name>.svg,
                                               strictly one at a time; skips finished icons unless --force.
-                                              --flat: no shadow, for icons made of simple lines (guide 7.3)
+                                              --flat: no shadow at these sizes (default 16,22,24,32), for
+                                              icons that the shadow makes blurry there (guide 7.3)
     batch-icons.py link   BATCH [--to NAME=TARGET ...] [--skip NAME ...] [-n]
                                               make the aliases. --to points a name elsewhere, e.g. an icon
                                               that needs no drawing. Never overwrites anything. -n = dry run
@@ -203,8 +204,8 @@ def pairs(values):
 
 def cmd_render(a):
     special, jobs, none = pairs(a.map), [], []
-    flat = set(a.flat or [])
-    if unknown := flat - {i for i, _, _ in parse(a.batch)}:
+    flat = {k: v or '16,22,24,32' for k, _, v in (f.partition('=') for f in a.flat or [])}
+    if unknown := set(flat) - {i for i, _, _ in parse(a.batch)}:
         sys.exit(f'--flat: not in this batch: {", ".join(sorted(unknown))}')
     for icon, _, _ in parse(a.batch):
         svg = special.get(icon, f'{a.svg_dir}/{icon.split("/")[1]}')
@@ -223,7 +224,7 @@ def cmd_render(a):
             for svg, icon in jobs:                       # never in parallel: Krita shows error dialogs
                 for _ in range(2):
                     r = subprocess.run(['instructions/render-icon.sh', *(['--black'] if a.black else []),
-                                        *(['--no-shadow'] if icon in flat else []), svg, icon],
+                                        *(['--no-shadow-at', flat[icon]] if icon in flat else []), svg, icon],
                                        env=env, capture_output=True, text=True, stdin=subprocess.DEVNULL)
                     if r.returncode == 0:
                         break
@@ -324,7 +325,7 @@ def main():
     add('parts', (('words',), {'nargs': '+'}), out)
     add('sheet', (('dir',), {}), out)
     add('check', (('svg',), {'nargs': '+'}), (('--warnings',), {'action': 'store_true'}))
-    add('render', batch, (('--svg-dir',), {'required': True}), (('--map',), many), (('--flat',), {'action': 'append', 'metavar': 'ICON'}),
+    add('render', batch, (('--svg-dir',), {'required': True}), (('--map',), many), (('--flat',), {'action': 'append', 'metavar': 'ICON[=SIZES]'}),
         (('--black',), {'action': 'store_true'}), (('--force',), {'action': 'store_true'}))
     add('link', batch, (('--to',), many), (('--skip',), {'action': 'append'}), (('-n', '--dry-run'), {'action': 'store_true'}))
     add('verify', batch, (('-o', '--output'), {}))

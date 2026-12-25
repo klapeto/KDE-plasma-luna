@@ -4,13 +4,14 @@
 # krita-shadow.py, run headlessly through Krita's `kritarunner`.
 #
 # Usage (from anywhere):
-#   instructions/render-icon.sh [--black] [--no-shadow] [--out DIR] SVG_NAME ICON_NAME
+#   instructions/render-icon.sh [--black] [--no-shadow-at SIZES] [--no-shadow] [--out DIR] SVG_NAME ICON_NAME
 #
 #   SVG_NAME   path under icons-svg/ without .svg       e.g. actions/zoom/zoom-original
 #   ICON_NAME  <context>/<icon-name> without .png       e.g. actions/zoom-original
 #   --black    use shadow.<S>.asl (#000000) instead of the default navy shadow-alt.<S>.asl
-#   --no-shadow  export without shadow (icons made of simple lines, see
-#              icon-generation.md section 7.3, or when a human asks for it)
+#   --no-shadow-at SIZES  leave the shadow out at these sizes only, e.g. 16,22,24,32,
+#              where it would blur the icon (icon-generation.md section 7.3)
+#   --no-shadow  no shadow at any size (only when a human asks for it)
 #   --out DIR  write <S>x<S>/<context>/<name>.png under DIR instead of the theme tree
 #              (use a scratch dir for previews)
 #
@@ -29,19 +30,26 @@ KRITA_URL="https://download.kde.org/stable/krita/${KRITA_VERSION}/krita-${KRITA_
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 ALT=true
 NO_SHADOW=false
+NO_SHADOW_AT=""
 OUT="$REPO/home/dot-local/icons/Luna"
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --black) ALT=false; shift ;;
     --no-shadow) NO_SHADOW=true; shift ;;
+    --no-shadow-at)
+      NO_SHADOW_AT="${2:-}"; shift; shift || true
+      for s in ${NO_SHADOW_AT//,/ }; do
+        [[ " 512 256 128 96 64 48 32 24 22 16 " == *" $s "* ]] || { echo "--no-shadow-at: not an icon size: $s" >&2; exit 2; }
+      done
+      [[ -n "$NO_SHADOW_AT" ]] || { echo "--no-shadow-at needs sizes" >&2; exit 2; } ;;
     --out) OUT="$(mkdir -p "$2" && cd "$2" && pwd)"; shift 2 ;;
-    -h|--help) sed -n '2,23p' "$0"; exit 0 ;;
+    -h|--help) sed -n '2,24p' "$0"; exit 0 ;;
     -*) echo "unknown option $1" >&2; exit 2 ;;
     *) break ;;
   esac
 done
-[[ $# -eq 2 ]] || { sed -n '2,23p' "$0" >&2; exit 2; }
+[[ $# -eq 2 ]] || { sed -n '2,24p' "$0" >&2; exit 2; }
 SVG_NAME="${1%.svg}"
 ICON_NAME="${2%.png}"
 [[ -f "$REPO/icons-svg/$SVG_NAME.svg" ]] || { echo "no such master: icons-svg/$SVG_NAME.svg" >&2; exit 1; }
@@ -81,10 +89,10 @@ else
             "PYTHONPATH=$REPO/instructions:$pylibs" "$M/usr/bin/kritarunner")
 fi
 
-args=$(printf '{"svgFileName": "%s", "outFileName": "%s", "altShadow": %s, "noShadow": %s, "outBasePath": "%s"}' \
-  "$SVG_NAME" "$ICON_NAME" "$ALT" "$NO_SHADOW" "$OUT")
+args=$(printf '{"svgFileName": "%s", "outFileName": "%s", "altShadow": %s, "noShadow": %s, "noShadowSizes": [%s], "outBasePath": "%s"}' \
+  "$SVG_NAME" "$ICON_NAME" "$ALT" "$NO_SHADOW" "$NO_SHADOW_AT" "$OUT")
 
-echo "Rendering icons-svg/$SVG_NAME.svg -> $OUT/<S>x<S>/$ICON_NAME.png (shadow: $([[ $NO_SHADOW == true ]] && echo none || ([[ $ALT == true ]] && echo navy || echo black)))" >&2
+echo "Rendering icons-svg/$SVG_NAME.svg -> $OUT/<S>x<S>/$ICON_NAME.png (shadow: $([[ $NO_SHADOW == true ]] && echo none || ([[ $ALT == true ]] && echo navy || echo black))${NO_SHADOW_AT:+, none at $NO_SHADOW_AT})" >&2
 log="$TMP/krita.log"
 touch "$TMP/start"
 KRITA_SHADOW_ARGS="$args" PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$REPO/instructions${PYTHONPATH:+:$PYTHONPATH}" \

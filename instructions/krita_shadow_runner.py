@@ -15,7 +15,8 @@ Usage (see instructions/icon-generation.md, section 7):
     PYTHONPATH=<repo>/instructions \
     kritarunner -s krita_shadow_runner
 
-Optional keys: "noShadow" (default false), "outBasePath" (default: the theme
+Optional keys: "noShadow" (default false), "noShadowSizes" (list of sizes
+that get no shadow, default none), "outBasePath" (default: the theme
 tree; point it at a scratch copy for previews), "repo" (default: this
 file's repository).
 """
@@ -25,6 +26,19 @@ import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
+
+
+class _NoShadowAt:
+    """Stands in for the script's `noShadow`: true while its loop is at one of `sizes`."""
+
+    def __init__(self, sizes, scope):
+        self.sizes, self.scope = sizes, scope
+
+    def __bool__(self):
+        return self.scope["x"] in self.sizes
+
+    def __repr__(self):  # how the override below writes it into the script
+        return "_no_shadow_at"
 
 
 def _settings():
@@ -58,6 +72,10 @@ def __main__(args):
         os.environ.pop(var, None)
     script_path = os.path.join(REPO, "krita-shadow.py")
     source = open(script_path, encoding="utf-8").read()
+    scope = {"__name__": "krita_shadow", "Krita": Krita}
+    sizes = json.loads(os.environ["KRITA_SHADOW_ARGS"]).get("noShadowSizes") or []
+    if sizes and not cfg["noShadow"]:
+        cfg["noShadow"] = scope["_no_shadow_at"] = _NoShadowAt(set(sizes), scope)
     # Override the script's top-level assignments; everything else runs as is.
     for name, value in cfg.items():
         source, n = re.subn(rf"^{name}\s*=.*$", f"{name} = {value!r}", source, count=1, flags=re.M)
@@ -65,5 +83,5 @@ def __main__(args):
             raise SystemExit(f"krita-shadow.py no longer defines '{name}' at top level; update this wrapper")
     for size in (512, 256, 128, 96, 64, 48, 32, 24, 22, 16):
         os.makedirs(os.path.dirname(f"{cfg['outBasePath']}{size}x{size}/{cfg['outFileName']}"), exist_ok=True)
-    exec(compile(source, script_path, "exec"), {"__name__": "krita_shadow", "Krita": Krita})
+    exec(compile(source, script_path, "exec"), scope)
     print(f"krita-shadow.py finished: {cfg['outFileName']} -> {cfg['outBasePath']}")
