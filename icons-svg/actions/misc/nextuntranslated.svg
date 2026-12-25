@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="arrow-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#blank" /></g>
+  </mask>
+  <linearGradient id="arrow11-linearGradient1">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" id="arrow11-stop1" />
+   <stop style="stop-color:#006600;stop-opacity:1" offset="1" id="arrow11-stop2" />
+  </linearGradient>
+  <linearGradient id="arrow11-linearGradient1478">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" id="arrow11-stop1474" />
+   <stop id="arrow11-stop1496" offset="0.78260881" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop style="stop-color:#ccf4cc;stop-opacity:1" offset="1" id="arrow11-stop1476" />
+  </linearGradient>
+  <linearGradient xlink:href="#arrow11-linearGradient1478" id="arrow11-linearGradient1492" x1="-0.79375196" y1="7.9375" x2="-4.233335" y2="3.8364582" gradientUnits="userSpaceOnUse" gradientTransform="matrix(8.0901559,0,0,8.0901559,57.437787,-23.626571)" />
+  <linearGradient xlink:href="#arrow11-linearGradient1" id="arrow11-linearGradient2" x1="75.965782" y1="22.114531" x2="232.74486" y2="210.99713" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.18551411,0,0,0.18551411,10.490412,0.25419123)" />
+ </defs>
+ <g id="blank">
+  <rect x="1.4" y="1.4" width="34" height="38" rx="0" style="fill:#ffffff;stroke:#000000;stroke-width:2.6" />
+  <path d="M8 20 H29" style="fill:none;stroke:#0066cc;stroke-width:3;stroke-linejoin:round;stroke-linecap:butt" />
+ </g>
+ <g id="arrow-shadow" mask="url(#arrow-surface)">
+  <use xlink:href="#arrow" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
+ <g id="arrow">
+  <g transform="translate(34.0000,34.0000) scale(0.50505,0.50505) translate(-24.0000,-24.0000)">
+   <g transform="translate(-12.567709)" id="arrow11-layer1">
+    <circle r="23.010592" cy="24" cx="36.567711" id="arrow11-path1464" style="fill:url(#arrow11-linearGradient1492);fill-opacity:1;stroke:url(#arrow11-linearGradient2);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <g style="fill:none;fill-opacity:1" transform="matrix(-8.090156,0,0,8.090156,79.913251,-23.091452)" id="arrow11-g1541">
+     <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 3.836459,5.8208333 1.5875,1.4552086" id="arrow11-path1519" />
+     <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 4.1010421,5.8208335 h 2.778125" id="arrow11-path1521" />
+     <path id="arrow11-path1519-6" d="m 3.836459,5.8208333 1.5875,-1.4552082" style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

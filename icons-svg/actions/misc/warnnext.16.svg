@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient xlink:href="#arrow28-linearGradient1478" id="arrow28-linearGradient1492" x1="-0.79375196" y1="7.9375" x2="-4.233335" y2="3.8364582" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.6404707,0,0,2.6404709,27.379299,-7.5443943)" />
+  <linearGradient id="arrow28-linearGradient1478">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" id="arrow28-stop1474" />
+   <stop id="arrow28-stop1496" offset="0.78260881" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop style="stop-color:#ccf4cc;stop-opacity:1" offset="1" id="arrow28-stop1476" />
+  </linearGradient>
+  <linearGradient xlink:href="#arrow28-linearGradient1" id="arrow28-linearGradient2" x1="75.965782" y1="22.114531" x2="232.74486" y2="210.99713" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.06054822,0,0,0.06054823,12.056582,0.24982595)" />
+  <linearGradient id="arrow28-linearGradient1">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" id="arrow28-stop1" />
+   <stop style="stop-color:#006600;stop-opacity:1" offset="1" id="arrow28-stop2" />
+  </linearGradient>
+  <linearGradient id="question-yl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="arrow">
+  <g transform="translate(6.5215,6.5215) scale(0.81519,0.81519) translate(-8.0000,-8.0000)">
+   <g transform="translate(-12.567709)" id="arrow28-layer1">
+    <g id="arrow28-g891" transform="matrix(0.05923479,0,0,0.05923479,12.241208,0.41794423)">
+     <g style="fill:none;fill-opacity:1" transform="matrix(43.609383,0,0,43.609383,-93.083203,-125.84295)" id="arrow28-g1541">
+      <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.47488;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 3.836459,5.8208333 1.5875,1.4552086" id="arrow28-path1519" />
+      <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.47488;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 4.1010421,5.8208335 h 2.778125" id="arrow28-path1521" />
+      <path id="arrow28-path1519-6" d="m 3.836459,5.8208333 1.5875,-1.4552082" style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.47488;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     </g>
+    </g>
+    <ellipse cy="8" cx="20.567709" id="arrow28-path1464" style="fill:url(#arrow28-linearGradient1492);fill-opacity:1;stroke:url(#arrow28-linearGradient2);stroke-width:0.979573;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" rx="7.5102129" ry="7.5102134" />
+    <g style="fill:none;fill-opacity:1" transform="matrix(-2.6404707,0,0,2.6404709,34.714856,-7.3697419)" id="arrow28-g1541-3">
+     <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.46458;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 3.836459,5.8208333 1.5875,1.4552086" id="arrow28-path1519-67" />
+     <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.46458;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 4.1010421,5.8208335 h 2.778125" id="arrow28-path1521-5" />
+     <path id="arrow28-path1519-6-3" d="m 3.836459,5.8208333 1.5875,-1.4552082" style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.46458;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="question">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <circle cx="33.6" cy="33.6" r="11.4" style="fill:url(#question-yl);stroke:#994d00;stroke-width:3.036" />
+   <path d="m 217.28516,14.160156 q -34.17969,0 -57.61719,-23.4374998 -22.94922,-23.4375002 -22.94922,-57.6171872 0,-34.179689 22.94922,-57.617189 23.4375,-23.4375 57.61719,-23.4375 33.6914,0 57.1289,23.4375 23.92578,23.4375 23.92578,57.617189 0,33.691406 -23.4375,57.6171872 -23.4375,23.4374998 -57.61718,23.4374998 z m 22.46093,-204.589846 h -50.29297 l -27.83203,-152.83203 46.38672,-12.20703 q 50.78125,-13.18359 70.80078,-44.43359 20.50782,-31.73828 20.50782,-85.44922 0,-66.89453 -23.4375,-96.67969 -23.4375,-30.27344 -78.125,-30.27344 -41.01563,0 -72.75391,20.50782 l -20.99609,94.72656 H 60.546875 v -144.04297 q 81.054685,-20.99609 158.203125,-20.99609 221.67969,0 221.67969,173.33984 0,70.80078 -38.08594,119.62891 -37.59766,48.82812 -106.93359,68.35937 l -42.48047,11.71875 z" transform="matrix(0.028687,0,0,0.028687,26.314,42.994)" style="fill:#331a00;stroke:none" />
+  </g>
+ </g>
+</svg>

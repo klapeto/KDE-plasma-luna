@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="drop16-linearGradient1704">
+   <stop style="stop-color:#b4e2ff;stop-opacity:1" offset="0" id="drop16-stop1700" />
+   <stop style="stop-color:#0099ff;stop-opacity:1" offset="1" id="drop16-stop1702" />
+  </linearGradient>
+  <radialGradient xlink:href="#drop16-linearGradient1704" id="drop16-radialGradient1706" cx="176.69659" cy="266.75827" fx="176.69659" fy="266.75827" r="70.841019" gradientTransform="matrix(0.18199954,0,0,0.25912853,77.332016,56.764384)" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="sheet">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <path d="M9 1.4 H33 L44.6 13 V44.6 H9 z" style="fill:#ffcc99;stroke:#994d00;stroke-width:2.800;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M33 1.4 V13 H44.6 z" style="fill:#ffe6cc;stroke:#994d00;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="drop">
+  <g transform="translate(3.5498,9.5000) scale(0.27390,0.27390) translate(-24.0000,-24.0000)">
+   <g transform="translate(-91.93755,-88.636871)" id="drop16-layer1">
+    <path id="drop16-path1335" style="fill:url(#drop16-radialGradient1706);fill-opacity:1;fill-rule:evenodd;stroke:#0066cc;stroke-width:1.0953;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 128.37558,119.74384 c 0,6.86934 -5.56869,12.43803 -12.43803,12.43803 -6.86934,0 -12.43803,-5.56869 -12.43803,-12.43803 0,-6.86934 9.49,-13.64662 12.43803,-26.652045 3.64733,12.676265 12.43803,19.782705 12.43803,26.652045 z" />
+   </g>
+  </g>
+ </g>
+</svg>

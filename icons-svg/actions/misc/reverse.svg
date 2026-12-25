@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="arrows-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="arrows-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="arrows">
+  <g transform="rotate(180 11.4 23)">
+   <path d="M11.4 0.8000000000000007 L21.8 13.8 H15.2 V45.2 H7.6000000000000005 V13.8 H1.0 z" style="fill:url(#arrows-h);stroke:#003399;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g transform="rotate(0 34.6 23)">
+   <path d="M34.6 0.8000000000000007 L45.0 13.8 H38.4 V45.2 H30.8 V13.8 H24.200000000000003 z" style="fill:url(#arrows-g);stroke:#006600;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

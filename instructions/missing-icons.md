@@ -98,7 +98,7 @@ Missing names per Breeze context:
 | D35 (done) | Kdenlive, timeline and keyframes | 31 | 67 |
 | D36 (done) | KStars, maps, Step and Krusader | 48 | 104 |
 | D37 (done) | Other actions (1 of 2) | 31 | 71 |
-| D38 | Other actions (2 of 2) | 30 | 73 |
+| D38 (done) | Other actions (2 of 2) | 30 | 73 |
 | D39 | Emotes | 33 | 33 |
 | A01 | Aliases: `actions/activities` to `actions/bordertool` | 0 | 150 |
 | A02 | Aliases: `actions/bqm-remove` to `actions/dialog-cancel` | 0 | 152 |
@@ -1702,36 +1702,36 @@ Missing names per Breeze context:
 
 ## D38: Other actions (2 of 2)
 
-- [ ] `actions/mode4` (`actions/24/mode4.svg`); aliases: mode4-symbolic
-- [ ] `actions/mode5` (`actions/24/mode5.svg`); aliases: mode5-symbolic
-- [ ] `actions/motion_path_animations` (`actions/24/motion_path_animations.svg`); aliases: motion_path_animations-symbolic
-- [ ] `actions/multiple` (`actions/32/multiple.svg`); aliases: multiple-symbolic
-- [ ] `actions/nextfuzzy` (`actions/24/nextfuzzy.svg`); aliases: nextfuzzy-symbolic
-- [ ] `actions/nextfuzzyuntrans` (`actions/24/nextfuzzyuntrans.svg`); aliases: nextfuzzyuntrans-symbolic
-- [ ] `actions/nextuntranslated` (`actions/24/nextuntranslated.svg`); aliases: nextuntranslated-symbolic
-- [ ] `actions/nroot` (`actions/24/nroot.svg`); aliases: nroot-symbolic
-- [ ] `actions/paper-color` (`actions/24/paper-color.svg`); aliases: paper-color-symbolic
-- [ ] `actions/precondition` (`actions/24/precondition.svg`); aliases: precondition-symbolic
-- [ ] `actions/preflight-verifier` (`actions/24/preflight-verifier.svg`); aliases: preflight-verifier-symbolic
-- [ ] `actions/prevfuzzy` (`actions/24/prevfuzzy.svg`); aliases: prevfuzzy-symbolic
-- [ ] `actions/prevfuzzyuntrans` (`actions/24/prevfuzzyuntrans.svg`); aliases: prevfuzzyuntrans-symbolic
-- [ ] `actions/prevuntranslated` (`actions/24/prevuntranslated.svg`); aliases: prevuntranslated-symbolic
-- [ ] `actions/question` (`actions/24/question.svg`); aliases: question-symbolic; **same-named SVG exists:** `icons-svg/actions/question.svg`
-- [ ] `actions/realization` (`actions/24/realization.svg`); aliases: realization-symbolic
-- [ ] `actions/reverse` (`actions/24/reverse.svg`); aliases: reverse-symbolic
-- [ ] `actions/roll` (`actions/24/roll.svg`); aliases: roll-symbolic
-- [ ] `actions/send_signal` (`actions/24/send_signal.svg`); aliases: send_signal-symbolic
-- [ ] `actions/sqrt` (`actions/24/sqrt.svg`); aliases: sqrt-symbolic
-- [ ] `actions/stickers` (`actions/24/stickers.svg`); aliases: stickers-symbolic
-- [ ] `actions/story-editor` (`actions/24/story-editor.svg`); aliases: story-editor-symbolic
-- [ ] `actions/texlion` (`actions/24/texlion.svg`); aliases: animal, animal-symbolic, dvisearch, dvisearch-symbolic, latex, latex-symbolic, texlion-symbolic, viewdvi, viewdvi-symbolic
-- [ ] `actions/umbrello_diagram_deployment` (`actions/24/umbrello_diagram_deployment.svg`); aliases: umbrello_diagram_deployment-symbolic
-- [ ] `actions/uniassociation` (`actions/24/uniassociation.svg`); aliases: math3, math3-symbolic, uniassociation-symbolic
-- [ ] `actions/unmarkasblank` (`actions/24/unmarkasblank.svg`); aliases: unmarkasblank-symbolic
-- [ ] `actions/value-decrease` (`actions/24/value-decrease.svg`); aliases: spinbox-decrease, value-decrease-symbolic, zoom-out-map, zoom-out-map-symbolic
-- [ ] `actions/view-unsplit-effect` (`actions/24/view-unsplit-effect.svg`); aliases: view-unsplit-effect-symbolic
-- [ ] `actions/warnnext` (`actions/24/warnnext.svg`); aliases: warnnext-symbolic
-- [ ] `actions/warnprev` (`actions/24/warnprev.svg`); aliases: warnprev-symbolic
+- [x] `actions/mode4` (`actions/24/mode4.svg`); aliases: mode4-symbolic
+- [x] `actions/mode5` (`actions/24/mode5.svg`); aliases: mode5-symbolic
+- [x] `actions/motion_path_animations` (`actions/24/motion_path_animations.svg`); aliases: motion_path_animations-symbolic
+- [x] `actions/multiple` (`actions/32/multiple.svg`); aliases: multiple-symbolic
+- [x] `actions/nextfuzzy` (`actions/24/nextfuzzy.svg`); aliases: nextfuzzy-symbolic
+- [x] `actions/nextfuzzyuntrans` (`actions/24/nextfuzzyuntrans.svg`); aliases: nextfuzzyuntrans-symbolic
+- [x] `actions/nextuntranslated` (`actions/24/nextuntranslated.svg`); aliases: nextuntranslated-symbolic
+- [x] `actions/nroot` (`actions/24/nroot.svg`); aliases: nroot-symbolic
+- [x] `actions/paper-color` (`actions/24/paper-color.svg`); aliases: paper-color-symbolic
+- [x] `actions/precondition` (`actions/24/precondition.svg`); aliases: precondition-symbolic
+- [x] `actions/preflight-verifier` (`actions/24/preflight-verifier.svg`); aliases: preflight-verifier-symbolic
+- [x] `actions/prevfuzzy` (`actions/24/prevfuzzy.svg`); aliases: prevfuzzy-symbolic
+- [x] `actions/prevfuzzyuntrans` (`actions/24/prevfuzzyuntrans.svg`); aliases: prevfuzzyuntrans-symbolic
+- [x] `actions/prevuntranslated` (`actions/24/prevuntranslated.svg`); aliases: prevuntranslated-symbolic
+- [x] `actions/question` (`actions/24/question.svg`); aliases: question-symbolic; **same-named SVG exists:** `icons-svg/actions/question.svg`
+- [x] `actions/realization` (`actions/24/realization.svg`); aliases: realization-symbolic
+- [x] `actions/reverse` (`actions/24/reverse.svg`); aliases: reverse-symbolic
+- [x] `actions/roll` (`actions/24/roll.svg`); aliases: roll-symbolic
+- [x] `actions/send_signal` (`actions/24/send_signal.svg`); aliases: send_signal-symbolic
+- [x] `actions/sqrt` (`actions/24/sqrt.svg`); aliases: sqrt-symbolic
+- [x] `actions/stickers` (`actions/24/stickers.svg`); aliases: stickers-symbolic
+- [x] `actions/story-editor` (`actions/24/story-editor.svg`); aliases: story-editor-symbolic
+- [x] `actions/texlion` (`actions/24/texlion.svg`); aliases: animal, animal-symbolic, dvisearch, dvisearch-symbolic, latex, latex-symbolic, texlion-symbolic, viewdvi, viewdvi-symbolic
+- [x] `actions/umbrello_diagram_deployment` (`actions/24/umbrello_diagram_deployment.svg`); aliases: umbrello_diagram_deployment-symbolic
+- [x] `actions/uniassociation` (`actions/24/uniassociation.svg`); aliases: math3, math3-symbolic, uniassociation-symbolic
+- [x] `actions/unmarkasblank` (`actions/24/unmarkasblank.svg`); aliases: unmarkasblank-symbolic
+- [x] `actions/value-decrease` (`actions/24/value-decrease.svg`); aliases: spinbox-decrease, value-decrease-symbolic, zoom-out-map, zoom-out-map-symbolic
+- [x] `actions/view-unsplit-effect` (`actions/24/view-unsplit-effect.svg`); aliases: view-unsplit-effect-symbolic
+- [x] `actions/warnnext` (`actions/24/warnnext.svg`); aliases: warnnext-symbolic
+- [x] `actions/warnprev` (`actions/24/warnprev.svg`); aliases: warnprev-symbolic
 
 ## D39: Emotes
 

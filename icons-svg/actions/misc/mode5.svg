@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="practice-s" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#808080;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="practice-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="practice">
+  <path d="M0 2.4 H20.4 M25.6 2.4 H46.0 M0 9.6 H20.4 M25.6 9.6 H46.0 M0 16.8 H20.4 M25.6 16.8 H46.0" style="fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-linecap:butt" />
+  <path d="M12 39.4 C24 39.4 22 27 34 27 " style="fill:none;stroke:#4d4d59;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M12 27 C24 27 22 39.4 34 39.4 " style="fill:none;stroke:#0066cc;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M1.00 27.00 L13.00 21.00 L13.00 33.00 z" style="fill:url(#practice-h);stroke:#003399;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M1.00 39.40 L13.00 33.40 L13.00 45.40 z" style="fill:url(#practice-s);stroke:#4d4d59;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M45.00 27.00 L33.00 21.00 L33.00 33.00 z" style="fill:url(#practice-s);stroke:#4d4d59;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M45.00 39.40 L33.00 33.40 L33.00 45.40 z" style="fill:url(#practice-h);stroke:#003399;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

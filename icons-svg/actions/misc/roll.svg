@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="die-dr" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ff8080;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff3333;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="die">
+  <rect x="1.4" y="1.4" width="43.2" height="43.2" rx="7" style="fill:url(#die-dr);stroke:#800000;stroke-width:2" />
+  <circle cx="11.4" cy="11.4" r="4.4" style="fill:#ffffff;stroke:none;stroke-width:0" />
+  <circle cx="34.6" cy="11.4" r="4.4" style="fill:#ffffff;stroke:none;stroke-width:0" />
+  <circle cx="23" cy="23" r="4.4" style="fill:#ffffff;stroke:none;stroke-width:0" />
+  <circle cx="11.4" cy="34.6" r="4.4" style="fill:#ffffff;stroke:none;stroke-width:0" />
+  <circle cx="34.6" cy="34.6" r="4.4" style="fill:#ffffff;stroke:none;stroke-width:0" />
+ </g>
+</svg>

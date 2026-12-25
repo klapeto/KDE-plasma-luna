@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="drop-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#sheet" /></g>
+  </mask>
+  <linearGradient id="drop15-linearGradient1704">
+   <stop style="stop-color:#b4e2ff;stop-opacity:1" offset="0" id="drop15-stop1700" />
+   <stop style="stop-color:#0099ff;stop-opacity:1" offset="1" id="drop15-stop1702" />
+  </linearGradient>
+  <radialGradient xlink:href="#drop15-linearGradient1704" id="drop15-radialGradient1706" cx="176.69659" cy="266.75827" fx="176.69659" fy="266.75827" r="70.841019" gradientTransform="matrix(0.18199954,0,0,0.25912853,77.332016,56.764384)" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="sheet">
+  <path d="M9 1.4 H33 L44.6 13 V44.6 H9 z" style="fill:#ffcc99;stroke:#994d00;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M33 1.4 V13 H44.6 z" style="fill:#ffe6cc;stroke:#994d00;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="drop-shadow" mask="url(#drop-surface)">
+  <use xlink:href="#drop" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ </g>
+ <g id="drop">
+  <g transform="translate(10.9721,29.0000) scale(0.84661,0.84661) translate(-24.0000,-24.0000)">
+   <g transform="translate(-91.93755,-88.636871)" id="drop15-layer1">
+    <path id="drop15-path1335" style="fill:url(#drop15-radialGradient1706);fill-opacity:1;fill-rule:evenodd;stroke:#0066cc;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 128.37558,119.74384 c 0,6.86934 -5.56869,12.43803 -12.43803,12.43803 -6.86934,0 -12.43803,-5.56869 -12.43803,-12.43803 0,-6.86934 9.49,-13.64662 12.43803,-26.652045 3.64733,12.676265 12.43803,19.782705 12.43803,26.652045 z" />
+   </g>
+  </g>
+ </g>
+</svg>

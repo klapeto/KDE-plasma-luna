@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="arrow-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="question">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <path d="m 217.28516,14.160156 q -34.17969,0 -57.61719,-23.4374998 -22.94922,-23.4375002 -22.94922,-57.6171872 0,-34.179689 22.94922,-57.617189 23.4375,-23.4375 57.61719,-23.4375 33.6914,0 57.1289,23.4375 23.92578,23.4375 23.92578,57.617189 0,33.691406 -23.4375,57.6171872 -23.4375,23.4374998 -57.61718,23.4374998 z m 22.46093,-204.589846 h -50.29297 l -27.83203,-152.83203 46.38672,-12.20703 q 50.78125,-13.18359 70.80078,-44.43359 20.50782,-31.73828 20.50782,-85.44922 0,-66.89453 -23.4375,-96.67969 -23.4375,-30.27344 -78.125,-30.27344 -41.01563,0 -72.75391,20.50782 l -20.99609,94.72656 H 60.546875 v -144.04297 q 81.054685,-20.99609 158.203125,-20.99609 221.67969,0 221.67969,173.33984 0,70.80078 -38.08594,119.62891 -37.59766,48.82812 -106.93359,68.35937 l -42.48047,11.71875 z" transform="matrix(0.065063,0,0,0.065063,-2.297,43.079)" style="fill:#0066cc;stroke:none" />
+  </g>
+ </g>
+ <g id="arrow">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <g transform="rotate(-90 33.6 34)">
+    <path d="M33.6 22.0 L45.2 34.0 H38.0 V46.0 H29.200000000000003 V34.0 H22.0 z" style="fill:url(#arrow-g);stroke:#006600;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>
