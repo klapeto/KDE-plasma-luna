@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="window122-linearGradient853">
+   <stop id="window122-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop id="window122-stop851" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(3.7798866,0,0,3.7798866,-84.443646,17.997292)" gradientUnits="userSpaceOnUse" y2="5.0270834" x2="28.442709" y1="7.4083333" x1="31.485418" id="window122-linearGradient855" xlink:href="#window122-linearGradient853" />
+  <radialGradient spreadMethod="pad" r="819.20001" id="close124-gradient0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.0209,0,0,0.0209,-6.1,-6.25)" cy="0" cx="0">
+   <stop id="close124-stop10" stop-color="#ff837d" offset="0.0" />
+   <stop id="close124-stop12" stop-color="#e13300" offset="0.5843137254901961" />
+   <stop id="close124-stop14" stop-color="#ab2200" offset="1.0" />
+  </radialGradient>
+ </defs>
+ <g id="window">
+  <g transform="translate(7.0000,6.0523) scale(0.94765,0.94765) translate(-7.4933,-7.5067)">
+   <g transform="translate(-12.567709)" id="window122-layer1">
+    <g id="window122-g1027" transform="matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" style="stroke-width:1.15010329;stroke-dasharray:none">
+     <path id="window122-path1012" style="fill:url(#window122-linearGradient855);fill-opacity:1;stroke:none;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 35.067709,30.49848 V 46.5 H 13.065643 V 30.49848" />
+     <path d="M 34.801156,29.964867 V 46.333 H 13.332561 V 30.231554" style="fill:none;fill-opacity:1;stroke:#016cd1;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="window122-rect2869" />
+     <path style="fill:#016cd1;fill-opacity:1;stroke:none;stroke-width:1.15010329;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 34.801156,30.998289 -21.468595,0 v -1.533471 l 1.533471,-1.533471 H 34.03442 l 0.766736,1.533471 z" id="window122-path839" />
+     <path d="m 13.332561,30.498241 v -1.033423 c 0,-0.831079 0.702392,-1.533471 1.533471,-1.533471 h 18.401653 c 0.831079,0 1.533471,0.702392 1.533471,1.533471 v 0.766736" style="fill:none;fill-opacity:1;stroke:#016cd1;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="window122-rect2865" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="code">
+  <path d="M4.6 6 L2.4 8.5 L4.6 11 M7.6 6 L6 11 M9 6 L11.2 8.5 L9 11" style="fill:none;stroke:#003399;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="close">
+  <g transform="translate(11.2000,11.2144) scale(1.07955,1.07955) translate(-10.0000,-8.1733)">
+   <g transform="translate(-12.567709)" id="close124-layer1">
+    <g id="close124-g8" transform="matrix(0.30634573,0,0,0.30634573,22.805127,8.4256018)">
+     <path style="fill:url(#close124-gradient0)" id="close124-path2-36" stroke="none" fill-rule="evenodd" fill="url(#close124-gradient0)" d="m 9.55,-11.1 q 0.6,0.6 0.6,1.55 V 7.95 Q 10.15,8.85 9.5,9.5 8.9,10.1 8,10.1 H -9.5 q -0.95,0 -1.55,-0.65 -0.65,-0.6 -0.65,-1.5 v -17.5 q 0,-0.95 0.65,-1.55 0.6,-0.65 1.55,-0.65 H 8 q 0.9,0 1.55,0.65" />
+     <path id="close124-path4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#ffffff" fill="none" d="m 9.55,-11.1 q 0.6,0.6 0.6,1.55 V 7.95 Q 10.15,8.85 9.5,9.5 8.9,10.1 8,10.1 H -9.5 q -0.95,0 -1.55,-0.65 -0.65,-0.6 -0.65,-1.5 v -17.5 q 0,-0.95 0.65,-1.55 0.6,-0.65 1.55,-0.65 H 8 q 0.9,0 1.55,0.65 z" />
+     <path id="close124-path6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke="#ffffff" fill="none" d="M -6.1,-6.25 -0.75,-0.8 4.5,-6.3 M 4.45,4.55 -0.75,-0.8 -5.9,4.55" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

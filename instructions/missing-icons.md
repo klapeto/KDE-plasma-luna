@@ -65,7 +65,7 @@ Missing names per Breeze context:
 | D02 (done) | Mail | 28 | 84 |
 | D03 (done) | Navigation, pan and view controls (1 of 2) | 35 | 96 |
 | D04 (done) | Navigation, pan and view controls (2 of 2) | 35 | 100 |
-| D05 | Documents, folders, lists and tags | 47 | 116 |
+| D05 (done) | Documents, folders, lists and tags | 47 | 116 |
 | D06 | Media playback and audio | 53 | 139 |
 | D07 | Text formatting | 58 | 165 |
 | D08 | Editing and inserting | 53 | 150 |
@@ -278,53 +278,53 @@ Missing names per Breeze context:
 
 ## D05: Documents, folders, lists and tags
 
-- [ ] `actions/bookmarks-bookmarked` (`actions/32/bookmarks-bookmarked.svg`); aliases: bookmarks-bookmarked-symbolic
-- [ ] `actions/dialog-input-devices` (`actions/24/dialog-input-devices.svg`); aliases: dialog-input-devices-symbolic
-- [ ] `actions/dialog-layers` (`actions/16/dialog-layers.svg`); aliases: dialog-layers-symbolic
-- [ ] `actions/dialog-rows-and-columns` (`actions/16/dialog-rows-and-columns.svg`); aliases: dialog-rows-and-columns-symbolic
-- [ ] `actions/dialog-tile-clones` (`actions/16/dialog-tile-clones.svg`); aliases: dialog-tile-clones-symbolic
-- [ ] `actions/dialog-xml-editor` (`actions/24/dialog-xml-editor.svg`); aliases: dialog-xml-editor-symbolic
-- [ ] `actions/document-compareleft` (`actions/16/document-compareleft.svg`); aliases: document-compareleft-symbolic
-- [ ] `actions/document-compareright` (`actions/16/document-compareright.svg`); aliases: document-compareright-symbolic
-- [ ] `actions/document-edit-decrypt` (`actions/32/document-edit-decrypt.svg`); aliases: document-edit-decrypt-symbolic
-- [ ] `actions/document-edit-decrypt-verify` (`actions/32/document-edit-decrypt-verify.svg`); aliases: document-edit-decrypt-verify-symbolic
-- [ ] `actions/document-edit-encrypt` (`actions/32/document-edit-encrypt.svg`); aliases: document-edit-encrypt-symbolic
-- [ ] `actions/document-edit-sign-encrypt` (`actions/32/document-edit-sign-encrypt.svg`); aliases: document-edit-sign-encrypt-symbolic
-- [ ] `actions/document-new-from-template` (`actions/32/document-new-from-template.svg`); aliases: document-new-from-template-symbolic, template, template-symbolic
-- [ ] `actions/document-page-setup-symbolic` (`actions/16/document-page-setup-symbolic.svg`)
-- [ ] `actions/document-replace` (`actions/32/document-replace.svg`); aliases: document-replace-symbolic
-- [ ] `actions/document-revert` (`actions/32/document-revert.svg`); aliases: document-revert-symbolic, kt-restore-defaults, kt-restore-defaults-symbolic
-- [ ] `actions/document-revert-symbolic-rtl` (`actions/16/document-revert-symbolic-rtl.svg`)
-- [ ] `actions/document-save-as-template` (`actions/24/document-save-as-template.svg`); aliases: document-save-as-template-symbolic
-- [ ] `actions/document-scan` (`actions/24/document-scan.svg`); aliases: document-scan-symbolic
-- [ ] `actions/document-send-rtl` (`actions/24/document-send-rtl.svg`); aliases: document-send-symbolic-rtl
-- [ ] `actions/document-swap` (`actions/24/document-swap.svg`); aliases: document-swap-symbolic
-- [ ] `actions/document-unequal` (`actions/16/document-unequal.svg`); aliases: document-unequal-symbolic
-- [ ] `actions/favorite` (`actions/24/favorite.svg`); aliases: favorite-symbolic
-- [ ] `actions/favorite-favorited` (`actions/24/favorite-favorited.svg`); aliases: favorite-favorited-symbolic
-- [ ] `actions/favorite-genres-amarok` (`actions/24/favorite-genres-amarok.svg`); aliases: favorite-genres-amarok-symbolic, filename-genre-amarok, filename-genre-amarok-symbolic, view-media-genre, view-media-genre-symbolic
-- [ ] `actions/folder-add` (`actions/24/folder-add.svg`); aliases: folder-add-symbolic
-- [ ] `actions/folder-edit-sign-decrypted` (`actions/24/folder-edit-sign-decrypted.svg`); aliases: folder-edit-sign-decrypted-symbolic, places/folder-decrypted, places/folder-decrypted-symbolic
-- [ ] `actions/folder-edit-sign-encrypt` (`actions/32/folder-edit-sign-encrypt.svg`); aliases: folder-edit-sign-encrypt-symbolic, places/folder-encrypted, places/folder-encrypted-symbolic
-- [ ] `actions/folder-open-recent` (`actions/24/folder-open-recent.svg`); aliases: folder-open-recent-symbolic
-- [ ] `actions/folder-stash` (`actions/24/folder-stash.svg`); aliases: folder-stash-symbolic
-- [ ] `actions/folder-sync` (`actions/32/folder-sync.svg`); aliases: dirsync, dirsync-symbolic, folder-sync-symbolic, emblems/emblem-synchronizing-symbolic
-- [ ] `actions/like-liked` (`actions/24/like-liked.svg`); aliases: like-liked-symbolic
-- [ ] `actions/list-add-font` (`actions/24/list-add-font.svg`); aliases: list-add-font-symbolic
-- [ ] `actions/list-add-user` (`actions/24/list-add-user.svg`); aliases: list-add-user-symbolic, list-resource-add, list-resource-add-symbolic
-- [ ] `actions/list-remove-user` (`actions/24/list-remove-user.svg`); aliases: list-remove-user-symbolic
-- [ ] `actions/open-link` (`actions/24/open-link.svg`); aliases: external-link-symbolic, open-link-symbolic
-- [ ] `actions/open-link-rtl` (`actions/24/open-link-rtl.svg`); aliases: open-link-symbolic-rtl
-- [ ] `actions/project-defaults` (`actions/24/project-defaults.svg`); aliases: project-defaults-symbolic
-- [ ] `actions/project-development-close` (`actions/24/project-development-close.svg`); aliases: project-development-close-all, project-development-close-all-symbolic, project-development-close-symbolic
-- [ ] `actions/project-development-new-template` (`actions/24/project-development-new-template.svg`); aliases: project-development-new-template-symbolic
-- [ ] `actions/quickopen-class` (`actions/24/quickopen-class.svg`); aliases: quickopen-class-symbolic
-- [ ] `actions/quickopen-file` (`actions/24/quickopen-file.svg`); aliases: quickopen-file-symbolic
-- [ ] `actions/quickopen-function` (`actions/24/quickopen-function.svg`); aliases: quick, quick-symbolic, quickopen-function-symbolic
-- [ ] `actions/remove-link` (`actions/24/remove-link.svg`); aliases: gnumeric-link-delete, gnumeric-link-delete-symbolic, remove-link-symbolic
-- [ ] `actions/tag-recents` (`actions/24/tag-recents.svg`); aliases: tag-recents-symbolic
-- [ ] `actions/upload-later` (`actions/24/upload-later.svg`); aliases: upload-later-symbolic
-- [ ] `actions/upload-media` (`actions/24/upload-media.svg`); aliases: upload-media-symbolic
+- [x] `actions/bookmarks-bookmarked` (`actions/32/bookmarks-bookmarked.svg`); aliases: bookmarks-bookmarked-symbolic
+- [x] `actions/dialog-input-devices` (`actions/24/dialog-input-devices.svg`); aliases: dialog-input-devices-symbolic
+- [x] `actions/dialog-layers` (`actions/16/dialog-layers.svg`); aliases: dialog-layers-symbolic
+- [x] `actions/dialog-rows-and-columns` (`actions/16/dialog-rows-and-columns.svg`); aliases: dialog-rows-and-columns-symbolic
+- [x] `actions/dialog-tile-clones` (`actions/16/dialog-tile-clones.svg`); aliases: dialog-tile-clones-symbolic
+- [x] `actions/dialog-xml-editor` (`actions/24/dialog-xml-editor.svg`); aliases: dialog-xml-editor-symbolic
+- [x] `actions/document-compareleft` (`actions/16/document-compareleft.svg`); aliases: document-compareleft-symbolic
+- [x] `actions/document-compareright` (`actions/16/document-compareright.svg`); aliases: document-compareright-symbolic
+- [x] `actions/document-edit-decrypt` (`actions/32/document-edit-decrypt.svg`); aliases: document-edit-decrypt-symbolic
+- [x] `actions/document-edit-decrypt-verify` (`actions/32/document-edit-decrypt-verify.svg`); aliases: document-edit-decrypt-verify-symbolic
+- [x] `actions/document-edit-encrypt` (`actions/32/document-edit-encrypt.svg`); aliases: document-edit-encrypt-symbolic
+- [x] `actions/document-edit-sign-encrypt` (`actions/32/document-edit-sign-encrypt.svg`); aliases: document-edit-sign-encrypt-symbolic
+- [x] `actions/document-new-from-template` (`actions/32/document-new-from-template.svg`); aliases: document-new-from-template-symbolic, template, template-symbolic
+- [x] `actions/document-page-setup-symbolic` (`actions/16/document-page-setup-symbolic.svg`)
+- [x] `actions/document-replace` (`actions/32/document-replace.svg`); aliases: document-replace-symbolic
+- [x] `actions/document-revert` (`actions/32/document-revert.svg`); aliases: document-revert-symbolic, kt-restore-defaults, kt-restore-defaults-symbolic
+- [x] `actions/document-revert-symbolic-rtl` (`actions/16/document-revert-symbolic-rtl.svg`)
+- [x] `actions/document-save-as-template` (`actions/24/document-save-as-template.svg`); aliases: document-save-as-template-symbolic
+- [x] `actions/document-scan` (`actions/24/document-scan.svg`); aliases: document-scan-symbolic
+- [x] `actions/document-send-rtl` (`actions/24/document-send-rtl.svg`); aliases: document-send-symbolic-rtl
+- [x] `actions/document-swap` (`actions/24/document-swap.svg`); aliases: document-swap-symbolic
+- [x] `actions/document-unequal` (`actions/16/document-unequal.svg`); aliases: document-unequal-symbolic
+- [x] `actions/favorite` (`actions/24/favorite.svg`); aliases: favorite-symbolic
+- [x] `actions/favorite-favorited` (`actions/24/favorite-favorited.svg`); aliases: favorite-favorited-symbolic
+- [x] `actions/favorite-genres-amarok` (`actions/24/favorite-genres-amarok.svg`); aliases: favorite-genres-amarok-symbolic, filename-genre-amarok, filename-genre-amarok-symbolic, view-media-genre, view-media-genre-symbolic
+- [x] `actions/folder-add` (`actions/24/folder-add.svg`); aliases: folder-add-symbolic
+- [x] `actions/folder-edit-sign-decrypted` (`actions/24/folder-edit-sign-decrypted.svg`); aliases: folder-edit-sign-decrypted-symbolic, places/folder-decrypted, places/folder-decrypted-symbolic
+- [x] `actions/folder-edit-sign-encrypt` (`actions/32/folder-edit-sign-encrypt.svg`); aliases: folder-edit-sign-encrypt-symbolic, places/folder-encrypted, places/folder-encrypted-symbolic
+- [x] `actions/folder-open-recent` (`actions/24/folder-open-recent.svg`); aliases: folder-open-recent-symbolic
+- [x] `actions/folder-stash` (`actions/24/folder-stash.svg`); aliases: folder-stash-symbolic
+- [x] `actions/folder-sync` (`actions/32/folder-sync.svg`); aliases: dirsync, dirsync-symbolic, folder-sync-symbolic, emblems/emblem-synchronizing-symbolic
+- [x] `actions/like-liked` (`actions/24/like-liked.svg`); aliases: like-liked-symbolic
+- [x] `actions/list-add-font` (`actions/24/list-add-font.svg`); aliases: list-add-font-symbolic
+- [x] `actions/list-add-user` (`actions/24/list-add-user.svg`); aliases: list-add-user-symbolic, list-resource-add, list-resource-add-symbolic
+- [x] `actions/list-remove-user` (`actions/24/list-remove-user.svg`); aliases: list-remove-user-symbolic
+- [x] `actions/open-link` (`actions/24/open-link.svg`); aliases: external-link-symbolic, open-link-symbolic
+- [x] `actions/open-link-rtl` (`actions/24/open-link-rtl.svg`); aliases: open-link-symbolic-rtl
+- [x] `actions/project-defaults` (`actions/24/project-defaults.svg`); aliases: project-defaults-symbolic
+- [x] `actions/project-development-close` (`actions/24/project-development-close.svg`); aliases: project-development-close-all, project-development-close-all-symbolic, project-development-close-symbolic
+- [x] `actions/project-development-new-template` (`actions/24/project-development-new-template.svg`); aliases: project-development-new-template-symbolic
+- [x] `actions/quickopen-class` (`actions/24/quickopen-class.svg`); aliases: quickopen-class-symbolic
+- [x] `actions/quickopen-file` (`actions/24/quickopen-file.svg`); aliases: quickopen-file-symbolic
+- [x] `actions/quickopen-function` (`actions/24/quickopen-function.svg`); aliases: quick, quick-symbolic, quickopen-function-symbolic
+- [x] `actions/remove-link` (`actions/24/remove-link.svg`); aliases: gnumeric-link-delete, gnumeric-link-delete-symbolic, remove-link-symbolic
+- [x] `actions/tag-recents` (`actions/24/tag-recents.svg`); aliases: tag-recents-symbolic
+- [x] `actions/upload-later` (`actions/24/upload-later.svg`); aliases: upload-later-symbolic
+- [x] `actions/upload-media` (`actions/24/upload-media.svg`); aliases: upload-media-symbolic
 
 ## D06: Media playback and audio
 

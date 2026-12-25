@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="b" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#2da8ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="y" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="bolt134-p2-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#ffff99" />
+   <stop offset="0.5" stop-color="#ffcc00" />
+   <stop offset="1" stop-color="#ff9933" />
+  </linearGradient>
+ </defs>
+ <g id="classes">
+  <path d="M8 6 V11.6 H10 M8 7.4 H10" style="fill:none;stroke:#333333;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="6" y="1.2" width="4.8" height="4.4" rx="0" style="fill:url(#b);stroke:#003399;stroke-width:0.7" />
+  <rect x="10.3" y="5.6" width="4.3" height="3.4" rx="0" style="fill:url(#y);stroke:#996600;stroke-width:0.7" />
+  <rect x="10.3" y="10" width="4.3" height="3.4" rx="0" style="fill:url(#g);stroke:#006600;stroke-width:0.7" />
+ </g>
+ <g id="bolt">
+  <g transform="translate(3.5000,9.2256) scale(0.83070,0.83070) translate(-10.8000,-9.5067)">
+   <g id="bolt134-bolt" transform="matrix(0.43323,0,0,0.43323,5.3787,3.8680)">
+    <path d="M10,1 H20 L15,9.5 H21.5 L6,25 L10,14 H3.5 Z" fill="url(#bolt134-p2-a)" stroke="#996600" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M10.9,2.6 L6,12.4" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+   </g>
+  </g>
+ </g>
+</svg>
