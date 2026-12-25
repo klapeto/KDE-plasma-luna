@@ -12,7 +12,7 @@ it had never been created (see [remove-icon.md](remove-icon.md)).
 The full requirements are in
 [icon-generation.md, section 11](icon-generation.md#11-log-the-change-in-ai-icon-logmd).
 
-> **Pending manual review:** the AI-made icons logged on 2026-12-25 (`user-*`, `view-hidden`/`view-visible`, `network-*`, `battery-*`, the other status icons and the `applets` icons) have only been checked by the AI agent and its scripts. The maintainer (klapeto) still needs to review them by hand and edit whatever needs editing.
+> **Pending manual review:** the AI-made icons logged on 2026-12-25 (`user-*`, `view-hidden`/`view-visible`, `network-*`, `battery-*`, the other status icons, the `applets` icons, `discord` and `claude-desktop`) have only been checked by the AI agent and its scripts. The maintainer (klapeto) still needs to review them by hand and edit whatever needs editing.
 
 ## Entry template
 
@@ -37,6 +37,24 @@ Write "none" rather than deleting a line.
 ## Entries
 
 <!-- New entries go directly below this line, newest first. -->
+
+### 2026-12-25 — apps/discord, apps/claude-desktop — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): create icons for the Discord and Claude apps.
+- **Concept:** each app's own logo as a glossy Luna emblem, straight-on (flat round/square single objects), like `apps/steam`. Discord: a round blue-violet disc with the white mark (about 1.35:1; 2 ears on top, 2 oval eyes, 2 feet at the bottom corners), navy-violet outline. Claude: a rounded square tile in orange to dark red-brown with a white spark of 12 tapered rays of unequal length, dark red-brown outline.
+- **Based on:** the apps' installed icons (`/usr/share/pixmaps/discord.png`, `/usr/share/pixmaps/claude-desktop.png`). Kept: logo shape and brand hue. Changed for Luna: volume gradients lit from the upper left, curved gloss, rim light, dark outlines, small internal shadow under the mark, larger mark. The Discord mark is the official logo path; the Claude spark was traced by hand as a polygon from the installed icon. No existing Luna artwork reused.
+- **SVG:** `icons-svg/apps/discord.svg`, `icons-svg/apps/discord.16.svg` (mark redrawn with pixel-aligned eyes), `icons-svg/apps/claude-desktop.svg`, `icons-svg/apps/claude-desktop.16.svg` (12 rays blur together at 16 px, so 8 rays on the pixel grid).
+- **PNGs:** apps/discord, apps/claude-desktop (10 sizes each) · shadow navy · Krita 5.3.5 AppImage found in the maintainer's downloads folder
+- **Aliases:** none
+- **Verification:** `check-icon.py --ai`: 0 errors, 5 warnings (4 for off-palette colours: brand-hue gradient stops and dark outlines; 1 for the 1 px rays, see Deviations). `--png`: 0 errors, 0 warnings. Review sheets:
+  - Silhouette: Discord mark 2 ears, 2 eyes, 2 feet, about 1.35:1; Claude spark 12 rays of unequal length; disc round, tile square with rounded corners.
+  - Look-alike: the marks read as the Discord and Claude logos. The disc and tile alone are plain shapes, as in the original logos and `apps/steam`, and are identified by the mark.
+  - 16 px: Discord shows the ears, 2 separate eyes and feet; Claude shows 8 separate rays and a solid centre. At 22 px the lower-right Claude rays are soft but the spark is recognisable.
+  - Colour: blue-violet and terracotta-orange match the brand hues, anchored on `#9999ff`/`#333399` and `#ff794b`.
+  - Style: size, outline weight and upper-left light match `steam`, `firefox` and `vlc`; no angled edges, so the XP grid does not apply.
+- **Deviations:** the Discord mark resembles a face (guide §4), unavoidable for the brand logo. The 16 px Claude rays are 1 px wide (allowed range) so each covers one full pixel. FUSE mounts were not permitted in the agent's environment, so the AppImage was extracted to a scratch directory and used through a `kritarunner` wrapper on PATH; `render-icon.sh` and `krita-shadow.py` were unchanged.
+- **Open issues:** manual review by the maintainer. The logos are trademarks of Discord Inc. and Anthropic.
 
 ### 2026-12-25 — applets/* (Breeze's applets/48 set: 63 new icons, weather-clouds-wind.16, 60 aliases) — new
 

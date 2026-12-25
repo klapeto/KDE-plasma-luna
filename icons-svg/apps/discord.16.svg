@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <defs>
+    <radialGradient id="ball-fill" gradientUnits="userSpaceOnUse" cx="5.5" cy="3.5" r="12.5">
+      <stop offset="0" stop-color="#9999ff"/>
+      <stop offset="0.5" stop-color="#5865e8"/>
+      <stop offset="1" stop-color="#333399"/>
+    </radialGradient>
+  </defs>
+  <g id="disc">
+    <circle cx="7.5" cy="7.5" r="7.125" fill="url(#ball-fill)" stroke="#1f2470" stroke-width=".75"/>
+  </g>
+  <g id="mark" fill="#ffffff">
+    <path fill-rule="evenodd" d="M3.9 4 5.7 3.4 6.2 4.1H8.8L9.3 3.4 11.1 4C12.3 5.8 12.9 7.8 12.8 10.1 11.9 10.8 11 11.2 10.1 11.5L9.4 10.4H5.6L4.9 11.5C4 11.2 3.1 10.8 2.2 10.1 2.1 7.8 2.7 5.8 3.9 4zM5 6V8H6V6zM9 6V8H10V6z"/>
+  </g>
+</svg>
