@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="letters-pu" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#9999ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#5233cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="letters-dk" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66667a;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#262633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0d0d14;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="letters-yv" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#cc66ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#660099;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="letters">
+  <circle cx="23" cy="23" r="22.2" style="fill:url(#letters-yv);stroke:#40005c;stroke-width:1.6" />
+  <path d="M -9.765625,-729.00391 H 195.80078 l 166.01563,259.76563 166.01562,-259.76563 h 206.05469 l -277.83203,421.875 V 0 H 268.06641 v -307.12891 z" transform="matrix(0.026672,0,0,0.026672,9.260,32.722)" style="fill:#ffffff;stroke:none" />
+  <path d="m 140.13672,-729.00391 h 175.78125 v 279.78516 l -24.90235,204.10156 H 165.03906 l -24.90234,-204.10156 z m 0,555.17579 H 315.91797 V 0 H 140.13672 Z" transform="matrix(0.026672,0,0,0.026672,28.574,32.722)" style="fill:#ffffff;stroke:none" />
+  <path d="M7 18 A17 17 0 0 1 17 7" style="fill:none;stroke:#f0ccff;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

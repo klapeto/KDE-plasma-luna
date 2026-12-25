@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="megaphone-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#bfbfcd;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#7c7c8a;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow36-clip">
+   <path d="M2.609 5.543 L9.130 1.957 L9.130 13.043 L2.609 9.457 z" />
+  </clipPath>
+  <filter id="shadow36-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+ </defs>
+ <g id="megaphone">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <path d="M7.6 27 L11.4 39.6 H18 L15.4 28 z" style="fill:url(#megaphone-h);stroke:#232331;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="0.7" y="16" width="6.9" height="14" rx="1.6" style="fill:url(#megaphone-h);stroke:#232331;stroke-width:2.850" />
+   <path d="M7.6 17 L28 6 V40 L7.6 29 z" style="fill:url(#megaphone-h);stroke:#232331;stroke-width:2.850;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M28 4.4 V41.6" style="fill:none;stroke:#232331;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M11 19.4 L24 12.6" style="fill:none;stroke-opacity:.8;stroke:#ffffff;stroke-width:1.700;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="prohibition-sign-shadow" clip-path="url(#shadow36-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow36-blur);opacity:0.5">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <circle cx="34.6" cy="34.6" r="9" style="fill:#000000;stroke:none;stroke-width:0" />
+    <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="34.6" cy="34.6" r="9" style="fill:none;stroke:#000000;stroke-width:3.036" />
+    <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="34.6" cy="34.6" r="9" style="fill:none;stroke:#000000;stroke-width:3.036" />
+   </g>
+  </g>
+ </g>
+ <g id="prohibition-sign">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <circle cx="34.6" cy="34.6" r="9" style="fill:#ffffff;stroke:none;stroke-width:0" />
+   <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#990000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="34.6" cy="34.6" r="9" style="fill:none;stroke:#990000;stroke-width:3.036" />
+   <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#ff4d26;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="34.6" cy="34.6" r="9" style="fill:none;stroke:#ff4d26;stroke-width:3.036" />
+  </g>
+ </g>
+</svg>

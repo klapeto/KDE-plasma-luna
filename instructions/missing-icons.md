@@ -84,7 +84,7 @@ Missing names per Breeze context:
 | D21 (done) | Certificates and barcodes | 11 | 24 |
 | D22 (done) | Finance | 52 | 116 |
 | D23 (done) | Version control and debugging | 28 | 62 |
-| D24 | Flags, games and messaging | 29 | 72 |
+| D24 (done) | Flags, games and messaging | 29 | 72 |
 | D25 | Tables, cells and borders (1 of 2) | 35 | 94 |
 | D26 | Tables, cells and borders (2 of 2) | 34 | 70 |
 | D27 | Charts and LabPlot | 50 | 109 |
@@ -1149,35 +1149,35 @@ Missing names per Breeze context:
 
 ## D24: Flags, games and messaging
 
-- [ ] `actions/flag` (`actions/24/flag.svg`); aliases: flag-symbolic, view-calendar-holiday, view-calendar-holiday-symbolic
-- [ ] `actions/flag-black` (`actions/24/flag-black.svg`); aliases: flag-black-symbolic
-- [ ] `actions/flag-blue` (`actions/24/flag-blue.svg`); aliases: flag-blue-symbolic, services, services-symbolic
-- [ ] `actions/flag-green` (`actions/24/flag-green.svg`); aliases: flag-green-symbolic, routeplanning, routeplanning-symbolic
-- [ ] `actions/flag-red` (`actions/24/flag-red.svg`); aliases: flag-red-symbolic, kstars_flag, kstars_flag-symbolic
-- [ ] `actions/flag-yellow` (`actions/24/flag-yellow.svg`); aliases: flag-yellow-symbolic
-- [ ] `actions/games-config-board` (`actions/24/games-config-board.svg`); aliases: games-config-board-symbolic, grid-rectangular, grid-rectangular-symbolic
-- [ ] `actions/games-config-tiles` (`actions/24/games-config-tiles.svg`); aliases: games-config-tiles-symbolic
-- [ ] `actions/games-difficult` (`actions/24/games-difficult.svg`); aliases: games-difficult-symbolic
-- [ ] `actions/games-highscores` (`actions/24/games-highscores.svg`); aliases: games-highscores-symbolic
-- [ ] `actions/games-hint` (`actions/24/games-hint.svg`); aliases: games-hint-symbolic, im-jabber, im-jabber-symbolic
-- [ ] `actions/games-solve` (`actions/24/games-solve.svg`); aliases: games-solve-symbolic
-- [ ] `actions/im-aim` (`actions/24/im-aim.svg`); aliases: im-aim-symbolic
-- [ ] `actions/im-ban-kick-user` (`actions/24/im-ban-kick-user.svg`); aliases: im-ban-kick-user-symbolic
-- [ ] `actions/im-icq` (`actions/24/im-icq.svg`); aliases: im-icq-symbolic
-- [ ] `actions/im-identi.ca` (`actions/24/im-identi.ca.svg`); aliases: im-identi.ca-symbolic
-- [ ] `actions/im-kick-user` (`actions/24/im-kick-user.svg`); aliases: im-kick-user-symbolic
-- [ ] `actions/im-mastodon` (`actions/24/im-mastodon.svg`); aliases: im-mastodon-symbolic
-- [ ] `actions/im-matrix` (`actions/24/im-matrix.svg`); aliases: im-matrix-symbolic
-- [ ] `actions/im-msn` (`actions/24/im-msn.svg`); aliases: im-msn-symbolic
-- [ ] `actions/im-yahoo` (`actions/24/im-yahoo.svg`); aliases: im-yahoo-symbolic
-- [ ] `actions/irc-operator` (`actions/24/irc-operator.svg`); aliases: irc-operator-symbolic
-- [ ] `actions/irc-remove-operator` (`actions/24/irc-remove-operator.svg`); aliases: irc-remove-operator-symbolic
-- [ ] `actions/irc-unvoice` (`actions/24/irc-unvoice.svg`); aliases: irc-unvoice-symbolic
-- [ ] `actions/irc-voice` (`actions/24/irc-voice.svg`); aliases: irc-voice-symbolic
-- [ ] `actions/kmouth-phrase-new` (`actions/24/kmouth-phrase-new.svg`); aliases: kmouth-phrase-new-symbolic
-- [ ] `actions/kmouth-phrasebook` (`actions/24/kmouth-phrasebook.svg`); aliases: kmouth-phrasebook-symbolic, places/folder-comic, places/folder-comic-symbolic
-- [ ] `actions/kmouth-phresebook-new` (`actions/24/kmouth-phresebook-new.svg`); aliases: kmouth-phresebook-new-symbolic
-- [ ] `actions/sort-presence` (`actions/24/sort-presence.svg`); aliases: sort-presence-symbolic
+- [x] `actions/flag` (`actions/24/flag.svg`); aliases: flag-symbolic, view-calendar-holiday, view-calendar-holiday-symbolic
+- [x] `actions/flag-black` (`actions/24/flag-black.svg`); aliases: flag-black-symbolic
+- [x] `actions/flag-blue` (`actions/24/flag-blue.svg`); aliases: flag-blue-symbolic, services, services-symbolic
+- [x] `actions/flag-green` (`actions/24/flag-green.svg`); aliases: flag-green-symbolic, routeplanning, routeplanning-symbolic
+- [x] `actions/flag-red` (`actions/24/flag-red.svg`); aliases: flag-red-symbolic, kstars_flag, kstars_flag-symbolic
+- [x] `actions/flag-yellow` (`actions/24/flag-yellow.svg`); aliases: flag-yellow-symbolic
+- [x] `actions/games-config-board` (`actions/24/games-config-board.svg`); aliases: games-config-board-symbolic, grid-rectangular, grid-rectangular-symbolic
+- [x] `actions/games-config-tiles` (`actions/24/games-config-tiles.svg`); aliases: games-config-tiles-symbolic
+- [x] `actions/games-difficult` (`actions/24/games-difficult.svg`); aliases: games-difficult-symbolic
+- [x] `actions/games-highscores` (`actions/24/games-highscores.svg`); aliases: games-highscores-symbolic
+- [x] `actions/games-hint` (`actions/24/games-hint.svg`); aliases: games-hint-symbolic, im-jabber, im-jabber-symbolic
+- [x] `actions/games-solve` (`actions/24/games-solve.svg`); aliases: games-solve-symbolic
+- [x] `actions/im-aim` (`actions/24/im-aim.svg`); aliases: im-aim-symbolic
+- [x] `actions/im-ban-kick-user` (`actions/24/im-ban-kick-user.svg`); aliases: im-ban-kick-user-symbolic
+- [x] `actions/im-icq` (`actions/24/im-icq.svg`); aliases: im-icq-symbolic
+- [x] `actions/im-identi.ca` (`actions/24/im-identi.ca.svg`); aliases: im-identi.ca-symbolic
+- [x] `actions/im-kick-user` (`actions/24/im-kick-user.svg`); aliases: im-kick-user-symbolic
+- [x] `actions/im-mastodon` (`actions/24/im-mastodon.svg`); aliases: im-mastodon-symbolic
+- [x] `actions/im-matrix` (`actions/24/im-matrix.svg`); aliases: im-matrix-symbolic
+- [x] `actions/im-msn` (`actions/24/im-msn.svg`); aliases: im-msn-symbolic
+- [x] `actions/im-yahoo` (`actions/24/im-yahoo.svg`); aliases: im-yahoo-symbolic
+- [x] `actions/irc-operator` (`actions/24/irc-operator.svg`); aliases: irc-operator-symbolic
+- [x] `actions/irc-remove-operator` (`actions/24/irc-remove-operator.svg`); aliases: irc-remove-operator-symbolic
+- [x] `actions/irc-unvoice` (`actions/24/irc-unvoice.svg`); aliases: irc-unvoice-symbolic
+- [x] `actions/irc-voice` (`actions/24/irc-voice.svg`); aliases: irc-voice-symbolic
+- [x] `actions/kmouth-phrase-new` (`actions/24/kmouth-phrase-new.svg`); aliases: kmouth-phrase-new-symbolic
+- [x] `actions/kmouth-phrasebook` (`actions/24/kmouth-phrasebook.svg`); aliases: kmouth-phrasebook-symbolic, places/folder-comic, places/folder-comic-symbolic
+- [x] `actions/kmouth-phresebook-new` (`actions/24/kmouth-phresebook-new.svg`); aliases: kmouth-phresebook-new-symbolic
+- [x] `actions/sort-presence` (`actions/24/sort-presence.svg`); aliases: sort-presence-symbolic
 
 ## D25: Tables, cells and borders (1 of 2)
 

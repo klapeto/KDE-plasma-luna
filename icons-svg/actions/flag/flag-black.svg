@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="flag1-flag43-flag11-flag10-f" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#66667a;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#333340;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#000000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="flag1-flag43-flag11-flag10-p" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#9999b3;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="flag">
+  <g transform="translate(23.0000,23.0000) scale(1.00000,1.00000) translate(-23.0000,-23.0000)">
+   <g id="flag1-flag">
+    <g transform="translate(23.0000,23.0000) scale(1.20798,1.20798) translate(-16.0000,-19.0400)">
+     <g id="flag1-flag43-flag">
+      <g transform="translate(16.0000,19.0286) scale(1.42857,1.42857) translate(-34.8000,-32.6800)">
+       <g id="flag1-flag43-flag11-flag">
+        <g transform="translate(34.8037,32.7500) scale(0.26500,0.26500) translate(-53.7500,-50.0000)">
+         <path d="M24 10 C40 0 52 20 68 12 C78 8 86 8 94 12 V56 C84 50 76 54 66 58 C52 64 40 46 24 56 z" style="fill:url(#flag1-flag43-flag11-flag10-f);stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="M28 14 C42 6 52 24 68 17 C76 13 84 13 90 15" style="fill:none;stroke:#8c8c99;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="M14 8 h10 v90 h-10 z" style="fill:url(#flag1-flag43-flag11-flag10-p);stroke:#333366;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+         <circle cx="19" cy="7" r="6" style="fill:#ffcc00;stroke:#996600;stroke-width:3" />
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

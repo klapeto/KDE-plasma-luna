@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="bracketed-letter-pu" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#9999ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#5233cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="bracketed-letter-dk" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66667a;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#262633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0d0d14;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="bracketed-letter-yv" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#cc66ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#660099;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="bracketed-letter">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <rect x="0.9" y="0.9" width="44.2" height="44.2" rx="5" style="fill:url(#bracketed-letter-dk);stroke:#000000;stroke-width:3.036" />
+   <path d="M12.6 9 H8 V37 H12.6 M33.4 9 H38 V37 H33.4" style="fill:none;stroke:#ffffff;stroke-width:2.800;stroke-linejoin:round;stroke-linecap:butt" />
+   <path d="m 590.82031,-456.05469 q 33.20313,-50.78125 78.61328,-77.14843 45.89844,-26.85547 100.58594,-26.85547 94.23828,0 143.55469,58.10547 49.3164,58.10546 49.3164,168.94531 V 0 H 787.10937 v -285.15625 q 0.48829,-6.34766 0.48829,-13.18359 0.48828,-6.83594 0.48828,-19.53125 0,-58.10547 -17.08985,-83.98438 -17.08984,-26.36719 -55.17578,-26.36719 -49.80469,0 -77.14844,41.01563 -26.85546,41.01562 -27.83203,118.65234 V 0 H 435.05859 v -285.15625 q 0,-90.82031 -15.625,-116.69922 -15.625,-26.36719 -55.66406,-26.36719 -50.29297,0 -77.63672,41.50391 -27.34375,41.01563 -27.34375,117.67578 V 0 H 83.007812 V -546.875 H 258.78906 v 80.07813 q 32.22656,-46.38672 73.73047,-69.82422 41.99219,-23.4375 92.28516,-23.4375 56.64062,0 100.09765,27.34375 43.45703,27.34375 65.91797,76.66015 z" transform="matrix(0.021821,0,0,0.021821,11.589,29.111)" style="fill:#ffffff;stroke:none" />
+  </g>
+ </g>
+</svg>

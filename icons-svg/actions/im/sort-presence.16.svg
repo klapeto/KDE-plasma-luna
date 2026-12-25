@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="status-list-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="status-list-r" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ffcccc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff6666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="status-list">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <circle cx="7.8" cy="8" r="7" style="fill:url(#status-list-g);stroke:#006600;stroke-width:2.850" />
+   <path d="M4.6 6.4 A4 4 0 0 1 8 4" style="fill:none;stroke:#ffffff;stroke-width:1.400;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M20 8 H43" style="fill:none;stroke:#4d5980;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="7.8" cy="23" r="7" style="fill:url(#status-list-g);stroke:#006600;stroke-width:2.850" />
+   <path d="M4.6 21.4 A4 4 0 0 1 8 19" style="fill:none;stroke:#ffffff;stroke-width:1.400;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M20 23 H37" style="fill:none;stroke:#4d5980;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="7.8" cy="38" r="7" style="fill:url(#status-list-r);stroke:#800000;stroke-width:2.850" />
+   <path d="M4.6 36.4 A4 4 0 0 1 8 34" style="fill:none;stroke:#ffffff;stroke-width:1.400;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M20 38 H43" style="fill:none;stroke:#4d5980;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

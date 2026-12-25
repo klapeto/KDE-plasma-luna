@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="board-wl" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffe0b3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e6a65c;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="board-wd" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99572e;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#66330d;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="board">
+  <rect x="0.9" y="0.9" width="44.2" height="44.2" rx="2" style="fill:url(#board-wd);stroke:#401a00;stroke-width:1.6" />
+  <rect x="4" y="4" width="38" height="38" rx="0" style="fill:url(#board-wl);stroke:#401a00;stroke-width:0.9" />
+  <rect x="10.33" y="4.0" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="23.0" y="4.0" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="35.67" y="4.0" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="4.0" y="10.33" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="16.67" y="10.33" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="29.33" y="10.33" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="10.33" y="16.67" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="23.0" y="16.67" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="35.67" y="16.67" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="4.0" y="23.0" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="16.67" y="23.0" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="29.33" y="23.0" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="10.33" y="29.33" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="23.0" y="29.33" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="35.67" y="29.33" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="4.0" y="35.67" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="16.67" y="35.67" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+  <rect x="29.33" y="35.67" width="6.33" height="6.33" rx="0" style="fill:#8c4a1f;stroke:none;stroke-width:0" />
+ </g>
+</svg>

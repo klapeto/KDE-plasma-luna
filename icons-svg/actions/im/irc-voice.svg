@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="megaphone-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="megaphone">
+  <path d="M7.6 27 L11.4 39.6 H18 L15.4 28 z" style="fill:url(#megaphone-h);stroke:#003399;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="0.7" y="16" width="6.9" height="14" rx="1.6" style="fill:url(#megaphone-h);stroke:#003399;stroke-width:1.5" />
+  <path d="M7.6 17 L28 6 V40 L7.6 29 z" style="fill:url(#megaphone-h);stroke:#003399;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M28 4.4 V41.6" style="fill:none;stroke:#003399;stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M11 19.4 L24 12.6" style="fill:none;stroke-opacity:.8;stroke:#ffffff;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="sound-waves">
+  <path d="M34 15 C37.4 19 37.4 27 34 31 M39.4 9 C45.8 16 45.8 30 39.4 37" style="fill:none;stroke:#0066cc;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>
