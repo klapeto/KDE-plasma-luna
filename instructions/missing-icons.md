@@ -99,7 +99,7 @@ Missing names per Breeze context:
 | D37 (done) | Other actions (1 of 2) | 31 | 71 |
 | D38 (done) | Other actions (2 of 2) | 30 | 73 |
 | D39 (done) | Emotes | 33 | 33 |
-| A01 | Aliases: `actions/activities` to `actions/bordertool` | 0 | 150 |
+| A01 (done) | Aliases: `actions/activities` to `actions/bordertool` | 0 | 150 |
 | A02 | Aliases: `actions/bqm-remove` to `actions/dialog-cancel` | 0 | 152 |
 | A03 | Aliases: `actions/dialog-messages` to `actions/edit-delete` | 0 | 159 |
 | A04 | Aliases: `actions/edit-download` to `actions/go-up` | 0 | 150 |
@@ -1770,65 +1770,65 @@ Missing names per Breeze context:
 
 ## A01: Aliases
 
-- [ ] `actions/activities` <- activities-symbolic, diag_activity-symbolic, umbrello_diagram_activity-symbolic
-- [ ] `actions/add-placemark` <- add-placemark-symbolic, edit-paste-in-place, edit-paste-in-place-symbolic, gps, gps-symbolic, map-symbolic, mark-location, mark-location-symbolic
-- [ ] `actions/add-subtitle` <- add-subtitle-symbolic
-- [ ] `actions/address-book-new` <- address-book-new-symbolic, addressbook-details-symbolic, adress-book-new, adress-book-new-symbolic, bibtex-symbolic, component-symbolic, contents-symbolic, diag_component, diag_component-symbolic, documentation-symbolic, file-catalog-symbolic, identity, identity-symbolic, tag-addressbook-symbolic, umbrello_diagram_component, umbrello_diagram_component-symbolic, view-pim-contacts-symbolic, view-tasks-unscheduled-symbolic, viewbib-symbolic, places/folder-book, places/folder-book-symbolic **[choose]** or `actions/contents`, `actions/document-multiple`, `actions/plugins`, `apps/office-address-book`
-- [ ] `actions/adjustcurves` <- adjustcurves-symbolic
-- [ ] `actions/adjusthsl` <- adjusthsl-symbolic
-- [ ] `actions/adjustlevels` <- adjustlevels-symbolic
-- [ ] `actions/adjustrgb` <- adjustrgb-symbolic
-- [ ] `actions/aggregation` <- aggregation-symbolic
-- [ ] `actions/align-horizontal-baseline` <- align-horizontal-baseline-symbolic
-- [ ] `actions/align-horizontal-bottom-out` <- align-horizontal-bottom-out-symbolic
-- [ ] `actions/align-horizontal-center` <- align-horizontal-center-symbolic, object-align-horizontal-center-calligra-symbolic
-- [ ] `actions/align-horizontal-left` <- align-horizontal-left-symbolic, dialog-align-and-distribute, dialog-align-and-distribute-symbolic, object-align-horizontal-left-calligra-symbolic
-- [ ] `actions/align-horizontal-left-out` <- align-horizontal-left-out-symbolic
-- [ ] `actions/align-horizontal-left-to-anchor` <- align-horizontal-left-to-anchor-symbolic
-- [ ] `actions/align-horizontal-node` <- align-horizontal-node-symbolic
-- [ ] `actions/align-horizontal-right` <- align-horizontal-right-symbolic, object-align-horizontal-right-calligra-symbolic
-- [ ] `actions/align-horizontal-right-out` <- align-horizontal-right-out-symbolic
-- [ ] `actions/align-horizontal-right-to-anchor` <- align-horizontal-right-to-anchor-symbolic
-- [ ] `actions/align-horizontal-top-out` <- align-horizontal-top-out-symbolic
-- [ ] `actions/align-vertical-baseline` <- align-vertical-baseline-symbolic
-- [ ] `actions/align-vertical-bottom` <- align-vertical-bottom-symbolic, object-align-vertical-bottom-calligra, object-align-vertical-bottom-calligra-symbolic
-- [ ] `actions/align-vertical-bottom-out` <- align-vertical-bottom-out-symbolic, align-vertical-bottom-to-anchor-symbolic, object-align-vertical-bottom-top-calligra, object-align-vertical-bottom-top-calligra-symbolic
-- [ ] `actions/align-vertical-center` <- align-vertical-center-symbolic, object-align-vertical-center-calligra, object-align-vertical-center-calligra-symbolic
-- [ ] `actions/align-vertical-node` <- align-vertical-node-symbolic
-- [ ] `actions/align-vertical-top` <- align-vertical-top-symbolic, object-align-vertical-top-calligra, object-align-vertical-top-calligra-symbolic
-- [ ] `actions/align-vertical-top-out` <- align-vertical-top-out-symbolic
-- [ ] `actions/align-vertical-top-to-anchor` <- align-vertical-top-to-anchor-symbolic
-- [ ] `actions/amarok_cart_add` <- amarok_cart_add-symbolic
-- [ ] `actions/amarok_cart_remove` <- amarok_cart_remove-symbolic
-- [ ] `actions/amarok_cart_view` <- amarok_cart_view-symbolic, view-media-publisher-symbolic
-- [ ] `actions/amarok_change_language` <- amarok_change_language-symbolic, languages-symbolic, qa-symbolic **[choose]** or `actions/language-chooser`, `preferences/preferences-desktop-locale`
-- [ ] `actions/anchor` <- anchor-symbolic, port, port-symbolic, step_object_Anchor, step_object_Anchor-symbolic, step_object_Pin, step_object_Pin-symbolic
-- [ ] `actions/animation-stage` <- animation-stage-symbolic, kdenlive-add-slide-clip, kdenlive-add-slide-clip-symbolic, tool-animator-symbolic **[choose]** or `actions/tool-animator`
-- [ ] `actions/application-exit` <- application-exit-symbolic, gtk-quit-symbolic
-- [ ] `actions/application-menu` <- application-menu-symbolic, menu_new-symbolic, open-menu-symbolic, preferences-other, preferences-other-symbolic, apps/preferences-other-symbolic **[choose]** or `preferences/preferences-other`
-- [ ] `actions/appointment-new` <- accept_time_event-symbolic, amarok_clock-symbolic, appointment-new-symbolic, change-date-symbolic, clock-large-symbolic, clock-symbolic, edit-undo-history, edit-undo-history-symbolic, gnumeric-pagesetup-hf-time-symbolic, knotes_alarm-symbolic, kt-bandwidth-scheduler-symbolic, shallow-history-symbolic, smallclock-symbolic, view-history-symbolic **[choose]** or `actions/clock`, `actions/deep-history`
-- [ ] `actions/approved` <- approved-symbolic, games-achievements, games-achievements-symbolic
-- [ ] `actions/archive-extract` <- archive-extract-symbolic, ktnef_extract_all_to-symbolic, ktnef_extract_to-symbolic
-- [ ] `actions/archive-insert` <- archive-insert-symbolic
-- [ ] `actions/archive-remove` <- archive-remove-symbolic
-- [ ] `actions/artifact` <- artifact-symbolic, view-continuous-symbolic
-- [ ] `actions/association` <- association-symbolic
-- [ ] `actions/atmosphere` <- atmosphere-symbolic
-- [ ] `actions/auto-transition` <- auto-transition-symbolic
-- [ ] `actions/auto-type` <- auto-type-symbolic
-- [ ] `actions/autocorrection` <- autocorrection-symbolic
-- [ ] `actions/backup` <- backup-symbolic **[choose]** or `places/user-trash`
-- [ ] `actions/bboxnext` <- bboxnext-symbolic
-- [ ] `actions/bboxprev` <- bboxprev-symbolic
-- [ ] `actions/black_sum` <- black_sum-symbolic
-- [ ] `actions/blurfx` <- blurfx-symbolic
-- [ ] `actions/blurimage` <- blurimage-symbolic
-- [ ] `actions/bookmark-edit` <- bookmark-edit-symbolic
-- [ ] `actions/bookmark-new` <- bookmark-add-folder-symbolic, bookmark-add-symbolic, bookmark-new-list-symbolic, bookmark-new-symbolic, places/folder-bookmark, places/folder-bookmark-symbolic **[choose]** or `actions/bookmark-add-folder`, `actions/bookmark-new-list`
-- [ ] `actions/bookmark-remove` <- bookmark-remove-symbolic
-- [ ] `actions/bookmarks` <- bookmark-toolbar-symbolic, bookmarks-organize-symbolic, bookmarks-symbolic, file-library-symbolic
-- [ ] `actions/borderpainter` <- borderpainter-symbolic, format-border-style, format-border-style-symbolic
-- [ ] `actions/bordertool` <- bordertool-symbolic, format-stroke-color, format-stroke-color-symbolic
+- [x] `actions/activities` <- activities-symbolic, diag_activity-symbolic, umbrello_diagram_activity-symbolic
+- [x] `actions/add-placemark` <- add-placemark-symbolic, edit-paste-in-place, edit-paste-in-place-symbolic, gps, gps-symbolic, map-symbolic, mark-location, mark-location-symbolic
+- [x] `actions/add-subtitle` <- add-subtitle-symbolic
+- [x] `actions/address-book-new` <- address-book-new-symbolic, addressbook-details-symbolic, adress-book-new, adress-book-new-symbolic, bibtex-symbolic, component-symbolic, contents-symbolic, diag_component, diag_component-symbolic, documentation-symbolic, file-catalog-symbolic, identity, identity-symbolic, tag-addressbook-symbolic, umbrello_diagram_component, umbrello_diagram_component-symbolic, view-pim-contacts-symbolic, view-tasks-unscheduled-symbolic, viewbib-symbolic, places/folder-book, places/folder-book-symbolic **[choose]** or `actions/contents`, `actions/document-multiple`, `actions/plugins`, `apps/office-address-book`
+- [x] `actions/adjustcurves` <- adjustcurves-symbolic
+- [x] `actions/adjusthsl` <- adjusthsl-symbolic
+- [x] `actions/adjustlevels` <- adjustlevels-symbolic
+- [x] `actions/adjustrgb` <- adjustrgb-symbolic
+- [x] `actions/aggregation` <- aggregation-symbolic
+- [x] `actions/align-horizontal-baseline` <- align-horizontal-baseline-symbolic
+- [x] `actions/align-horizontal-bottom-out` <- align-horizontal-bottom-out-symbolic
+- [x] `actions/align-horizontal-center` <- align-horizontal-center-symbolic, object-align-horizontal-center-calligra-symbolic
+- [x] `actions/align-horizontal-left` <- align-horizontal-left-symbolic, dialog-align-and-distribute, dialog-align-and-distribute-symbolic, object-align-horizontal-left-calligra-symbolic
+- [x] `actions/align-horizontal-left-out` <- align-horizontal-left-out-symbolic
+- [x] `actions/align-horizontal-left-to-anchor` <- align-horizontal-left-to-anchor-symbolic
+- [x] `actions/align-horizontal-node` <- align-horizontal-node-symbolic
+- [x] `actions/align-horizontal-right` <- align-horizontal-right-symbolic, object-align-horizontal-right-calligra-symbolic
+- [x] `actions/align-horizontal-right-out` <- align-horizontal-right-out-symbolic
+- [x] `actions/align-horizontal-right-to-anchor` <- align-horizontal-right-to-anchor-symbolic
+- [x] `actions/align-horizontal-top-out` <- align-horizontal-top-out-symbolic
+- [x] `actions/align-vertical-baseline` <- align-vertical-baseline-symbolic
+- [x] `actions/align-vertical-bottom` <- align-vertical-bottom-symbolic, object-align-vertical-bottom-calligra, object-align-vertical-bottom-calligra-symbolic
+- [x] `actions/align-vertical-bottom-out` <- align-vertical-bottom-out-symbolic, align-vertical-bottom-to-anchor-symbolic, object-align-vertical-bottom-top-calligra, object-align-vertical-bottom-top-calligra-symbolic
+- [x] `actions/align-vertical-center` <- align-vertical-center-symbolic, object-align-vertical-center-calligra, object-align-vertical-center-calligra-symbolic
+- [x] `actions/align-vertical-node` <- align-vertical-node-symbolic
+- [x] `actions/align-vertical-top` <- align-vertical-top-symbolic, object-align-vertical-top-calligra, object-align-vertical-top-calligra-symbolic
+- [x] `actions/align-vertical-top-out` <- align-vertical-top-out-symbolic
+- [x] `actions/align-vertical-top-to-anchor` <- align-vertical-top-to-anchor-symbolic
+- [x] `actions/amarok_cart_add` <- amarok_cart_add-symbolic
+- [x] `actions/amarok_cart_remove` <- amarok_cart_remove-symbolic
+- [x] `actions/amarok_cart_view` <- amarok_cart_view-symbolic, view-media-publisher-symbolic
+- [x] `actions/amarok_change_language` <- amarok_change_language-symbolic, languages-symbolic, qa-symbolic **[choose]** or `actions/language-chooser`, `preferences/preferences-desktop-locale`
+- [x] `actions/anchor` <- anchor-symbolic, port, port-symbolic, step_object_Anchor, step_object_Anchor-symbolic, step_object_Pin, step_object_Pin-symbolic
+- [x] `actions/animation-stage` <- animation-stage-symbolic, kdenlive-add-slide-clip, kdenlive-add-slide-clip-symbolic, tool-animator-symbolic **[choose]** or `actions/tool-animator`
+- [x] `actions/application-exit` <- application-exit-symbolic, gtk-quit-symbolic
+- [x] `actions/application-menu` <- application-menu-symbolic, menu_new-symbolic, open-menu-symbolic, preferences-other, preferences-other-symbolic, apps/preferences-other-symbolic **[choose]** or `preferences/preferences-other`
+- [x] `actions/appointment-new` <- accept_time_event-symbolic, amarok_clock-symbolic, appointment-new-symbolic, change-date-symbolic, clock-large-symbolic, clock-symbolic, edit-undo-history, edit-undo-history-symbolic, gnumeric-pagesetup-hf-time-symbolic, knotes_alarm-symbolic, kt-bandwidth-scheduler-symbolic, shallow-history-symbolic, smallclock-symbolic, view-history-symbolic **[choose]** or `actions/clock`, `actions/deep-history`
+- [x] `actions/approved` <- approved-symbolic, games-achievements, games-achievements-symbolic
+- [x] `actions/archive-extract` <- archive-extract-symbolic, ktnef_extract_all_to-symbolic, ktnef_extract_to-symbolic
+- [x] `actions/archive-insert` <- archive-insert-symbolic
+- [x] `actions/archive-remove` <- archive-remove-symbolic
+- [x] `actions/artifact` <- artifact-symbolic, view-continuous-symbolic
+- [x] `actions/association` <- association-symbolic
+- [x] `actions/atmosphere` <- atmosphere-symbolic
+- [x] `actions/auto-transition` <- auto-transition-symbolic
+- [x] `actions/auto-type` <- auto-type-symbolic
+- [x] `actions/autocorrection` <- autocorrection-symbolic
+- [x] `actions/backup` <- backup-symbolic **[choose]** or `places/user-trash`
+- [x] `actions/bboxnext` <- bboxnext-symbolic
+- [x] `actions/bboxprev` <- bboxprev-symbolic
+- [x] `actions/black_sum` <- black_sum-symbolic
+- [x] `actions/blurfx` <- blurfx-symbolic
+- [x] `actions/blurimage` <- blurimage-symbolic
+- [x] `actions/bookmark-edit` <- bookmark-edit-symbolic
+- [x] `actions/bookmark-new` <- bookmark-add-folder-symbolic, bookmark-add-symbolic, bookmark-new-list-symbolic, bookmark-new-symbolic, places/folder-bookmark, places/folder-bookmark-symbolic **[choose]** or `actions/bookmark-add-folder`, `actions/bookmark-new-list`
+- [x] `actions/bookmark-remove` <- bookmark-remove-symbolic
+- [x] `actions/bookmarks` <- bookmark-toolbar-symbolic, bookmarks-organize-symbolic, bookmarks-symbolic, file-library-symbolic
+- [x] `actions/borderpainter` <- borderpainter-symbolic, format-border-style, format-border-style-symbolic
+- [x] `actions/bordertool` <- bordertool-symbolic, format-stroke-color, format-stroke-color-symbolic
 
 ## A02: Aliases
 
@@ -2208,7 +2208,7 @@ or redraw it if there is none, then complete the links.
 - [ ] `actions/database-change-key`: missing 512, 128, 96, 64, 24, 22, 16
 - [ ] `actions/database-index`: missing 512, 128, 96, 64, 24, 22, 16
 - [ ] `actions/dblatex`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/deep-history`: missing 512, 128, 96, 64, 24, 22, 16; links: shallow-history, view-history
+- [ ] `actions/deep-history`: missing 512, 128, 96, 64, 24, 22, 16; links: shallow-history, view-history, edit-undo-history, edit-undo-history-symbolic, shallow-history-symbolic, view-history-symbolic
 - [ ] `actions/delete-comment`: missing 512, 128, 96, 64, 24, 22, 16
 - [ ] `actions/dialog-messages`: complete, but these links lack sizes: imagecomment, output_win
 - [ ] `actions/document-close`: missing 512, 128, 96, 64, 24, 22, 16
@@ -2217,7 +2217,7 @@ or redraw it if there is none, then complete the links.
 - [ ] `actions/document-encrypted`: missing 512, 128, 96, 64, 24, 22, 16; links: document-encrypt
 - [ ] `actions/document-export`: missing 512, 128, 96, 64, 24, 22; links: document-export-ocal, document-export-table
 - [ ] `actions/document-import`: missing 512, 128, 96, 64, 24, 22; links: document-import-ocal
-- [ ] `actions/document-multiple`: missing 512, 128, 96, 64, 24, 22, 16; links: documentation
+- [ ] `actions/document-multiple`: missing 512, 128, 96, 64, 24, 22, 16; links: documentation, documentation-symbolic
 - [ ] `actions/document-open-recent`: missing 512, 128, 96, 64, 24, 22, 16
 - [ ] `actions/document-open-remote`: missing 512, 128, 96, 64, 24, 22, 16
 - [ ] `actions/document-print-direct`: missing 512, 128, 96, 64, 24, 22, 16
@@ -2255,7 +2255,7 @@ or redraw it if there is none, then complete the links.
 - [ ] `actions/kdenlive-no-composite`: complete, but these links lack sizes: composite-track-off
 - [ ] `actions/kt-queue-manager`: missing 512, 128, 96, 64, 24, 22, 16
 - [ ] `actions/labplot-xy-plot-two-axes`: missing 512, 128, 96, 64, 24, 22
-- [ ] `actions/language-chooser`: missing 512, 128, 96, 64, 24, 22, 16; links: languages, qa
+- [ ] `actions/language-chooser`: missing 512, 128, 96, 64, 24, 22, 16; links: languages, qa, languages-symbolic, qa-symbolic
 - [ ] `actions/link`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-link, tag-assigned
 - [ ] `actions/media-default-album`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16
 - [ ] `actions/media-playlist-shuffle`: missing 512, 128, 96, 64, 24, 22, 16; links: dynamic-amarok, randomize, shuffle, x-clementine-shuffle
@@ -2276,7 +2276,7 @@ or redraw it if there is none, then complete the links.
 - [ ] `actions/tag-delete`: missing 512, 128, 96, 64, 24, 22, 16
 - [ ] `actions/tag-edit`: missing 512, 128, 96, 64, 24, 22, 16
 - [ ] `actions/tag-new`: missing 512, 128, 96, 64, 24, 22, 16
-- [ ] `actions/tool-animator`: missing 512, 128, 96, 64, 24, 22, 16
+- [ ] `actions/tool-animator`: missing 512, 128, 96, 64, 24, 22, 16; links: tool-animator-symbolic
 - [ ] `actions/tool_elliptical_selection`: missing 512, 128, 96, 64, 24, 22, 16
 - [ ] `actions/tools-report-bug`: missing 512, 128, 96, 64, 24, 22, 16
 - [ ] `actions/tools-wizard`: complete, but these links lack sizes: password-generate, playlist-generator, quickwizard
