@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="layout-pg" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a8c4ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="layout-ar" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ff8080;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e02020;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="layout-ab" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66b3ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="layout-ag" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#80e060;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1f9a10;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="layout-ay" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffe680;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffbf1a;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="layout">
+  <rect x="0.8" y="0.8" width="20.4" height="44.4" rx="1" style="fill:url(#layout-pg);stroke:#0066cc;stroke-width:1.6" />
+  <rect x="24.8" y="0.8" width="20.4" height="44.4" rx="1" style="fill:url(#layout-pg);stroke:#0066cc;stroke-width:1.6" />
+  <path d="M11 11 L11.00 4.00 A7 7 0 0 1 16.36 15.50 z" style="fill:url(#layout-ar);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M11 11 L16.36 15.50 A7 7 0 0 1 5.27 15.02 z" style="fill:url(#layout-ay);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M11 11 L5.27 15.02 A7 7 0 0 1 11.00 4.00 z" style="fill:url(#layout-ab);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M4 27 H18 M4 32 H18 M4 37 H13" style="fill:none;stroke:#335c99;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="28" y="35.5" width="3.8" height="6.5" rx="0" style="fill:#008a00;stroke:none;stroke-width:0" />
+  <rect x="33" y="32.25" width="3.8" height="9.75" rx="0" style="fill:#e80000;stroke:none;stroke-width:0" />
+  <rect x="38" y="29" width="3.8" height="13" rx="0" style="fill:#0052cc;stroke:none;stroke-width:0" />
+  <path d="M27.6 16 L32.6 9 L37 13 L42 6" style="fill:none;stroke:#e80000;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

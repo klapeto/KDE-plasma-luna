@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <clipPath id="shadow26-clip">
+   <path d="M1.630 0.000 L13.370 0.000 L13.370 11.739 L1.630 11.739 z" />
+  </clipPath>
+  <filter id="shadow26-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="arrow-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="plot">
+  <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a8c4ff;stop-opacity:1" />
+  </linearGradient>
+  <rect x="2" y="0" width="12" height="12" rx="0" style="fill:url(#pg);stroke:none;stroke-width:0" />
+  <rect x="5" y="1" width="1" height="10" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+  <rect x="3" y="3" width="10" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+  <rect x="7" y="1" width="1" height="10" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+  <rect x="3" y="5" width="10" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+  <rect x="10" y="1" width="1" height="10" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+  <rect x="3" y="8" width="10" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+  <path d="M2 0 h12 v12 h-12 z M3 1 v10 h10 v-10 z" style="fill-rule:evenodd;fill:#0066cc;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <g transform="translate(2,0)">
+   <path d="M1.6 9 C3.6 9 3.6 3 6 3 S8.6 8 10.4 8" style="fill:none;stroke:#e80000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="arrow-shadow" clip-path="url(#shadow26-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow26-blur);opacity:0.5">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <g transform="rotate(180 23 33.1)">
+     <path d="M23 21.1 L42 32.1 H31 V45.1 H15 V32.1 H4 z" style="fill:#000000;stroke:#000000;stroke-width:2.850;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="arrow">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <g transform="rotate(180 23 33.1)">
+    <path d="M23 21.1 L42 32.1 H31 V45.1 H15 V32.1 H4 z" style="fill:url(#arrow-h);stroke:#003399;stroke-width:2.850;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

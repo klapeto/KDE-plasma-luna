@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="chart-ar" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ff8080;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e02020;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="chart-ab" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66b3ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="chart-ag" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#80e060;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1f9a10;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="chart-ay" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffe680;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffbf1a;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="graph-paper">
+  <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a8c4ff;stop-opacity:1" />
+  </linearGradient>
+  <rect x="0" y="0" width="15" height="15" rx="0" style="fill:url(#pg);stroke:none;stroke-width:0" />
+  <rect x="3" y="1" width="1" height="13" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+  <rect x="1" y="3" width="13" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+  <rect x="6" y="1" width="1" height="13" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+  <rect x="1" y="6" width="13" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+  <rect x="8" y="1" width="1" height="13" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+  <rect x="1" y="8" width="13" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+  <rect x="11" y="1" width="1" height="13" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+  <rect x="1" y="11" width="13" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+  <path d="M0 0 h15 v15 h-15 z M1 1 v13 h13 v-13 z" style="fill-rule:evenodd;fill:#0066cc;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="chart">
+  <g transform="translate(0.150,0.150) scale(0.31957)">
+   <path d="M5 23 V8 H23 V38 H41 V23" style="fill:none;stroke:#0052cc;stroke-width:2.600;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M5.00 23.00 L5.40 21.95 L5.80 20.91 L6.20 19.88 L6.60 18.87 L7.00 17.87 L7.40 16.90 L7.80 15.96 L8.20 15.05 L8.60 14.18 L9.00 13.36 L9.40 12.58 L9.80 11.85 L10.20 11.18 L10.60 10.56 L11.00 10.01 L11.40 9.52 L11.80 9.09 L12.20 8.73 L12.60 8.45 L13.00 8.23 L13.40 8.08 L13.80 8.01 L14.20 8.01 L14.60 8.08 L15.00 8.23 L15.40 8.45 L15.80 8.73 L16.20 9.09 L16.60 9.52 L17.00 10.01 L17.40 10.56 L17.80 11.18 L18.20 11.85 L18.60 12.58 L19.00 13.36 L19.40 14.18 L19.80 15.05 L20.20 15.96 L20.60 16.90 L21.00 17.87 L21.40 18.87 L21.80 19.88 L22.20 20.91 L22.60 21.95 L23.00 23.00 L23.40 24.05 L23.80 25.09 L24.20 26.12 L24.60 27.13 L25.00 28.13 L25.40 29.10 L25.80 30.04 L26.20 30.95 L26.60 31.82 L27.00 32.64 L27.40 33.42 L27.80 34.15 L28.20 34.82 L28.60 35.44 L29.00 35.99 L29.40 36.48 L29.80 36.91 L30.20 37.27 L30.60 37.55 L31.00 37.77 L31.40 37.92 L31.80 37.99 L32.20 37.99 L32.60 37.92 L33.00 37.77 L33.40 37.55 L33.80 37.27 L34.20 36.91 L34.60 36.48 L35.00 35.99 L35.40 35.44 L35.80 34.82 L36.20 34.15 L36.60 33.42 L37.00 32.64 L37.40 31.82 L37.80 30.95 L38.20 30.04 L38.60 29.10 L39.00 28.13 L39.40 27.13 L39.80 26.12 L40.20 25.09 L40.60 24.05 L41.00 23.00" style="fill:none;stroke:#e80000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

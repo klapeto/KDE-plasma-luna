@@ -87,7 +87,7 @@ Missing names per Breeze context:
 | D24 (done) | Flags, games and messaging | 29 | 72 |
 | D25 (done) | Tables, cells and borders (1 of 2) | 35 | 94 |
 | D26 (done) | Tables, cells and borders (2 of 2) | 34 | 70 |
-| D27 | Charts and LabPlot | 50 | 109 |
+| D27 (done) | Charts and LabPlot | 50 | 109 |
 | D28 | Drawing tools and paint (1 of 2) | 37 | 124 |
 | D29 | Drawing tools and paint (2 of 2) | 37 | 95 |
 | D30 | Vector nodes, paths and objects (1 of 2) | 37 | 110 |
@@ -1256,56 +1256,56 @@ Missing names per Breeze context:
 
 ## D27: Charts and LabPlot
 
-- [ ] `actions/labplot-1x-zoom` (`actions/24/labplot-1x-zoom.svg`); aliases: labplot-1x-zoom-symbolic
-- [ ] `actions/labplot-2x-zoom` (`actions/24/labplot-2x-zoom.svg`); aliases: labplot-2x-zoom-symbolic
-- [ ] `actions/labplot-3x-zoom` (`actions/24/labplot-3x-zoom.svg`); aliases: labplot-3x-zoom-symbolic
-- [ ] `actions/labplot-4x-zoom` (`actions/24/labplot-4x-zoom.svg`); aliases: labplot-4x-zoom-symbolic
-- [ ] `actions/labplot-5x-zoom` (`actions/24/labplot-5x-zoom.svg`); aliases: labplot-5x-zoom-symbolic
-- [ ] `actions/labplot-TeX-logo` (`actions/24/labplot-TeX-logo.svg`); aliases: labplot-TeX-logo-symbolic, latex-config, latex-config-symbolic, texcompiler, texcompiler-symbolic
-- [ ] `actions/labplot-axis-horizontal` (`actions/24/labplot-axis-horizontal.svg`); aliases: labplot-axis-horizontal-symbolic
-- [ ] `actions/labplot-axis-vertical` (`actions/24/labplot-axis-vertical.svg`); aliases: labplot-axis-vertical-symbolic
-- [ ] `actions/labplot-editbreaklayout` (`actions/24/labplot-editbreaklayout.svg`); aliases: labplot-editbreaklayout-symbolic
-- [ ] `actions/labplot-editgrid` (`actions/24/labplot-editgrid.svg`); aliases: labplot-editgrid-symbolic, office-report, office-report-symbolic
-- [ ] `actions/labplot-edithlayout` (`actions/24/labplot-edithlayout.svg`); aliases: labplot-edithlayout-symbolic
-- [ ] `actions/labplot-editvlayout` (`actions/24/labplot-editvlayout.svg`); aliases: labplot-editvlayout-symbolic
-- [ ] `actions/labplot-matrix` (`actions/24/labplot-matrix.svg`); aliases: labplot-matrix-symbolic
-- [ ] `actions/labplot-matrix-new` (`actions/24/labplot-matrix-new.svg`); aliases: labplot-matrix-new-symbolic
-- [ ] `actions/labplot-plot-axis-points` (`actions/24/labplot-plot-axis-points.svg`); aliases: labplot-plot-axis-points-symbolic
-- [ ] `actions/labplot-shift-down-y` (`actions/24/labplot-shift-down-y.svg`); aliases: labplot-shift-down-y-symbolic
-- [ ] `actions/labplot-shift-left-x` (`actions/24/labplot-shift-left-x.svg`); aliases: labplot-shift-left-x-symbolic
-- [ ] `actions/labplot-shift-right-x` (`actions/24/labplot-shift-right-x.svg`); aliases: labplot-shift-right-x-symbolic
-- [ ] `actions/labplot-shift-up-y` (`actions/24/labplot-shift-up-y.svg`); aliases: labplot-shift-up-y-symbolic
-- [ ] `actions/labplot-workbook` (`actions/24/labplot-workbook.svg`); aliases: labplot-workbook-symbolic
-- [ ] `actions/labplot-workbook-new` (`actions/24/labplot-workbook-new.svg`); aliases: labplot-workbook-new-symbolic
-- [ ] `actions/labplot-worksheet` (`actions/24/labplot-worksheet.svg`); aliases: labplot-worksheet-symbolic
-- [ ] `actions/labplot-worksheet-new` (`actions/24/labplot-worksheet-new.svg`); aliases: labplot-worksheet-new-symbolic
-- [ ] `actions/labplot-xy-curve` (`actions/24/labplot-xy-curve.svg`); aliases: labplot-xy-curve-symbolic
-- [ ] `actions/labplot-xy-curve-segments` (`actions/24/labplot-xy-curve-segments.svg`); aliases: labplot-xy-curve-segments-symbolic
-- [ ] `actions/labplot-xy-equation-curve` (`actions/24/labplot-xy-equation-curve.svg`); aliases: labplot-xy-equation-curve-symbolic
-- [ ] `actions/labplot-xy-fit-curve` (`actions/24/labplot-xy-fit-curve.svg`); aliases: labplot-xy-fit-curve-symbolic
-- [ ] `actions/labplot-xy-fourier-filter-curve` (`actions/24/labplot-xy-fourier-filter-curve.svg`); aliases: labplot-xy-fourier-filter-curve-symbolic
-- [ ] `actions/labplot-xy-fourier-transform-curve` (`actions/24/labplot-xy-fourier-transform-curve.svg`); aliases: labplot-xy-fourier-transform-curve-symbolic
-- [ ] `actions/labplot-xy-interpolation-curve` (`actions/24/labplot-xy-interpolation-curve.svg`); aliases: labplot-xy-interpolation-curve-symbolic
-- [ ] `actions/labplot-xy-plot-four-axes` (`actions/24/labplot-xy-plot-four-axes.svg`); aliases: labplot-xy-plot-four-axes-symbolic
-- [ ] `actions/labplot-xy-plot-two-axes-centered` (`actions/24/labplot-xy-plot-two-axes-centered.svg`); aliases: labplot-xy-plot-two-axes-centered-symbolic
-- [ ] `actions/labplot-xy-plot-two-axes-centered-origin` (`actions/24/labplot-xy-plot-two-axes-centered-origin.svg`); aliases: labplot-xy-plot-two-axes-centered-origin-symbolic
-- [ ] `actions/labplot-xy-smoothing-curve` (`actions/24/labplot-xy-smoothing-curve.svg`); aliases: labplot-xy-smoothing-curve-symbolic
-- [ ] `actions/office-chart-area` (`actions/24/office-chart-area.svg`); aliases: office-chart-area-symbolic
-- [ ] `actions/office-chart-area-focus-peak-node` (`actions/24/office-chart-area-focus-peak-node.svg`); aliases: office-chart-area-focus-peak-node-symbolic
-- [ ] `actions/office-chart-area-percentage` (`actions/24/office-chart-area-percentage.svg`); aliases: office-chart-area-percentage-symbolic
-- [ ] `actions/office-chart-area-stacked` (`actions/24/office-chart-area-stacked.svg`); aliases: office-chart-area-stacked-symbolic
-- [ ] `actions/office-chart-bar` (`actions/24/office-chart-bar.svg`); aliases: office-chart-bar-symbolic
-- [ ] `actions/office-chart-bar-percentage` (`actions/24/office-chart-bar-percentage.svg`); aliases: office-chart-bar-percentage-symbolic
-- [ ] `actions/office-chart-bar-stacked` (`actions/24/office-chart-bar-stacked.svg`); aliases: office-chart-bar-stacked-symbolic
-- [ ] `actions/office-chart-line-forecast` (`actions/24/office-chart-line-forecast.svg`); aliases: office-chart-line-forecast-symbolic
-- [ ] `actions/office-chart-line-percentage` (`actions/24/office-chart-line-percentage.svg`); aliases: office-chart-line-percentage-symbolic
-- [ ] `actions/office-chart-line-stacked` (`actions/24/office-chart-line-stacked.svg`); aliases: office-chart-line-stacked-symbolic
-- [ ] `actions/office-chart-polar` (`actions/24/office-chart-polar.svg`); aliases: office-chart-polar-symbolic
-- [ ] `actions/office-chart-polar-stacked` (`actions/24/office-chart-polar-stacked.svg`); aliases: office-chart-polar-stacked-symbolic
-- [ ] `actions/office-chart-ring` (`actions/24/office-chart-ring.svg`); aliases: office-chart-ring-symbolic
-- [ ] `actions/office-chart-scatter` (`actions/24/office-chart-scatter.svg`); aliases: labplot-xy-curve-points, labplot-xy-curve-points-symbolic, office-chart-scatter-symbolic
-- [ ] `actions/view-object-histogram-linear` (`actions/24/view-object-histogram-linear.svg`); aliases: histogram-symbolic, view-object-histogram-linear-symbolic
-- [ ] `actions/view-object-histogram-logarithmic` (`actions/24/view-object-histogram-logarithmic.svg`); aliases: view-object-histogram-logarithmic-symbolic
+- [x] `actions/labplot-1x-zoom` (`actions/24/labplot-1x-zoom.svg`); aliases: labplot-1x-zoom-symbolic
+- [x] `actions/labplot-2x-zoom` (`actions/24/labplot-2x-zoom.svg`); aliases: labplot-2x-zoom-symbolic
+- [x] `actions/labplot-3x-zoom` (`actions/24/labplot-3x-zoom.svg`); aliases: labplot-3x-zoom-symbolic
+- [x] `actions/labplot-4x-zoom` (`actions/24/labplot-4x-zoom.svg`); aliases: labplot-4x-zoom-symbolic
+- [x] `actions/labplot-5x-zoom` (`actions/24/labplot-5x-zoom.svg`); aliases: labplot-5x-zoom-symbolic
+- [x] `actions/labplot-TeX-logo` (`actions/24/labplot-TeX-logo.svg`); aliases: labplot-TeX-logo-symbolic, latex-config, latex-config-symbolic, texcompiler, texcompiler-symbolic
+- [x] `actions/labplot-axis-horizontal` (`actions/24/labplot-axis-horizontal.svg`); aliases: labplot-axis-horizontal-symbolic
+- [x] `actions/labplot-axis-vertical` (`actions/24/labplot-axis-vertical.svg`); aliases: labplot-axis-vertical-symbolic
+- [x] `actions/labplot-editbreaklayout` (`actions/24/labplot-editbreaklayout.svg`); aliases: labplot-editbreaklayout-symbolic
+- [x] `actions/labplot-editgrid` (`actions/24/labplot-editgrid.svg`); aliases: labplot-editgrid-symbolic, office-report, office-report-symbolic
+- [x] `actions/labplot-edithlayout` (`actions/24/labplot-edithlayout.svg`); aliases: labplot-edithlayout-symbolic
+- [x] `actions/labplot-editvlayout` (`actions/24/labplot-editvlayout.svg`); aliases: labplot-editvlayout-symbolic
+- [x] `actions/labplot-matrix` (`actions/24/labplot-matrix.svg`); aliases: labplot-matrix-symbolic
+- [x] `actions/labplot-matrix-new` (`actions/24/labplot-matrix-new.svg`); aliases: labplot-matrix-new-symbolic
+- [x] `actions/labplot-plot-axis-points` (`actions/24/labplot-plot-axis-points.svg`); aliases: labplot-plot-axis-points-symbolic
+- [x] `actions/labplot-shift-down-y` (`actions/24/labplot-shift-down-y.svg`); aliases: labplot-shift-down-y-symbolic
+- [x] `actions/labplot-shift-left-x` (`actions/24/labplot-shift-left-x.svg`); aliases: labplot-shift-left-x-symbolic
+- [x] `actions/labplot-shift-right-x` (`actions/24/labplot-shift-right-x.svg`); aliases: labplot-shift-right-x-symbolic
+- [x] `actions/labplot-shift-up-y` (`actions/24/labplot-shift-up-y.svg`); aliases: labplot-shift-up-y-symbolic
+- [x] `actions/labplot-workbook` (`actions/24/labplot-workbook.svg`); aliases: labplot-workbook-symbolic
+- [x] `actions/labplot-workbook-new` (`actions/24/labplot-workbook-new.svg`); aliases: labplot-workbook-new-symbolic
+- [x] `actions/labplot-worksheet` (`actions/24/labplot-worksheet.svg`); aliases: labplot-worksheet-symbolic
+- [x] `actions/labplot-worksheet-new` (`actions/24/labplot-worksheet-new.svg`); aliases: labplot-worksheet-new-symbolic
+- [x] `actions/labplot-xy-curve` (`actions/24/labplot-xy-curve.svg`); aliases: labplot-xy-curve-symbolic
+- [x] `actions/labplot-xy-curve-segments` (`actions/24/labplot-xy-curve-segments.svg`); aliases: labplot-xy-curve-segments-symbolic
+- [x] `actions/labplot-xy-equation-curve` (`actions/24/labplot-xy-equation-curve.svg`); aliases: labplot-xy-equation-curve-symbolic
+- [x] `actions/labplot-xy-fit-curve` (`actions/24/labplot-xy-fit-curve.svg`); aliases: labplot-xy-fit-curve-symbolic
+- [x] `actions/labplot-xy-fourier-filter-curve` (`actions/24/labplot-xy-fourier-filter-curve.svg`); aliases: labplot-xy-fourier-filter-curve-symbolic
+- [x] `actions/labplot-xy-fourier-transform-curve` (`actions/24/labplot-xy-fourier-transform-curve.svg`); aliases: labplot-xy-fourier-transform-curve-symbolic
+- [x] `actions/labplot-xy-interpolation-curve` (`actions/24/labplot-xy-interpolation-curve.svg`); aliases: labplot-xy-interpolation-curve-symbolic
+- [x] `actions/labplot-xy-plot-four-axes` (`actions/24/labplot-xy-plot-four-axes.svg`); aliases: labplot-xy-plot-four-axes-symbolic
+- [x] `actions/labplot-xy-plot-two-axes-centered` (`actions/24/labplot-xy-plot-two-axes-centered.svg`); aliases: labplot-xy-plot-two-axes-centered-symbolic
+- [x] `actions/labplot-xy-plot-two-axes-centered-origin` (`actions/24/labplot-xy-plot-two-axes-centered-origin.svg`); aliases: labplot-xy-plot-two-axes-centered-origin-symbolic
+- [x] `actions/labplot-xy-smoothing-curve` (`actions/24/labplot-xy-smoothing-curve.svg`); aliases: labplot-xy-smoothing-curve-symbolic
+- [x] `actions/office-chart-area` (`actions/24/office-chart-area.svg`); aliases: office-chart-area-symbolic
+- [x] `actions/office-chart-area-focus-peak-node` (`actions/24/office-chart-area-focus-peak-node.svg`); aliases: office-chart-area-focus-peak-node-symbolic
+- [x] `actions/office-chart-area-percentage` (`actions/24/office-chart-area-percentage.svg`); aliases: office-chart-area-percentage-symbolic
+- [x] `actions/office-chart-area-stacked` (`actions/24/office-chart-area-stacked.svg`); aliases: office-chart-area-stacked-symbolic
+- [x] `actions/office-chart-bar` (`actions/24/office-chart-bar.svg`); aliases: office-chart-bar-symbolic
+- [x] `actions/office-chart-bar-percentage` (`actions/24/office-chart-bar-percentage.svg`); aliases: office-chart-bar-percentage-symbolic
+- [x] `actions/office-chart-bar-stacked` (`actions/24/office-chart-bar-stacked.svg`); aliases: office-chart-bar-stacked-symbolic
+- [x] `actions/office-chart-line-forecast` (`actions/24/office-chart-line-forecast.svg`); aliases: office-chart-line-forecast-symbolic
+- [x] `actions/office-chart-line-percentage` (`actions/24/office-chart-line-percentage.svg`); aliases: office-chart-line-percentage-symbolic
+- [x] `actions/office-chart-line-stacked` (`actions/24/office-chart-line-stacked.svg`); aliases: office-chart-line-stacked-symbolic
+- [x] `actions/office-chart-polar` (`actions/24/office-chart-polar.svg`); aliases: office-chart-polar-symbolic
+- [x] `actions/office-chart-polar-stacked` (`actions/24/office-chart-polar-stacked.svg`); aliases: office-chart-polar-stacked-symbolic
+- [x] `actions/office-chart-ring` (`actions/24/office-chart-ring.svg`); aliases: office-chart-ring-symbolic
+- [x] `actions/office-chart-scatter` (`actions/24/office-chart-scatter.svg`); aliases: labplot-xy-curve-points, labplot-xy-curve-points-symbolic, office-chart-scatter-symbolic
+- [x] `actions/view-object-histogram-linear` (`actions/24/view-object-histogram-linear.svg`); aliases: histogram-symbolic, view-object-histogram-linear-symbolic
+- [x] `actions/view-object-histogram-logarithmic` (`actions/24/view-object-histogram-logarithmic.svg`); aliases: view-object-histogram-logarithmic-symbolic
 
 ## D28: Drawing tools and paint (1 of 2)
 
