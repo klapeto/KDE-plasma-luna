@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="top" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#dddde6" />
+    </linearGradient>
+    <linearGradient id="violet" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccccff" />
+      <stop offset="0.5" stop-color="#9999cc" />
+      <stop offset="1" stop-color="#666699" />
+    </linearGradient>
+    <linearGradient id="violets" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eeeeff" />
+      <stop offset="1" stop-color="#9999cc" />
+    </linearGradient>
+    <linearGradient id="cone" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#999999" />
+      <stop offset="0.55" stop-color="#555555" />
+      <stop offset="1" stop-color="#6666cc" />
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#666666" />
+      <stop offset="1" stop-color="#dddddd" />
+    </linearGradient>
+  </defs>
+  <g id="speaker-right" transform="matrix(1.00000,0,0,1.00000,0,0)">
+    <path d="M 23.90,3.26 Q 23.90,1.82 25.34,1.76 L 40.38,1.15 Q 41.82,1.09 43.14,1.67 L 44.18,2.12 Q 45.50,2.70 45.50,4.14 L 45.50,33.71 Q 45.50,35.15 44.09,35.43 L 29.91,38.22 Q 28.50,38.50 27.27,37.76 L 25.13,36.48 Q 23.90,35.74 23.90,34.30 Z" fill="url(#top)" stroke="#333366" stroke-width="1.000" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 23.90,2.90 Q 23.90,1.82 24.93,2.13 L 28.50,3.20 L 28.50,37.78 Q 28.50,38.50 27.88,38.13 L 24.83,36.30 Q 23.90,35.74 23.90,34.66 Z" fill="url(#violets)" />
+    <path d="M 28.50,4.46 Q 28.50,3.20 29.76,3.16 L 44.24,2.74 Q 45.50,2.70 45.50,3.96 L 45.50,33.89 Q 45.50,35.15 44.26,35.39 L 29.74,38.26 Q 28.50,38.50 28.50,37.24 Z" fill="url(#violet)" />
+    <path d="M 28.50,36.70 L 28.50,3.70" fill="none" stroke="#ffffff" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7" />
+    <path d="M 23.90,3.26 Q 23.90,1.82 25.34,1.76 L 40.38,1.15 Q 41.82,1.09 43.14,1.67 L 44.18,2.12 Q 45.50,2.70 45.50,4.14 L 45.50,33.71 Q 45.50,35.15 44.09,35.43 L 29.91,38.22 Q 28.50,38.50 27.27,37.76 L 25.13,36.48 Q 23.90,35.74 23.90,34.30 Z" fill="none" stroke="#333366" stroke-width="1.000" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse rx="4.25" ry="4.59" fill="url(#rim)" stroke="#212121" stroke-width="1.000" transform="matrix(1,-0.068,0,1,37.00,10.74)" />
+    <ellipse rx="2.89" ry="3.15" fill="url(#cone)" transform="matrix(1,-0.068,0,1,37.00,10.74)" />
+    <ellipse rx="1.06" ry="1.19" fill="#aaaaaa" transform="matrix(1,-0.068,0,1,37.00,10.74)" />
+    <ellipse rx="6.46" ry="6.98" fill="url(#rim)" stroke="#212121" stroke-width="1.000" transform="matrix(1,-0.140,0,1,37.00,25.31)" />
+    <ellipse rx="4.39" ry="4.78" fill="url(#cone)" transform="matrix(1,-0.140,0,1,37.00,25.31)" />
+    <ellipse rx="1.61" ry="1.81" fill="#aaaaaa" transform="matrix(1,-0.140,0,1,37.00,25.31)" />
+    <ellipse rx="0.90" ry="0.90" fill="#66cc33" transform="matrix(1,-0.185,0,1,43.12,33.32)" />
+  </g>
+  <g id="speaker-left" transform="matrix(1.00000,0,0,1.00000,0,0)">
+    <path d="M 0.50,8.23 Q 0.50,6.79 1.94,6.71 L 18.40,5.76 Q 19.84,5.67 21.16,6.25 L 22.28,6.74 Q 23.60,7.32 23.60,8.76 L 23.60,40.15 Q 23.60,41.59 22.19,41.88 L 6.61,45.11 Q 5.20,45.40 3.97,44.66 L 1.73,43.32 Q 0.50,42.58 0.50,41.14 Z" fill="url(#top)" stroke="#333366" stroke-width="1.000" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 0.50,7.87 Q 0.50,6.79 1.53,7.10 L 5.20,8.20 L 5.20,44.68 Q 5.20,45.40 4.58,45.03 L 1.43,43.14 Q 0.50,42.58 0.50,41.50 Z" fill="url(#violets)" />
+    <path d="M 5.20,9.46 Q 5.20,8.20 6.46,8.14 L 22.34,7.38 Q 23.60,7.32 23.60,8.58 L 23.60,40.33 Q 23.60,41.59 22.37,41.85 L 6.43,45.14 Q 5.20,45.40 5.20,44.14 Z" fill="url(#violet)" />
+    <path d="M 5.20,43.60 L 5.20,8.70" fill="none" stroke="#ffffff" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7" />
+    <path d="M 0.50,8.23 Q 0.50,6.79 1.94,6.71 L 18.40,5.76 Q 19.84,5.67 21.16,6.25 L 22.28,6.74 Q 23.60,7.32 23.60,8.76 L 23.60,40.15 Q 23.60,41.59 22.19,41.88 L 6.61,45.11 Q 5.20,45.40 3.97,44.66 L 1.73,43.32 Q 0.50,42.58 0.50,41.14 Z" fill="none" stroke="#333366" stroke-width="1.000" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse rx="4.60" ry="4.97" fill="url(#rim)" stroke="#212121" stroke-width="1.000" transform="matrix(1,-0.084,0,1,14.40,15.98)" />
+    <ellipse rx="3.13" ry="3.40" fill="url(#cone)" transform="matrix(1,-0.084,0,1,14.40,15.98)" />
+    <ellipse rx="1.15" ry="1.29" fill="#aaaaaa" transform="matrix(1,-0.084,0,1,14.40,15.98)" />
+    <ellipse rx="6.99" ry="7.55" fill="url(#rim)" stroke="#212121" stroke-width="1.000" transform="matrix(1,-0.153,0,1,14.40,31.35)" />
+    <ellipse rx="4.75" ry="5.17" fill="url(#cone)" transform="matrix(1,-0.153,0,1,14.40,31.35)" />
+    <ellipse rx="1.75" ry="1.96" fill="#aaaaaa" transform="matrix(1,-0.153,0,1,14.40,31.35)" />
+    <ellipse rx="0.90" ry="0.90" fill="#66cc33" transform="matrix(1,-0.196,0,1,21.02,39.70)" />
+  </g>
+</svg>

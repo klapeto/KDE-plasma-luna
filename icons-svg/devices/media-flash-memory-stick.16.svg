@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="top" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#dddde6" />
+    </linearGradient>
+    <linearGradient id="blue" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#99ccff" />
+      <stop offset="0.45" stop-color="#0083d7" />
+      <stop offset="1" stop-color="#003399" />
+    </linearGradient>
+    <linearGradient id="blues" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#deffff" />
+      <stop offset="1" stop-color="#3e9ade" />
+    </linearGradient>
+    <linearGradient id="orange" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffcc66" />
+      <stop offset="1" stop-color="#ff9933" />
+    </linearGradient>
+  </defs>
+  <g id="memory-stick" transform="matrix(0.97435,0,0,0.97435,0.5172,0.2736) matrix(0.32609,0,0,0.32609,0,0)">
+    <path d="M 9.00,1.76 Q 9.00,0.80 9.96,0.77 L 25.64,0.26 Q 26.60,0.23 27.37,0.80 L 33.23,5.16 Q 34.00,5.74 34.00,6.70 L 34.00,39.94 Q 34.00,40.90 33.06,41.10 L 13.94,45.20 Q 13.00,45.40 12.18,44.91 L 9.82,43.49 Q 9.00,43.00 9.00,42.04 Z" fill="url(#top)" stroke="#0d1a33" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 9.00,1.52 Q 9.00,0.80 9.69,1.01 L 13.00,2.00 L 13.00,44.92 Q 13.00,45.40 12.59,45.15 L 9.62,43.37 Q 9.00,43.00 9.00,42.28 Z" fill="url(#blues)" />
+    <path d="M 13.00,2.84 Q 13.00,2.00 13.84,1.98 L 28.96,1.65 Q 29.80,1.63 30.40,2.22 L 33.40,5.15 Q 34.00,5.74 34.00,6.58 L 34.00,40.06 Q 34.00,40.90 33.18,41.08 L 13.82,45.22 Q 13.00,45.40 13.00,44.56 Z" fill="url(#blue)" />
+    <path d="M 13.00,44.20 L 13.00,2.50" fill="none" stroke="#ffffff" stroke-width="1.288" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7" />
+    <path d="M 9.00,1.76 Q 9.00,0.80 9.96,0.77 L 25.64,0.26 Q 26.60,0.23 27.37,0.80 L 33.23,5.16 Q 34.00,5.74 34.00,6.70 L 34.00,39.94 Q 34.00,40.90 33.06,41.10 L 13.94,45.20 Q 13.00,45.40 12.18,44.91 L 9.82,43.49 Q 9.00,43.00 9.00,42.04 Z" fill="none" stroke="#0d1a33" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 15.52,15.42 Q 15.52,14.82 16.12,14.77 L 30.88,13.59 Q 31.48,13.55 31.48,14.15 L 31.48,27.29 Q 31.48,27.89 30.89,27.98 L 16.11,30.18 Q 15.52,30.27 15.52,29.67 Z" fill="url(#orange)" stroke="#996600" stroke-width="1.472" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 23.75,37.87 Q 23.50,38.19 23.20,37.92 L 19.18,34.26 Q 18.88,34.00 19.27,33.93 L 27.73,32.51 Q 28.12,32.44 27.87,32.75 Z" fill="#ffffff" />
+    <path d="M 15.52,4.72 Q 15.52,4.52 15.72,4.51 L 17.84,4.44 Q 18.04,4.43 18.04,4.63 L 18.04,9.33 Q 18.04,9.53 17.84,9.54 L 15.72,9.66 Q 15.52,9.67 15.52,9.47 Z" fill="#ffcc00" />
+    <path d="M 19.72,4.58 Q 19.72,4.38 19.92,4.37 L 22.04,4.30 Q 22.24,4.29 22.24,4.49 L 22.24,9.09 Q 22.24,9.29 22.04,9.30 L 19.92,9.42 Q 19.72,9.43 19.72,9.23 Z" fill="#ffcc00" />
+    <path d="M 23.92,4.44 Q 23.92,4.24 24.12,4.23 L 26.24,4.16 Q 26.44,4.15 26.44,4.35 L 26.44,8.85 Q 26.44,9.05 26.24,9.06 L 24.12,9.18 Q 23.92,9.19 23.92,8.99 Z" fill="#ffcc00" />
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="gold" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffff99" />
+      <stop offset="0.5" stop-color="#ffcc00" />
+      <stop offset="1" stop-color="#cc9900" />
+    </linearGradient>
+    <linearGradient id="hole" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000" />
+      <stop offset="1" stop-color="#444455" />
+    </linearGradient>
+    <linearGradient id="plate" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.5" stop-color="#eeeeee" />
+      <stop offset="1" stop-color="#aaaabb" />
+    </linearGradient>
+  </defs>
+  <g id="socket" transform="matrix(0.32609,0,0,0.32609,0,0)">
+    <rect x="0.92" y="0.92" width="44.16" height="44.16" rx="5" fill="url(#plate)" stroke="#333333" stroke-width="1.84" />
+    <path d="M 5.5,8 H 40.5 V 29 H 34 V 33.5 H 29.5 V 39 H 16.5 V 33.5 H 12 V 29 H 5.5 Z" fill="url(#hole)" stroke="#212121" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="10.57" y="8.6" width="3.1" height="10" fill="url(#gold)" />
+    <rect x="17.82" y="8.6" width="3.1" height="10" fill="url(#gold)" />
+    <rect x="25.07" y="8.6" width="3.1" height="10" fill="url(#gold)" />
+    <rect x="32.33" y="8.6" width="3.1" height="10" fill="url(#gold)" />
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="key" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#b8ccf5" />
+    </linearGradient>
+  </defs>
+  <g id="keycap" transform="matrix(0.32609,0,0,0.32609,0,0)">
+    <rect x="0.920" y="0.920" width="44.160" height="44.160" rx="5" fill="url(#key)" stroke="#3355aa" stroke-width="1.84" />
+    <rect x="2.760" y="2.760" width="40.480" height="40.480" rx="4" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width="1.84" />
+  </g>
+  <g id="arrow" transform="matrix(0.32609,0,0,0.32609,0,0)">
+    <path d="M 23,9 L 37,23.5 H 29.5 V 37 H 16.5 V 23.5 H 9 Z" fill="#ffffff" stroke="#666699" stroke-width="2.392" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

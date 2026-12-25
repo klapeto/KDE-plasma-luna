@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="blue" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#99ccff" />
+      <stop offset="0.45" stop-color="#0083d7" />
+      <stop offset="1" stop-color="#003399" />
+    </linearGradient>
+    <linearGradient id="key" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#b8ccf5" />
+    </linearGradient>
+  </defs>
+  <g id="keycap" transform="matrix(1.00000,0,0,1.00000,0,0)">
+    <rect x="0.500" y="11.000" width="45.000" height="24.000" rx="5" fill="url(#key)" stroke="#3355aa" stroke-width="1.0" />
+    <rect x="1.500" y="12.000" width="43.000" height="22.000" rx="4" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width="1.0" />
+  </g>
+  <g id="bracket" transform="matrix(1.00000,0,0,1.00000,0,0)">
+    <path d="M 8,18.5 H 13 V 25 H 33 V 18.5 H 38 V 30 H 8 Z" fill="url(#blue)" stroke="#003399" stroke-width="1.000" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

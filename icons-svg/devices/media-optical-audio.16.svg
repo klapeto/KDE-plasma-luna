@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<defs>
+    <linearGradient id="p1-linearGradient55884">
+      <stop style="stop-color:#fffaff;stop-opacity:1" offset="0" />
+      <stop style="stop-color:#ffccff;stop-opacity:1" offset="0.5" />
+      <stop style="stop-color:#fffaff;stop-opacity:1" offset="1" />
+    </linearGradient>
+    <linearGradient id="p1-linearGradient3025">
+      <stop style="stop-color:#f4f4ff;stop-opacity:1" offset="0" />
+      <stop style="stop-color:#ccccff;stop-opacity:1" offset="0.5" />
+      <stop style="stop-color:#f4f4ff;stop-opacity:1" offset="1" />
+    </linearGradient>
+    <linearGradient xlink:href="#p1-linearGradient3025" id="p1-linearGradient3027" x1="-129.4323" y1="84.5" x2="-103.43229" y2="112" gradientUnits="userSpaceOnUse" gradientTransform="translate(-12.567709)" />
+    <linearGradient xlink:href="#p1-linearGradient55884" id="p1-linearGradient55886" x1="-123.89017" y1="98.650002" x2="-108.07941" y2="98.650002" gradientUnits="userSpaceOnUse" />
+    <linearGradient gradientTransform="matrix(0.00497417,0.00375708,0.00346604,-0.00460375,2.9380779,-2.3365822)" gradientUnits="userSpaceOnUse" id="p2-gradient7-7" spreadMethod="pad" x1="-819.20001" x2="819.20001">
+      <stop offset="0.0" stop-color="#6666cc" />
+      <stop offset="0.20784313725490197" stop-color="#333366" />
+      <stop offset="0.4470588235294118" stop-color="#6666cc" />
+      <stop offset="0.7098039215686275" stop-color="#333366" />
+      <stop offset="1.0" stop-color="#333366" />
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(-0.00333375,-0.00251354,-0.00277812,0.00370417,1.0992239,4.145709)" gradientUnits="userSpaceOnUse" id="p2-gradient8-3" spreadMethod="pad" x1="-819.20001" x2="819.20001">
+      <stop offset="0.0" stop-color="#333366" />
+      <stop offset="1.0" stop-color="#6666cc" />
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(-0.00140229,-0.00722312,-4.2333333e-4,7.9374999e-5,2.8322449,-2.4159572)" gradientUnits="userSpaceOnUse" id="p2-gradient9-9" spreadMethod="pad" x1="-819.20001" x2="819.20001">
+      <stop offset="0.0" stop-color="#9999ff" />
+      <stop offset="1.0" stop-color="#ccccff" />
+    </linearGradient>
+    <radialGradient cx="0" cy="0" gradientTransform="matrix(0.00682625,0,0,0.00679979,-0.27660911,2.412689)" gradientUnits="userSpaceOnUse" id="p2-gradient10-6" r="819.20001" spreadMethod="pad">
+      <stop offset="0.0" stop-color="#ccccff" />
+      <stop offset="0.28627450980392155" stop-color="#9999ff" />
+      <stop offset="0.596078431372549" stop-color="#333366" />
+      <stop offset="0.8274509803921568" stop-color="#9999ff" />
+      <stop offset="1.0" stop-color="#ccccff" />
+    </radialGradient>
+    <radialGradient cx="0" cy="0" gradientTransform="matrix(0.00187854,0,0,0.00187854,-0.93806711,2.38623)" gradientUnits="userSpaceOnUse" id="p2-gradient11-4" r="819.20001" spreadMethod="pad">
+      <stop offset="0.0" stop-color="#ffffff" />
+      <stop offset="0.8509803921568627" stop-color="#ccccff" />
+      <stop offset="1.0" stop-color="#ccccff" />
+    </radialGradient>
+  </defs>
+  <g id="disc" transform="matrix(0.27536,0,0,0.27536,0.0000,0.0000)">
+    <g transform="translate(-12.567709)">
+      <g transform="matrix(1.0044468,0,0,1.0044468,151.36446,-76.589066)">
+        <path style="opacity:1;fill:url(#p1-linearGradient3027);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" d="M -128.34961,77 A 21.650003,21.650003 0 0 0 -150,98.650391 21.650003,21.650003 0 0 0 -128.34961,120.30078 21.650003,21.650003 0 0 0 -106.69922,98.650391 21.650003,21.650003 0 0 0 -128.34961,77 Z m 0,18.476562 a 3.173094,3.173094 0 0 1 3.17188,3.173829 3.173094,3.173094 0 0 1 -3.17188,3.171879 3.173094,3.173094 0 0 1 -3.17383,-3.171879 3.173094,3.173094 0 0 1 3.17383,-3.173829 z" transform="translate(12.567709)" />
+        <path style="opacity:1;fill:#ccccff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -141.69922,82 c -2.79019,0.521739 -8.5,10.039896 -8.5,17 h 18.73242 a 3.173094,3.173094 0 0 1 -0.0566,-0.349609 3.173094,3.173094 0 0 1 1.67578,-2.75586 z m 16.50195,17 a 3.173094,3.173094 0 0 1 -1.64062,2.4375 L -113.69922,115 c 3.55638,-3.55638 7.5,-11 7,-16 z" transform="translate(12.567709)" />
+        <path style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -136.69922,78.5 c -5,2.5 -9.5,7.5 -11.5,11 l 16.79492,8.398438 a 3.173094,3.173094 0 0 1 2.39258,-2.316407 z m 11.38867,21.041016 a 3.173094,3.173094 0 0 1 -2.37109,2.207034 L -118.69922,118 c 4,-1.5 10,-8.5 10.5,-11 z" transform="translate(12.567709)" />
+        <path style="opacity:1;fill:none;fill-rule:evenodd;stroke:#666666;stroke-width:1.50032834;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m -128.34961,77 c -11.95727,-2.14e-4 -21.6506,9.693122 -21.65039,21.650391 -2.1e-4,11.957269 9.69312,21.650599 21.65039,21.650389 11.95727,2.1e-4 21.6506,-9.69312 21.65039,-21.650389 C -106.69901,86.693122 -116.39234,76.999786 -128.34961,77 Z m 0.007,18.281289 c 1.75226,6.71e-4 3.30905,1.636638 3.30865,3.388903 -6.7e-4,1.751498 -1.59285,3.306748 -3.34435,3.307418 -1.75227,4.1e-4 -3.27781,-1.57495 -3.27848,-3.327219 -4e-4,-1.753026 1.56115,-3.369508 3.31418,-3.369102 z" transform="translate(12.567709)" />
+        <circle style="opacity:1;fill:none;fill-rule:evenodd;stroke:url(#p1-linearGradient55886);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" cx="-115.78229" cy="98.650002" r="6.8500004" />
+      </g>
+    </g>
+  </g>
+  <g id="note" transform="matrix(0.04667,0,0,0.04667,4.8562,3.8000)">
+    <g transform="translate(-12.567709)">
+      <g transform="matrix(16.10783,4.1556597,-3.5742362,14.637952,109.86615,122.02696)">
+        <path d="m 3.5598489,3.616543 1.150938,-0.370417 -1.878542,-8.5328123 q 3.161771,1.2435416 2.751667,3.0294791 1.362604,-2.2489583 0.343958,-3.8232291 -0.833438,-1.3096875 -3.889375,-2.8310417 L 0.86109889,-8.5807488 3.5598489,3.616543" style="fill:url(#p2-gradient7-7);fill-rule:evenodd;stroke:none;stroke-width:0.35189" />
+        <path d="m -2.4726511,5.270189 q 0.330729,1.415521 1.60072899,2.076979 1.283229,0.648229 2.76489601,0.171979 Q 3.3614119,7.029668 4.1683909,5.71998 4.9753699,4.410293 4.6578699,3.02123 4.3668279,1.645397 3.1100569,0.97070955 1.8400569,0.29602205 0.37161989,0.74581375 -1.1100471,1.195605 -1.9567131,2.518522 q -0.833438,1.336146 -0.515938,2.751667" style="fill:url(#p2-gradient8-3);fill-rule:evenodd;stroke:none;stroke-width:0.35189;stroke-miterlimit:4;stroke-dasharray:none" />
+        <path d="M 3.9434949,3.484251 4.3403699,3.365189 1.7474529,-8.3426238 1.3505779,-8.2367905 3.9434949,3.484251" style="fill:url(#p2-gradient9-9);fill-rule:evenodd;stroke:none;stroke-width:0.35189" />
+        <path d="m -2.0625471,5.151126 q 0.277813,1.217084 1.40229199,1.772709 1.137708,0.568854 2.46062501,0.14552 1.296458,-0.436562 2.010833,-1.57427 0.727604,-1.137709 0.47625,-2.354792 -0.277812,-1.203854 -1.389062,-1.772708 -1.098021,-0.56885465 -2.42093801,-0.17198 -1.322916,0.396875 -2.07697899,1.547813 -0.740833,1.177396 -0.463021,2.407708" style="fill:url(#p2-gradient10-6);fill-rule:evenodd;stroke:none;stroke-width:0.35189" />
+        <path d="m -1.2952551,2.465605 q -0.211667,0.33073 -0.145521,0.661459 0.0926,0.330729 0.396875,0.463021 l 0.70114599,0.03969 q 0.357188,-0.119062 0.568854,-0.436562 0.198438,-0.304271 0.132292,-0.635 -0.06615,-0.33073 -0.383646,-0.463021 l -0.687917,-0.05292 Q -1.0968171,2.161335 -1.2952551,2.465605" style="fill:url(#p2-gradient11-4);fill-rule:evenodd;stroke:none;stroke-width:0.35189" />
+      </g>
+    </g>
+  </g>
+</svg>
