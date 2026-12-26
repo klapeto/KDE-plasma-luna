@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -223,26 +224,6 @@
          id="stop127" />
     </radialGradient>
     <radialGradient
-       spreadMethod="pad"
-       r="819.20001"
-       cy="0"
-       cx="0"
-       gradientTransform="matrix(0.00351597,0,0,0.00351597,103.76763,93.698204)"
-       gradientUnits="userSpaceOnUse"
-       id="radialGradient1197"
-       xlink:href="#gradient7"
-       inkscape:collect="always" />
-    <radialGradient
-       spreadMethod="pad"
-       r="819.20001"
-       cy="0"
-       cx="0"
-       gradientTransform="matrix(0.00142856,0,0,0.00142856,95.615336,91.702089)"
-       gradientUnits="userSpaceOnUse"
-       id="radialGradient1203"
-       xlink:href="#gradient10"
-       inkscape:collect="always" />
-    <radialGradient
        cx="0"
        cy="0"
        gradientTransform="matrix(0.01969393,0,0,0.01969393,126.51352,17.669282)"
@@ -324,7 +305,7 @@
       </cc:Work>
     </rdf:RDF>
   </metadata>
-  <g
+  <g id="drop-fit" transform="matrix(1.15491 0 0 1.15491 -1.7392 -1.7392)"><g
      transform="translate(-91.93755,-88.636871)"
      id="layer1"
      inkscape:groupmode="layer"
@@ -334,19 +315,5 @@
        style="fill:url(#radialGradient1706);fill-opacity:1;fill-rule:evenodd;stroke:#0066cc;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000"
        d="m 103.85605,98.875838 c 0,2.164122 -1.75437,3.918492 -3.918508,3.918492 -2.16413,0 -3.918491,-1.75437 -3.918491,-3.918492 0,-2.16413 2.98974,-4.299254 3.918491,-8.396501 1.149068,3.993548 3.918508,6.232371 3.918508,8.396501 z"
        sodipodi:nodetypes="ssscs" />
-    <path
-       style="fill:url(#radialGradient1197);stroke-width:0.54092"
-       id="path1124"
-       stroke="none"
-       fill-rule="evenodd"
-       fill="url(#gradient7)"
-       d="m 106.49928,94.590719 -1.19002,-0.892512 1.19002,-0.865469 -1.48753,-0.02706 0.43274,-1.406391 -1.21707,0.865472 -0.45978,-1.433435 -0.45978,1.433435 -1.21707,-0.865472 0.43274,1.406391 -1.48753,0.02706 1.21707,0.865469 -1.21707,0.892512 h 1.48753 l -0.43274,1.433439 1.21707,-0.865473 0.45978,1.406389 0.45978,-1.406389 1.21707,0.865473 -0.43274,-1.433439 h 1.48753" />
-    <path
-       style="fill:url(#radialGradient1203);stroke-width:0.446426"
-       id="path1130"
-       stroke="none"
-       fill-rule="evenodd"
-       fill="url(#gradient10)"
-       d="m 95.615339,92.885117 0.200888,-0.580352 0.49107,0.35714 -0.17857,-0.580354 0.60268,-0.02231 -0.49107,-0.35714 0.49107,-0.35714 -0.60268,-0.02231 0.17857,-0.580354 -0.49107,0.35714 -0.200888,-0.580351 -0.200893,0.580351 -0.491067,-0.35714 0.178572,0.580354 -0.602675,0.02231 0.491068,0.35714 -0.491068,0.35714 0.602675,0.02231 -0.178572,0.580354 0.491067,-0.35714 0.200893,0.580352" />
-  </g>
+  </g></g>
 </svg>
