@@ -227,14 +227,18 @@ Rules, calibrated to the existing set:
 
 ### 5.2 Inkscape palette (`luna-icons.gpl`)
 
-[`instructions/luna-icons.gpl`](luna-icons.gpl) holds 46 colours, laid
+[`instructions/luna-icons.gpl`](luna-icons.gpl) holds 48 colours, laid
 out as 11 columns:
 
 - the 31 XP colours, one family per row, dark → light;
 - 9 **neutrals** from black to white;
-- 6 **Luna extras**: the shadow navy `#0D1A33` and the most-used non-XP
+- 8 **Luna extras**: the shadow navy `#0D1A33`; the most-used non-XP
   colours in `icons-svg/`, namely `#333399`, `#2DA8FF`, `#74C0FF`,
-  `#CCFFFF` and `#00BF00`.
+  `#CCFFFF` and `#00BF00`; and the maintainer's two strong blues:
+  - **info blue `#0072F9`**: discs, tiles, letters and arrows that need a
+    bright, saturated blue (info and question discs, Bluetooth);
+  - **jacket blue `#5465FD`**: clothes and other blue-violet surfaces
+    (the person's jacket, the album cover, the iris of the eye).
 
 Every swatch is named with its family and hex code. `check-icon.py`
 accepts all of its colours without a warning.

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="window126-linearGradient853">
    <stop id="window126-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
@@ -14,8 +15,8 @@
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
   <linearGradient id="activities128-linearGradient1354">
-   <stop style="stop-color:#0967f8;stop-opacity:0" offset="0" id="activities128-stop1350" />
-   <stop style="stop-color:#0148cb;stop-opacity:1" offset="1" id="activities128-stop1352" />
+   <stop style="stop-color:#0072f9;stop-opacity:0" offset="0" id="activities128-stop1350" />
+   <stop style="stop-color:#0066cc;stop-opacity:1" offset="1" id="activities128-stop1352" />
   </linearGradient>
   <linearGradient id="activities128-linearGradient1336">
    <stop id="activities128-stop1332" offset="0" style="stop-color:#98b5fb;stop-opacity:1" />
@@ -23,11 +24,11 @@
   </linearGradient>
   <linearGradient id="activities128-linearGradient1099">
    <stop style="stop-color:#98b5fb;stop-opacity:1" offset="0" id="activities128-stop1095" />
-   <stop style="stop-color:#3970f5;stop-opacity:0" offset="1" id="activities128-stop1097" />
+   <stop style="stop-color:#0072f9;stop-opacity:0" offset="1" id="activities128-stop1097" />
   </linearGradient>
   <linearGradient id="activities128-linearGradient2979">
-   <stop style="stop-color:#3b71f5;stop-opacity:1" offset="0" id="activities128-stop2975" />
-   <stop style="stop-color:#0031a8;stop-opacity:1" offset="1" id="activities128-stop2977" />
+   <stop style="stop-color:#0072f9;stop-opacity:1" offset="0" id="activities128-stop2975" />
+   <stop style="stop-color:#003399;stop-opacity:1" offset="1" id="activities128-stop2977" />
   </linearGradient>
   <radialGradient xlink:href="#activities128-linearGradient1099" id="activities128-radialGradient3266-6-5" cx="14.504719" cy="-19.350109" fx="14.504719" fy="-19.350109" r="21.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,1.4265766,-1.6776096,0,-26.409045,-15.135602)" />
   <radialGradient r="21.5" fy="-19.850513" fx="14.514803" cy="-19.850513" cx="14.514803" gradientTransform="matrix(0,0.3070528,-0.36108452,0,-0.93414091,1.1027758)" gradientUnits="userSpaceOnUse" id="activities128-radialGradient1122-7-4" xlink:href="#activities128-linearGradient1336" />
@@ -79,7 +80,7 @@
   <g transform="translate(23.0000,24.8850) scale(0.59880,0.59880) translate(-22.5200,-22.5200)">
    <g transform="matrix(1.0227273,0,0,1.0227273,-56.250003,0)" id="activities128-g2388">
     <g transform="translate(55)" id="activities128-g1365-6-6">
-     <rect ry="5" rx="5" y="0.5" x="0.5" height="43" width="43" id="activities128-rect3031-2-8" style="fill:#0967f8;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+     <rect ry="5" rx="5" y="0.5" x="0.5" height="43" width="43" id="activities128-rect3031-2-8" style="fill:#0072f9;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
      <rect style="fill:url(#activities128-radialGradient3266-6-5);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" id="activities128-rect3258-6-8" width="43" height="43" x="0.5" y="0.5" rx="5" ry="5" />
      <path id="activities128-rect3088-6-6-1-4" style="fill:url(#activities128-linearGradient1994);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" d="M 38.5,0.499996 H 37 V 6.9966 L 43.5,7 V 5.499996 c 0,-2.77 -2.23,-5 -5,-5 z" />
      <rect ry="5" rx="5" y="0.5" x="0.5" height="22.564787" width="22.564787" id="activities128-rect1114-8-3" style="fill:url(#activities128-radialGradient1122-7-4);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
 <defs>
 <linearGradient id="p1-linearGradient3846">
       <stop style="stop-color:#abd5ff;stop-opacity:1" offset="0" id="p1-stop3842" />
@@ -24,7 +25,7 @@
     </linearGradient>
 <linearGradient xlink:href="#p1-linearGradient120820" id="p1-linearGradient1123" gradientUnits="userSpaceOnUse" x1="-93.932289" y1="4.5" x2="-93.932289" y2="0.5" gradientTransform="matrix(0.76086958,0,0,0.76086958,-28.12511,70.119565)" />
 <linearGradient id="p1-linearGradient878">
-      <stop style="stop-color:#0180fe;stop-opacity:1" offset="0" id="p1-stop874" />
+      <stop style="stop-color:#0072f9;stop-opacity:1" offset="0" id="p1-stop874" />
       <stop style="stop-color:#3aaefd;stop-opacity:1" offset="1" id="p1-stop876" />
     </linearGradient>
 <linearGradient xlink:href="#p1-linearGradient878" id="p1-linearGradient880-3" x1="16.668751" y1="6.7468753" x2="13.027307" y2="6.7463374" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,35.570403,-35.570403,0,455.36937,-384.2882)" />
@@ -44,8 +45,8 @@
         <path id="p1-rect162604-2" style="fill:#7cbcf8;fill-rule:evenodd;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" d="m -89.932291,71.5 h 2.02174 l -0.02174,2 h -2.021739 z" />
       </g>
     </g>
-    <path style="fill:url(#p1-linearGradient880-3);fill-opacity:1;stroke:#0158e4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stroke-width:4.84" d="m 220.08601,100.39561 h 18.82267 l -23.52836,-28.23404 -23.52833,28.23404 h 18.82266 v 84.70202 h -18.82266 l 23.52833,28.23396 23.52834,-28.23396 h -18.82265 v -84.70202" id="p1-path872-5" />
-    <path style="fill:url(#p1-linearGradient1570);fill-opacity:1;stroke:#0158e4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stroke-width:4.84" d="m 54.693294,180.66678 v -18.82267 l -28.23404,23.52836 28.23404,23.52833 v -18.82266 h 84.702016 v 18.82266 l 28.23396,-23.52833 -28.23396,-23.52834 v 18.82265 H 54.693294" id="p1-path872-5-6" />
+    <path style="fill:url(#p1-linearGradient880-3);fill-opacity:1;stroke:#0066cc;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stroke-width:4.84" d="m 220.08601,100.39561 h 18.82267 l -23.52836,-28.23404 -23.52833,28.23404 h 18.82266 v 84.70202 h -18.82266 l 23.52833,28.23396 23.52834,-28.23396 h -18.82265 v -84.70202" id="p1-path872-5" />
+    <path style="fill:url(#p1-linearGradient1570);fill-opacity:1;stroke:#0066cc;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stroke-width:4.84" d="m 54.693294,180.66678 v -18.82267 l -28.23404,23.52836 28.23404,23.52833 v -18.82266 h 84.702016 v 18.82266 l 28.23396,-23.52833 -28.23396,-23.52834 v 18.82265 H 54.693294" id="p1-path872-5-6" />
   </g>
 </g>
 </svg>

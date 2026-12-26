@@ -5,6 +5,7 @@ Columns: 11
 # Luna icon palette for Inkscape (also works in GIMP/Krita).
 # 1) the 31 Windows XP icon colours (Microsoft, Figure 6) by family, dark -> light;
 # 2) neutrals and 3) extras, measured as the most-used non-XP colours in icons-svg/.
+#    The info blue and jacket blue were added at the maintainer's request (Claude Code, Claude Opus 5.6 / claude-opus-5-6).
 # Install: copy to ~/.config/inkscape/palettes/ and restart Inkscape.
 153   0   0	XP Warm Dark Red #990000
 153 102   0	XP Warm Dark Brown #996600
@@ -48,6 +49,8 @@ Columns: 11
 255 255 255	Neutral White (paper / highlight) #FFFFFF
  13  26  51	Luna Shadow navy (shadow-alt.asl) #0D1A33
  51  51 153	Luna Navy violet #333399
+  0 114 249	Luna Info blue #0072F9
+ 84 101 253	Luna Jacket blue #5465FD
  45 168 255	Luna Bright sky blue #2DA8FF
 116 192 255	Luna Light sky blue #74C0FF
 204 255 255	Luna Pale cyan #CCFFFF

@@ -38,6 +38,72 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-26 — off-palette colours in human-made SVGs and the icons that reuse them; two blues added to the palette — modify, re-render, alias
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Lets find pre existing icons that do not have the correct pallete and fix them", then, after seeing the first result: "Add the info blue, the jacket blue to the pallete and restore it where they were. Also use them where appropriate".
+- **Palette:** `#0072F9` (info blue) and `#5465FD` (jacket blue) added to `instructions/luna-icons.gpl` as Luna extras, and described in guide 5.2. The SVGs and icons that only used these two colours are as they were before this task. Other strong blues now use the nearer of the two.
+- **How they were found:** all 1,017 measurable human-made SVGs were exported at 96 px and every pixel compared (CIELAB) with the palette of guide 5.2, its in-between tones and the neutrals. The icons with the largest off-palette areas were judged by eye.
+- **Colours replaced** (exact values only, old > new): #df0029 > #d82000, #0156f3 > #0072f9, #0062ff > #0072f9, #0031a8 > #003399, #0148cb > #0066cc, #0967f8 > #0072f9, #3970f5 > #0072f9, #3b71f5 > #0072f9, #0236b0 > #003399, #7e2e7e > #333399, #9c3c9d > #6666cc, #bc70bd > #9999cc, #cf88cf > #9999cc, #d36ed4 > #9999ff, #fa98fb > #ccccff, #8c2d8d > #333399, #d265d3 > #9999ff, #e68ae7 > #ccccff, #5fe916 > #99ff66, #0158e4 > #0066cc, #0180fe > #0072f9, #0001e0 > #0066cc, #215dde > #0072f9, #0007d6 > #003399, #3c42ec > #5465fd, #2053ff > #5465fd, #5371ff > #5465fd, #1731b5 > #003399, #4d66e5 > #0072f9, #4d3ac3 > #333399, #4de568 > #66cc33, #b51793 > #6666cc, #e54dc5 > #9999ff, #e54d4d > #ff3300, #331d96 > #333399, #4d2eff > #5465fd, #927ee5 > #9999ff, #3334ff > #5465fd, #00e51f > #66cc33, #38ff52 > #99ff66, #ff5038 > #ff794b, #10e800 > #00bf00, #00004b > #333366. `#d82000` is a dark tone of the palette's `#FF3300`, so that the thin crosses stay readable.
+- **SVG:** only colour values were changed, plus the AI marker. 84 human-made SVGs, under `icons-svg/`:
+  - `(top level)`: social-tracker
+  - `actions`: activities, delete, grammar-inspection, rename, rename.16, shuffle, statistics, view-hidden, view-visible
+  - `actions/clock`: delete-history
+  - `actions/code`: Constructor, abstract, anonymousMethod, cherry-pick, code-abstract-class, code-abstract-class.16, delegate, diff.16, enum-member, extension-method, keyword, keyword.16, member, member.16
+  - `actions/comment`: delete-comment
+  - `actions/draw`: color-mode-invert-text, color-picker, color-picker-black, color-picker-black.16, color-picker-grey, color-picker-grey.16, color-picker-white, color-picker-white.16, color-picker.16, object-rotate-left, object-rotate-left.16, object-rotate-right, object-rotate-right.16
+  - `actions/file`: diff, diff.16, export-document.16
+  - `actions/network`: disconnect, download-success
+  - `actions/player`: media-default-album
+  - `actions/selection`: select-invert, select-invert.16
+  - `actions/tag`: tag-delete
+  - `actions/user`: user-group-new, users
+  - `actions/video`: auto-transition, auto-transition.16, composite-track, composite-track-off, composite-track-off.16, composite-track-preview, composite-track-preview.16, composite-track.16
+  - `actions/virtual-machine`: vm-delete
+  - `actions/zoom`: zoom-expand, zoom-expand.16, zoom-height, zoom-height.16, zoom-shrink, zoom-shrink.16, zoom-width, zoom-width.16
+  - `devices`: bluetooth
+  - `mime`: diff-file, diff-file.16
+  - `network`: bluetooth, bluetooth.16, ethernet, vpn
+  - `preferences`: desktop-edges, scroll
+  - `status`: laptoptrusted, network-bluetooth, network-bluetooth-locked, network-bluetooth-locked.16, security-high, smartphonetrusted, tablettrusted, tvtrusted
+- **AI-made SVGs** that had copied these parts, changed the same way (112):
+  - `actions/edit`: edit-table-delete-column, edit-table-delete-column.16, edit-table-delete-row, edit-table-delete-row.16, xml-node-delete, xml-node-delete.16
+  - `actions/file`: document-replace, document-replace.16
+  - `actions/krusader`: kr_unselect, kr_unselect.16
+  - `actions/layers`: layer-delete, layer-delete.16, layer-visible-off, layer-visible-off.16, layer-visible-on, layer-visible-on.16
+  - `actions/mail`: mail-reply-all, mail-reply-all.16, mail-reply-custom-all, mail-reply-custom-all.16
+  - `actions/misc`: dontknow, dontknow.16, unmarkasblank, unmarkasblank.16
+  - `actions/network`: remove-link, remove-link.16
+  - `actions/path`: format-remove-node, format-remove-node.16
+  - `actions/photo`: preview-remove-all, preview-remove-all.16, preview-remove-zone, preview-remove-zone.16
+  - `actions/pim`: news-unsubscribe, news-unsubscribe.16, view-time-schedule-baselined-remove, view-time-schedule-baselined-remove.16
+  - `actions/player`: media-album-cover-manager-amarok, media-album-cover-manager-amarok.16, media-album-track, media-album-track.16, media-random-albums-amarok, media-random-albums-amarok.16, media-repeat-album-amarok, media-repeat-album-amarok.16, media-repeat-none, media-repeat-none.16, similarartists-amarok, similarartists-amarok.16
+  - `actions/system`: run-build-prune, run-build-prune.16, system-user-list, system-user-list.16, user-group-delete, user-group-delete.16, user-group-properties, user-group-properties.16, user-others, user-others.16
+  - `actions/table`: deletecell, deletecell.16, gnumeric-autofilter-delete, gnumeric-autofilter-delete.16
+  - `actions/text`: format-precision-less, format-precision-less.16, text-frame-unlink, text-frame-unlink.16, text-remove-from-path, text-remove-from-path.16, text-unflow, text-unflow.16, text-unkern, text-unkern.16
+  - `actions/vcs`: vcs-branch-delete, vcs-branch-delete.16, vcs-diff.16, vcs-remove-cvs-cervisia, vcs-remove-cvs-cervisia.16
+  - `actions/window`: window-unpin, window-unpin.16
+  - `applets`: org.kde.ktpcontactlist, org.kde.ktpcontactlist.16, org.kde.plasma.showActivityManager, org.kde.plasma.showActivityManager.16
+  - `apps`: kcolorchooser, kcolorchooser.16, kmymoney, kmymoney.16
+  - `mime`: application-vnd.oasis.opendocument.chart, application-vnd.oasis.opendocument.chart.16, text-wiki, text-wiki.16
+  - `places`: folder-chart, folder-chart.16
+  - `preferences`: preferences-desktop-gestures-screenedges, preferences-desktop-gestures-screenedges.16, preferences-scroll, preferences-scroll.16
+  - `status/appointment`: appointment-missed, appointment-missed.16
+  - `status/apps`: haguichi-disconnected, haguichi-disconnected.16
+  - `status/irc`: irc-channel-inactive, irc-channel-inactive.16
+  - `status/media`: media-playlist-shuffle, media-playlist-shuffle.16
+  - `status/security`: security-high
+  - `status/state`: state-offline.16
+  - `status/updates`: uninstall, uninstall.16
+  - `status/user`: user-not-tracked
+  - `status/wireless`: network-wireless-bluetooth, network-wireless-bluetooth.16
+- **PNGs:** 90 icons re-rendered with `render-icon.sh` in all ten sizes, each with the shadow setting it had before: actions/activities, actions/auto-transition, actions/color-mode-invert-text, actions/color-picker, actions/color-picker-black, actions/color-picker-grey, actions/color-picker-white, actions/composite-track-preview, actions/delete-comment, actions/deletecell, actions/document-export, actions/document-replace, actions/dontknow, actions/edit-rename, actions/edit-select-invert, actions/edit-table-delete-column, actions/edit-table-delete-row, actions/format-precision-less, actions/format-remove-node, actions/gnumeric-autofilter-delete, actions/kdenlive-composite, actions/kdenlive-no-composite, actions/kr_unselect, actions/layer-delete, actions/layer-visible-off, actions/layer-visible-on, actions/mail-reply-all, actions/mail-reply-custom-all, actions/media-album-cover-manager-amarok, actions/media-album-track, actions/media-default-album, actions/media-playlist-shuffle, actions/media-random-albums-amarok, actions/media-repeat-album-amarok, actions/media-repeat-none, actions/news-unsubscribe, actions/object-rotate-left, actions/object-rotate-right, actions/preview-remove-all, actions/preview-remove-zone, actions/remove-link, actions/run-build-prune, actions/similarartists-amarok, actions/system-user-list, actions/system-users, actions/tag-delete, actions/text-frame-unlink, actions/text-remove-from-path, actions/text-unflow, actions/text-unkern, actions/unmarkasblank, actions/user-group-delete, actions/user-group-new, actions/user-group-properties, actions/user-others, actions/vcs-branch-delete, actions/vcs-diff, actions/vcs-remove-cvs-cervisia, actions/view-hidden, actions/view-time-schedule-baselined-remove, actions/view-visible, actions/vm_delete_wizard, actions/window-unpin, actions/xml-node-delete, actions/zoom-fit-best, actions/zoom-fit-height, actions/zoom-fit-width, applets/org.kde.ktpcontactlist, applets/org.kde.plasma.showActivityManager, apps/kcolorchooser, apps/kdiff3, apps/kmymoney, mimetypes/application-vnd.oasis.opendocument.chart, mimetypes/text-wiki, mimetypes/text-x-patch, places/folder-chart, preferences/preferences-desktop-gestures-screenedges, preferences/preferences-scroll, preferences/preferences-system-network-ethernet, preferences/preferences-system-network-vpn, status/appointment-missed, status/haguichi-disconnected, status/irc-channel-inactive, status/media-playlist-shuffle, status/network-bluetooth, status/network-bluetooth-locked, status/network-wireless-bluetooth, status/security-high, status/state-offline, status/uninstall. `preferences/preferences-system-bluetooth` (16, 32, 48 and 256 px files) got the `status/network-bluetooth` renders.
+- **Aliases:** three stale 256 px files replaced by links, like their other nine sizes: preferences/preferences-desktop-activities.png -> ../actions/activities.png; preferences/preferences-git.png -> ../apps/git.png; status/network-bluetooth-activated-locked.png -> network-bluetooth-locked.png.
+- **Left alone on purpose:** product logos (Windows, Office, MSN, Firefox, Audacity, Vodafone and others), the rainbow of the hue tools, `color-gradient` and `color-mode-invert-image`, and in-between tones of the globe, the security shield, the red error signs, the pencil's eraser and the briefcase.
+- **Not installed as icons** (only the SVG changed): actions/clock/delete-history, actions/code/Constructor, actions/code/abstract, actions/code/anonymousMethod, actions/code/cherry-pick, actions/code/code-abstract-class, actions/code/delegate, actions/code/enum-member, actions/code/extension-method, actions/code/keyword, actions/code/member, actions/delete, actions/grammar-inspection, actions/network/disconnect, actions/network/download-success, actions/statistics, actions/view-hidden, actions/zoom/zoom-shrink, devices/bluetooth, network/bluetooth, preferences/desktop-edges, preferences/scroll, social-tracker, status/laptoptrusted, status/security-high, status/smartphonetrusted, status/tablettrusted, status/tvtrusted.
+- **Verification:** `check-icon.py --ai`: 59 errors on the 196 SVGs, all of kinds they already had (missing viewBox, slightly small artwork, 16 px files on a large canvas), none about colour. `check-icon.py --png`: 0 errors. The outlines and shadows of the new PNGs match the old ones except for 8 files whose old shadow was greyer. No broken links.
+- **Open issues:** manual review by the maintainer.
+
 ### 2026-12-26 — signal bars without shadow at small sizes; actions/blurimage; help-donate — re-render, modify, alias
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

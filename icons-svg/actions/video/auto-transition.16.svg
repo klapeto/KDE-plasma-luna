@@ -17,6 +17,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <metadata
      id="metadata229">
     <rdf:RDF>
@@ -132,7 +133,7 @@
          style="stop-color:#deffff;stop-opacity:1" />
       <stop
          offset="1.0"
-         stop-color="#0236b0"
+         stop-color="#003399"
          id="stop103-6"
          style="stop-color:#0099ff;stop-opacity:1" />
     </radialGradient>
@@ -211,5 +212,5 @@
      sodipodi:nodetypes="cccccccc"
      id="path872-5-5-2-2"
      d="M 11.996453,11.179964 9.3679076,8.551417 11.996453,5.9228723 V 7.4999989 L 14.625,7.5 v 2.1028367 l -2.628547,-10e-7 z"
-     style="fill:url(#linearGradient880-3-3-3-9);fill-opacity:1;stroke:#0158e4;stroke-width:0.75;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     style="fill:url(#linearGradient880-3-3-3-9);fill-opacity:1;stroke:#0066cc;stroke-width:0.75;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
 </svg>
