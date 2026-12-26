@@ -2207,7 +2207,7 @@ or redraw it if there is none, then complete the links.
 - [x] `actions/dashboard-show`: missing 512, 128, 96, 64, 24, 22, 16; links: dashboard-show-symbolic
 - [x] `actions/database-change-key`: missing 512, 128, 96, 64, 24, 22, 16; links: database-change-key-symbolic
 - [x] `actions/database-index`: missing 512, 128, 96, 64, 24, 22, 16; links: database-index-symbolic
-- [ ] `actions/dblatex`: missing 512, 128, 96, 64, 24, 22, 16; links: dblatex-symbolic
+- [x] `actions/dblatex`: missing 512, 128, 96, 64, 24, 22, 16; links: dblatex-symbolic
 - [x] `actions/deep-history`: missing 512, 128, 96, 64, 24, 22, 16; links: shallow-history, view-history, edit-undo-history, edit-undo-history-symbolic, shallow-history-symbolic, view-history-symbolic, deep-history-symbolic
 - [x] `actions/delete-comment`: missing 512, 128, 96, 64, 24, 22, 16; links: delete-comment-symbolic, gnumeric-comment-delete, gnumeric-comment-delete-symbolic
 - [x] `actions/dialog-messages`: complete, but these links lack sizes: imagecomment, output_win
@@ -2233,7 +2233,7 @@ or redraw it if there is none, then complete the links.
 - [x] `actions/edit-clear-all`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-clear, edit-clear-list, edit-clear-locationbar-rtl, gtk-clear, document-cleanup, document-cleanup-symbolic, edit-clear-all-symbolic, edit-clear-list-symbolic, edit-clear-locationbar-rtl-symbolic, edit-clear-rtl-symbolic, edit-clear-symbolic, edit-clear-symbolic-rtl, gtk-clear-symbolic
 - [x] `actions/edit-clear-history`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-clear-history-symbolic
 - [x] `actions/edit-comment`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-comment-symbolic
-- [ ] `actions/edit-copy`: missing 512, 128, 96, 64, 24, 22; links: edit-duplicate, msgid2msgstr, specific-setup, edit-copy-symbolic, edit-duplicate-symbolic, msgid2msgstr-symbolic, specific-setup-symbolic
+- [x] `actions/edit-copy`: missing 512, 128, 96, 64, 24, 22; links: edit-duplicate, msgid2msgstr, specific-setup, edit-copy-symbolic, edit-duplicate-symbolic, msgid2msgstr-symbolic, specific-setup-symbolic
 - [x] `actions/edit-cut`: missing 512, 128, 96, 64, 24, 22; links: edit-cut-symbolic
 - [x] `actions/edit-find-mail`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-find-mail-symbolic
 - [x] `actions/edit-find-user`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-find-user-symbolic
@@ -2272,7 +2272,7 @@ or redraw it if there is none, then complete the links.
 - [x] `actions/tab-detach`: missing 512, 128, 96, 64, 24, 22, 16; links: tab-detach-symbolic
 - [x] `actions/tab-duplicate`: missing 512, 128, 96, 64, 24, 22, 16; links: gtk-tab-duplicate, gtk-tab-duplicate-symbolic, tab-duplicate-symbolic
 - [x] `actions/tab-new`: missing 512, 128, 96, 64, 24, 22, 16; links: gtk-tab-new, gtk-tab-new-symbolic, tab-new-symbolic
-- [ ] `actions/tab-new-background`: missing 512, 128, 96, 64, 24, 22, 16; links: tab-new-background-symbolic
+- [x] `actions/tab-new-background`: missing 512, 128, 96, 64, 24, 22, 16; links: tab-new-background-symbolic
 - [x] `actions/tag-delete`: missing 512, 128, 96, 64, 24, 22, 16; links: tag-delete-symbolic, xml-attribute-delete, xml-attribute-delete-symbolic
 - [x] `actions/tag-edit`: missing 512, 128, 96, 64, 24, 22, 16; links: tag-edit-symbolic
 - [x] `actions/tag-new`: missing 512, 128, 96, 64, 24, 22, 16; links: tag-new-symbolic
@@ -2309,7 +2309,7 @@ or redraw it if there is none, then complete the links.
 - [x] `mimetypes/application-x-executable`: complete, but these links lack sizes: apps/xorg
 - [x] `mimetypes/text-html`: complete, but these links lack sizes: application-relaxng
 - [x] `mimetypes/text-x-patch`: complete, but these links lack sizes: apps/kompare
-- [ ] `places/folder-publicshare`: missing 512, 128, 96, 64, 24, 22; links: folder-public, folder-public-symbolic, folder-publicshare-symbolic
+- [x] `places/folder-publicshare`: missing 512, 128, 96, 64, 24, 22; links: folder-public, folder-public-symbolic, folder-publicshare-symbolic
 - [x] `preferences/preferences-cryptography`: missing 512, 128, 96, 64, 24, 22; links: preferences-desktop-cryptography
 - [x] `preferences/preferences-desktop`: missing 512, 128, 96, 64, 24, 22; links: preferences
 - [x] `preferences/preferences-desktop-accessibility`: missing 512, 128, 96, 64, 24, 22; links: kaccess, preferences-desktop-accessibility-symbolic

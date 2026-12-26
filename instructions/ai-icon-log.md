@@ -38,6 +38,18 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-26 — last four incomplete icons (section P of missing-icons.md, part 3) — new SVGs, re-render, alias
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Rebuild them", then "Install them" after seeing the current and new pictures side by side.
+- **Icons:** actions/edit-copy, actions/dblatex, places/folder-publicshare, actions/tab-new-background.
+- **Based on:** human-made artwork only. `edit-copy`: `actions/copy` with its 32 and 16 px files, unchanged; only the old 256 px PNG showed another drawing. `dblatex`: cylinder of `actions/database/database-index`, without the label. `folder-publicshare`: `places/folder-open(.16)` and the hand of `actions/shared`. `tab-new-background`: `actions/tab/new-tab`, tab mirrored, star as it was.
+- **SVG:** new, each with a `.16.svg`: `icons-svg/actions/database/dblatex.svg`, `icons-svg/places/folder-publicshare.svg`, `icons-svg/actions/tab/new-background-tab.svg`. The hand and the star cast the internal shadow (guide 5, rule 8); at 16 px only the star does.
+- **PNGs:** all ten sizes of each, shadow navy, by `render-icon.sh`: 14 replaced, 26 added.
+- **Aliases:** missing sizes only, number of links in brackets: actions/dblatex-symbolic.png -> dblatex.png (7); actions/edit-duplicate.png -> edit-copy.png (6); actions/msgid2msgstr.png -> edit-copy.png (6); actions/specific-setup.png -> edit-copy.png (6); actions/edit-copy-symbolic.png -> edit-copy.png (6); actions/edit-duplicate-symbolic.png -> edit-copy.png (6); actions/msgid2msgstr-symbolic.png -> edit-copy.png (6); actions/specific-setup-symbolic.png -> edit-copy.png (6); actions/tab-new-background-symbolic.png -> tab-new-background.png (7); places/folder-public.png -> folder-publicshare.png (6); places/folder-public-symbolic.png -> folder-publicshare.png (6); places/folder-publicshare-symbolic.png -> folder-publicshare.png (6).
+- **Verification:** `check-icon.py --ai`: 0 errors, 8 warnings (in-between colours; strokes of the 16 px folder, which are the master's own). `check-icon.py --png` on all 449 names of section P: 0 errors. No broken links.
+- **Open issues:** at 16 px the hand of `folder-publicshare` is hard to make out. Manual review by the maintainer.
+
 ### 2026-12-26 — built-in drop shadows removed from 210 human-made SVGs — modify, re-render
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
