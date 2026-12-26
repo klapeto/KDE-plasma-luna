@@ -105,7 +105,7 @@ Missing names per Breeze context:
 | A04 (done) | Aliases: `actions/edit-download` to `actions/go-up` | 0 | 150 |
 | A05 (done) | Aliases: `actions/go-up-skip` to `actions/show-menu` | 0 | 152 |
 | A06 (done) | Aliases: `actions/swap-panels` to `actions/window-pin` | 0 | 150 |
-| A07 | Aliases: `actions/zoom-fit-best` to `mimetypes/image-x-generic` | 0 | 151 |
+| A07 (done) | Aliases: `actions/zoom-fit-best` to `mimetypes/image-x-generic` | 0 | 151 |
 | A08 (done) | Aliases: `mimetypes/text-x-chdr` to `status/audio-volume-muted` | 0 | 150 |
 | A09 (done) | Aliases: `status/battery-profile-balanced` to `status/video-off` | 0 | 107 |
 
@@ -2083,15 +2083,15 @@ Missing names per Breeze context:
 - [x] `apps/utilities-log-viewer` <- org.kde.kjournaldbrowser
 - [x] `categories/applications-all` <- applications-all-symbolic
 - [x] `categories/applications-development` <- applications-development-symbolic (target has only 4 sizes, see P)
-- [ ] `categories/applications-education` <- applications-education-symbolic (target has only 1 sizes, see P)
-- [ ] `categories/applications-education-language` <- applications-education-language-symbolic (target has only 1 sizes, see P)
-- [ ] `categories/applications-education-mathematics` <- applications-education-mathematics-symbolic (target has only 1 sizes, see P)
-- [ ] `categories/applications-engineering` <- applications-engineering-symbolic (target has only 1 sizes, see P)
+- [x] `categories/applications-education` <- applications-education-symbolic (target has only 1 sizes, see P)
+- [x] `categories/applications-education-language` <- applications-education-language-symbolic (target has only 1 sizes, see P)
+- [x] `categories/applications-education-mathematics` <- applications-education-mathematics-symbolic (target has only 1 sizes, see P)
+- [x] `categories/applications-engineering` <- applications-engineering-symbolic (target has only 1 sizes, see P)
 - [x] `categories/applications-games` <- applications-games-symbolic **[choose]** or `preferences/preferences-desktop-gaming` (target has only 4 sizes, see P)
 - [x] `categories/applications-graphics` <- applications-graphics-symbolic (target has only 4 sizes, see P)
 - [x] `categories/applications-multimedia` <- applications-multimedia-symbolic (target has only 4 sizes, see P)
-- [ ] `categories/applications-office` <- applications-office-symbolic (target has only 1 sizes, see P)
-- [ ] `categories/applications-science` <- applications-science-symbolic (target has only 1 sizes, see P)
+- [x] `categories/applications-office` <- applications-office-symbolic (target has only 1 sizes, see P)
+- [x] `categories/applications-science` <- applications-science-symbolic (target has only 1 sizes, see P)
 - [x] `categories/applications-utilities` <- applications-accessories-symbolic, applications-utilities-symbolic (target has only 4 sizes, see P)
 - [x] `devices/audio-card` <- applets/internal
 - [x] `devices/audio-headphones` <- actions/headphones, actions/headphones-symbolic, applets/headphone
@@ -2195,140 +2195,140 @@ Missing names per Breeze context:
 Not missing, but incomplete. Render the missing sizes from the existing master,
 or redraw it if there is none, then complete the links.
 
-- [ ] `actions/activities`: complete, but these links lack sizes: diag_activity, umbrello_diagram_activity
-- [ ] `actions/align-horizontal-center`: complete, but these links lack sizes: object-align-horizontal-center-calligra
-- [ ] `actions/align-horizontal-left`: complete, but these links lack sizes: object-align-horizontal-left-calligra
-- [ ] `actions/align-horizontal-right`: complete, but these links lack sizes: object-align-horizontal-right-calligra
-- [ ] `actions/application-exit`: complete, but these links lack sizes: dialog-close, geany-close-all, gtk-close, gtk-quit, kontes_close, tab-close, tab-close-other, window-close
-- [ ] `actions/archive-extract`: complete, but these links lack sizes: ktnef_extract_all_to, ktnef_extract_to
-- [ ] `actions/code-context`: complete, but these links lack sizes: format-text-code, verb, verbatim
-- [ ] `actions/combined_fragment`: complete, but these links lack sizes: kt-chunks
-- [ ] `actions/copy-coordinates`: missing 512, 128, 96, 64, 24, 22, 16; links: copy-coordinates-symbolic
-- [ ] `actions/dashboard-show`: missing 512, 128, 96, 64, 24, 22, 16; links: dashboard-show-symbolic
-- [ ] `actions/database-change-key`: missing 512, 128, 96, 64, 24, 22, 16; links: database-change-key-symbolic
-- [ ] `actions/database-index`: missing 512, 128, 96, 64, 24, 22, 16; links: database-index-symbolic
+- [x] `actions/activities`: complete, but these links lack sizes: diag_activity, umbrello_diagram_activity
+- [x] `actions/align-horizontal-center`: complete, but these links lack sizes: object-align-horizontal-center-calligra
+- [x] `actions/align-horizontal-left`: complete, but these links lack sizes: object-align-horizontal-left-calligra
+- [x] `actions/align-horizontal-right`: complete, but these links lack sizes: object-align-horizontal-right-calligra
+- [x] `actions/application-exit`: complete, but these links lack sizes: dialog-close, geany-close-all, gtk-close, gtk-quit, kontes_close, tab-close, tab-close-other, window-close
+- [x] `actions/archive-extract`: complete, but these links lack sizes: ktnef_extract_all_to, ktnef_extract_to
+- [x] `actions/code-context`: complete, but these links lack sizes: format-text-code, verb, verbatim
+- [x] `actions/combined_fragment`: complete, but these links lack sizes: kt-chunks
+- [x] `actions/copy-coordinates`: missing 512, 128, 96, 64, 24, 22, 16; links: copy-coordinates-symbolic
+- [x] `actions/dashboard-show`: missing 512, 128, 96, 64, 24, 22, 16; links: dashboard-show-symbolic
+- [x] `actions/database-change-key`: missing 512, 128, 96, 64, 24, 22, 16; links: database-change-key-symbolic
+- [x] `actions/database-index`: missing 512, 128, 96, 64, 24, 22, 16; links: database-index-symbolic
 - [ ] `actions/dblatex`: missing 512, 128, 96, 64, 24, 22, 16; links: dblatex-symbolic
-- [ ] `actions/deep-history`: missing 512, 128, 96, 64, 24, 22, 16; links: shallow-history, view-history, edit-undo-history, edit-undo-history-symbolic, shallow-history-symbolic, view-history-symbolic, deep-history-symbolic
-- [ ] `actions/delete-comment`: missing 512, 128, 96, 64, 24, 22, 16; links: delete-comment-symbolic, gnumeric-comment-delete, gnumeric-comment-delete-symbolic
-- [ ] `actions/dialog-messages`: complete, but these links lack sizes: imagecomment, output_win
-- [ ] `actions/document-close`: missing 512, 128, 96, 64, 24, 22, 16; links: document-close-symbolic
-- [ ] `actions/document-decrypt`: missing 512, 128, 96, 64, 24, 22, 16; links: document-decrypt-symbolic
-- [ ] `actions/document-edit`: missing 512, 128, 96, 64, 24, 22, 16; links: document-edit-sign, document-sign, document-edit-sign-symbolic, document-edit-symbolic, document-sign-symbolic, filename-composer-amarok, filename-composer-amarok-symbolic
-- [ ] `actions/document-encrypted`: missing 512, 128, 96, 64, 24, 22, 16; links: document-encrypt, document-encrypt-symbolic, document-encrypted-symbolic
-- [ ] `actions/document-export`: missing 512, 128, 96, 64, 24, 22; links: document-export-ocal, document-export-table, document-export-ocal-symbolic, document-export-symbolic, document-export-table-symbolic, export-symbolic
-- [ ] `actions/document-import`: missing 512, 128, 96, 64, 24, 22; links: document-import-ocal, albumfolder-importimages, albumfolder-importimages-symbolic, document-import-ocal-symbolic, document-import-symbolic, media-import-audio-cd, media-import-audio-cd-symbolic
-- [ ] `actions/document-multiple`: missing 512, 128, 96, 64, 24, 22, 16; links: documentation, documentation-symbolic, document-multiple-symbolic, places/document-multiple, places/document-multiple-symbolic
-- [ ] `actions/document-open-recent`: missing 512, 128, 96, 64, 24, 22, 16; links: document-open-recent-symbolic
-- [ ] `actions/document-open-remote`: missing 512, 128, 96, 64, 24, 22, 16; links: document-open-remote-symbolic
-- [ ] `actions/document-print-direct`: missing 512, 128, 96, 64, 24, 22, 16; links: document-print-direct-symbolic
-- [ ] `actions/document-save-all`: missing 512, 128, 96, 64, 24, 22, 16; links: document-save-all-symbolic, geany-save-all, geany-save-all-symbolic
-- [ ] `actions/document-save-as`: missing 512, 128, 96, 64, 24, 22, 16; links: document-save-as-symbolic
-- [ ] `actions/document-send`: missing 512, 128, 96, 64, 24, 22, 16; links: document-send-symbolic
-- [ ] `actions/document-share`: missing 512, 128, 96, 64, 24, 22, 16; links: document-share-symbolic, send-to-symbolic, umbrello_diagram_collaboration, umbrello_diagram_collaboration-symbolic, emblems/emblem-shared-symbolic
-- [ ] `actions/download`: missing 512, 128, 96, 64, 24, 22, 16; links: download-symbolic
-- [ ] `actions/download-later`: missing 512, 128, 96, 64, 24, 22, 16; links: download-later-symbolic, mail-download-later, mail-download-later-symbolic
-- [ ] `actions/draw-brush`: missing 512, 128, 96, 64, 24, 22, 16; links: draw-brush-symbolic, gnumeric-brush, gnumeric-brush-symbolic, tool_brush, tool_brush-symbolic
-- [ ] `actions/draw-path`: complete, but these links lack sizes: createpath
-- [ ] `actions/draw-rectangle`: complete, but these links lack sizes: rectangle-shape, tool_rectangle
-- [ ] `actions/edit-clear-all`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-clear, edit-clear-list, edit-clear-locationbar-rtl, gtk-clear, document-cleanup, document-cleanup-symbolic, edit-clear-all-symbolic, edit-clear-list-symbolic, edit-clear-locationbar-rtl-symbolic, edit-clear-rtl-symbolic, edit-clear-symbolic, edit-clear-symbolic-rtl, gtk-clear-symbolic
-- [ ] `actions/edit-clear-history`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-clear-history-symbolic
-- [ ] `actions/edit-comment`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-comment-symbolic
+- [x] `actions/deep-history`: missing 512, 128, 96, 64, 24, 22, 16; links: shallow-history, view-history, edit-undo-history, edit-undo-history-symbolic, shallow-history-symbolic, view-history-symbolic, deep-history-symbolic
+- [x] `actions/delete-comment`: missing 512, 128, 96, 64, 24, 22, 16; links: delete-comment-symbolic, gnumeric-comment-delete, gnumeric-comment-delete-symbolic
+- [x] `actions/dialog-messages`: complete, but these links lack sizes: imagecomment, output_win
+- [x] `actions/document-close`: missing 512, 128, 96, 64, 24, 22, 16; links: document-close-symbolic
+- [x] `actions/document-decrypt`: missing 512, 128, 96, 64, 24, 22, 16; links: document-decrypt-symbolic
+- [x] `actions/document-edit`: missing 512, 128, 96, 64, 24, 22, 16; links: document-edit-sign, document-sign, document-edit-sign-symbolic, document-edit-symbolic, document-sign-symbolic, filename-composer-amarok, filename-composer-amarok-symbolic
+- [x] `actions/document-encrypted`: missing 512, 128, 96, 64, 24, 22, 16; links: document-encrypt, document-encrypt-symbolic, document-encrypted-symbolic
+- [x] `actions/document-export`: missing 512, 128, 96, 64, 24, 22; links: document-export-ocal, document-export-table, document-export-ocal-symbolic, document-export-symbolic, document-export-table-symbolic, export-symbolic
+- [x] `actions/document-import`: missing 512, 128, 96, 64, 24, 22; links: document-import-ocal, albumfolder-importimages, albumfolder-importimages-symbolic, document-import-ocal-symbolic, document-import-symbolic, media-import-audio-cd, media-import-audio-cd-symbolic
+- [x] `actions/document-multiple`: missing 512, 128, 96, 64, 24, 22, 16; links: documentation, documentation-symbolic, document-multiple-symbolic, places/document-multiple, places/document-multiple-symbolic
+- [x] `actions/document-open-recent`: missing 512, 128, 96, 64, 24, 22, 16; links: document-open-recent-symbolic
+- [x] `actions/document-open-remote`: missing 512, 128, 96, 64, 24, 22, 16; links: document-open-remote-symbolic
+- [x] `actions/document-print-direct`: missing 512, 128, 96, 64, 24, 22, 16; links: document-print-direct-symbolic
+- [x] `actions/document-save-all`: missing 512, 128, 96, 64, 24, 22, 16; links: document-save-all-symbolic, geany-save-all, geany-save-all-symbolic
+- [x] `actions/document-save-as`: missing 512, 128, 96, 64, 24, 22, 16; links: document-save-as-symbolic
+- [x] `actions/document-send`: missing 512, 128, 96, 64, 24, 22, 16; links: document-send-symbolic
+- [x] `actions/document-share`: missing 512, 128, 96, 64, 24, 22, 16; links: document-share-symbolic, send-to-symbolic, umbrello_diagram_collaboration, umbrello_diagram_collaboration-symbolic, emblems/emblem-shared-symbolic
+- [x] `actions/download`: missing 512, 128, 96, 64, 24, 22, 16; links: download-symbolic
+- [x] `actions/download-later`: missing 512, 128, 96, 64, 24, 22, 16; links: download-later-symbolic, mail-download-later, mail-download-later-symbolic
+- [x] `actions/draw-brush`: missing 512, 128, 96, 64, 24, 22, 16; links: draw-brush-symbolic, gnumeric-brush, gnumeric-brush-symbolic, tool_brush, tool_brush-symbolic
+- [x] `actions/draw-path`: complete, but these links lack sizes: createpath
+- [x] `actions/draw-rectangle`: complete, but these links lack sizes: rectangle-shape, tool_rectangle
+- [x] `actions/edit-clear-all`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-clear, edit-clear-list, edit-clear-locationbar-rtl, gtk-clear, document-cleanup, document-cleanup-symbolic, edit-clear-all-symbolic, edit-clear-list-symbolic, edit-clear-locationbar-rtl-symbolic, edit-clear-rtl-symbolic, edit-clear-symbolic, edit-clear-symbolic-rtl, gtk-clear-symbolic
+- [x] `actions/edit-clear-history`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-clear-history-symbolic
+- [x] `actions/edit-comment`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-comment-symbolic
 - [ ] `actions/edit-copy`: missing 512, 128, 96, 64, 24, 22; links: edit-duplicate, msgid2msgstr, specific-setup, edit-copy-symbolic, edit-duplicate-symbolic, msgid2msgstr-symbolic, specific-setup-symbolic
-- [ ] `actions/edit-cut`: missing 512, 128, 96, 64, 24, 22; links: edit-cut-symbolic
-- [ ] `actions/edit-find-mail`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-find-mail-symbolic
-- [ ] `actions/edit-find-user`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-find-user-symbolic
-- [ ] `actions/edit-image`: missing 512, 128, 96, 64, 24, 22, 16; links: kdenlive-select-images, tool_imageeffects, edit-image-symbolic, kdenlive-select-images-symbolic, tool_imageeffects-symbolic
-- [ ] `actions/edit-move`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-move-symbolic
-- [ ] `actions/edit-rename`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-select-text, edit-rename-symbolic, edit-select-text-symbolic
-- [ ] `actions/edit-reset`: complete, but these links lack sizes: circular-arrow-shape
-- [ ] `actions/edit-select-all`: missing 512, 128, 96, 64, 24, 22; links: edit-select-all-symbolic, region, region-symbolic
-- [ ] `actions/edit-select-invert`: missing 512, 128, 96, 64, 24, 22; links: edit-select-invert-symbolic, tag-reset, tag-reset-symbolic
-- [ ] `actions/edit-select-lasso`: missing 512, 128, 96, 64, 24, 22, 16; links: tool_free_form_selection, edit-select-lasso-symbolic, tool_free_form_selection-symbolic
-- [ ] `actions/edit-select-none`: missing 512, 128, 96, 64, 24, 22; links: edit-select-none-symbolic
-- [ ] `actions/expand`: missing 512, 128, 96, 64, 24, 22, 16; links: expand-symbolic
-- [ ] `actions/format-text-bold`: missing 512, 128, 96, 64, 24, 22, 16; links: format-text-bold-symbolic, gtk-bold, gtk-bold-symbolic, strong, strong-symbolic
-- [ ] `actions/format-text-underline`: missing 512, 128, 96, 64, 24, 22, 16; links: format-text-underline-symbolic
-- [ ] `actions/globe`: missing 512, 128, 96, 64, 24, 22, 16; links: internet-amarok, internet-services, kstars_xplanet, globe-symbolic, internet-amarok-symbolic, internet-services-symbolic, kstars_xplanet-symbolic
-- [ ] `actions/help-contents`: complete, but these links lack sizes: help-contextual
-- [ ] `actions/help-whatsthis`: missing 512, 128, 96, 64, 24, 22, 16; links: help-whatsthis-symbolic
-- [ ] `actions/kdenlive-composite`: complete, but these links lack sizes: composite-track-on
-- [ ] `actions/kdenlive-no-composite`: complete, but these links lack sizes: composite-track-off
-- [ ] `actions/kt-queue-manager`: missing 512, 128, 96, 64, 24, 22, 16; links: kt-queue-manager-symbolic
-- [ ] `actions/labplot-xy-plot-two-axes`: missing 512, 128, 96, 64, 24, 22; links: labplot-xy-plot-two-axes-symbolic
-- [ ] `actions/language-chooser`: missing 512, 128, 96, 64, 24, 22, 16; links: languages, qa, languages-symbolic, qa-symbolic, language-chooser-symbolic
-- [ ] `actions/link`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-link, tag-assigned, edit-link-symbolic, link-symbolic, tag-assigned-symbolic, mimetypes/application-x-ms-shortcut
-- [ ] `actions/media-default-album`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16
-- [ ] `actions/media-playlist-shuffle`: missing 512, 128, 96, 64, 24, 22, 16; links: dynamic-amarok, randomize, shuffle, x-clementine-shuffle, dynamic-amarok-symbolic, media-playlist-shuffle-symbolic, randomize-symbolic, shuffle-symbolic, x-clementine-shuffle-symbolic
-- [ ] `actions/object-rotate-left`: missing 512, 128, 96, 64, 24, 22; links: image-rotate-left-symbolic, object-rotate-left-symbolic
-- [ ] `actions/object-rotate-right`: missing 512, 128, 96, 64, 24, 22; links: image-rotate-right-symbolic, object-rotate-right-symbolic
-- [ ] `actions/office-chart-line`: missing 512, 128, 96, 64, 24, 22; links: office-chart-line-symbolic
-- [ ] `actions/project-open`: missing 512, 128, 96, 64, 24, 22, 16; links: project-open-symbolic
-- [ ] `actions/scriptnew`: missing 512, 128, 96, 64, 24, 22, 16; links: new-command-alarm, new-command-alarm-symbolic, scriptnew-symbolic
-- [ ] `actions/select-rectangular`: missing 512, 128, 96, 64, 24, 22, 16; links: tool_rect_selection, inpainting, inpainting-symbolic, kdenlive-select-rects, kdenlive-select-rects-symbolic, select-rectangular-symbolic, tool_rect_selection-symbolic
-- [ ] `actions/set-language`: missing 512, 128, 96, 64, 24, 22, 16; links: set-language-symbolic
-- [ ] `actions/speedometer`: missing 512, 128, 96, 64, 24, 22, 16; links: filename-bpm-amarok, kt-speed-limits, filename-bpm-amarok-symbolic, kt-speed-limits-symbolic, speedometer-symbolic
-- [ ] `actions/system-run`: missing 512, 128, 96, 64, 24, 22, 16; links: system-run-symbolic
-- [ ] `actions/system-users`: missing 512, 128, 96, 64, 24, 22, 16; links: group, meeting-attending, resource-group, view-process-users, group-symbolic, meeting-attending-symbolic, resource-group-symbolic, system-users-symbolic, view-process-users-symbolic
-- [ ] `actions/tab-detach`: missing 512, 128, 96, 64, 24, 22, 16; links: tab-detach-symbolic
-- [ ] `actions/tab-duplicate`: missing 512, 128, 96, 64, 24, 22, 16; links: gtk-tab-duplicate, gtk-tab-duplicate-symbolic, tab-duplicate-symbolic
-- [ ] `actions/tab-new`: missing 512, 128, 96, 64, 24, 22, 16; links: gtk-tab-new, gtk-tab-new-symbolic, tab-new-symbolic
+- [x] `actions/edit-cut`: missing 512, 128, 96, 64, 24, 22; links: edit-cut-symbolic
+- [x] `actions/edit-find-mail`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-find-mail-symbolic
+- [x] `actions/edit-find-user`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-find-user-symbolic
+- [x] `actions/edit-image`: missing 512, 128, 96, 64, 24, 22, 16; links: kdenlive-select-images, tool_imageeffects, edit-image-symbolic, kdenlive-select-images-symbolic, tool_imageeffects-symbolic
+- [x] `actions/edit-move`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-move-symbolic
+- [x] `actions/edit-rename`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-select-text, edit-rename-symbolic, edit-select-text-symbolic
+- [x] `actions/edit-reset`: complete, but these links lack sizes: circular-arrow-shape
+- [x] `actions/edit-select-all`: missing 512, 128, 96, 64, 24, 22; links: edit-select-all-symbolic, region, region-symbolic
+- [x] `actions/edit-select-invert`: missing 512, 128, 96, 64, 24, 22; links: edit-select-invert-symbolic, tag-reset, tag-reset-symbolic
+- [x] `actions/edit-select-lasso`: missing 512, 128, 96, 64, 24, 22, 16; links: tool_free_form_selection, edit-select-lasso-symbolic, tool_free_form_selection-symbolic
+- [x] `actions/edit-select-none`: missing 512, 128, 96, 64, 24, 22; links: edit-select-none-symbolic
+- [x] `actions/expand`: missing 512, 128, 96, 64, 24, 22, 16; links: expand-symbolic
+- [x] `actions/format-text-bold`: missing 512, 128, 96, 64, 24, 22, 16; links: format-text-bold-symbolic, gtk-bold, gtk-bold-symbolic, strong, strong-symbolic
+- [x] `actions/format-text-underline`: missing 512, 128, 96, 64, 24, 22, 16; links: format-text-underline-symbolic
+- [x] `actions/globe`: missing 512, 128, 96, 64, 24, 22, 16; links: internet-amarok, internet-services, kstars_xplanet, globe-symbolic, internet-amarok-symbolic, internet-services-symbolic, kstars_xplanet-symbolic
+- [x] `actions/help-contents`: complete, but these links lack sizes: help-contextual
+- [x] `actions/help-whatsthis`: missing 512, 128, 96, 64, 24, 22, 16; links: help-whatsthis-symbolic
+- [x] `actions/kdenlive-composite`: complete, but these links lack sizes: composite-track-on
+- [x] `actions/kdenlive-no-composite`: complete, but these links lack sizes: composite-track-off
+- [x] `actions/kt-queue-manager`: missing 512, 128, 96, 64, 24, 22, 16; links: kt-queue-manager-symbolic
+- [x] `actions/labplot-xy-plot-two-axes`: missing 512, 128, 96, 64, 24, 22; links: labplot-xy-plot-two-axes-symbolic
+- [x] `actions/language-chooser`: missing 512, 128, 96, 64, 24, 22, 16; links: languages, qa, languages-symbolic, qa-symbolic, language-chooser-symbolic
+- [x] `actions/link`: missing 512, 128, 96, 64, 24, 22, 16; links: edit-link, tag-assigned, edit-link-symbolic, link-symbolic, tag-assigned-symbolic, mimetypes/application-x-ms-shortcut
+- [x] `actions/media-default-album`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16
+- [x] `actions/media-playlist-shuffle`: missing 512, 128, 96, 64, 24, 22, 16; links: dynamic-amarok, randomize, shuffle, x-clementine-shuffle, dynamic-amarok-symbolic, media-playlist-shuffle-symbolic, randomize-symbolic, shuffle-symbolic, x-clementine-shuffle-symbolic
+- [x] `actions/object-rotate-left`: missing 512, 128, 96, 64, 24, 22; links: image-rotate-left-symbolic, object-rotate-left-symbolic
+- [x] `actions/object-rotate-right`: missing 512, 128, 96, 64, 24, 22; links: image-rotate-right-symbolic, object-rotate-right-symbolic
+- [x] `actions/office-chart-line`: missing 512, 128, 96, 64, 24, 22; links: office-chart-line-symbolic
+- [x] `actions/project-open`: missing 512, 128, 96, 64, 24, 22, 16; links: project-open-symbolic
+- [x] `actions/scriptnew`: missing 512, 128, 96, 64, 24, 22, 16; links: new-command-alarm, new-command-alarm-symbolic, scriptnew-symbolic
+- [x] `actions/select-rectangular`: missing 512, 128, 96, 64, 24, 22, 16; links: tool_rect_selection, inpainting, inpainting-symbolic, kdenlive-select-rects, kdenlive-select-rects-symbolic, select-rectangular-symbolic, tool_rect_selection-symbolic
+- [x] `actions/set-language`: missing 512, 128, 96, 64, 24, 22, 16; links: set-language-symbolic
+- [x] `actions/speedometer`: missing 512, 128, 96, 64, 24, 22, 16; links: filename-bpm-amarok, kt-speed-limits, filename-bpm-amarok-symbolic, kt-speed-limits-symbolic, speedometer-symbolic
+- [x] `actions/system-run`: missing 512, 128, 96, 64, 24, 22, 16; links: system-run-symbolic
+- [x] `actions/system-users`: missing 512, 128, 96, 64, 24, 22, 16; links: group, meeting-attending, resource-group, view-process-users, group-symbolic, meeting-attending-symbolic, resource-group-symbolic, system-users-symbolic, view-process-users-symbolic
+- [x] `actions/tab-detach`: missing 512, 128, 96, 64, 24, 22, 16; links: tab-detach-symbolic
+- [x] `actions/tab-duplicate`: missing 512, 128, 96, 64, 24, 22, 16; links: gtk-tab-duplicate, gtk-tab-duplicate-symbolic, tab-duplicate-symbolic
+- [x] `actions/tab-new`: missing 512, 128, 96, 64, 24, 22, 16; links: gtk-tab-new, gtk-tab-new-symbolic, tab-new-symbolic
 - [ ] `actions/tab-new-background`: missing 512, 128, 96, 64, 24, 22, 16; links: tab-new-background-symbolic
-- [ ] `actions/tag-delete`: missing 512, 128, 96, 64, 24, 22, 16; links: tag-delete-symbolic, xml-attribute-delete, xml-attribute-delete-symbolic
-- [ ] `actions/tag-edit`: missing 512, 128, 96, 64, 24, 22, 16; links: tag-edit-symbolic
-- [ ] `actions/tag-new`: missing 512, 128, 96, 64, 24, 22, 16; links: tag-new-symbolic
-- [ ] `actions/tool-animator`: missing 512, 128, 96, 64, 24, 22, 16; links: tool-animator-symbolic
-- [ ] `actions/tool_elliptical_selection`: missing 512, 128, 96, 64, 24, 22, 16; links: tool_elliptical_selection-symbolic
-- [ ] `actions/tools-report-bug`: missing 512, 128, 96, 64, 24, 22, 16; links: tools-report-bug-symbolic
-- [ ] `actions/tools-wizard`: complete, but these links lack sizes: password-generate, playlist-generator, quickwizard
-- [ ] `actions/torrents`: missing 512, 128, 96, 64, 24, 22, 16; links: torrents-symbolic
-- [ ] `actions/user-group-new`: missing 512, 128, 96, 64, 24, 22, 16; links: resource-group-new, resource-group-new-symbolic, user-group-new-symbolic
-- [ ] `actions/view-preview`: complete, but these links lack sizes: dvipng, fileview-preview, games-config-background, graphics, photo, photos-amarok, viewimage, x-shape-image
-- [ ] `actions/view-process-system`: missing 512, 128, 96, 64, 24, 22, 16; links: view-process-system-symbolic
-- [ ] `actions/view-sort`: missing 512, 128, 96, 64, 24, 22, 16; links: view-sort-symbolic
-- [ ] `actions/view-sort-ascending`: missing 512, 128, 96, 64, 24, 22, 16; links: playlist-sort, playlist-sort-symbolic, sort_incr, sort_incr-symbolic, view-sort-ascending-symbolic
-- [ ] `actions/view-sort-descending`: missing 512, 128, 96, 64, 24, 22, 16; links: view-sort-descending-symbolic
-- [ ] `actions/zoom-fit-best`: complete, but these links lack sizes: view_fit_to_page
-- [ ] `actions/zoom-in`: missing 512, 128, 96, 64, 24, 22, 16; links: file-zoom-in, file-zoom-in-symbolic, view-zoom-in-symbolic, zoom-in-large, zoom-in-large-symbolic, zoom-in-symbolic
-- [ ] `actions/zoom-out`: missing 512, 128, 96, 64, 24, 22, 16; links: file-zoom-out, file-zoom-out-symbolic, view-zoom-out-symbolic, zoom-out-large, zoom-out-large-symbolic, zoom-out-symbolic
-- [ ] `apps/office-address-book`: complete, but these links lack sizes: actions/tag-addressbook, actions/viewbib
-- [ ] `categories/applications-all`: complete, but these links lack sizes: applications-other
-- [ ] `categories/applications-education`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-education-symbolic
-- [ ] `categories/applications-education-language`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-education-language-symbolic
-- [ ] `categories/applications-education-mathematics`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-education-mathematics-symbolic
-- [ ] `categories/applications-engineering`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-engineering-symbolic
-- [ ] `categories/applications-games`: missing 512, 128, 96, 64, 24, 22; links: applications-games-symbolic
-- [ ] `categories/applications-graphics`: missing 512, 128, 96, 64, 24, 22; links: applications-graphics-symbolic
-- [ ] `categories/applications-internet`: missing 512, 128, 96, 64, 24, 22; links: applications-internet-symbolic
-- [ ] `categories/applications-multimedia`: missing 512, 128, 96, 64, 24, 22; links: applications-multimedia-symbolic
-- [ ] `categories/applications-network`: missing 512, 128, 96, 64, 24, 22; links: applications-network-symbolic
-- [ ] `categories/applications-office`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-office-symbolic
-- [ ] `categories/applications-science`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-science-symbolic
-- [ ] `categories/applications-utilities`: missing 512, 128, 96, 64, 24, 22; links: applications-accessories, applications-development, applications-accessories-symbolic, applications-development-symbolic, applications-utilities-symbolic
-- [ ] `devices/scanner`: complete, but these links lack sizes: apps/org.kde.skanlite, apps/skanlite
-- [ ] `emblems/emblem-shared`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16
-- [ ] `mimetypes/application-x-executable`: complete, but these links lack sizes: apps/xorg
-- [ ] `mimetypes/text-html`: complete, but these links lack sizes: application-relaxng
-- [ ] `mimetypes/text-x-patch`: complete, but these links lack sizes: apps/kompare
+- [x] `actions/tag-delete`: missing 512, 128, 96, 64, 24, 22, 16; links: tag-delete-symbolic, xml-attribute-delete, xml-attribute-delete-symbolic
+- [x] `actions/tag-edit`: missing 512, 128, 96, 64, 24, 22, 16; links: tag-edit-symbolic
+- [x] `actions/tag-new`: missing 512, 128, 96, 64, 24, 22, 16; links: tag-new-symbolic
+- [x] `actions/tool-animator`: missing 512, 128, 96, 64, 24, 22, 16; links: tool-animator-symbolic
+- [x] `actions/tool_elliptical_selection`: missing 512, 128, 96, 64, 24, 22, 16; links: tool_elliptical_selection-symbolic
+- [x] `actions/tools-report-bug`: missing 512, 128, 96, 64, 24, 22, 16; links: tools-report-bug-symbolic
+- [x] `actions/tools-wizard`: complete, but these links lack sizes: password-generate, playlist-generator, quickwizard
+- [x] `actions/torrents`: missing 512, 128, 96, 64, 24, 22, 16; links: torrents-symbolic
+- [x] `actions/user-group-new`: missing 512, 128, 96, 64, 24, 22, 16; links: resource-group-new, resource-group-new-symbolic, user-group-new-symbolic
+- [x] `actions/view-preview`: complete, but these links lack sizes: dvipng, fileview-preview, games-config-background, graphics, photo, photos-amarok, viewimage, x-shape-image
+- [x] `actions/view-process-system`: missing 512, 128, 96, 64, 24, 22, 16; links: view-process-system-symbolic
+- [x] `actions/view-sort`: missing 512, 128, 96, 64, 24, 22, 16; links: view-sort-symbolic
+- [x] `actions/view-sort-ascending`: missing 512, 128, 96, 64, 24, 22, 16; links: playlist-sort, playlist-sort-symbolic, sort_incr, sort_incr-symbolic, view-sort-ascending-symbolic
+- [x] `actions/view-sort-descending`: missing 512, 128, 96, 64, 24, 22, 16; links: view-sort-descending-symbolic
+- [x] `actions/zoom-fit-best`: complete, but these links lack sizes: view_fit_to_page
+- [x] `actions/zoom-in`: missing 512, 128, 96, 64, 24, 22, 16; links: file-zoom-in, file-zoom-in-symbolic, view-zoom-in-symbolic, zoom-in-large, zoom-in-large-symbolic, zoom-in-symbolic
+- [x] `actions/zoom-out`: missing 512, 128, 96, 64, 24, 22, 16; links: file-zoom-out, file-zoom-out-symbolic, view-zoom-out-symbolic, zoom-out-large, zoom-out-large-symbolic, zoom-out-symbolic
+- [x] `apps/office-address-book`: complete, but these links lack sizes: actions/tag-addressbook, actions/viewbib
+- [x] `categories/applications-all`: complete, but these links lack sizes: applications-other
+- [x] `categories/applications-education`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-education-symbolic
+- [x] `categories/applications-education-language`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-education-language-symbolic
+- [x] `categories/applications-education-mathematics`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-education-mathematics-symbolic
+- [x] `categories/applications-engineering`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-engineering-symbolic
+- [x] `categories/applications-games`: missing 512, 128, 96, 64, 24, 22; links: applications-games-symbolic
+- [x] `categories/applications-graphics`: missing 512, 128, 96, 64, 24, 22; links: applications-graphics-symbolic
+- [x] `categories/applications-internet`: missing 512, 128, 96, 64, 24, 22; links: applications-internet-symbolic
+- [x] `categories/applications-multimedia`: missing 512, 128, 96, 64, 24, 22; links: applications-multimedia-symbolic
+- [x] `categories/applications-network`: missing 512, 128, 96, 64, 24, 22; links: applications-network-symbolic
+- [x] `categories/applications-office`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-office-symbolic
+- [x] `categories/applications-science`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16; links: applications-science-symbolic
+- [x] `categories/applications-utilities`: missing 512, 128, 96, 64, 24, 22; links: applications-accessories, applications-development, applications-accessories-symbolic, applications-development-symbolic, applications-utilities-symbolic
+- [x] `devices/scanner`: complete, but these links lack sizes: apps/org.kde.skanlite, apps/skanlite
+- [x] `emblems/emblem-shared`: missing 512, 128, 96, 64, 48, 32, 24, 22, 16
+- [x] `mimetypes/application-x-executable`: complete, but these links lack sizes: apps/xorg
+- [x] `mimetypes/text-html`: complete, but these links lack sizes: application-relaxng
+- [x] `mimetypes/text-x-patch`: complete, but these links lack sizes: apps/kompare
 - [ ] `places/folder-publicshare`: missing 512, 128, 96, 64, 24, 22; links: folder-public, folder-public-symbolic, folder-publicshare-symbolic
-- [ ] `preferences/preferences-cryptography`: missing 512, 128, 96, 64, 24, 22; links: preferences-desktop-cryptography
-- [ ] `preferences/preferences-desktop`: missing 512, 128, 96, 64, 24, 22; links: preferences
-- [ ] `preferences/preferences-desktop-accessibility`: missing 512, 128, 96, 64, 24, 22; links: kaccess, preferences-desktop-accessibility-symbolic
-- [ ] `preferences/preferences-desktop-color`: missing 512, 128, 96, 64, 24, 22
-- [ ] `preferences/preferences-desktop-default-applications`: missing 512, 128, 96, 64, 24, 22
-- [ ] `preferences/preferences-desktop-filetype-association`: missing 512, 128, 96, 64, 24, 22
-- [ ] `preferences/preferences-desktop-gaming`: missing 512, 128, 96, 64, 24, 22
-- [ ] `preferences/preferences-desktop-keyboard`: missing 512, 128, 96, 64, 24, 22; links: yast-keyboard
-- [ ] `preferences/preferences-desktop-locale`: missing 512, 128, 96, 64, 24, 22; links: amarok_change_language, preferences-desktop-locale-symbolic, yast-language
-- [ ] `preferences/preferences-desktop-mouse`: missing 512, 128, 96, 64, 24, 22
-- [ ] `preferences/preferences-desktop-multimedia`: missing 512, 128, 96, 64, 24, 22; links: mediacontrol
-- [ ] `preferences/preferences-desktop-peripherals`: missing 512, 128, 96, 64, 24, 22
-- [ ] `preferences/preferences-desktop-tablet`: missing 512, 128, 96, 64, 24, 22
-- [ ] `preferences/preferences-desktop-text-to-speech`: complete, but these links lack sizes: apps/kmouth
-- [ ] `preferences/preferences-desktop-theme`: missing 512, 128, 96, 64, 24, 22; links: preferences-desktop-plasma-theme, preferences-desktop-wallpaper
-- [ ] `preferences/preferences-desktop-user`: missing 512, 128, 96, 64, 24, 22
-- [ ] `preferences/preferences-devices-printer`: missing 512, 128, 96, 64, 24, 22; links: yast-printer
-- [ ] `preferences/preferences-devices-scanner`: missing 512, 128, 96, 64, 24, 22; links: preferences-devices-scanner-symbolic, yast-scanner
-- [ ] `preferences/preferences-security-firewall`: complete, but these links lack sizes: yast-firewall
-- [ ] `preferences/preferences-system-network-sharing`: missing 512, 128, 96, 64, 24, 22; links: preferences-system-network-share, preferences-system-network-share-windows, yast-nfs, yast-samba-client
-- [ ] `preferences/preferences-system-power-management`: complete, but these links lack sizes: kded5
-- [ ] `preferences/system-users`: missing 512, 128, 96, 64, 24, 22; links: preferences-system-users, preferences-system-users-symbolic, yast-users, actions/financial-payees
+- [x] `preferences/preferences-cryptography`: missing 512, 128, 96, 64, 24, 22; links: preferences-desktop-cryptography
+- [x] `preferences/preferences-desktop`: missing 512, 128, 96, 64, 24, 22; links: preferences
+- [x] `preferences/preferences-desktop-accessibility`: missing 512, 128, 96, 64, 24, 22; links: kaccess, preferences-desktop-accessibility-symbolic
+- [x] `preferences/preferences-desktop-color`: missing 512, 128, 96, 64, 24, 22
+- [x] `preferences/preferences-desktop-default-applications`: missing 512, 128, 96, 64, 24, 22
+- [x] `preferences/preferences-desktop-filetype-association`: missing 512, 128, 96, 64, 24, 22
+- [x] `preferences/preferences-desktop-gaming`: missing 512, 128, 96, 64, 24, 22
+- [x] `preferences/preferences-desktop-keyboard`: missing 512, 128, 96, 64, 24, 22; links: yast-keyboard
+- [x] `preferences/preferences-desktop-locale`: missing 512, 128, 96, 64, 24, 22; links: amarok_change_language, preferences-desktop-locale-symbolic, yast-language
+- [x] `preferences/preferences-desktop-mouse`: missing 512, 128, 96, 64, 24, 22
+- [x] `preferences/preferences-desktop-multimedia`: missing 512, 128, 96, 64, 24, 22; links: mediacontrol
+- [x] `preferences/preferences-desktop-peripherals`: missing 512, 128, 96, 64, 24, 22
+- [x] `preferences/preferences-desktop-tablet`: missing 512, 128, 96, 64, 24, 22
+- [x] `preferences/preferences-desktop-text-to-speech`: complete, but these links lack sizes: apps/kmouth
+- [x] `preferences/preferences-desktop-theme`: missing 512, 128, 96, 64, 24, 22; links: preferences-desktop-plasma-theme, preferences-desktop-wallpaper
+- [x] `preferences/preferences-desktop-user`: missing 512, 128, 96, 64, 24, 22
+- [x] `preferences/preferences-devices-printer`: missing 512, 128, 96, 64, 24, 22; links: yast-printer
+- [x] `preferences/preferences-devices-scanner`: missing 512, 128, 96, 64, 24, 22; links: preferences-devices-scanner-symbolic, yast-scanner
+- [x] `preferences/preferences-security-firewall`: complete, but these links lack sizes: yast-firewall
+- [x] `preferences/preferences-system-network-sharing`: missing 512, 128, 96, 64, 24, 22; links: preferences-system-network-share, preferences-system-network-share-windows, yast-nfs, yast-samba-client
+- [x] `preferences/preferences-system-power-management`: complete, but these links lack sizes: kded5
+- [x] `preferences/system-users`: missing 512, 128, 96, 64, 24, 22; links: preferences-system-users, preferences-system-users-symbolic, yast-users, actions/financial-payees
