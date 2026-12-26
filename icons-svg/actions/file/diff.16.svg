@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -54,17 +55,6 @@
          offset="1"
          id="stop935" />
     </linearGradient>
-    <filter
-       id="filter11982"
-       x="-0.12663656"
-       y="-0.11933996"
-       width="1.2532731"
-       height="1.2386799"
-       color-interpolation-filters="sRGB">
-      <feGaussianBlur
-         stdDeviation="12.085386"
-         id="feGaussianBlur938" />
-    </filter>
     <linearGradient
        id="linearGradient1601"
        inkscape:collect="always">
@@ -266,19 +256,6 @@
        id="linearGradient1369"
        xlink:href="#linearGradient1343"
        inkscape:collect="always" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter5008"
-       x="-0.147"
-       y="-0.147"
-       width="1.294"
-       height="1.294">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="14.7"
-         id="feGaussianBlur5010" />
-    </filter>
   </defs>
   <sodipodi:namedview
      showguides="false"
@@ -344,10 +321,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       id="path4814"
-       style="fill:#0d1a33;fill-opacity:1;fill-rule:evenodd;stroke-width:16;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000;filter:url(#filter5008)"
-       d="M 76.567709,16 V 82.332031 L 67.43685,71.798828 V 111.0332 H 28.567709 v 44.39063 H 67.43685 v 40.04101 l 9.130859,-10.95117 V 248 a 8,8 0 0 0 0.960938,3.58789 8,8 0 0 0 0.607421,0.9082 8,8 0 0 0 1.935547,1.93555 8,8 0 0 0 0.908203,0.60742 A 8,8 0 0 0 84.567709,256 H 260.56771 a 8,8 0 0 0 8,-8 V 72 a 8,8 0 0 0 -0.01,-0.128906 8,8 0 0 0 -0.0683,-0.994141 8,8 0 0 0 -0.0156,-0.07813 8,8 0 0 0 -0.19922,-0.912109 8,8 0 0 0 -0.0723,-0.251953 8,8 0 0 0 -0.34375,-0.919922 8,8 0 0 0 -0.0703,-0.142578 8,8 0 0 0 -0.41992,-0.769532 8,8 0 0 0 -0.1289,-0.205078 8,8 0 0 0 -0.52735,-0.71875 l -40,-48 a 8,8 0 0 0 -0.002,-0.002 8,8 0 0 0 -1.375,-1.267578 8,8 0 0 0 -0.36133,-0.253906 8,8 0 0 0 -1.60937,-0.84375 8,8 0 0 0 -0.043,-0.02149 8,8 0 0 0 -1.81641,-0.408203 8,8 0 0 0 -0.21484,-0.04883 8,8 0 0 0 -0.23438,0.0098 A 8,8 0 0 0 220.56771,16 Z" />
     <g
        id="g4812">
       <g

@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -136,19 +137,6 @@
        y2="-80"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(-7.0000015,126)" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter5343"
-       x="-0.047999998"
-       y="-0.047999998"
-       width="1.096"
-       height="1.096">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.68"
-         id="feGaussianBlur5345" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:snap-bbox-edge-midpoints="true"
@@ -212,10 +200,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       id="path4996"
-       style="color:#000000;fill:#212121;fill-opacity:1;stroke-width:10;-inkscape-stroke:none;filter:url(#filter5343)"
-       d="M 126.56771,4 C 113.45661,4 100.64765,8.2709268 90.794271,14.839844 80.940896,21.40876 73.567709,30.50001 73.567709,41 v 27 h -35 c -11.547502,0 -21,9.452498 -21,21 v 128 c 0,11.5475 9.452498,21 21,21 H 230.56771 c 11.5475,0 21,-9.4525 21,-21 V 89 c 0,-11.547502 -9.4525,-21 -21,-21 h -35 V 41 c 0,-10.499989 -7.37319,-19.59124 -17.22656,-26.160156 C 168.48777,8.2709268 155.67881,4 142.56771,4 Z m 8,34 c 11.44443,0 18.60469,1.993283 22.42773,4.287109 3.82305,2.293827 4.57227,4.379558 4.57227,6.712891 v 19 h -54 V 48.919922 l -0.004,-0.08203 c -0.049,-1.514425 0.64692,-3.809977 4.55274,-6.232422 C 116.02245,40.183022 123.18925,38 134.56771,38 Z" />
     <g
        id="g4908">
       <g

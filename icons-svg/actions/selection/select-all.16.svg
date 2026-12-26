@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -262,70 +263,6 @@
          stop-color="#eeeeee"
          id="stop119" />
     </linearGradient>
-    <filter
-       style="color-interpolation-filters:sRGB"
-       inkscape:label="Drop Shadow"
-       id="filter1088">
-      <feFlood
-         flood-opacity="1"
-         flood-color="rgb(0,0,0)"
-         result="flood"
-         id="feFlood1078" />
-      <feComposite
-         in="flood"
-         in2="SourceGraphic"
-         operator="in"
-         result="composite1"
-         id="feComposite1080" />
-      <feGaussianBlur
-         in="composite1"
-         stdDeviation="0.2"
-         result="blur"
-         id="feGaussianBlur1082" />
-      <feOffset
-         dx="0.2"
-         dy="0.2"
-         result="offset"
-         id="feOffset1084" />
-      <feComposite
-         in="SourceGraphic"
-         in2="offset"
-         operator="over"
-         result="composite2"
-         id="feComposite1086" />
-    </filter>
-    <filter
-       id="filter1023"
-       inkscape:label="Drop Shadow"
-       style="color-interpolation-filters:sRGB">
-      <feFlood
-         id="feFlood1013"
-         result="flood"
-         flood-color="rgb(0,0,0)"
-         flood-opacity="1" />
-      <feComposite
-         id="feComposite1015"
-         result="composite1"
-         operator="in"
-         in2="SourceGraphic"
-         in="flood" />
-      <feGaussianBlur
-         id="feGaussianBlur1017"
-         result="blur"
-         stdDeviation="0.3"
-         in="composite1" />
-      <feOffset
-         id="feOffset1019"
-         result="offset"
-         dy="0.3"
-         dx="0.3" />
-      <feComposite
-         id="feComposite1021"
-         result="composite2"
-         operator="over"
-         in2="offset"
-         in="SourceGraphic" />
-    </filter>
     <linearGradient
        x2="819.20001"
        x1="-819.20001"
@@ -568,38 +505,6 @@
          stop-color="#eeeeee"
          offset="1.0" />
     </linearGradient>
-    <filter
-       style="color-interpolation-filters:sRGB"
-       inkscape:label="Drop Shadow"
-       id="filter1059">
-      <feFlood
-         flood-opacity="1"
-         flood-color="rgb(0,0,0)"
-         result="flood"
-         id="feFlood1049" />
-      <feComposite
-         in="flood"
-         in2="SourceGraphic"
-         operator="in"
-         result="composite1"
-         id="feComposite1051" />
-      <feGaussianBlur
-         in="composite1"
-         stdDeviation="0.3"
-         result="blur"
-         id="feGaussianBlur1053" />
-      <feOffset
-         dx="0.3"
-         dy="0.3"
-         result="offset"
-         id="feOffset1055" />
-      <feComposite
-         in="SourceGraphic"
-         in2="offset"
-         operator="over"
-         result="composite2"
-         id="feComposite1057" />
-    </filter>
     <linearGradient
        x2="819.20001"
        x1="-819.20001"
@@ -1630,70 +1535,6 @@
          stop-color="#eeeeee"
          id="stop119-6" />
     </linearGradient>
-    <filter
-       style="color-interpolation-filters:sRGB"
-       inkscape:label="Drop Shadow"
-       id="filter1088-5">
-      <feFlood
-         flood-opacity="1"
-         flood-color="rgb(0,0,0)"
-         result="flood"
-         id="feFlood1078-6" />
-      <feComposite
-         in="flood"
-         in2="SourceGraphic"
-         operator="in"
-         result="composite1"
-         id="feComposite1080-9" />
-      <feGaussianBlur
-         in="composite1"
-         stdDeviation="0.2"
-         result="blur"
-         id="feGaussianBlur1082-3" />
-      <feOffset
-         dx="0.2"
-         dy="0.2"
-         result="offset"
-         id="feOffset1084-7" />
-      <feComposite
-         in="SourceGraphic"
-         in2="offset"
-         operator="over"
-         result="composite2"
-         id="feComposite1086-4" />
-    </filter>
-    <filter
-       id="filter1023-5"
-       inkscape:label="Drop Shadow"
-       style="color-interpolation-filters:sRGB">
-      <feFlood
-         id="feFlood1013-2"
-         result="flood"
-         flood-color="rgb(0,0,0)"
-         flood-opacity="1" />
-      <feComposite
-         id="feComposite1015-5"
-         result="composite1"
-         operator="in"
-         in2="SourceGraphic"
-         in="flood" />
-      <feGaussianBlur
-         id="feGaussianBlur1017-4"
-         result="blur"
-         stdDeviation="0.3"
-         in="composite1" />
-      <feOffset
-         id="feOffset1019-7"
-         result="offset"
-         dy="0.3"
-         dx="0.3" />
-      <feComposite
-         id="feComposite1021-4"
-         result="composite2"
-         operator="over"
-         in2="offset"
-         in="SourceGraphic" />
-    </filter>
     <linearGradient
        x2="819.20001"
        x1="-819.20001"
@@ -1936,38 +1777,6 @@
          stop-color="#eeeeee"
          offset="1.0" />
     </linearGradient>
-    <filter
-       style="color-interpolation-filters:sRGB"
-       inkscape:label="Drop Shadow"
-       id="filter1059-7">
-      <feFlood
-         flood-opacity="1"
-         flood-color="rgb(0,0,0)"
-         result="flood"
-         id="feFlood1049-7" />
-      <feComposite
-         in="flood"
-         in2="SourceGraphic"
-         operator="in"
-         result="composite1"
-         id="feComposite1051-1" />
-      <feGaussianBlur
-         in="composite1"
-         stdDeviation="0.3"
-         result="blur"
-         id="feGaussianBlur1053-1" />
-      <feOffset
-         dx="0.3"
-         dy="0.3"
-         result="offset"
-         id="feOffset1055-5" />
-      <feComposite
-         in="SourceGraphic"
-         in2="offset"
-         operator="over"
-         result="composite2"
-         id="feComposite1057-9" />
-    </filter>
     <linearGradient
        x2="819.20001"
        x1="-819.20001"
@@ -2754,19 +2563,6 @@
        id="linearGradient1306"
        xlink:href="#linearGradient1304"
        inkscape:collect="always" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter2142"
-       x="-0.16863426"
-       y="-0.13028434"
-       width="1.3372685"
-       height="1.2605687">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="0.65561751"
-         id="feGaussianBlur2144" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:lockguides="true"
@@ -2834,10 +2630,6 @@
      id="layer1"
      inkscape:groupmode="layer"
      inkscape:label="Layer 1">
-    <path
-       id="path2133"
-       style="color:#000000;opacity:0.75;fill:#000000;fill-opacity:1;stroke-width:0.602764;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:5;-inkscape-stroke:none;filter:url(#filter2142)"
-       d="m 18.501342,3.4242408 a 0.30141214,0.30141214 0 0 0 -0.275391,0.359375 c 0.152078,0.7662506 0.754949,2.9790892 1.367188,5.1914063 0.612238,2.2123179 1.229896,4.4076509 1.392578,5.0234379 a 0.30141214,0.30141214 0 0 0 0.582031,0.0059 c 0.223985,-0.785534 0.606878,-1.342091 1.166016,-1.851562 l 2.498047,3.230468 a 0.30141214,0.30141214 0 0 0 0.439453,0.04102 l 1.617187,-1.455078 a 0.30141214,0.30141214 0 0 0 0.03125,-0.414062 l -2.294922,-2.84375 c 0.717893,-0.317603 1.612337,-0.561675 2.212891,-0.54297 A 0.30141214,0.30141214 0 0 0 27.421264,9.6195533 C 26.530016,8.9899779 24.630756,7.6077568 22.813842,6.3070533 20.996928,5.0063499 19.299921,3.8044434 18.665404,3.4593971 a 0.30141214,0.30141214 0 0 0 -0.164062,-0.035156 z" />
     <rect
        y="0.50000089"
        x="13.06771"

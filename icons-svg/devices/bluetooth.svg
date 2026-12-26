@@ -17,21 +17,9 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter18934"
-       x="-0.058758526"
-       y="-0.040571472"
-       width="1.1175171"
-       height="1.0811429">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="3.7854491"
-         id="feGaussianBlur18936" />
-    </filter>
   </defs>
   <sodipodi:namedview
      showguides="false"
@@ -93,10 +81,6 @@
      id="layer1"
      inkscape:groupmode="layer"
      inkscape:label="Layer 1">
-    <path
-       id="rect18811"
-       style="fill:#212121;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:26.6582;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000;filter:url(#filter18934)"
-       d="m 145.5673,12.023 c -42.829,0 -77.308591,34.479587 -77.308591,77.308593 v 69.310547 c 0,42.82901 34.479591,77.30859 77.308591,77.30859 42.82901,0 77.30859,-34.47958 77.30859,-77.30859 V 89.331593 C 222.87589,46.502587 188.39631,12.023 145.5673,12.023 Z" />
     <g
        id="g18027"
        transform="matrix(5.3316327,0,0,5.3316327,201.52047,-159.92347)">

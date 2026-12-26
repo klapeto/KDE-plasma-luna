@@ -36,36 +36,17 @@ ET.register_namespace('xlink', XLINK)
 SHAPES = ('path', 'rect', 'circle', 'ellipse', 'line', 'polyline', 'polygon')
 STROKES_16 = (.3, 1)     # rendered stroke widths allowed in 16 px parts (guide 6.4)
 
-# Shadows baked into some masters. They are left out of copies, because the
-# final shadow comes from krita-shadow.py. Add new finds here.
+# Shadows baked into a master, by element id. They are left out of copies,
+# because the final shadow comes from krita-shadow.py. The drop shadows of the
+# older masters were removed on 2026-12-26; the entries below are shadows that
+# one object casts on another. Better remove a new find from its master.
 BAKED_SHADOWS = {
-    'actions/statistics': {'path950'},
-    'actions/draw/draw-brush': {'path490'},
     'actions/error': {'path1069', 'circle906-1'},
-    'actions/delete': {'g881'},
-    'actions/key/key-change': {'path1387', 'g1520'},
-    'actions/draw/edit-image': {'rect2471'},
-    'actions/code/xmlNode': {'path29744'},
-    'actions/selection/select-all': {'path1195'},
-    'actions/tool-animator': {'path33124', 'path25808'},
-    'actions/network/link': {'path1765', 'path2166'},
-    'actions/network/edit-link': {'path1765', 'path1375'},
-    'actions/clean': {'path1714'},
-    'actions/player/media-default-album': {'path11261'},
-    'actions/player/media-default-track': {'path1688'},
-    'actions/shuffle': {'path985'},
-    'actions/sort/queue': {'path2340'},
-    'devices/peripherials': {'path2579', 'path177769'},
-    'speedometer': {'path1058'},
-    'actions/network/connect': {'path2238'},
-    'mime/zip-file': {'path925', 'path32954'},
-    'actions/shared': {'path1455'},
-    'actions/cut': {'path911'},
-    'actions/cut.16': {'path1238'},
-    'actions/graphs/labplot-xy-plot-two-axes': {'rect9057'},
-    'actions/localization/set-language': {'path1749', 'path1189'},
-    'categories/education-': {'path1394'},
-    'categories/education-language': {'path1394'},
+    'actions/key/key-change': {'g1520'},
+    'actions/tool-animator': {'path25808'},
+    'actions/network/link': {'path2166'},
+    'actions/network/edit-link': {'path1375'},
+    'mime/zip-file': {'path32954'},
 }
 
 _tmp = tempfile.mkdtemp(prefix='luna-parts-')

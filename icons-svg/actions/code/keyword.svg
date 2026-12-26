@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -71,19 +72,6 @@
        x2="1579.5677"
        y2="-10.5"
        gradientTransform="translate(-8.999982,6)" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter893"
-       x="-0.037714345"
-       y="-0.065999813"
-       width="1.0754287"
-       height="1.1319996">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="3.4571484"
-         id="feGaussianBlur895" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:guide-bbox="true"
@@ -145,10 +133,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       id="rect24160"
-       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:188.571;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000;filter:url(#filter893)"
-       d="m 35.567709,69.143 v 47.14258 H 145.56771 V 69.143 Z M 169.13802,84.857844 a 7.8571501,7.8571501 0 0 0 -7.85742,7.857422 7.8571501,7.8571501 0 0 0 7.85742,7.857424 h 78.57227 a 7.8571501,7.8571501 0 0 0 7.85742,-7.857424 7.8571501,7.8571501 0 0 0 -7.85742,-7.857422 z M 74.852865,132.00042 a 7.8571501,7.8571501 0 0 0 -7.857422,7.85742 7.8571501,7.8571501 0 0 0 7.857422,7.85742 H 231.99544 a 7.8571501,7.8571501 0 0 0 7.85743,-7.85742 7.8571501,7.8571501 0 0 0 -7.85743,-7.85742 z M 43.423178,179.143 a 7.8571501,7.8571501 0 0 0 -7.855469,7.85742 7.8571501,7.8571501 0 0 0 7.855469,7.85742 H 106.2806 a 7.8571501,7.8571501 0 0 0 7.85742,-7.85742 7.8571501,7.8571501 0 0 0 -7.85742,-7.85742 z m 94.287112,0 a 7.8571501,7.8571501 0 0 0 -7.85742,7.85742 7.8571501,7.8571501 0 0 0 7.85742,7.85742 h 78.57031 a 7.8571501,7.8571501 0 0 0 7.85742,-7.85742 7.8571501,7.8571501 0 0 0 -7.85742,-7.85742 z" />
     <g
        id="g24057"
        transform="matrix(15.714286,0,0,15.714286,-24571.211,253.71429)">

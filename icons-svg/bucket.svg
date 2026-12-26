@@ -18,6 +18,7 @@
    inkscape:export-filename="/media/klapeto/Αρχεία/WindowsXP Theme/Vectors/RASTER/arrow.png"
    inkscape:export-xdpi="96"
    inkscape:export-ydpi="96">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -318,70 +319,6 @@
          stop-color="#eeeeee"
          id="stop119" />
     </linearGradient>
-    <filter
-       style="color-interpolation-filters:sRGB"
-       inkscape:label="Drop Shadow"
-       id="filter1088">
-      <feFlood
-         flood-opacity="1"
-         flood-color="rgb(0,0,0)"
-         result="flood"
-         id="feFlood1078" />
-      <feComposite
-         in="flood"
-         in2="SourceGraphic"
-         operator="in"
-         result="composite1"
-         id="feComposite1080" />
-      <feGaussianBlur
-         in="composite1"
-         stdDeviation="0.2"
-         result="blur"
-         id="feGaussianBlur1082" />
-      <feOffset
-         dx="0.2"
-         dy="0.2"
-         result="offset"
-         id="feOffset1084" />
-      <feComposite
-         in="SourceGraphic"
-         in2="offset"
-         operator="over"
-         result="composite2"
-         id="feComposite1086" />
-    </filter>
-    <filter
-       id="filter1023"
-       inkscape:label="Drop Shadow"
-       style="color-interpolation-filters:sRGB">
-      <feFlood
-         id="feFlood1013"
-         result="flood"
-         flood-color="rgb(0,0,0)"
-         flood-opacity="1" />
-      <feComposite
-         id="feComposite1015"
-         result="composite1"
-         operator="in"
-         in2="SourceGraphic"
-         in="flood" />
-      <feGaussianBlur
-         id="feGaussianBlur1017"
-         result="blur"
-         stdDeviation="0.3"
-         in="composite1" />
-      <feOffset
-         id="feOffset1019"
-         result="offset"
-         dy="0.3"
-         dx="0.3" />
-      <feComposite
-         id="feComposite1021"
-         result="composite2"
-         operator="over"
-         in2="offset"
-         in="SourceGraphic" />
-    </filter>
     <linearGradient
        x2="819.20001"
        x1="-819.20001"
@@ -624,38 +561,6 @@
          stop-color="#eeeeee"
          offset="1.0" />
     </linearGradient>
-    <filter
-       style="color-interpolation-filters:sRGB"
-       inkscape:label="Drop Shadow"
-       id="filter1059">
-      <feFlood
-         flood-opacity="1"
-         flood-color="rgb(0,0,0)"
-         result="flood"
-         id="feFlood1049" />
-      <feComposite
-         in="flood"
-         in2="SourceGraphic"
-         operator="in"
-         result="composite1"
-         id="feComposite1051" />
-      <feGaussianBlur
-         in="composite1"
-         stdDeviation="0.3"
-         result="blur"
-         id="feGaussianBlur1053" />
-      <feOffset
-         dx="0.3"
-         dy="0.3"
-         result="offset"
-         id="feOffset1055" />
-      <feComposite
-         in="SourceGraphic"
-         in2="offset"
-         operator="over"
-         result="composite2"
-         id="feComposite1057" />
-    </filter>
     <linearGradient
        x2="819.20001"
        x1="-819.20001"
@@ -1477,19 +1382,6 @@
        id="linearGradient1165-7"
        xlink:href="#linearGradient1163"
        inkscape:collect="always" />
-    <filter
-       height="1.0925848"
-       y="-0.046292402"
-       width="1.0996768"
-       x="-0.0498384"
-       id="filter1294"
-       style="color-interpolation-filters:sRGB"
-       inkscape:collect="always">
-      <feGaussianBlur
-         id="feGaussianBlur1296"
-         stdDeviation="4.6635097"
-         inkscape:collect="always" />
-    </filter>
   </defs>
   <sodipodi:namedview
      showguides="false"
@@ -1554,10 +1446,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       d="m 220.68872,4.0002883 c -8.02453,0.062618 -17.2433,2.3872771 -26.95312,7.2421877 -21.39484,10.697418 -51.4914,30.149215 -103.464848,40.322265 -12.024898,-3.728209 -23.37648,-6.638672 -33.816406,-6.638672 -10.929627,0 -19.684552,3.201985 -25.572266,8.837891 -5.887713,5.635906 -8.748475,13.630674 -8.259766,22.523437 2.148726,39.099303 24.996299,118.273013 33.947266,143.609373 0.01358,0.095 0.01353,0.19251 0.0293,0.28711 1.111975,6.67185 7.704758,12.66552 17.339844,17.44336 9.635086,4.77785 22.606393,8.14844 37.351566,8.14844 29.21693,0 58.87916,-8.58181 81.07812,-19.51562 11.09948,-5.46691 20.32866,-11.51199 26.75391,-17.51172 5.40772,-5.0496 9.06636,-10.13362 9.58203,-15.19727 l 0.13476,-0.80664 c 2.62967,-15.77804 7.54571,-51.75267 11.61914,-86.26562 2.03674,-17.256489 3.86066,-34.133706 5.07813,-47.923834 1.20148,-13.609014 1.84137,-24.00532 1.43555,-29.378907 1.28922,-11.26947 -4.81353,-20.0752659 -14.75782,-23.4492182 -2.50695,-0.8505751 -5.2405,-1.3950258 -8.1621,-1.6152344 -1.0956,-0.082578 -2.21692,-0.1202735 -3.36329,-0.1113281 z"
-       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#212121;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;filter:url(#filter1294);color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000"
-       id="path1271" />
     <g
        id="g1198-6"
        transform="matrix(5.2226384,0,0,5.2226384,-58.574836,-0.96622265)"

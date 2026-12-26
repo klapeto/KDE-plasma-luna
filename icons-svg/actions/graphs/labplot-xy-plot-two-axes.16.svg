@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <marker
@@ -92,19 +93,6 @@
        y2="19.258547"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(17.810761,0,0,17.810761,-320.17213,-115.45192)" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter1851"
-       x="-0.108"
-       y="-0.108"
-       width="1.216"
-       height="1.216">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="10.35"
-         id="feGaussianBlur1853" />
-    </filter>
   </defs>
   <sodipodi:namedview
      id="base"
@@ -164,10 +152,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       id="rect1595"
-       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:10;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;filter:url(#filter1851);stop-color:#000000"
-       d="m 29.567709,10 a 5.0005,5.0005 0 0 0 -5,5 v 220 a 5.0005,5.0005 0 0 0 5,5 H 249.56771 a 5.0005,5.0005 0 0 0 5,-5 V 15 a 5.0005,5.0005 0 0 0 -5,-5 z" />
     <g
        id="g1271"
        transform="translate(1.9999996,1.9999996)">

@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -104,19 +105,6 @@
        y1="4.5"
        x2="-93.932289"
        y2="0.5" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter217506"
-       x="-0.04382619"
-       y="-0.053052486"
-       width="1.0876524"
-       height="1.106105">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.4191406"
-         id="feGaussianBlur217508" />
-    </filter>
     <linearGradient
        id="linearGradient1349"
        inkscape:collect="always">
@@ -353,10 +341,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       id="path217293"
-       style="fill:#212121;fill-opacity:1;stroke:none;stroke-width:5.26087px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;filter:url(#filter217506)"
-       d="m 30.720053,32.043 c -3.507243,0 -6.707593,1.672437 -9.09375,4.058593 -2.386156,2.386157 -4.058594,5.586509 -4.058594,9.09375 v 7.892579 2.628906 2.630859 173.609373 H 259.56771 V 58.347687 53.087922 45.195343 c 0,-3.507241 -1.67244,-6.707593 -4.05859,-9.09375 C 253.12296,33.715438 249.92261,32.043 246.41537,32.043 Z" />
     <g
        id="g217211"
        transform="matrix(5.2608697,0,0,5.2608697,604.05934,28.043476)">

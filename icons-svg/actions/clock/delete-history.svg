@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -141,19 +142,6 @@
          style="stop-color:#9fa5ab;stop-opacity:1" />
     </linearGradient>
     <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter1025"
-       x="-0.045179784"
-       width="1.0903596"
-       y="-0.051195745"
-       height="1.1023915">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.5568714"
-         id="feGaussianBlur1027" />
-    </filter>
-    <filter
        height="1.095581"
        y="-0.047790501"
        width="1.0964227"
@@ -226,10 +214,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       id="path986"
-       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#212121;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.6;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;filter:url(#filter1025);color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000"
-       d="M 152.82123,11.174361 C 94.078022,11.174364 46.365408,58.680243 46.018489,117.34233 H 20.23138 a 2.6652615,2.6652615 0 0 0 -2.035157,4.38672 l 42.357422,50.05859 c 18.533413,31.69695 52.925225,53.00781 92.267585,53.00782 58.87493,0 106.66426,-47.72084 106.79882,-106.56446 a 2.665,2.665 0 0 0 0.0117,-0.24609 2.665,2.665 0 0 0 -0.0117,-0.22266 C 259.49825,58.907771 211.70405,11.174361 152.82123,11.174361 Z" />
     <g
        id="g899"
        transform="matrix(19.785626,0,0,19.785626,-242.11633,-12.154058)">
@@ -353,7 +337,7 @@
     <g
        transform="matrix(2.3649017,0,0,2.3649017,-104.02029,-109.40844)"
        id="g903">
-      <g
+      <clipPath id="shadow-clip1"><use xlink:href="#path878-3" transform="matrix(14.40364 0 0 14.40364 -120.4723 48.51892)"/><use xlink:href="#circle1360-1" transform="matrix(14.40364 0 0 14.40364 -120.4723 48.51892)"/><use xlink:href="#path1362-9" transform="matrix(14.40364 0 0 14.40364 -120.4723 48.51892)"/><use xlink:href="#path1362-6-7" transform="matrix(14.40364 0 0 14.40364 -120.4723 48.51892)"/><use xlink:href="#path912" transform="matrix(14.40364 0 0 14.40364 -120.4723 48.51892)"/><use xlink:href="#circle1461-4" transform="matrix(14.40364 0 0 14.40364 -120.4723 48.51892)"/><use xlink:href="#path1385-3" transform="matrix(14.40364 0 0 14.40364 -120.4723 48.51892)"/><use xlink:href="#path912-3" transform="matrix(14.40364 0 0 14.40364 -120.4723 48.51892)"/><use xlink:href="#path912-3-6" transform="matrix(14.40364 0 0 14.40364 -120.4723 48.51892)"/><use xlink:href="#path912-3-6-7" transform="matrix(14.40364 0 0 14.40364 -120.4723 48.51892)"/><use xlink:href="#path1610" transform="matrix(8.366363 0 0 8.366363 -58.39399 41.12407)"/></clipPath><g clip-path="url(#shadow-clip1)"><g
          id="g881"
          transform="matrix(6.0450751,0,0,6.0450751,-555.06966,-453.6331)"
          style="fill:#212121;fill-opacity:1;filter:url(#filter893)">
@@ -367,7 +351,7 @@
            id="path877"
            d="m 109.13547,100.01395 c 1.21708,-3.042704 5.42396,-6.349996 7.33047,-7.783505 0.65518,-0.492626 -0.0685,-1.055612 -0.62653,-0.607046 -2.86749,2.305139 -5.97055,4.467639 -8.09533,7.33124 -0.91818,1.237451 1.25909,1.390041 1.39139,1.059311 z"
            style="fill:#212121;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
-      </g>
+      </g></g>
       <g
          transform="matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)"
          id="g887">

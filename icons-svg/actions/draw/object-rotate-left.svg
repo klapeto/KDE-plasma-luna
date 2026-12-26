@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -42,19 +43,6 @@
        y2="8.9143724"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0,1.9715751,-1.5986304,0,371.3934,196.76365)" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter10390"
-       x="-0.038950964"
-       y="-0.062525949"
-       width="1.0779019"
-       height="1.1250519">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="3.9762384"
-         id="feGaussianBlur10392" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:snap-global="false"
@@ -118,10 +106,6 @@
      id="layer1"
      inkscape:groupmode="layer"
      inkscape:label="Layer 1">
-    <path
-       id="path10253"
-       style="color:#000000;fill:#000000;fill-opacity:1;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none;filter:url(#filter10390)"
-       d="m 155.42289,47.59183 a 2.50025,2.50025 0 0 0 -1.2793,0.714844 L 116.43851,87.65433 a 2.50025,2.50025 0 0 0 0.0859,3.542969 l 37.70508,35.769531 a 2.50025,2.50025 0 0 0 4.2207,-1.8125 v -22.25391 c 9.69995,0.71919 22.5441,5.46479 33.22657,12.4668 11.57338,7.58597 20.19576,17.59441 20.56445,25.90625 a 2.50025,2.50025 0 0 0 4.98242,0.16015 c 4.06448,-37.4577 -24.70765,-71.258698 -58.7734,-72.320306 V 50.037142 a 2.50025,2.50025 0 0 0 -1.56836,-2.320312 2.50025,2.50025 0 0 0 -1.45898,-0.125 z m -52.3457,24.248047 a 2.50025,2.50025 0 0 0 -2.80469,1.005859 L 17.987346,196.27347 a 2.50025,2.50025 0 0 0 2.080078,3.88672 h 82.285156 a 2.50025,2.50025 0 0 0 2.5,-2.5 V 74.232455 a 2.50025,2.50025 0 0 0 -1.77539,-2.392578 z m 12.42773,54.814453 a 2.50025,2.50025 0 0 0 -1.9375,2.43554 v 68.57032 a 2.50025,2.50025 0 0 0 2.5,2.5 h 144 a 2.50025,2.50025 0 0 0 1.07422,-4.75782 l -144,-68.57031 a 2.50025,2.50025 0 0 0 -1.63672,-0.17773 z" />
     <g
        id="g8418"
        transform="matrix(13.714286,0,0,13.714286,-4765.2898,-2557.2584)">

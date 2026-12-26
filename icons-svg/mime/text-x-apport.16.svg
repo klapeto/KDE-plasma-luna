@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -441,11 +442,11 @@
          d="m 19.568637,5 h 0.998144 l -0.0028,1 h -0.998144 z"
          sodipodi:nodetypes="ccccc" />
     </g>
-    <path
+    <clipPath id="shadow-clip1"><use xlink:href="#rect32383" transform="matrix(1 0 0 1 54.00587 -7.494641)"/><use xlink:href="#path1548-1-7" transform="matrix(1 0 0 1 54.00587 -7.494641)"/><use xlink:href="#path33155" transform="matrix(1 0 0 1 54.00587 -7.494641)"/><use xlink:href="#path3642-2" transform="matrix(1 0 0 1 0 0.7873906)"/><use xlink:href="#path3338-0" transform="matrix(1 0 0 1 0 0.7873906)"/><use xlink:href="#rect162598-0" transform="matrix(1 0 0 1 0 0.7873906)"/><use xlink:href="#rect162598-0-5" transform="matrix(1 0 0 1 0 0.7873906)"/><use xlink:href="#rect162598-0-5-3" transform="matrix(1 0 0 1 0 0.7873906)"/></clipPath><g clip-path="url(#shadow-clip1)"><path
        id="circle1"
        style="mix-blend-mode:normal;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke-width:1.66585;stroke-linecap:round;filter:url(#filter4);stop-color:#000000"
        d="m 29.411405,24.5 a 7.9999997,7.9999997 0 0 0 -8,8 7.9999997,7.9999997 0 0 0 8,8 7.9999997,7.9999997 0 0 0 8,-8 7.9999997,7.9999997 0 0 0 -8,-8 z"
-       transform="matrix(0.41975859,0,0,0.41975859,5.9159083,-2.0972119)" />
+       transform="matrix(0.41975859,0,0,0.41975859,5.9159083,-2.0972119)" /></g>
     <g
        id="g1131"
        transform="matrix(0.02775263,0,0,0.02775263,14.344864,7.9769937)">

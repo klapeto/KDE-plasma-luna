@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -190,19 +191,6 @@
        id="linearGradient1307"
        xlink:href="#linearGradient1083"
        inkscape:collect="always" />
-    <filter
-       height="1.0938934"
-       y="-0.046946692"
-       width="1.0982033"
-       x="-0.049101658"
-       id="filter1668"
-       style="color-interpolation-filters:sRGB"
-       inkscape:collect="always">
-      <feGaussianBlur
-         id="feGaussianBlur1670"
-         stdDeviation="4.6946692"
-         inkscape:collect="always" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:snap-global="true"
@@ -262,10 +250,6 @@
      id="layer1"
      inkscape:groupmode="layer"
      inkscape:label="Layer 1">
-    <path
-       d="m 28.749099,4 a 2.1108245,2.1108245 0 0 0 -2.109374,2.1113445 c 0,0 -3.5e-5,112.4958555 0,168.7440955 0,5.80988 4.742896,10.55278 10.552783,10.55278 h 35.881041 v 0.10439 h 9.963891 c 10e-7,21.13885 -1e-5,31.88676 0,47.83022 0,5.80989 4.742897,10.55278 10.552784,10.55278 H 129.46929 V 244 h 78.09415 v -0.10439 h 37.99041 c 5.80989,0 10.55278,-4.74289 10.55278,-10.55278 V 73.040179 c 0,-5.809887 -4.74289,-10.552784 -10.55278,-10.552784 H 235.00107 199.70892 V 14.552784 C 199.70892,8.7428973 194.96603,4 189.15614,4 Z"
-       style="opacity:1;fill:#212121;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:4.22123;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:5.8;stroke-opacity:1;filter:url(#filter1668)"
-       id="path1309" />
     <g
        transform="matrix(4.2212234,0,0,4.2212234,179.65029,-10.553058)"
        id="g1279">

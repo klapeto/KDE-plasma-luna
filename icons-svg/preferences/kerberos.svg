@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -214,19 +215,6 @@
          stop-color="#666699"
          offset="1.0" />
     </linearGradient>
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter868"
-       x="-0.05035466"
-       y="-0.045855717"
-       width="1.1007093"
-       height="1.0917114">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.6810355"
-         id="feGaussianBlur870" />
-    </filter>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2976"
@@ -291,19 +279,6 @@
        x2="-51.932291"
        y2="19.001195"
        gradientUnits="userSpaceOnUse" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter320003"
-       x="-0.047218602"
-       y="-0.048807695"
-       width="1.0944372"
-       height="1.0976154">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.7612128"
-         id="feGaussianBlur320005" />
-    </filter>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient69702"
@@ -379,10 +354,6 @@
        id="g1794"
        transform="matrix(0.88948193,0,0,0.88948193,-11.133171,1.61681)">
       <path
-         d="M 116.02529,4 32.591709,19.312274 32.968431,131.97559 v 6.03735 l -0.376722,39.25807 141.567281,71.72538 81.53988,-41.52843 V 28.159593 L 140.56157,8.1538616 134.90092,7.4004654 Z"
-         style="mix-blend-mode:normal;fill:#212121;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:7.54996;filter:url(#filter868)"
-         id="path861" />
-      <path
          style="fill:#8b8bbc;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="M 109.9731,4.060264 32.591709,19.312274 33.35686,169.7672 169.65747,238.65472 247.15776,201.73042 246.6564,29.173843 Z"
          id="path1038"
@@ -439,10 +410,6 @@
        inkscape:label="Layer 1"
        id="layer1-6"
        transform="matrix(0.5204186,0,0,0.5204186,127.37135,125.44811)">
-      <path
-         id="path319870"
-         style="color:#000000;fill:#212121;fill-opacity:1;fill-rule:evenodd;stroke-width:5.26087;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none;filter:url(#filter320003)"
-         d="m 193.64193,4 c -36.37789,0.001 -65.92478,29.547902 -65.92578,65.925781 a 2.630698,2.630698 0 0 0 0,0.0098 c 0.005,1.28557 0.0618,2.556548 0.13672,3.824219 -0.0818,1.342855 -0.13669,2.693404 -0.13672,4.05664 a 2.630698,2.630698 0 0 0 0,0.0098 c 0.0144,3.792078 0.3685,7.492517 1.01172,11.169922 L 18.33724,199.42383 a 2.630698,2.630698 0 0 0 -0.769531,1.85937 v 26.30469 0.47461 a 2.630698,2.630698 0 0 0 0.662109,1.74609 l 6.591797,7.42774 a 2.630698,2.630698 0 0 0 1.96875,0.88476 l 24.97461,-0.0117 a 2.630698,2.630698 0 0 0 1.857422,-0.77149 l 4.490234,-4.49023 h 4.171875 a 2.630698,2.630698 0 0 0 2.630859,-2.63086 v -7.89063 -15.7832 h 18.41211 a 2.630698,2.630698 0 0 0 2.630859,-2.63086 v -2.62891 h 7.890625 a 2.630698,2.630698 0 0 0 2.630859,-2.63086 v -7.89062 -10.52344 h 2.63086 a 2.630698,2.630698 0 0 0 2.630862,-2.6289 v -2.63086 h 23.67383 a 2.630698,2.630698 0 0 0 2.63086,-2.63086 v -7.89063 -7.89258 h 5.25976 a 2.630698,2.630698 0 0 0 2.63086,-2.6289 v -5.26172 h 10.52148 a 2.630698,2.630698 0 0 0 1.84766,-0.75781 l 13.03125,-12.86329 c 9.83489,5.58195 20.92491,8.65529 32.29688,8.68946 a 2.630698,2.630698 0 0 0 0.008,0 c 36.37787,-0.001 65.92478,-29.5479 65.92578,-65.925784 -4e-5,-1.325413 -0.0515,-2.639134 -0.12891,-3.945312 0.0774,-1.306174 0.12887,-2.619899 0.12891,-3.945313 C 259.56651,33.547903 230.0198,4.0010035 193.64193,4 Z m 0.16406,49.978516 c 5.90848,0 10.81624,3.868443 12.49024,9.205078 -1.67345,5.337561 -6.5811,9.207031 -12.49024,9.207031 -5.90914,0 -10.81678,-3.86947 -12.49023,-9.207031 1.67399,-5.336635 6.58175,-9.205078 12.49023,-9.205078 z" />
       <g
          id="g319725-1"
          transform="matrix(5.2608696,0,0,5.2608696,527.77672,21.043478)">

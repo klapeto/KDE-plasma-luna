@@ -18,7 +18,8 @@
    xmlns:svg="http://www.w3.org/2000/svg"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:dc="http://purl.org/dc/elements/1.1/"><defs
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md --><defs
      id="defs2"><linearGradient
        id="linearGradient38"
        x1="-3.9323001"
@@ -240,17 +241,7 @@
          id="stop6" /><stop
          stop-color="#c5922c"
          offset="1"
-         id="stop7" /></linearGradient><filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter38"
-       x="-0.12288"
-       y="-0.12288001"
-       width="1.24576"
-       height="1.24576"><feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="0.76800004"
-         id="feGaussianBlur38" /></filter><linearGradient
+         id="stop7" /></linearGradient><linearGradient
        gradientUnits="userSpaceOnUse"
        y2="-86.140625"
        x2="-482.89648"
@@ -427,9 +418,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)"><path
-       id="path1"
-       style="fill:#000000;fill-opacity:1;filter:url(#filter38);opacity:0.83"
-       d="m 17.567711,1 v 3 h -1.5 c -0.229166,0 -0.364332,0.081476 -0.492187,0.1601562 -0.127856,0.07868 -0.244068,0.1733289 -0.363282,0.2792969 -0.238429,0.211936 -0.482464,0.4715893 -0.708984,0.7304688 C 14.050219,5.6876808 13.66732,6.1992187 13.66732,6.1992188 A 0.50005,0.50005 0 0 0 13.567711,6.5 v 8 c 0,0.82235 0.677651,1.5 1.5,1.5 h 11 1 c 0.82235,0 1.5,-0.67765 1.5,-1.5 v -6 a 0.50005,0.50005 0 0 0 -0.5,-0.5 h -0.5 V 1 Z" /><path
        d="m 15.067709,3.5 h 3 c 0.5,0 1.9378,2 1.9378,2 h 5.0622 v 9 h -11 c -0.554,0 -1,-0.446 -1,-1 v -8 c 0,0 1.5,-2 2,-2 z"
        fill="url(#linearGradient17865)"
        fill-rule="evenodd"

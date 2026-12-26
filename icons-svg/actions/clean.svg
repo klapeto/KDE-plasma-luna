@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -214,19 +215,6 @@
        xlink:href="#linearGradient1504"
        inkscape:collect="always"
        gradientTransform="translate(9.2515937,2.5518157)" />
-    <filter
-       height="1.1014234"
-       y="-0.05071172"
-       width="1.0911271"
-       x="-0.045563566"
-       id="filter1844"
-       style="color-interpolation-filters:sRGB"
-       inkscape:collect="always">
-      <feGaussianBlur
-         id="feGaussianBlur1846"
-         stdDeviation="4.5942527"
-         inkscape:collect="always" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:object-paths="false"
@@ -291,10 +279,6 @@
      id="layer1"
      inkscape:groupmode="layer"
      inkscape:label="Layer 1">
-    <path
-       d="m 247.134,19.292869 c -7.04898,0.229542 -16.98636,5.778209 -29.53234,20.781441 -7.27429,7.274295 -32.73289,36.371381 -32.73289,36.371381 0,0 -27.30931,-4.076387 -38.18098,-0.711878 -9.58581,1.49759 -44.34925,33.035287 -48.529257,36.853687 -0.81953,0.56457 -1.714064,1.17206 -2.687388,1.82503 -5.067027,-0.26814 -9.455115,2.99993 -9.690418,5.09697 l 1.223119,-0.59613 c 0.02485,0.003 0.05221,0.007 0.07717,0.01 -24.234477,12.00882 -55.400525,29.05512 -66.123645,38.65942 0,0 0.04982,0.0306 0.05016,0.0308 -5.318071,4.99854 -4.776597,23.6828 3.825621,27.94652 25.028673,12.40555 103.688438,43.17727 138.212408,50.91955 4.31883,0.96853 7.04033,-1.15137 8.50395,-4.63589 l 31.00432,-50.75189 c 5.10882,-1.50529 7.61345,-6.94918 8.26087,-13.5199 l 6.78696,-11.11031 c 0,-0.0226 0,-0.045 0,-0.0676 5.25018,-6.3346 14.84768,-18.58733 18.62651,-23.02896 19.17926,-22.54325 9.64872,-31.91708 -2.51376,-37.966835 -4.39944,-3.927554 -13.00116,-8.076303 -19.99239,-11.071732 7.64413,-6.821026 31.09183,-27.819885 40.25102,-36.979081 9.54751,-9.547511 6.61808,-28.492775 -6.83904,-28.054559 z"
-       style="fill:#212121;fill-opacity:1;stroke:none;stroke-width:7.274;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;filter:url(#filter1844)"
-       id="path1714" />
     <g
        style="stroke-width:0.99996;stroke-miterlimit:4;stroke-dasharray:none"
        transform="matrix(7.2742946,0,0,7.2742946,-428.02803,14.250763)"

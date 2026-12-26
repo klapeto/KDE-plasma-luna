@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -64,19 +65,6 @@
        y2="167.78973"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.0513644,0,0,1.0513644,-13.164901,-13.505784)" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter1646"
-       x="-0.1223806"
-       y="-0.096643677"
-       width="1.2447612"
-       height="1.1932874">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="6.4430098"
-         id="feGaussianBlur1648" />
-    </filter>
   </defs>
   <sodipodi:namedview
      showguides="false"
@@ -137,10 +125,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       id="path1505"
-       style="color:#000000;fill:#212121;fill-opacity:1;stroke-width:5.60377;stroke-linejoin:round;stroke-miterlimit:5.8;-inkscape-stroke:none;filter:url(#filter1646)"
-       d="m 84.247444,49.068 a 2.8021651,2.8021651 0 0 0 -2.802735,2.802735 V 175.92933 a 2.8021651,2.8021651 0 0 0 4.802735,1.96093 l 39.996096,-40.7871 c 11.06729,2.61282 20.42258,9.48824 25.78711,20.52929 5.59081,11.50676 6.89844,27.56756 0.66016,47.8086 a 2.8021651,2.8021651 0 0 0 4.35937,3.06836 c 15.55457,-11.66593 30.18341,-32.02285 35.34961,-54.625 4.98454,-21.80736 0.59024,-45.86044 -20.55664,-64.898441 L 206.97792,53.851203 A 2.8021651,2.8021651 0 0 0 204.99745,49.068 Z" />
     <path
        style="opacity:1;fill:url(#linearGradient1618);fill-opacity:1;stroke:url(#linearGradient1194);stroke-width:5.60377;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1"
        d="m 145.36921,198.26733 c 12.78833,-41.49364 -4.98896,-67.35067 -29.93366,-72.33961 L 74.248031,167.92899 V 43.870638 H 194.99817 L 157.84155,81.02728 c 44.90044,37.41704 17.46128,94.78983 -12.47234,117.24005 z"

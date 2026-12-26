@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -86,19 +87,6 @@
        id="linearGradient964"
        xlink:href="#linearGradient914"
        inkscape:collect="always" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter3135"
-       x="-0.053959066"
-       y="-0.043226233"
-       width="1.1079181"
-       height="1.0864525">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="3.9840038"
-         id="feGaussianBlur3137" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:snap-global="true"
@@ -161,10 +149,6 @@
      id="layer1"
      inkscape:groupmode="layer"
      inkscape:label="Layer 1">
-    <path
-       id="path3018"
-       style="color:#000000;fill:#212121;fill-opacity:1;stroke-width:9.99997;-inkscape-stroke:none;filter:url(#filter3135)"
-       d="m 55.966709,22.4 v 5 216.19922 H 233.16787 V 22.4 Z" />
     <g
        transform="matrix(8.8,0,0,8.8,-102.02813,-34.8)"
        id="g977">

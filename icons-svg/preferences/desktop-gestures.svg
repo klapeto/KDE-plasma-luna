@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -226,19 +227,6 @@
          stop-color="#eeeeee"
          id="stop1083" />
     </linearGradient>
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter1968"
-       x="-0.05982415"
-       y="-0.040078543"
-       width="1.1196483"
-       height="1.0801571">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.0913537"
-         id="feGaussianBlur1970" />
-    </filter>
     <linearGradient
        id="linearGradient1304"
        inkscape:collect="always">
@@ -363,10 +351,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       id="path1809"
-       style="fill:#212121;fill-opacity:1;stroke-width:4.97232;filter:url(#filter1968)"
-       d="m 207.31814,4.0353202 c -0.52313,0.051795 -1.07419,0.1604279 -1.6543,0.3261718 L 72.65408,28.476726 c -7.789972,1.491693 -10.607794,5.469568 -8.453126,11.933594 1.261142,3.625766 12.256778,49.649025 31.660157,132.29101 -1.633446,0.77937 -3.241656,1.59036 -4.808594,2.45899 -15.248461,8.45295 -22.873047,18.64649 -22.873047,30.58007 0,11.93358 7.624586,22.12714 22.873047,30.58008 15.248463,8.45296 33.644663,12.67969 55.191403,12.67969 21.54675,0 39.8626,-4.22673 54.94531,-12.67969 15.24846,-8.45294 22.87305,-18.6465 22.87305,-30.58008 0,-11.93358 -7.62459,-22.12712 -22.87305,-30.58007 -0.29987,-0.16806 -0.60968,-0.32357 -0.91211,-0.48828 -0.95984,-9.18984 -2.36452,-18.44434 -4.22265,-27.76563 l 27.01172,-11.27539 c 3.48062,-1.32595 4.97379,-4.22608 4.47656,-8.70117 L 214.11697,11.32243 c -0.87015,-5.2209361 -3.13692,-7.6496748 -6.79883,-7.2871098 z" />
     <g
        id="g1727"
        transform="matrix(1.0649874,0,0,1.0649874,301.77497,184.26956)">

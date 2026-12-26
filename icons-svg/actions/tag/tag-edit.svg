@@ -17,6 +17,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <metadata
      id="metadata23">
     <rdf:RDF>
@@ -150,19 +151,6 @@
          stdDeviation="2.6998506"
          id="feGaussianBlur999" />
     </filter>
-    <filter
-       height="1.1175143"
-       y="-0.058757137"
-       width="1.0811443"
-       x="-0.040572138"
-       id="filter1174"
-       style="color-interpolation-filters:sRGB"
-       inkscape:collect="always">
-      <feGaussianBlur
-         id="feGaussianBlur1176"
-         stdDeviation="4.0984858"
-         inkscape:collect="always" />
-    </filter>
     <linearGradient
        gradientUnits="userSpaceOnUse"
        y2="12"
@@ -185,10 +173,6 @@
          style="stop-color:#ffffff;stop-opacity:1" />
     </linearGradient>
   </defs>
-  <path
-     d="m 31.443359,70.62815 c -14.602482,0 -26.4433588,11.842829 -26.4433588,26.445311 V 168.1555 c 0,14.60248 11.8408758,26.44335 26.4433588,26.44335 h 19.732422 l -16.640625,39.625 a 2.750275,2.750275 0 0 0 4.341797,3.13672 L 87.933594,194.59885 H 220.99805 c 14.60248,0 26.44336,-11.84087 26.44336,-26.44335 V 97.073461 c 0,-14.602482 -11.84088,-26.445311 -26.44336,-26.445311 z"
-     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#212121;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;filter:url(#filter1174);color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000"
-     id="path1153" />
   <g
      style="stroke-width:0.696375;stroke-miterlimit:4;stroke-dasharray:none"
      transform="matrix(7.8980445,0,0,7.8980445,-514.57191,-13.55092)"
@@ -218,11 +202,11 @@
        d="M 78,20 H 92"
        style="fill:none;stroke:#636394;stroke-width:0.696375;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
   </g>
-  <path
+  <clipPath id="shadow-clip1"><use xlink:href="#rect874" transform="matrix(7.898045 0 0 7.898045 -514.5719 -13.55092)"/><use xlink:href="#rect884" transform="matrix(7.898045 0 0 7.898045 -514.5719 -13.55092)"/></clipPath><g clip-path="url(#shadow-clip1)"><path
      id="path972"
      style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#212121;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:6.74;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;filter:url(#filter997);color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000"
      d="m 227.83369,6.2712199 c -3.72022,-0.018716 -7.31322,1.1568948 -10.1875,3.6757812 -0.17247,0.1043549 -0.33523,0.2239749 -0.48632,0.3574219 l -13.86524,12.294922 -0.0586,0.05664 c -0.18982,0.185437 -0.37152,0.375668 -0.54883,0.568359 L 129.64424,90.02708 c -0.0271,0.02495 -0.0538,0.05034 -0.0801,0.07617 -1.14736,1.12091 -2.04754,2.385856 -2.74609,3.736328 l -15.122,15.088102 c -0.23776,0.359 -0.21893,0.33649 -0.47851,0.72656 l -6.04295,9.4707 c -0.85252,1.34276 -0.64924,3.09922 0.48633,4.2129 l 4.68945,4.76367 c 0.95424,0.93707 2.37168,1.22169 3.61328,0.72461 l 9.91797,-3.97461 c 0.17461,-0.0326 0.34637,-0.079 0.51367,-0.13867 l 2,-0.7168 c 1.14266,-0.36656 1.91016,-0.60352 1.91016,-0.60352 -0.032,-0.0112 -0.0692,-0.0328 -0.10156,-0.0449 l 22.15715,-2.08809 c 0.0579,-0.0206 0.1152,-0.0427 0.17187,-0.0664 2.18869,-0.66902 4.22631,-1.82494 5.96289,-3.52148 l -0.0801,0.0762 73.36914,-67.099616 c 0.13819,-0.126541 0.26559,-0.264389 0.38086,-0.41211 l 12.24221,-10.855529 c 0.54668,-0.401134 1.07943,-0.831203 1.58008,-1.320312 6.77511,-6.618882 5.55226,-17.981126 -1.63867,-25.341797 -4.04492,-4.140374 -9.39914,-6.4215256 -14.51563,-6.4472661 z"
-     sodipodi:nodetypes="sccccccccccccccccccccccccccsss" />
+     sodipodi:nodetypes="sccccccccccccccccccccccccccsss" /></g>
   <g
      id="g1022-1"
      transform="matrix(4.2332491,-0.32066044,0.32066044,4.2332491,234.94075,40.191817)">

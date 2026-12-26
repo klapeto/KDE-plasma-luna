@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -341,19 +342,6 @@
        y2="11.315951"
        gradientTransform="matrix(1.8777394,0,0,1.8777394,18.319299,17.751592)" />
     <filter
-       height="1.1006727"
-       y="-0.050336347"
-       width="1.0917418"
-       x="-0.045870915"
-       id="filter3656"
-       style="color-interpolation-filters:sRGB"
-       inkscape:collect="always">
-      <feGaussianBlur
-         id="feGaussianBlur3658"
-         stdDeviation="4.5833212"
-         inkscape:collect="always" />
-    </filter>
-    <filter
        inkscape:collect="always"
        style="color-interpolation-filters:sRGB"
        id="filter1922"
@@ -425,15 +413,6 @@
      id="layer1"
      inkscape:groupmode="layer"
      inkscape:label="Layer 1">
-    <g
-       id="g3611"
-       transform="matrix(1.0000011,0,0,1,13.311845,18.073425)"
-       style="fill:#212121;fill-opacity:1;filter:url(#filter3656)">
-      <path
-         id="path3613"
-         style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#212121;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
-         d="M 22.865234,8.4492188 A 2.6652665,2.6652665 0 0 0 20.201172,11.113281 V 43.09375 88.400391 H 6.9199219 A 2.6652665,2.6652665 0 0 0 4.2558594,91.064453 V 207.57812 a 2.6652665,2.6652665 0 0 0 2.6425781,2.66407 l 13.3027345,0.10937 v 13.2168 a 2.6652665,2.6652665 0 0 0 2.642578,2.66406 l 90.60937,0.7461 a 2.6652665,2.6652665 0 0 0 2.68555,-2.66407 v -15.99218 h 125.25586 a 2.6652665,2.6652665 0 0 0 2.66406,-2.66407 V 43.09375 11.113281 a 2.6652665,2.6652665 0 0 0 -2.66406,-2.6640622 z" />
-    </g>
     <g
        id="g3417"
        transform="matrix(5.33,0,0,5.33,-62.458402,6.532644)">

@@ -46,8 +46,8 @@ option), and `<scratch>` a temporary directory outside the repository.
 
    `part()` also takes `rot`, `flip`, `drop` and `colours`; `silver()` and
    `recolour()` make variants. Always make a 16 px version of a composite icon.
-   If a copied master brings its own shadow, add the shadow's id to
-   `BAKED_SHADOWS` in `icon_parts.py`.
+   The masters' built-in drop shadows were removed; if a copy still brings one,
+   leave it out with `drop`, and tell the user which master has it.
    An object that lies on another one gets an internal shadow (guide 5, rule 8):
    put `cast_shadow(obj, 48, clip)` (or `16`) in the list right before the object.
 4. **Check.** `B check <scratch>/svg` until there are no errors, then

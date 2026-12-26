@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -152,19 +153,6 @@
        xlink:href="#linearGradient1122"
        inkscape:collect="always" />
     <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter1078"
-       x="-0.04781617"
-       width="1.0956323"
-       y="-0.048185248"
-       height="1.0963705">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.8015404"
-         id="feGaussianBlur1080" />
-    </filter>
-    <filter
        height="1.096"
        y="-0.048000001"
        width="1.096"
@@ -242,10 +230,6 @@
        style="opacity:1"
        transform="translate(12.567709)"
        id="g1400" />
-    <path
-       id="path984"
-       style="fill:#212121;fill-opacity:1;stroke:none;stroke-width:5.43218px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;filter:url(#filter1078)"
-       d="m 179.73358,4 c -43.506,6e-7 -78.83221,35.326217 -78.83221,78.832206 1e-5,10.817374 2.18774,21.128054 6.13836,30.516934 -0.47037,7.20079 -0.60399,20.39921 0.15946,26.52075 -4.16299,-0.37463 -9.029033,-0.5685 -12.976037,0.88378 l -3.321819,-3.59848 -73.333625,73.33363 1.950055,1.95005 c -1.487014,5.11125 -3.200757,18.47739 3.481282,25.21047 7.442001,7.49885 19.043122,5.90461 25.262349,3.53316 l 1.900104,1.90011 73.333631,-70.61892 -1.6004,-1.73296 c 1.59431,-3.57364 1.6004,-10.01466 1.6004,-14.56298 9.25473,1.85236 20.27821,1.36067 29.51789,0.83574 8.34697,3.01192 17.3412,4.66284 26.72056,4.66284 42.58903,0 77.25178,-33.87778 78.69772,-76.117494 h 0.13641 v -2.71663 -2.714709 H 258.4313 C 256.98602,37.87718 222.32305,4.0000006 179.73358,4 Z" />
     <g
        id="g1329"
        transform="matrix(5.432179,0,0,5.432179,-58.30505,-5.3659591)">

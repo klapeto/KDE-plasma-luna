@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -54,17 +55,6 @@
          offset="1"
          id="stop935" />
     </linearGradient>
-    <filter
-       id="filter11982"
-       x="-0.12663656"
-       y="-0.11933996"
-       width="1.2532731"
-       height="1.2386799"
-       color-interpolation-filters="sRGB">
-      <feGaussianBlur
-         stdDeviation="12.085386"
-         id="feGaussianBlur938" />
-    </filter>
     <linearGradient
        y2="83.838333"
        x2="102.62605"
@@ -409,19 +399,6 @@
        id="linearGradient1371"
        xlink:href="#linearGradient1343"
        inkscape:collect="always" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter991"
-       x="-0.048235642"
-       y="-0.047766653"
-       width="1.0964713"
-       height="1.0955333">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.7736719"
-         id="feGaussianBlur993" />
-    </filter>
   </defs>
   <sodipodi:namedview
      showguides="false"
@@ -487,10 +464,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       id="path6650"
-       style="fill:#0d1a33;fill-opacity:1;stroke:none;stroke-width:5.32996;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal;filter:url(#filter991)"
-       d="M 71.200521,4 A 2.6660817,2.6660817 0 0 0 68.534506,6.6660156 V 81.794922 L 61.704428,73.916016 A 3.0003,3.0003 0 0 0 58.388021,73.070312 3.0003,3.0003 0 0 0 56.43685,75.880859 V 102.0332 H 20.567709 a 3.0003,3.0003 0 0 0 -3,3 v 32.39063 a 3.0003,3.0003 0 0 0 3,3 H 56.43685 v 26.47656 a 3.0003,3.0003 0 0 0 5.304687,1.92188 l 6.792969,-8.14649 v 19.05078 61.45703 a 2.6660817,2.6660817 0 0 0 2.666015,2.66602 H 252.41927 a 2.6660817,2.6660817 0 0 0 2.66602,-2.66602 V 46.640625 a 2.6660817,2.6660817 0 0 0 -0.78125,-1.884766 L 214.32943,4.78125 A 2.6660817,2.6660817 0 0 0 212.44466,4 h -2.66406 z" />
     <g
        id="g6648">
       <g

@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -492,19 +493,6 @@
          offset="1"
          style="stop-color:#99cbfe;stop-opacity:1" />
     </linearGradient>
-    <filter
-       height="1.0966499"
-       y="-0.04832495"
-       width="1.0953588"
-       x="-0.047679391"
-       id="filter2996"
-       style="color-interpolation-filters:sRGB"
-       inkscape:collect="always">
-      <feGaussianBlur
-         id="feGaussianBlur2998"
-         stdDeviation="4.8527484"
-         inkscape:collect="always" />
-    </filter>
   </defs>
   <sodipodi:namedview
      showguides="true"
@@ -569,10 +557,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       d="M 81.581381,4.0000009 A 2.2301529,2.2301529 0 0 0 79.350912,6.2304697 V 154.01953 H 56.96224 17.567709 v 2.5 88.48633 H 56.96224 v -5.73242 h 22.929688 v -28.63282 c 2.193971,0.0267 5.46198,0.0902 9.908203,0.32422 6.733672,0.35441 14.661269,1.16248 18.328129,2.38477 1.79389,0.59796 5.63495,2.3954 10.43554,4.63867 0.3447,0.16107 0.78321,0.35583 1.13868,0.52149 0.36108,0.16591 0.69766,0.32206 1.07812,0.49414 4.37611,2.03129 9.33798,4.293 14.79688,6.47656 12.6921,5.07684 27.24434,9.58225 39.57421,8.04101 9.59377,-1.19921 23.27329,-6.3133 37.66407,-13.63671 14.39078,-7.32342 29.37736,-16.86706 41.06054,-27.08985 4.56571,-3.99499 7.11271,-7.87341 7.79883,-11.63281 0.68613,-3.7594 -0.86476,-7.32868 -3.67383,-9.37695 -5.26217,-3.83701 -13.94709,-3.42681 -22.60156,1.6875 V 39.66797 a 2.2301529,2.2301529 0 0 0 -0.6543,-1.576172 L 201.30794,4.6523447 a 2.2301529,2.2301529 0 0 0 -1.57812,-0.6523438 z"
-       style="fill:#212121;fill-opacity:1;stroke:none;stroke-width:4.45846;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal;filter:url(#filter2996)"
-       id="path2700" />
     <g
        transform="matrix(0.83649062,0,0,0.83649062,37.07135,-1.5046713e-7)"
        id="g2698">

@@ -17,6 +17,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -131,19 +132,6 @@
          stop-color="#ffffff"
          id="stop1041" />
     </linearGradient>
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter1639"
-       x="-0.044323761"
-       y="-0.052341211"
-       width="1.0886475"
-       height="1.1046824">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.5247221"
-         id="feGaussianBlur1641" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:snap-global="true"
@@ -204,10 +192,6 @@
      id="layer1"
      inkscape:groupmode="layer"
      inkscape:label="Layer 1">
-    <path
-       id="path1394"
-       style="fill:#212121;fill-opacity:1;stroke-width:4.14943;filter:url(#filter1639)"
-       d="M 204.57748,28.277664 21.380209,43.217117 a 4.14985,4.14985 0 0 0 -3.8125,4.134765 V 222.45735 a 4.14985,4.14985 0 0 0 2.677734,3.88086 l 24.066407,9.12891 a 4.14985,4.14985 0 0 0 2.515625,0.13476 L 226.29037,188.9222 a 4.14985,4.14985 0 0 0 3.10546,-4.01758 v -7.46875 a 4.14985,4.14985 0 0 0 -3.45507,-4.08985 l -17.28125,-2.9375 0.13867,-47.3789 c 0.46065,-0.0686 0.92188,-0.13818 1.39453,-0.22071 a 4.1497851,4.1497851 0 0 0 1.22656,-0.41992 L 257.6849,97.908523 a 4.1497851,4.1497851 0 0 0 1.71875,-1.710937 c 1.77249,-3.313794 2.89163,-6.456881 3.125,-9.583985 0.23336,-3.127103 -0.57157,-6.28878 -2.42774,-8.763672 a 4.1497851,4.1497851 0 0 0 -0.13086,-0.166015 c -3.80778,-4.569336 -9.95865,-6.41727 -17.17773,-6.263672 a 4.1497851,4.1497851 0 0 0 -1.81641,0.46289 L 208.89974,88.46907 209.0638,32.426101 a 4.14985,4.14985 0 0 0 -4.48632,-4.148437 z" />
     <g
        style="opacity:1"
        transform="translate(12.567709)"

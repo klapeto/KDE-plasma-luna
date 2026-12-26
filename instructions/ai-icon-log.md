@@ -38,6 +38,61 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-26 — built-in drop shadows removed from 210 human-made SVGs — modify, re-render
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Icons I created in the past have already shadows, when with the new way we generate the shadows on render. Find them and remove the shadows".
+- **How they were found:** every blurred object in the human-made SVGs was hidden once and the pictures compared. Black or near-black blurred objects that darken the area outside the artwork are drop shadows. Coloured glows and highlights (clouds, `network/vpn`, Audacity logo) were left alone.
+- **SVG:** the shadow objects and their unused filters were deleted. Where a shadow also falls on another object of the icon (marked *), it was clipped to the objects below it, so the internal shadow stays (guide 5, rule 8). No other shape was changed; each got the AI marker. Under `icons-svg/`:
+  - `(top level)`: accessibility, application-engineering, bucket, script.16, social-tracker, speedometer, tracker*, wizard
+  - `actions`: auto-reload*, clean, context-menu, copy.32, copy, cut.16, cut, delete, dropdown, error*, magic, rename*, shared, shuffle, statistics, tool-animator, view-hidden*, view-visible, whats-this*
+  - `actions/clock`: clean-history*, delete-history*
+  - `actions/code`: Constructor*, abstract, anonymous-type, anonymousMethod, base, cherry-pick, completion*, delegate, enum-member, extension-method*, keyword, project, run, scroll-from-source*, scroll-to-source*, solution*, xmlNode
+  - `actions/comment`: delete-comment*, edit-comment*
+  - `actions/database`: database-index*, database-key-change*
+  - `actions/devices`: hard-disk-disconnected*, network-mount-new*
+  - `actions/draw`: copy-cordinates*, draw-brush, edit-image, object-rotate-left, object-rotate-right
+  - `actions/favourites`: favourites-import*
+  - `actions/file`: chunks, diff.16, diff, document-close, document-decrypt, document-edit, document-encrypted, document-import.16, document-recent, document-share, export-document.16, list-new*, move, navigation, report
+  - `actions/folder`: folder-properties, import, open-network-folder
+  - `actions/graphs`: graph-line.16, graph-line, labplot-xy-plot-two-axes.16, labplot-xy-plot-two-axes
+  - `actions/key`: key-change*
+  - `actions/localization`: change-language, set-language
+  - `actions/mail`: search-Mail
+  - `actions/network`: connect, disconnect*, download-later, download-success*, edit-link*, link*
+  - `actions/player`: media-default-album, media-default-track
+  - `actions/save`: save-all, save-as*
+  - `actions/script`: new-script*
+  - `actions/selection`: select-all.16, select-all, select-invert.16, select-invert, select-none.16*, select-none*
+  - `actions/sort`: queue, sort-2, sort-ascending, sort-descending, sort
+  - `actions/tab`: detach-tab*, duplicate-tab*, new-tab*
+  - `actions/tag`: tag-blocked*, tag-delete*, tag-edit*, tag-new*
+  - `actions/text`: add-multicaret*, add-to-dictionary*
+  - `actions/user`: search-user, user-group-new*, user-prompt
+  - `actions/zoom`: zoom-in, zoom-out
+  - `apps`: backup*, dialer, internet-explorer, process-system, shop, updates*, utilities, xorg
+  - `categories`: education-, education-language, education-mathematics, localisation, printers-hardware
+  - `devices`: bluetooth, game-controller-blocked*, keyboard-battery*, keyboard-brightness*, keyboard-num*, monitor-blocked*, mouse-battery*, peripherials, serial, thunderbolt*
+  - `devices/printer`: default-printer
+  - `logos`: MSN_logo, msn
+  - `mime`: cpp-project-file, cs-project-file, database-project, ie-file.16*, ie-file*, resource-file*, text-x-apport.16*, zip-file
+  - `network`: cookie, geo-blocked*, globe-question*, globe-save*, intenet-applications*, network-available*, network-idle, network-limited, network-locked, network-receive, network-transmit, network-unavailable*
+  - `places`: libraryFolder
+  - `preferences`: app-armor, application-theme*, default-applications*, desktop-colour, desktop-edges, desktop-effects, desktop-gestures, desktop-preferences, desktop-search*, desktop-virtual*, dictionary, icons, kerberos, localization, lock-screen, online-accounts*, optical-disk-check, personalization, preferences-gtk, preferences, proxy-server, save-session, screensaver, scroll, smart-status*, sound
+  - `status`: laptopdisconnected, laptoptrusted, plasma-vault-error*, plasma-vault*, security-high*, security-low*, security-medium*, smartphoneconnected, smartphonedisconnected, smartphonetrusted, tabletconnected, tabletdisconnected, tablettrusted, tvconnected, tvdisconnected, tvtrusted, virtual-keyboard-off*
+- **AI-made SVGs:** the same shadow had been copied with the eye into `status/user/user-not-tracked`, `actions/layers/layer-visible-on(.16)` and `layer-visible-off(.16)`; removed there too.
+- **PNGs:** 662 files of 79 icons replaced, all rendered by this agent earlier from masters with a built-in shadow, so they had two. Rendered by `render-icon.sh`. Icon (master):
+  - shadow navy, sizes 16,22,24,32,48,64,96,128,512: actions/copy-coordinates (actions/draw/copy-cordinates); actions/dashboard-show (preferences/preferences); actions/database-change-key (actions/database/database-key-change); actions/database-index (actions/database/database-index); actions/delete-comment (actions/comment/delete-comment); actions/document-close (actions/file/document-close); actions/document-decrypt (actions/file/document-decrypt); actions/document-edit (actions/file/document-edit); actions/document-encrypted (actions/file/document-encrypted); actions/document-open-recent (actions/file/document-recent); actions/document-open-remote (actions/folder/open-network-folder); actions/document-print-direct (devices/printer/default-printer); actions/document-save-all (actions/save/save-all); actions/document-save-as (actions/save/save-as); actions/document-share (actions/file/document-share); actions/download-later (actions/network/download-later); actions/draw-brush (actions/draw/draw-brush); actions/edit-clear-all (actions/clean); actions/edit-clear-history (actions/clock/clean-history); actions/edit-comment (actions/comment/edit-comment); actions/edit-find-mail (actions/mail/search-Mail); actions/edit-find-user (actions/user/search-user); actions/edit-image (actions/draw/edit-image); actions/edit-move (actions/file/move); actions/edit-rename (actions/rename); actions/help-whatsthis (actions/whats-this); actions/kt-queue-manager (actions/sort/queue); actions/language-chooser (preferences/localization); actions/link (actions/network/link); actions/media-default-album (actions/player/media-default-album); actions/media-playlist-shuffle (actions/shuffle); actions/scriptnew (actions/script/new-script); actions/set-language (actions/localization/set-language); actions/speedometer (speedometer); actions/tab-detach (actions/tab/detach-tab); actions/tab-duplicate (actions/tab/duplicate-tab); actions/tab-new (actions/tab/new-tab); actions/tag-delete (actions/tag/tag-delete); actions/tag-edit (actions/tag/tag-edit); actions/tag-new (actions/tag/tag-new); actions/tool-animator (actions/tool-animator); actions/tools-report-bug (actions/file/report); actions/view-process-system (apps/process-system); actions/view-sort (actions/sort/sort); actions/view-sort-ascending (actions/sort/sort-ascending); actions/view-sort-descending (actions/sort/sort-descending); actions/zoom-in (actions/zoom/zoom-in); actions/zoom-out (actions/zoom/zoom-out); categories/applications-education (categories/education-); categories/applications-education-language (categories/education-language); categories/applications-education-mathematics (categories/education-mathematics); categories/applications-engineering (application-engineering); emblems/emblem-shared (actions/shared)
+  - shadow navy, sizes 16,22,24,32,48,64,96,128,256,512: actions/document-export (actions/file/export-document); actions/view-visible (actions/view-visible); actions/view-hidden (status/user/user-not-tracked); actions/layer-visible-on (actions/layers/layer-visible-on); actions/layer-visible-off (actions/layers/layer-visible-off)
+  - shadow navy, sizes 22,24,64,96,128,512: actions/document-import (actions/file/document-import); actions/edit-cut (actions/cut); actions/labplot-xy-plot-two-axes (actions/graphs/labplot-xy-plot-two-axes); actions/office-chart-line (actions/graphs/graph-line); categories/applications-multimedia (preferences/sound); categories/applications-utilities (apps/utilities); preferences/preferences-desktop-accessibility (accessibility); preferences/preferences-desktop-color (preferences/desktop-colour); preferences/preferences-desktop-default-applications (preferences/default-applications); preferences/preferences-desktop-peripherals (devices/peripherials)
+  - shadow black, none at 16 to 32, sizes 22,24,64,96,128,512: actions/edit-select-all (actions/selection/select-all); actions/edit-select-invert (actions/selection/select-invert); actions/edit-select-none (actions/selection/select-none)
+  - shadow black, sizes 22,24,64,96,128,512: actions/object-rotate-left (actions/draw/object-rotate-left); actions/object-rotate-right (actions/draw/object-rotate-right); categories/applications-graphics (preferences/personalization); categories/applications-internet (network/intenet-applications); preferences/preferences-desktop-filetype-association (actions/folder/folder-properties)
+  - shadow black, sizes 16,22,24,32,48,64,96,128,512: actions/project-open (actions/code/project); actions/user-group-new (actions/user/user-group-new); categories/applications-science (wizard)
+- **Not replaced:** the maintainer's own PNGs, which have one shadow. Those of section P icons (mostly 256) keep the older, greyer one.
+- **Helper:** `BAKED_SHADOWS` in `instructions/icon_parts.py` now lists only the internal shadows that are still in the masters.
+- **Verification:** before/after pictures of all 210 SVGs viewed. `check-icon.py` errors on them went from 184 to 91; the rest are older traits (missing viewBox, artwork slightly under or over the usual size). `check-icon.py --png` on the 79 re-rendered icons: 0 errors. No broken links.
+- **Open issues:** without its shadow the artwork of 48 SVGs is slightly shorter than the content box. Manual review by the maintainer.
+
 ### 2026-12-26 — wrong-size PNGs replaced (section P of missing-icons.md, part 2) — re-render, alias
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

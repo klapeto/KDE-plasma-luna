@@ -18,6 +18,7 @@
    id="svg8"
    inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)"
    sodipodi:docname="document-close.svg">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -385,19 +386,6 @@
          stop-color="#ab2200"
          id="stop14" />
     </radialGradient>
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter5827"
-       x="-0.050824036"
-       width="1.1016481"
-       y="-0.045473279"
-       height="1.0909466">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.4531832"
-         id="feGaussianBlur5829" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:guide-bbox="true"
@@ -459,11 +447,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       style="fill:#212121;fill-opacity:1;stroke:none;stroke-width:5.21902752;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal;filter:url(#filter5827)"
-       d="M 49.601037,3.8517925 A 2.6105935,2.6105935 0 0 0 46.989709,6.4631206 V 236.09984 a 2.6105935,2.6105935 0 0 0 2.611328,2.61133 h 82.767573 c 0.0392,0.0142 0.0757,0.0311 0.11524,0.0449 l 9.86328,-0.0215 c 0.67391,0.0871 1.35641,0.14843 2.05469,0.14843 h 98.03124 c 3.98348,0 7.64699,-1.44581 10.38282,-4.18164 2.88447,-2.88447 4.46093,-6.62677 4.46094,-10.66211 V 126.008 c 0,-4.13743 -1.41831,-7.90072 -4.18165,-10.66406 -2.88447,-2.88447 -6.62677,-4.46094 -10.66211,-4.46094 H 229.65767 V 50.824449 45.605699 A 2.6105935,2.6105935 0 0 0 228.894,43.759996 L 189.75142,4.6174175 a 2.6105935,2.6105935 0 0 0 -1.8457,-0.765625 z"
-       id="path5628"
-       inkscape:connector-curvature="0" />
     <g
        id="g5626">
       <g

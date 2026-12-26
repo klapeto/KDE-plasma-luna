@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -379,19 +380,6 @@
          stdDeviation="2.56"
          id="feGaussianBlur990" />
     </filter>
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter2234"
-       x="-0.054857182"
-       y="-0.042666641"
-       width="1.1097144"
-       height="1.0853333">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="3.8232618"
-         id="feGaussianBlur2236" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:bbox-paths="false"
@@ -452,10 +440,6 @@
      id="layer1"
      inkscape:groupmode="layer"
      inkscape:label="Layer 1">
-    <path
-       id="path1132"
-       style="fill:#212121;fill-opacity:1;stroke:none;stroke-width:4.77903;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal;filter:url(#filter2234)"
-       d="m 59.956381,33.189 a 2.390504,2.390504 0 0 0 -2.388672,2.390625 V 245.85697 a 2.390504,2.390504 0 0 0 2.388672,2.39063 H 222.44466 a 2.390504,2.390504 0 0 0 2.39063,-2.39063 V 71.423375 a 2.390504,2.390504 0 0 0 -0.70117,-1.691406 L 188.29232,33.890172 A 2.390504,2.390504 0 0 0 186.60091,33.189 Z" />
     <g
        id="g1050"
        transform="matrix(0.89663541,0,0,0.89663541,12.606724,29.19)">
@@ -562,10 +546,10 @@
     <g
        id="g1001"
        transform="translate(-6.7754766)">
-      <path
+      <clipPath id="shadow-clip1"><use xlink:href="#rect1498-0" transform="matrix(18.06249 0 0 18.06249 -196.3344 29.19075)"/><use xlink:href="#path1548-1" transform="matrix(18.06249 0 0 18.06249 -196.3344 29.19075)"/><use xlink:href="#path1605-0" transform="matrix(18.06249 0 0 18.06249 -196.3344 29.19075)"/><use xlink:href="#path1593-1" transform="matrix(18.06249 0 0 18.06249 -196.3344 29.19075)"/><use xlink:href="#path1657-4" transform="matrix(18.06249 0 0 18.06249 -196.3344 29.19075)"/><use xlink:href="#rect928" transform="matrix(18.06249 0 0 18.06249 -196.3344 29.19075)"/><use xlink:href="#path979-5-3" transform="matrix(0.8966354 0 0 0.8966354 19.3822 29.19)"/><use xlink:href="#path979-5-3-9" transform="matrix(0.8966354 0 0 0.8966354 19.3822 29.19)"/><use xlink:href="#path979-5-3-9-0" transform="matrix(0.8966354 0 0 0.8966354 19.3822 29.19)"/></clipPath><g clip-path="url(#shadow-clip1)"><path
          d="m 205.28471,6.666 c -5.06514,0 -9.14258,4.077436 -9.14258,9.142578 V 44.806625 A 27.42857,27.42857 0 0 0 193.46439,45.916 l -18.3496,-18.34961 c -3.58161,-3.581602 -9.3481,-3.581596 -12.92969,0 -3.5816,3.581597 -3.5816,9.348086 0,12.929688 l 18.34961,18.349609 a 27.42857,27.42857 0 0 0 -1.10742,2.677735 h -28.99805 c -5.06514,0 -9.14453,4.077436 -9.14453,9.142578 0,5.065143 4.07939,9.142578 9.14453,9.142578 h 28.99609 a 27.42857,27.42857 0 0 0 1.10938,2.677734 L 162.1851,100.83592 c -3.5816,3.58159 -3.5816,9.34809 0,12.92968 3.5816,3.58161 9.34809,3.5816 12.92969,0 l 18.3496,-18.3496 a 27.42857,27.42857 0 0 0 2.67774,1.109375 v 28.998045 c 0,5.06514 4.07744,9.14258 9.14258,9.14258 5.06514,0 9.14453,-4.07744 9.14453,-9.14258 V 96.525375 A 27.42857,27.42857 0 0 0 217.10502,95.416 l 18.34961,18.3496 c 3.58159,3.5816 9.35004,3.5816 12.93164,0 3.5816,-3.58159 3.58159,-9.34809 0,-12.92968 L 230.03471,82.484359 a 27.42857,27.42857 0 0 0 1.10937,-2.675781 h 28.99805 c 5.06514,0 9.14258,-4.077435 9.14258,-9.142578 0,-5.065142 -4.07744,-9.142578 -9.14258,-9.142578 h -28.9961 a 27.42857,27.42857 0 0 0 -1.10937,-2.677735 l 18.34961,-18.349609 c 3.58159,-3.581595 3.5816,-9.348086 0,-12.929688 -3.5816,-3.581595 -9.35005,-3.581595 -12.93164,0 L 217.10502,45.916 a 27.42857,27.42857 0 0 0 -2.67578,-1.109375 V 15.808578 c 0,-5.065142 -4.07939,-9.142578 -9.14453,-9.142578 z"
          style="fill:#212121;fill-opacity:1;stroke:none;stroke-width:5.27863;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;filter:url(#filter988)"
-         id="rect956" />
+         id="rect956" /></g>
       <g
          transform="matrix(23.03712,0,0,23.03712,215.52348,-58.286566)"
          id="g4993">

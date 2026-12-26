@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -209,19 +210,6 @@
        y1="6.4752192"
        x2="-17.701683"
        y2="2.6076741" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter1192"
-       x="-0.055310528"
-       width="1.1106211"
-       y="-0.042396369"
-       height="1.0847927">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.398951"
-         id="feGaussianBlur1194" />
-    </filter>
   </defs>
   <sodipodi:namedview
      showguides="false"
@@ -280,10 +268,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       id="path1133"
-       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#212121;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;filter:url(#filter1192);color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000"
-       d="M 164.6208,4.0136543 C 152.23291,3.8573236 140.13925,6.329982 130.55245,10.789045 a 2.1848784,2.1848784 0 0 0 1.21874,4.146484 c 21.14348,-2.912277 35.09561,2.568006 43.98633,11.640625 8.10007,8.265786 11.88616,19.729792 12.51172,30.931641 l -7.9375,1.09375 h -19.25 a 2.1848784,2.1848784 0 0 0 -2.04883,2.9375 l -26.93359,3.714843 -12.33594,-16.447265 a 2.1848484,2.1848484 0 0 0 -1.71093,-0.873047 2.1848484,2.1848484 0 0 0 -0.25586,0.0098 l -43.691416,4.369141 a 2.1848484,2.1848484 0 0 0 -1.693359,1.113281 L 61.48994,73.087908 a 2.1848484,2.1848484 0 0 0 -0.273437,1.173828 L 67.77119,200.97073 a 2.1848484,2.1848484 0 0 0 2.710937,2.00586 l 53.726563,-13.43165 v 21.26172 l -5.11523,-0.008 v 5.11328 H 78.587596 c -4.111757,0 -7.5,3.38825 -7.5,7.5 v 17 c 0,4.11176 3.388243,7.5 7.5,7.5 h 40.505864 v 0.11328 2.5 2.5 h 5 37.22461 v -5.11328 h 41.25 c 4.11176,0 7.5,-3.38824 7.5,-7.5 v -17 c 0,-4.11175 -3.38824,-7.5 -7.5,-7.5 h -41.25 v -0.10937 h -0.004 l 0.008,-4.93555 -2.5,-0.004 -2.61329,-0.004 v -29.31446 l 45.35157,-11.33789 a 2.1848484,2.1848484 0 0 0 0.98633,-0.54687 2.1848484,2.1848484 0 0 0 0.62109,-0.7793 l 37.13867,-78.646488 a 2.1848484,2.1848484 0 0 0 -0.0215,-1.910156 l -4.36914,-8.738281 a 2.1848484,2.1848484 0 0 0 -1.31055,-1.111329 l 16.8125,-16.111328 A 2.1848784,2.1848784 0 0 0 249.90603,58.6012 H 226.5544 C 225.71193,31.547478 209.9703,15.474629 190.54268,8.5117012 183.05518,5.8281545 175.04837,4.4062901 167.10127,4.0800605 c -0.82782,-0.033982 -1.65461,-0.055984 -2.48047,-0.066406 z" />
     <g
        id="g1265"
        transform="translate(0,-1.0333347)">

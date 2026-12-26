@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -152,19 +153,6 @@
          offset="1"
          id="stop876-4" />
     </linearGradient>
-    <filter
-       height="1.0960568"
-       y="-0.048028387"
-       width="1.0959433"
-       x="-0.047971647"
-       id="filter2253"
-       style="color-interpolation-filters:sRGB"
-       inkscape:collect="always">
-      <feGaussianBlur
-         id="feGaussianBlur2255"
-         stdDeviation="4.5972838"
-         inkscape:collect="always" />
-    </filter>
   </defs>
   <sodipodi:namedview
      showguides="false"
@@ -232,10 +220,6 @@
     <g
        transform="translate(4.8323477,-2.038279)"
        id="g2269">
-      <path
-         id="path2238"
-         style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#212121;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:12.8026;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;filter:url(#filter2253);color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
-         d="m 149.01923,15.174971 a 6.4020479,6.4020479 0 0 0 -1.63438,0.242768 l -77.517592,22.028817 2.456356,1.754813 A 6.4020479,6.4020479 0 0 0 65.837689,38.63937 l 0.665224,-0.227475 a 6.4020479,6.4020479 0 0 0 -3.431251,2.779408 6.4020479,6.4020479 0 0 0 -0.04206,0.07264 6.4020479,6.4020479 0 0 0 -0.810501,2.683831 l 0.04015,-0.554353 a 6.4020479,6.4020479 0 0 0 2.410477,6.155224 l -2.725887,-2.043459 -4.599214,59.778304 a 6.4020479,6.4020479 0 0 0 2.680007,5.71175 l 84.907686,60.19502 a 6.4020479,6.4020479 0 0 0 6.40946,0.57921 l 45.5238,-21.24317 c 5.38797,4.16175 9.48619,7.85275 12.47293,11.22085 6.1124,6.89288 7.83739,12.06404 7.83739,18.84607 0,5.5254 -2.63386,8.62116 -8.68422,11.5917 -6.05037,2.97055 -15.28986,4.85996 -25.74488,5.93731 -20.91003,2.15469 -46.45812,1.27631 -64.29915,3.82503 -27.08008,3.86859 -57.295058,20.20374 -68.051543,40.95518 l 9.324589,-0.13954 c 0,0 0.002,-0.002 0.002,-0.002 l 21.730613,-0.0459 c -0.02238,0.0248 -0.04847,0.0537 -0.07073,0.0784 l 14.13981,-0.0784 c -0.0097,0.0135 -0.02092,0.0247 -0.03058,0.0383 l 12.966121,-0.0153 c 3.07433,-3.07434 13.07115,-5.31372 25.52506,-6.87588 12.45391,-1.56214 26.93746,-1.95363 39.02641,-1.95363 20.25882,0 40.42315,-4.98977 55.91886,-14.02893 15.4957,-9.03915 26.6395,-22.63163 26.6395,-39.28639 0,-16.50869 -9.87812,-31.23937 -20.55882,-42.65263 -2.24241,-2.39621 -4.52367,-4.63741 -6.78221,-6.72869 l 4.77507,-57.320047 a 6.4020479,6.4020479 0 0 0 -2.72784,-5.792017 L 152.78501,16.318084 a 6.4020479,6.4020479 0 0 0 -3.55551,-1.143113 6.4020479,6.4020479 0 0 0 -0.21027,0 z M 81.883325,136.63359 a 2.7601161,2.7601161 0 0 0 -0.418632,0.0383 l -53.602056,9.15254 a 2.7601161,2.7601161 0 0 0 -2.255641,3.18467 l 9.15255,53.60205 a 2.7601161,2.7601161 0 0 0 4.971968,1.12974 l 11.73889,-16.57323 29.124529,20.62956 a 2.7601161,2.7601161 0 0 0 3.847971,-0.65758 l 17.779426,-25.1007 a 2.7601161,2.7601161 0 0 0 -0.65758,-3.84796 L 72.440218,157.56137 84.18102,140.98815 a 2.7601161,2.7601161 0 0 0 -2.297695,-4.35453 z" />
       <g
          id="g2038"
          transform="matrix(1.1039352,0,0,1.1039352,-22.805825,-18.404809)">

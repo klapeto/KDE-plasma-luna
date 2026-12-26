@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -331,19 +332,6 @@
        id="linearGradient1004-9"
        xlink:href="#linearGradient1002"
        inkscape:collect="always" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter2412"
-       x="-0.051223034"
-       y="-0.045158553"
-       width="1.1024461"
-       height="1.0903171">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.535665"
-         id="feGaussianBlur2414" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:snap-global="true"
@@ -403,10 +391,6 @@
      id="layer1"
      inkscape:groupmode="layer"
      inkscape:label="Layer 1">
-    <path
-       id="path2089"
-       style="fill:#212121;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.28878;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;filter:url(#filter2412)"
-       d="m 167.3058,4 c -22.83258,0 -43.4935,2.8983294 -58.67187,7.644531 -7.5892,2.373101 -13.813331,5.196655 -18.324221,8.511719 -4.510886,3.315064 -7.509766,7.347617 -7.509766,11.992188 V 106.47461 H 41.975724 a 2.6652638,2.6652638 0 0 0 -2.666015,2.66406 v 116.51172 a 2.6652638,2.6652638 0 0 0 2.644531,2.66406 l 13.304687,0.10938 v 13.21484 a 2.6652638,2.6652638 0 0 0 2.644532,2.66406 l 90.611331,0.75 a 2.6652638,2.6652638 0 0 0 2.68554,-2.66601 V 233.5 c 5.21365,0.32325 10.59213,0.5 16.10547,0.5 22.83258,0 43.50046,-2.89767 58.6836,-7.68555 7.59157,-2.39394 13.82112,-5.25066 18.33398,-8.61523 3.56883,-2.66075 5.70553,-5.89596 6.64258,-9.41016 a 2.6443905,2.6443905 0 0 0 0.80664,-1.90039 v -0.6914 c 9.4e-4,-0.0587 0.0508,-0.1071 0.0508,-0.16602 a 2.6443905,2.6443905 0 0 0 -0.0508,-0.49609 l 0.041,-172.835941 c 0.003,-4.652669 -2.99964,-8.700749 -7.50975,-12.023438 C 239.79373,16.85309 233.57844,14.030539 225.9894,11.654297 210.81129,6.9018109 190.13838,4 167.3058,4 Z" />
     <g
        id="g2087"
        transform="translate(1.2675365)">

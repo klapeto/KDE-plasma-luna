@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -194,19 +195,6 @@
          stdDeviation="4.7366512"
          id="feGaussianBlur1167" />
     </filter>
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter1274"
-       x="-0.048492535"
-       width="1.0969851"
-       y="-0.047517371"
-       height="1.0950347">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.6974058"
-         id="feGaussianBlur1276" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:guide-bbox="true"
@@ -275,15 +263,6 @@
     <g
        transform="translate(-5.000461,-1.5225598)"
        id="g1295">
-      <g
-         style="opacity:1;filter:url(#filter1274)"
-         transform="translate(17.56817,3.9995929)"
-         id="g1267">
-        <path
-           d="m 156.0918,6.8125 a 2.6789578,2.6789578 0 0 0 -0.26563,0.029297 c 0,0 -0.002,0 -0.002,0 -0.27604,0.021362 -0.55102,0.042486 -0.83399,0.089844 L 25.693359,28.572266 c -4.116214,0.688906 -7.140067,3.310165 -8.996093,6.1875 -1.856026,2.877335 -2.730827,5.995165 -2.613282,8.736328 l 8.25,192.400386 c 0.151515,3.53325 2.525696,6.08097 4.939454,7.16993 2.413755,1.08896 4.776235,1.28096 6.914062,0.56836 L 165.19141,199.9668 c 4.85926,-1.61976 7.47319,-6.57798 7.33789,-11.26953 l -1.25,-43.3711 55.42968,-23.66406 a 2.6789578,2.6789578 0 0 0 0.38868,-0.20313 l 11.20507,-4.57617 c 0.49489,-0.14807 0.98107,-0.32431 1.44922,-0.54297 a 2.6789578,2.6789578 0 0 0 0.002,0 c 6.5114,-3.04221 8.4829,-11.51561 5.33593,-18.691402 -3.00201,-6.845949 -10.07933,-10.842673 -16.38476,-8.554688 -0.001,4.27e-4 -0.003,-4.27e-4 -0.004,0 a 2.6789578,2.6789578 0 0 0 -0.77148,0.1875 l -12.67383,5.175781 a 2.6789578,2.6789578 0 0 0 -0.12305,0.05273 c -0.2905,0.135741 -0.37185,0.193803 -0.40234,0.214843 L 170.36523,113.66406 167.63477,18.912109 C 167.41335,11.233011 161.67752,6.5294909 156.10156,6.8125 a 2.6789578,2.6789578 0 0 0 -0.002,0 c -0.003,1.285e-4 -0.005,-1.303e-4 -0.008,0 z"
-           style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#212121;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5.35738px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
-           id="path1269" />
-      </g>
       <g
          id="g1196">
         <g

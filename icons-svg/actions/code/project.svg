@@ -13,6 +13,7 @@
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <sodipodi:namedview
      id="namedview137"
      pagecolor="#ffffff"
@@ -307,41 +308,7 @@
        gradientTransform="matrix(1.8777,0,0,1.8777,18.319,17.752)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient1643" />
-    <filter
-       id="filter3656"
-       x="-0.045870194"
-       y="-0.050337221"
-       width="1.0917404"
-       height="1.1006744"
-       color-interpolation-filters="sRGB">
-      <feGaussianBlur
-         stdDeviation="4.5833285"
-         id="feGaussianBlur67" />
-    </filter>
-    <filter
-       id="filter1922"
-       x="-0.13188444"
-       y="-0.13244548"
-       width="1.2637686"
-       height="1.2648945"
-       color-interpolation-filters="sRGB">
-      <feGaussianBlur
-         stdDeviation="5.5863239"
-         id="feGaussianBlur70" />
-    </filter>
   </defs>
-  <path
-     d="m 23.6367,26.5775 a 2.6653,2.6653 0 0 0 -2.6641,2.6641 v 77.287 H 7.6916 a 2.6653,2.6653 0 0 0 -2.6641,2.6641 v 116.51 a 2.6653,2.6653 0 0 0 2.6426,2.6641 l 13.303,0.10937 v 13.217 a 2.6653,2.6653 0 0 0 2.6426,2.6641 l 90.609,0.7461 a 2.6653,2.6653 0 0 0 2.6856,-2.6641 v -15.992 h 125.26 a 2.6653,2.6653 0 0 0 2.6641,-2.6641 v -194.54 a 2.6653,2.6653 0 0 0 -2.6641,-2.6641 z"
-     color="#000000"
-     color-rendering="auto"
-     dominant-baseline="auto"
-     filter="url(#filter3656)"
-     image-rendering="auto"
-     shape-rendering="auto"
-     solid-color="#000000"
-     stop-color="#000000"
-     style="font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;text-transform:none;text-orientation:mixed;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;isolation:auto;mix-blend-mode:normal;fill:#030303;fill-opacity:1;filter:url(#filter3656)"
-     id="path75" />
   <g
      transform="matrix(5.33,0,0,5.33,-75.026,6.5326)"
      id="g83">

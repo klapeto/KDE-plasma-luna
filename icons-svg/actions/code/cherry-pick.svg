@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -130,19 +131,6 @@
        id="linearGradient1048"
        xlink:href="#linearGradient1046"
        inkscape:collect="always" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter2054"
-       x="-0.046906617"
-       y="-0.049145577"
-       width="1.0938132"
-       height="1.0982912">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.6143196"
-         id="feGaussianBlur2056" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:snap-bbox-edge-midpoints="true"
@@ -206,10 +194,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       id="path1894"
-       style="color:#000000;fill:#212121;fill-opacity:1;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none;filter:url(#filter2054)"
-       d="m 56.405921,15.943 a 2.50025,2.50025 0 0 0 -2.5,2.5 V 79.497688 H 23.452796 a 2.50025,2.50025 0 0 0 -1.873047,4.15625 l 54.138672,61.199222 a 2.50025,2.50025 0 0 0 3.78125,-0.041 L 131.28287,83.610989 a 2.50025,2.50025 0 0 0 -1.9082,-4.113281 H 94.214514 V 18.443 a 2.50025,2.50025 0 0 0 -2.5,-2.5 z m 18.289062,130.85156 c -12.099734,3e-4 -24.198475,4.60882 -33.416015,13.82617 -18.435079,18.43508 -18.437018,48.39891 -0.002,66.83399 18.43508,18.43508 48.400864,18.43508 66.835942,0 6.70478,-6.70478 10.95739,-14.93633 12.78516,-23.58203 h 42.69922 c 1.82759,8.64546 6.08219,16.87725 12.78711,23.58203 18.43508,18.43508 48.40085,18.43508 66.83593,0 18.43508,-18.43508 18.43508,-48.40086 0,-66.83594 -18.43508,-18.43508 -48.3989,-18.43275 -66.83398,0.002 h -0.002 c -6.83727,6.83727 -11.13066,15.26114 -12.89649,24.09375 h -42.47851 c -1.76558,-8.83294 -6.05916,-17.25837 -12.89649,-24.0957 -9.217544,-9.21754 -21.318238,-13.82452 -33.417973,-13.82422 z" />
     <g
        id="g4003"
        transform="matrix(1.1133795,0,0,1.1133795,-16.975622,2.532662)">

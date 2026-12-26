@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -85,19 +86,6 @@
        y1="22.528627"
        x2="-22.726784"
        y2="22.528627" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter1700"
-       x="-0.045290391"
-       width="1.0905808"
-       y="-0.05105446"
-       height="1.1021089">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="3.7741992"
-         id="feGaussianBlur1702" />
-    </filter>
     <linearGradient
        gradientTransform="matrix(0,39.003453,31.625529,0,-53.827995,139.99202)"
        gradientUnits="userSpaceOnUse"
@@ -197,10 +185,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       id="path1673"
-       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#212121;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:6.45161;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;filter:url(#filter1700);color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000"
-       d="m 104.66341,69.660102 c -4.30108,-10e-7 -8.226099,2.05032 -11.152342,4.976562 -2.926243,2.926242 -4.976562,6.851269 -4.976562,11.152344 V 98.693305 H 27.245443 c -5.305493,0 -9.677734,4.370285 -9.677734,9.675775 v 25.80664 9.67774 103.22656 H 217.56771 V 85.789008 c 0,-4.301075 -2.05227,-8.226103 -4.97852,-11.152344 -2.92624,-2.926241 -6.84931,-4.976563 -11.15039,-4.976562 z" />
     <g
        id="g1568-4"
        transform="matrix(6.4516125,0,0,6.4516125,350.84055,52.757226)">
@@ -245,10 +229,10 @@
          style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#576b8c;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000"
          id="rect895-7" />
     </g>
-    <path
+    <clipPath id="shadow-clip1"><use xlink:href="#rect980-9" transform="matrix(6.451613 0 0 6.451613 350.8406 52.75723)"/><use xlink:href="#path1550-5" transform="matrix(6.451613 0 0 6.451613 350.8406 52.75723)"/><use xlink:href="#rect922-0" transform="matrix(6.451613 0 0 6.451613 350.8406 52.75723)"/></clipPath><g clip-path="url(#shadow-clip1)"><path
        d="m 206.73922,4.1970902 a 2.50025,2.50025 0 0 0 -2.52149,2.5 V 35.302559 c -32.78086,0.783462 -50.87959,16.197082 -56.04883,35.740235 -5.30527,20.057434 2.40606,43.771286 18.82422,60.189446 a 2.50025,2.50025 0 0 0 4.1836,-2.41601 c -3.13023,-11.68217 -4.2068,-20.52309 -3.69141,-27.03906 0.51538,-6.515976 2.50395,-10.624325 5.61328,-13.515626 5.86068,-5.449731 17.01258,-6.642715 31.11914,-6.767578 v 33.560544 a 2.50025,2.50025 0 0 0 4.2207,1.8125 l 54.38868,-51.597654 a 2.50025,2.50025 0 0 0 0.0859,-3.542969 L 208.52242,4.9685746 a 2.50025,2.50025 0 0 0 -1.7832,-0.7714844 z"
        style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#212121;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;filter:url(#filter949);color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000"
-       id="path940" />
+       id="path940" /></g>
     <path
        style="fill:url(#linearGradient1618);fill-opacity:1;stroke:#1d701d;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1"
        d="M 163.76197,125.46442 C 151.066,78.082402 170.83273,74.935294 201.71902,74.935294 V 111.05415 L 256.10833,59.45583 201.71902,2.69767 v 30.95899 c -67.40178,0 -69.63327,60.131541 -37.95705,91.80776 z"

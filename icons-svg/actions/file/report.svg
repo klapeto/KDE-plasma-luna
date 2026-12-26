@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -443,19 +444,6 @@
        id="linearGradient3354"
        xlink:href="#linearGradient869"
        inkscape:collect="always" />
-    <filter
-       height="1.0956493"
-       y="-0.047824663"
-       width="1.0963533"
-       x="-0.048176632"
-       id="filter3892"
-       style="color-interpolation-filters:sRGB"
-       inkscape:collect="always">
-      <feGaussianBlur
-         id="feGaussianBlur3894"
-         stdDeviation="4.7794693"
-         inkscape:collect="always" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:bbox-paths="false"
@@ -516,10 +504,6 @@
      id="layer1"
      inkscape:groupmode="layer"
      inkscape:label="Layer 1">
-    <path
-       d="M 20.233725,4.0000002 A 2.6660817,2.6660817 0 0 0 17.567709,6.6660158 V 241.18359 a 2.6660817,2.6660817 0 0 0 2.666016,2.66602 H 201.45248 a 2.6660817,2.6660817 0 0 0 2.66406,-2.66602 v -80.69336 l 34.36914,-31.43359 a 3.0994051,3.0994051 0 0 0 0.35937,-0.39062 l 11.2461,-9.96875 c 0.50542,-0.37036 0.99627,-0.76866 1.45898,-1.22071 6.23225,-6.08855 5.1089,-16.53966 -1.50586,-23.310544 -6.39808,-6.549093 -16.3475,-8.022173 -22.63281,-2.603516 a 3.099875,3.099875 0 0 0 -0.53906,0.382812 l -12.75586,11.310548 -0.0547,0.0508 c -0.12382,0.12096 -0.22572,0.25456 -0.34375,0.37891 l -9.60156,8.78125 V 51.970703 46.640625 a 2.6660817,2.6660817 0 0 0 -0.7793,-1.884766 L 163.36263,4.7812502 a 2.6660817,2.6660817 0 0 0 -1.88672,-0.78125 z"
-       style="fill:#212121;fill-opacity:1;stroke:none;stroke-width:5.32996;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal;filter:url(#filter3892)"
-       id="path3616" />
     <g
        transform="translate(-0.32318842,-4.8290202)"
        id="g3614">

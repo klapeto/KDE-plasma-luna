@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -171,19 +172,6 @@
        x2="-63.467876"
        y2="37.301178"
        gradientTransform="matrix(9.5417438,0,0,9.5417438,802.51784,-192.23869)" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter1261"
-       x="-0.14311974"
-       y="-0.15109652"
-       width="1.2862395"
-       height="1.302193">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="14.320195"
-         id="feGaussianBlur1263" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:bbox-paths="false"
@@ -245,10 +233,6 @@
      id="layer1"
      inkscape:groupmode="layer"
      inkscape:label="Layer 1">
-    <path
-       id="path1214"
-       style="color:#000000;mix-blend-mode:normal;fill:#0d1a33;fill-opacity:1;stroke-width:8.00001;-inkscape-stroke:none;filter:url(#filter1261)"
-       d="m 82.503201,12.139697 a 4.0004048,4.0004048 0 0 0 -1.789062,0.421875 c 0,0 -33.488281,17.285698 -33.488281,62.166017 0,21.216918 15.118951,40.592481 29.478515,59.783211 13.092901,17.4979 25.560127,34.81575 27.804697,51.63672 l -53.867197,0.0703 c -8.543283,0.0112 -15.517536,3.33728 -19.683594,8.63476 -4.166057,5.29749 -5.413185,12.41412 -3.382812,19.21485 4.060746,13.60144 20.476954,25.53125 50.158203,25.53125 h 138.35353 19.08399 a 4.0004048,4.0004048 0 0 0 2.13281,-0.61524 c 0,0 28.56998,-17.65641 28.26172,-48.04687 -0.22405,-22.09056 -15.4134,-42.00912 -29.78711,-61.21875 -14.37371,-19.20963 -27.88477,-37.743207 -27.88477,-54.990241 0,-2.386721 0.10739,-4.672517 0.29297,-6.878906 h 41.26367 c 6.06082,0.05051 10.76746,-4.284277 13.57032,-9.56836 2.80285,-5.284083 4.13944,-11.914255 3.63281,-18.654297 -0.50663,-6.740042 -2.93793,-13.675209 -8.13086,-18.953125 -5.18694,-5.271827 -13.06516,-8.611812 -23.35156,-8.533204 z" />
     <g
        id="g1549"
        style="stroke-width:12;stroke-miterlimit:4;stroke-dasharray:none"

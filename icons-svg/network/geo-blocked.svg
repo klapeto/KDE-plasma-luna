@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -116,19 +117,6 @@
        gradientTransform="matrix(0.65631144,0,0,0.65430257,-49.101672,-7.0885197)"
        gradientUnits="userSpaceOnUse" />
     <filter
-       height="1.0992889"
-       y="-0.049644464"
-       width="1.0985402"
-       x="-0.049270115"
-       id="filter1117"
-       style="color-interpolation-filters:sRGB"
-       inkscape:collect="always">
-      <feGaussianBlur
-         id="feGaussianBlur1119"
-         stdDeviation="4.9364444"
-         inkscape:collect="always" />
-    </filter>
-    <filter
        height="1.0953369"
        y="-0.04766843"
        width="1.0966724"
@@ -208,11 +196,6 @@
     <g
        transform="matrix(0.97194969,0,0,0.97194969,0.1604546,-0.22012391)"
        id="g1127">
-      <path
-         sodipodi:nodetypes="scscscscs"
-         d="m 147.78599,11.998167 c -34.17918,0 -63.402672,12.008518 -87.651432,36.026329 -24.01781,24.017811 -36.02633,53.116694 -36.02633,87.295884 0,33.94825 5.468001,55.04898 29.485811,79.29773 24.24876,24.01782 53.472251,36.02633 87.651431,36.02633 33.94828,0 63.04717,-12.00851 87.29592,-36.02633 24.01782,-24.24875 36.02632,-53.34765 36.02632,-87.2959 0,-34.179182 -12.0085,-63.27807 -36.02632,-87.295881 -24.24875,-24.017811 -46.80712,-28.028162 -80.7554,-28.028162 z"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.55278;filter:url(#filter1117)"
-         id="path1483" />
       <g
          transform="matrix(1.5527891,0,0,1.5527891,350.16286,93.28853)"
          id="g1296">
@@ -242,10 +225,10 @@
        inkscape:label="Layer 1"
        id="layer1-5"
        transform="matrix(0.60361065,0,0,0.60361065,106.7934,100.97165)">
-      <path
+      <clipPath id="shadow-clip1"><use xlink:href="#path3998" transform="matrix(2.500342 0 0 2.500342 387.1829 -17.42848)"/><use xlink:href="#path4000" transform="matrix(2.500342 0 0 2.500342 387.1829 -17.42848)"/><use xlink:href="#path4002" transform="matrix(2.500342 0 0 2.500342 387.1829 -17.42848)"/><use xlink:href="#path1614" transform="matrix(2.500342 0 0 2.500342 387.1829 -17.42848)"/></clipPath><g clip-path="url(#shadow-clip1)"><path
          d="M 133.81221,4 A 116.24404,116.24404 0 0 0 17.567709,120.2445 116.24404,116.24404 0 0 0 39.479668,188.17002 116.24404,116.24404 0 0 0 139.97989,246 116.24404,116.24404 0 0 0 256.22439,129.7555 116.24404,116.24404 0 0 0 234.31243,61.829975 116.24404,116.24404 0 0 0 133.81221,4 Z"
          style="fill:#212121;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:63.1773;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;filter:url(#filter963)"
-         id="circle942" />
+         id="circle942" /></g>
       <g
          transform="matrix(5.4066999,0,0,5.4066999,495.5627,-5.4066999)"
          id="g940">

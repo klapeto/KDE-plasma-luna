@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -42,19 +43,6 @@
        y2="50"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(5.2521724,0,0,5.2521724,588.95601,-29.030563)" />
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter29404"
-       x="-0.048573957"
-       y="-0.047439444"
-       width="1.0971479"
-       height="1.0948789">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.7834775"
-         id="feGaussianBlur29406" />
-    </filter>
   </defs>
   <sodipodi:namedview
      inkscape:guide-bbox="true"
@@ -118,11 +106,6 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-12.567709)">
-    <path
-       id="path29192"
-       style="opacity:1;fill:#212121;fill-opacity:1;stroke:none;stroke-width:5.25217px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;filter:url(#filter29404)"
-       d="m 114.98239,4.000001 c -13.65291,0.0018 -24.720335,11.069224 -24.722141,24.722138 0.0018,13.652912 11.069231,24.720337 24.722141,24.722138 13.65692,0.0039 24.73059,-11.065219 24.7324,-24.722138 -0.002,-13.656918 -11.07548,-24.7259978 -24.7324,-24.722138 z m -1.60027,55.004194 c -40.171396,0 -91.91302,31.513035 -91.91302,91.913025 0,52.52172 44.641681,95.08278 96.63177,95.08278 39.92291,0 74.06383,-37.30889 79.316,-45.18715 l -18.3826,-18.3826 c -7.87826,7.87826 -26.26086,36.76521 -63.02607,36.76521 -34.139116,0 -68.278237,-26.26086 -68.278237,-65.65216 0,-49.89564 42.964109,-68.278243 55.147817,-68.278243 v 73.530423 h 68.27823 l 49.89564,49.89563 36.7652,-36.7652 -18.3826,-18.38261 -18.3826,18.38261 -36.76521,-36.76521 H 126.51255 V 85.265057 h 39.39129 V 59.004195 Z"
-       sodipodi:nodetypes="cccccsssccssccccccccccccs" />
     <path
        id="path1134"
        style="opacity:1;fill:url(#linearGradient2817);fill-opacity:1;stroke:none;stroke-width:5.25217px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"

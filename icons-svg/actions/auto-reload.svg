@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg xmlns:xlink="http://www.w3.org/1999/xlink"
    version="1.1"
    viewBox="0 0 256 256"
    id="svg169"
@@ -9,6 +9,7 @@
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <sodipodi:namedview
      id="namedview171"
      pagecolor="#ffffff"
@@ -29,17 +30,6 @@
      inkscape:current-layer="svg169" />
   <defs
      id="defs87">
-    <filter
-       id="filter1189"
-       x="-0.054857211"
-       y="-0.042666628"
-       width="1.1097144"
-       height="1.0853333"
-       color-interpolation-filters="sRGB">
-      <feGaussianBlur
-         stdDeviation="4.263964"
-         id="feGaussianBlur2" />
-    </filter>
     <linearGradient
        id="linearGradient1045"
        x1="111.46"
@@ -314,18 +304,6 @@
          id="feGaussianBlur84" />
     </filter>
   </defs>
-  <path
-     d="m 5.500838,4.0001987 c 0,0 -0.09098,1.193 -0.09164,2.6641 V 241.1843 c 6.6e-4,1.471 1.193,2.6634 2.6641,2.6641 H 189.2933 c 1.471,-6.7e-4 2.6634,-1.193 2.6641,-2.6641 V 46.644299 c 4.8e-4,-0.67476 -0.25498,-1.3246 -0.71485,-1.8184 l -40.059,-39.9750003 c -0.50396,-0.5394 -1.2091,-0.84563 -1.9473,-0.8457 h -5.3301 z"
-     color="#000000"
-     color-rendering="auto"
-     dominant-baseline="auto"
-     filter="url(#filter1189)"
-     image-rendering="auto"
-     shape-rendering="auto"
-     solid-color="#000000"
-     stop-color="#000000"
-     style="font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;text-transform:none;text-orientation:mixed;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;isolation:auto;mix-blend-mode:normal;paint-order:normal;fill:#212121;fill-opacity:1;filter:url(#filter1189)"
-     id="path89" />
   <g
      transform="matrix(20.145,0,0,20.145,-284.742,8.35e-4)"
      id="g121">
@@ -428,7 +406,7 @@
        d="m 190.98,132.31 c -15.078,37.157 -49.154,37.645 -61.511,25.919 5.2035,-5.5448 13.024,-8.2341 26.277,-11.969 -18.528,-5.7071 -43.482,-6.6454 -62.687,-5.3245 -3.513,23.632 -4.747,49.664 4.133,64.886 3.3879,-8.9578 7.4052,-15.946 11.116,-18.265 29.111,32.524 84.206,-2.6194 82.672,-55.247 z"
        id="path125" />
   </g>
-  <path
+  <clipPath id="shadow-clip1"><use xlink:href="#path91" transform="matrix(20.145 0 0 20.145 -284.742 0.000835)"/><use xlink:href="#path93" transform="matrix(20.145 0 0 20.145 -284.742 0.000835)"/><use xlink:href="#path99" transform="matrix(20.145 0 0 20.145 -284.742 0.000835)"/><use xlink:href="#path101" transform="matrix(20.145 0 0 20.145 -284.742 0.000835)"/><use xlink:href="#path105" transform="matrix(20.145 0 0 20.145 -284.742 0.000835)"/><use xlink:href="#path107" transform="matrix(20.145 0 0 20.145 -284.742 0.000835)"/><use xlink:href="#path109" transform="matrix(20.145 0 0 20.145 -284.742 0.000835)"/><use xlink:href="#path111" transform="matrix(20.145 0 0 20.145 -284.742 0.000835)"/><use xlink:href="#path115" transform="matrix(20.145 0 0 20.145 -284.742 0.000835)"/><use xlink:href="#rect119" transform="matrix(20.145 0 0 20.145 -284.742 0.000835)"/><use xlink:href="#path123" transform="matrix(1 0 0 1 -44.162 0)"/><use xlink:href="#path125" transform="matrix(1 0 0 1 -44.162 0)"/></clipPath><g clip-path="url(#shadow-clip1)"><path
      transform="matrix(0.65445,0,0,0.65445,81.310203,92.043731)"
      d="m 137.72,4 c -66.329,1.7e-6 -120.15,53.824 -120.15,120.15 0,66.329 53.824,120.15 120.15,120.15 66.257,0 120.02,-53.71 120.14,-119.94 2e-5,-0.003 0.002,-0.006 0.002,-0.01 a 2.5,2.5 0 0 0 0.01,-0.20312 2.5,2.5 0 0 0 -0.01,-0.20703 c -0.11333,-66.232 -53.884,-119.95 -120.14,-119.95 z"
      color="#000000"
@@ -440,7 +418,7 @@
      solid-color="#000000"
      stop-color="#000000"
      style="font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;text-transform:none;text-orientation:mixed;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;isolation:auto;mix-blend-mode:normal;filter:url(#filter1089)"
-     id="path131" />
+     id="path131" /></g>
   <g
      transform="matrix(25.184,0,0,25.184,-228.668,90.349)"
      id="g165">

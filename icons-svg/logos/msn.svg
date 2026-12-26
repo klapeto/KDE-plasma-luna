@@ -21,7 +21,8 @@
    xmlns:svg="http://www.w3.org/2000/svg"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:dc="http://purl.org/dc/elements/1.1/"><metadata
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md --><metadata
    id="metadata181226"><rdf:RDF><cc:Work
        rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
          rdf:resource="http://purl.org/dc/dcmitype/StillImage" /></cc:Work></rdf:RDF></metadata><defs
@@ -252,17 +253,7 @@
    x1="236.5762"
    y1="169.89059"
    x2="252.4729"
-   y2="141.1055" /><filter
-   inkscape:collect="always"
-   style="color-interpolation-filters:sRGB"
-   id="filter4114"
-   x="-0.10297828"
-   width="1.2059566"
-   y="-0.11353659"
-   height="1.2270732"><feGaussianBlur
-     inkscape:collect="always"
-     stdDeviation="7.7981135"
-     id="feGaussianBlur4116" /></filter><linearGradient
+   y2="141.1055" /><linearGradient
    inkscape:collect="always"
    xlink:href="#SVGID_1_"
    id="linearGradient4131"
@@ -321,10 +312,6 @@
    transform="translate(-484.1893,5.7152568)"><g
      id="g2019"
      transform="matrix(1.162563,0,0,1.162563,-78.593191,1.0471605)"><path
-       id="path181138-9"
-       style="opacity:0.15;fill:#000000;stroke:none;stroke-width:2.11278;filter:url(#filter4114)"
-       d="m 598.0331,185.20206 c 3.0234,1.63318 5.8473,2.06642 8.82422,0.64453 1.99024,-0.94865 3.10887,-3.17117 3.6582,-4.47265 2.66844,-6.31722 3.93793,-13.9092 4.55471,-24.23341 7.32066,7.18021 15.89308,13.49731 25.52737,18.30176 1.67755,0.83667 3.79078,1.41407 5.62891,1.41407 2.85436,0 5.55415,-1.08292 7.96484,-3.00977 17.12622,-13.69295 27.85029,-38.21201 22.20752,-63.88965 7.97511,-22.140823 13.66147,-51.658002 2.13623,-76.020503 -1.64374,-3.473415 -4.4614,-7.452725 -7.66015,-9.396485 -3.10051,-1.881433 -6.60664,-2.740276 -10.29688,-2.671875 l -10e-5,-9e-5 c -3.69024,0.0684 -7.56536,1.064702 -11.40429,2.896485 -24.52941,11.700592 -50.22363,32.674367 -58.09375,58.203125 0.0305,0.04655 0.0594,0.09594 0.0898,0.142578 -0.46042,-0.700434 -0.91964,-1.401611 -1.38672,-2.082032 -1.44514,-2.104332 -3.57702,-3.191912 -5.27148,-2.539062 -1.78529,0.682429 -2.45445,3.124082 -2.12696,5.824219 l 0.125,0.990234 C 565.41504,69.377375 540.64955,56.13903 521.24785,50.40705 c -5.58832,-1.647971 -12.4855,-2.71391 -16.14062,1.357422 -2.95155,3.289604 -2.0581,9.493712 1.26953,17.072265 11.46608,26.139355 32.67486,53.929123 53.54692,70.169963 8.44467,21.62634 21.20082,37.04489 38.10942,46.19536 z"
-       sodipodi:nodetypes="ccccssccccsccccccccccccc" /><path
        sodipodi:nodetypes="ccccccccc"
        inkscape:connector-curvature="0"
        style="fill:url(#linearGradient4131);stroke:none;stroke-width:2.11278"

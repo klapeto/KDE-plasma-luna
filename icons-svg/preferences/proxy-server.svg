@@ -18,6 +18,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
   <defs
      id="defs2">
     <linearGradient
@@ -262,19 +263,6 @@
          stop-color="#eeeeee"
          id="stop225-2" />
     </linearGradient>
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter1254"
-       x="-0.048011876"
-       y="-0.047988126"
-       width="1.0960238"
-       height="1.0959763">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="4.8987605"
-         id="feGaussianBlur1256" />
-    </filter>
     <linearGradient
        inkscape:collect="always"
        id="linearGradient1620">
@@ -370,19 +358,6 @@
        r="75.181114"
        gradientTransform="matrix(0.65631144,0,0,0.65430257,-49.101672,-7.0885197)"
        gradientUnits="userSpaceOnUse" />
-    <filter
-       height="1.0992889"
-       y="-0.049644464"
-       width="1.0985402"
-       x="-0.049270115"
-       id="filter1117"
-       style="color-interpolation-filters:sRGB"
-       inkscape:collect="always">
-      <feGaussianBlur
-         id="feGaussianBlur1119"
-         stdDeviation="4.9364444"
-         inkscape:collect="always" />
-    </filter>
   </defs>
   <sodipodi:namedview
      id="base"
@@ -445,10 +420,6 @@
     <g
        id="g1302"
        transform="matrix(0.67903874,0,0,0.67903874,4.340399,78.966594)">
-      <path
-         id="path1645"
-         style="fill:#212121;fill-opacity:1;stroke-width:4.53422;filter:url(#filter1254)"
-         d="m 161.58176,4.0330229 c -0.51381,0.05049 -1.05871,0.1594695 -1.62896,0.3257927 L 26.520334,28.314759 c -7.603354,1.710754 -10.368089,5.795101 -8.277167,12.257949 1.330585,3.421508 11.979069,47.419836 31.937864,132.007122 l 0.0099,0.0308 -5.141415,2.54525 c -15.206705,8.55378 -22.805488,18.71715 -22.805488,30.50235 0,11.97527 7.598783,22.14882 22.805488,30.51251 15.397061,8.55356 33.834299,12.82788 55.313754,12.82788 21.47948,0 39.82171,-4.2743 55.02843,-12.82809 15.20671,-8.36369 22.81567,-18.53724 22.81567,-30.51252 0,-8.01457 -3.61665,-15.25708 -10.64935,-21.77721 l 40.70372,19.32359 c 18.1369,-10.12643 36.19765,-20.1809 54.1834,-30.15619 V 39.748046 L 169.51278,22.664292 168.21979,11.48553 C 167.38817,6.1631847 165.1785,3.6795858 161.58176,4.0330229 Z M 94.254671,170.58435 c 0.0063,0.0141 0.01407,0.0266 0.02033,0.0407 l -34.401669,14.22288 c 0,0 17.572293,-7.28974 34.381308,-14.26361 z" />
       <g
          id="g1577"
          transform="matrix(5.2126829,0,0,5.2126829,-52.939006,0.00390368)">
@@ -596,11 +567,6 @@
     <g
        transform="matrix(0.41847607,0,0,0.41847607,155.4428,2.4231012)"
        id="g1127">
-      <path
-         sodipodi:nodetypes="scscscscs"
-         d="m 147.78599,11.998167 c -34.17918,0 -63.402672,12.008518 -87.651432,36.026329 -24.01781,24.017811 -36.02633,53.116694 -36.02633,87.295884 0,33.94825 5.468001,55.04898 29.485811,79.29773 24.24876,24.01782 53.472251,36.02633 87.651431,36.02633 33.94828,0 63.04717,-12.00851 87.29592,-36.02633 24.01782,-24.24875 36.02632,-53.34765 36.02632,-87.2959 0,-34.179182 -12.0085,-63.27807 -36.02632,-87.295881 -24.24875,-24.017811 -46.80712,-28.028162 -80.7554,-28.028162 z"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.55278;filter:url(#filter1117)"
-         id="path1483" />
       <g
          transform="matrix(1.5527891,0,0,1.5527891,350.16286,93.28853)"
          id="g1296">
