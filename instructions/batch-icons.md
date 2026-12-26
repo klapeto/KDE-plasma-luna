@@ -30,7 +30,7 @@ option), and `<scratch>` a temporary directory outside the repository.
 
    # ready-made layouts: a master's path is enough, the .16 one is found by itself
    out.folder('places/folder-build', 'apps/services')
-   out.envelope('actions/mail/mail-queue', 'clock')
+   out.envelope('actions/mail/mail-queue', 'objects/clock')
 
    # your own drawing, on a 100x100 canvas, used like a master
    define('down', lg('a', (0, '#ccffcc'), (.35, '#66cc33'), (1, '#009900'), x2=.6),
@@ -39,9 +39,9 @@ option), and `<scratch>` a temporary directory outside the repository.
    # any other composition: 48 px content box 0..46, 16 px content box 0..15
    out.icon('actions/x/document-later',
             [part('mime/document', (0, 0, 36, 46), 'document', align=(0, 0)),
-             part('clock', (20, 20, 26, 26), 'clock', align=(1, 1))],
+             part('objects/clock', (20, 20, 26, 26), 'clock', align=(1, 1))],
             [part('mime/document.16', (0, 0, 11, 15), 'document', align=(0, 0), strokes=STROKES_16),
-             part('clock.16', (6, 6, 9, 9), 'clock', align=(1, 1), strokes=STROKES_16)])
+             part('objects/clock.16', (6, 6, 9, 9), 'clock', align=(1, 1), strokes=STROKES_16)])
    ```
 
    `part()` also takes `rot`, `flip`, `drop` and `colours`; `silver()` and

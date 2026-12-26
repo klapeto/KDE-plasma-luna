@@ -1715,7 +1715,7 @@ Missing names per Breeze context:
 - [x] `actions/prevfuzzy` (`actions/24/prevfuzzy.svg`); aliases: prevfuzzy-symbolic
 - [x] `actions/prevfuzzyuntrans` (`actions/24/prevfuzzyuntrans.svg`); aliases: prevfuzzyuntrans-symbolic
 - [x] `actions/prevuntranslated` (`actions/24/prevuntranslated.svg`); aliases: prevuntranslated-symbolic
-- [x] `actions/question` (`actions/24/question.svg`); aliases: question-symbolic; **same-named SVG exists:** `icons-svg/actions/question.svg`
+- [x] `actions/question` (`actions/24/question.svg`); aliases: question-symbolic; **same-named SVG exists:** `icons-svg/actions/symbols/question.svg`
 - [x] `actions/realization` (`actions/24/realization.svg`); aliases: realization-symbolic
 - [x] `actions/reverse` (`actions/24/reverse.svg`); aliases: reverse-symbolic
 - [x] `actions/roll` (`actions/24/roll.svg`); aliases: roll-symbolic

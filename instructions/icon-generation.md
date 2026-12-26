@@ -65,7 +65,7 @@ Two trees with **different layouts**:
 
 | | SVG sources: `icons-svg/` | Theme PNGs: `home/dot-local/icons/Luna/<S>x<S>/` |
 |---|---|---|
-| Organised by | Topic. Free-form subfolders are allowed, e.g. `actions/zoom/`, `status/battery/`, `mime/`, `logos/`, `network/` | Freedesktop **context**: `actions applets apps categories devices emblems emotes mimetypes notifications places preferences status` |
+| Organised by | Topic. Free-form subfolders are allowed, e.g. `actions/zoom/`, `status/battery/`, `mime/`, `logos/`, `objects/`. Put no loose files directly in `icons-svg/` or `actions/`; use lower case and hyphens, unless the installed icon name is spelled otherwise, and don't reuse the name of another SVG | Freedesktop **context**: `actions applets apps categories devices emblems emotes mimetypes notifications places preferences status` |
 | File name | Descriptive (`font-file-ttf.svg`) | The exact Freedesktop or Breeze **icon name** that apps request (`application-x-font-ttf.png`) |
 
 `krita-shadow.py` maps one to the other with two variables:
@@ -99,7 +99,7 @@ find icons-svg -iname '*<keyword>*'
 - **No letters, words, hands or faces.** Show people generically.
   Language-neutral marks such as `+`, `−`, `✓`, `×` and arrows are fine.
 - Never use the Windows flag except in a Windows Update icon. The existing
-  logo artwork is `icons-svg/windows-logo.svg` and `icons-svg/apps/windows.16.svg`.
+  logo artwork is `icons-svg/logos/windows.svg` and `icons-svg/logos/windows.16.svg`.
 - Design for 16×16 first. If the idea can't read at 16 px, simplify it
   until it can.
 - **Translate a reference, don't trace it.** A reference icon (usually

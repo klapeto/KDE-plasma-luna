@@ -10,10 +10,10 @@ directory. Existing masters are only read, never changed.
     from icon_parts import *
     out = Output(OUT_DIR, agent='Claude Code (Claude Opus 5.6 / claude-opus-5-6)')
     out.folder('places/folder-build', 'apps/services')
-    out.envelope('actions/mail/mail-queue', 'clock')
+    out.envelope('actions/mail/mail-queue', 'objects/clock')
 
 A PART is either the path of a master under icons-svg/ without ".svg"
-('clock', 'actions/lock.16') or the name of a drawing made with define().
+('objects/clock', 'actions/security/lock.16') or the name of a drawing made with define().
 
     define(name, defs, body)   a drawn part on a 100x100 canvas (see lg, rg, path)
     part(src, box, id, ...)    <g id=...> with the part scaled to fit box=(x, y, w, h)
@@ -41,9 +41,9 @@ STROKES_16 = (.3, 1)     # rendered stroke widths allowed in 16 px parts (guide 
 # older masters were removed on 2026-12-26; the entries below are shadows that
 # one object casts on another. Better remove a new find from its master.
 BAKED_SHADOWS = {
-    'actions/error': {'path1069', 'circle906-1'},
+    'actions/symbols/error': {'path1069', 'circle906-1'},
     'actions/key/key-change': {'g1520'},
-    'actions/tool-animator': {'path25808'},
+    'actions/video/tool-animator': {'path25808'},
     'actions/network/link': {'path2166'},
     'actions/network/edit-link': {'path1375'},
     'mime/zip-file': {'path32954'},
