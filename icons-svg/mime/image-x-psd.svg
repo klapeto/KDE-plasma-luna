@@ -3,10 +3,7 @@
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
-   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
-   <feGaussianBlur stdDeviation="0.7" />
-  </filter>
+  <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
   </filter>
@@ -138,8 +135,8 @@
    </g>
   </g>
  </g>
- <g id="layers-shadow" mask="url(#layers-surface)">
-  <use xlink:href="#layers" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="layers-shadow" mask="url(#layers-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#layers" transform="translate(-1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="layers">
   <g transform="translate(33.5000,32.7174) scale(0.54348,0.54348) translate(-23.0000,-22.6000)">

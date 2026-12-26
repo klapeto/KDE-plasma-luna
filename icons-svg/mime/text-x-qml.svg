@@ -3,15 +3,16 @@
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
-   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
-   <feGaussianBlur stdDeviation="0.7" />
-  </filter>
+  <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
   </filter>
   <mask id="window-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
    <g style="filter:url(#surface-white)"><use xlink:href="#page" /></g>
+  </mask>
+  <mask id="qt-tile-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#page" />
+   <use xlink:href="#window" /></g>
   </mask>
   <linearGradient id="page31-linearGradient111966">
    <stop style="stop-color:#8a91ba;stop-opacity:1" offset="0" id="page31-stop111962" />
@@ -93,14 +94,17 @@
    </g>
   </g>
  </g>
- <g id="window-shadow" mask="url(#window-surface)">
-  <use xlink:href="#window" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="window-shadow" mask="url(#window-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#window" transform="translate(1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="window">
   <rect x="4.6" y="13" width="27" height="22" rx="1.5" style="fill:#ffffff;stroke:#003399;stroke-width:1.4" />
   <rect x="5.3" y="13.7" width="25.6" height="5" rx="0" style="fill:url(#h);stroke:none;stroke-width:0" />
   <rect x="5.3" y="18.7" width="7.6" height="15.6" rx="0" style="fill:#cce6ff;stroke:none;stroke-width:0" />
   <path d="M13 18.7 V34.4" style="fill:none;stroke:#003399;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
+ </g>
+ <g id="qt-tile-shadow" mask="url(#qt-tile-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#qt-tile" transform="translate(-1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="qt-tile">
   <rect x="24" y="25" width="21" height="20" rx="2" style="fill:url(#z);stroke:#1a5900;stroke-width:1.6" />

@@ -3,10 +3,7 @@
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
-   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
-   <feGaussianBlur stdDeviation="0.7" />
-  </filter>
+  <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
   </filter>
@@ -156,8 +153,8 @@
    </g>
   </g>
  </g>
- <g id="folder-large-shadow" mask="url(#folder-large-surface)">
-  <use xlink:href="#folder-large" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="folder-large-shadow" mask="url(#folder-large-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#folder-large" transform="translate(1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="folder-large">
   <g transform="translate(18.0000,21.0000) scale(0.45147,0.45147) translate(-22.6800,-24.4800)">
@@ -175,8 +172,8 @@
    </g>
   </g>
  </g>
- <g id="folder-medium-shadow" mask="url(#folder-medium-surface)">
-  <use xlink:href="#folder-medium" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="folder-medium-shadow" mask="url(#folder-medium-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#folder-medium" transform="translate(1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="folder-medium">
   <g transform="translate(31.8000,21.8000) scale(0.27088,0.27088) translate(-22.6800,-24.4800)">
@@ -194,8 +191,8 @@
    </g>
   </g>
  </g>
- <g id="folder-small-shadow" mask="url(#folder-small-surface)">
-  <use xlink:href="#folder-small" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="folder-small-shadow" mask="url(#folder-small-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#folder-small" transform="translate(1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="folder-small">
   <g transform="translate(23.0000,35.0000) scale(0.16930,0.16930) translate(-22.6800,-24.4800)">

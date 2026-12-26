@@ -1,28 +1,31 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
- <defs id="defs" />
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs"><filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0"/><feGaussianBlur stdDeviation="0.6863"/></filter><filter id="surface-white" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0"/></filter><mask id="object1-surface" maskUnits="userSpaceOnUse" x="-400" y="-400" width="900" height="900"><g style="filter:url(#surface-white)"><use xmlns:ns0="http://www.w3.org/1999/xlink" ns0:href="#part-part"/></g></mask><mask id="object2-surface" maskUnits="userSpaceOnUse" x="-400" y="-400" width="900" height="900"><g style="filter:url(#surface-white)"><use xmlns:ns2="http://www.w3.org/1999/xlink" ns2:href="#part-part"/><use xmlns:ns3="http://www.w3.org/1999/xlink" ns3:href="#object1"/></g></mask></defs>
  <g id="colour-cards">
   <g transform="translate(1.7,-2.9) scale(1.02)">
-   <g transform="rotate(64 9 37)">
-    <rect x="1.4" y="3.6" width="15.2" height="41" rx="2" style="fill:#ffffff;stroke:#003d80;stroke-width:1.4" />
-    <rect x="3.6" y="5.8" width="10.8" height="9" rx="0" style="fill:#3399ff;stroke:none;stroke-width:0" />
-    <rect x="3.6" y="16.2" width="10.8" height="9" rx="0" style="fill-opacity:.65;fill:#3399ff;stroke:none;stroke-width:0" />
-    <rect x="3.6" y="26.6" width="10.8" height="8" rx="0" style="fill-opacity:.35;fill:#3399ff;stroke:none;stroke-width:0" />
+   <g transform="rotate(64 9 37)" id="part-part">
+    <rect x="1.4" y="3.6" width="15.2" height="41" rx="2" style="fill:#ffffff;stroke:#003d80;stroke-width:1.4"/>
+    <rect x="3.6" y="5.8" width="10.8" height="9" rx="0" style="fill:#3399ff;stroke:none;stroke-width:0"/>
+    <rect x="3.6" y="16.2" width="10.8" height="9" rx="0" style="fill-opacity:.65;fill:#3399ff;stroke:none;stroke-width:0"/>
+    <rect x="3.6" y="26.6" width="10.8" height="8" rx="0" style="fill-opacity:.35;fill:#3399ff;stroke:none;stroke-width:0"/>
    </g>
-   <g transform="rotate(32 9 37)">
-    <rect x="1.4" y="3.6" width="15.2" height="41" rx="2" style="fill:#ffffff;stroke:#996600;stroke-width:1.4" />
-    <rect x="3.6" y="5.8" width="10.8" height="9" rx="0" style="fill:#ffcc00;stroke:none;stroke-width:0" />
-    <rect x="3.6" y="16.2" width="10.8" height="9" rx="0" style="fill-opacity:.65;fill:#ffcc00;stroke:none;stroke-width:0" />
-    <rect x="3.6" y="26.6" width="10.8" height="8" rx="0" style="fill-opacity:.35;fill:#ffcc00;stroke:none;stroke-width:0" />
+   <g id="object1-shadow" style="mask:url(#object1-surface)"><use xmlns:ns1="http://www.w3.org/1999/xlink" transform="translate(0.9804,0.7353)" style="filter:url(#object-shadow)" ns1:href="#object1"/></g>
+<g transform="rotate(32 9 37)" id="object1">
+    <rect x="1.4" y="3.6" width="15.2" height="41" rx="2" style="fill:#ffffff;stroke:#996600;stroke-width:1.4"/>
+    <rect x="3.6" y="5.8" width="10.8" height="9" rx="0" style="fill:#ffcc00;stroke:none;stroke-width:0"/>
+    <rect x="3.6" y="16.2" width="10.8" height="9" rx="0" style="fill-opacity:.65;fill:#ffcc00;stroke:none;stroke-width:0"/>
+    <rect x="3.6" y="26.6" width="10.8" height="8" rx="0" style="fill-opacity:.35;fill:#ffcc00;stroke:none;stroke-width:0"/>
    </g>
-   <g transform="rotate(0 9 37)">
-    <rect x="1.4" y="3.6" width="15.2" height="41" rx="2" style="fill:#ffffff;stroke:#992600;stroke-width:1.4" />
-    <rect x="3.6" y="5.8" width="10.8" height="9" rx="0" style="fill:#ff4000;stroke:none;stroke-width:0" />
-    <rect x="3.6" y="16.2" width="10.8" height="9" rx="0" style="fill-opacity:.65;fill:#ff4000;stroke:none;stroke-width:0" />
-    <rect x="3.6" y="26.6" width="10.8" height="8" rx="0" style="fill-opacity:.35;fill:#ff4000;stroke:none;stroke-width:0" />
+   <g id="object2-shadow" style="mask:url(#object2-surface)"><use xmlns:ns4="http://www.w3.org/1999/xlink" transform="translate(0.9804,0.7353)" style="filter:url(#object-shadow)" ns4:href="#object2"/></g>
+<g transform="rotate(0 9 37)" id="object2">
+    <rect x="1.4" y="3.6" width="15.2" height="41" rx="2" style="fill:#ffffff;stroke:#992600;stroke-width:1.4"/>
+    <rect x="3.6" y="5.8" width="10.8" height="9" rx="0" style="fill:#ff4000;stroke:none;stroke-width:0"/>
+    <rect x="3.6" y="16.2" width="10.8" height="9" rx="0" style="fill-opacity:.65;fill:#ff4000;stroke:none;stroke-width:0"/>
+    <rect x="3.6" y="26.6" width="10.8" height="8" rx="0" style="fill-opacity:.35;fill:#ff4000;stroke:none;stroke-width:0"/>
    </g>
-   <circle cx="9" cy="39.4" r="2" style="fill:#666680;stroke:none;stroke-width:0" />
+   <circle cx="9" cy="39.4" r="2" style="fill:#666680;stroke:none;stroke-width:0"/>
   </g>
  </g>
 </svg>

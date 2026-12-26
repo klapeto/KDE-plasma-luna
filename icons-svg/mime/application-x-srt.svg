@@ -3,10 +3,7 @@
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
-   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
-   <feGaussianBlur stdDeviation="0.7" />
-  </filter>
+  <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
   </filter>
@@ -103,8 +100,8 @@
    </g>
   </g>
  </g>
- <g id="film-shadow" mask="url(#film-surface)">
-  <use xlink:href="#film" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="film-shadow" mask="url(#film-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#film" transform="translate(1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="film">
   <g transform="translate(17.0000,24.0000) scale(0.52265,0.52265) translate(-23.0400,-23.0400)">
@@ -129,8 +126,8 @@
    </g>
   </g>
  </g>
- <g id="balloon-shadow" mask="url(#balloon-surface)">
-  <use xlink:href="#balloon" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="balloon-shadow" mask="url(#balloon-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#balloon" transform="translate(-1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="balloon">
   <g transform="translate(33.8679,34.0000) scale(0.55046,0.55046) translate(-22.4400,-22.6800)">

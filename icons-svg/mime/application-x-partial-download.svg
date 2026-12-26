@@ -3,15 +3,16 @@
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
-   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
-   <feGaussianBlur stdDeviation="0.7" />
-  </filter>
+  <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
   </filter>
   <mask id="clock-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
    <g style="filter:url(#surface-white)"><use xlink:href="#page" /></g>
+  </mask>
+  <mask id="arrow-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#page" />
+   <use xlink:href="#clock" /></g>
   </mask>
   <linearGradient id="page116-linearGradient111966">
    <stop style="stop-color:#8a91ba;stop-opacity:1" offset="0" id="page116-stop111962" />
@@ -111,8 +112,8 @@
    </g>
   </g>
  </g>
- <g id="clock-shadow" mask="url(#clock-surface)">
-  <use xlink:href="#clock" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="clock-shadow" mask="url(#clock-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#clock" transform="translate(1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="clock">
   <g transform="translate(16.6000,26.0000) scale(0.53286,0.53286) translate(-22.5200,-22.5200)">
@@ -135,6 +136,9 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="arrow-shadow" mask="url(#arrow-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#arrow" transform="translate(-1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="arrow">
   <g transform="rotate(180 35 34)">

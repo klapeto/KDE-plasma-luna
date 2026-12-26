@@ -172,14 +172,30 @@ find icons-svg -iname '*<keyword>*'
 8. **Give an object that lies on another one an internal shadow.** This
    means an object in a window, on a page or on a tile, and a badge on top
    of another object. It lifts the upper object off the surface.
-   - **Look:** the object's silhouette in black, moved to the lower right
-     and slightly blurred, directly behind the object.
+   - **Look:** the object's silhouette in black, moved down and to the side,
+     directly behind the object. There are two styles; the surface decides:
+     - **Soft light on a file page** (`mime/` icons, and other evenly pale
+       blue surfaces): a sharp silhouette with `mix-blend-mode:soft-light`,
+       which turns the page a crisp darker blue. This is the maintainer's
+       style, see `mime/theme-file` and `mime/key-file`. Use it for every
+       object in such an icon, also where it covers a picture on the page.
+     - **Black and blurred on everything else:** windows, tiles, boxes,
+       badges on other objects. Soft light is invisible on white and leaves
+       dark stains on saturated colours, so never use it on Luna's window.
 
-     | Canvas | Offset x / y | Blur (`stdDeviation`) | Opacity |
-     |---|---|---|---|
-     | 48 | +1 / +0.75 | 0.7 | 50% |
-     | 16 | +0.5 / +0.4 | 0.25 | 50% |
+     | Style | Canvas | Offset x / y | Blur (`stdDeviation`) | Opacity |
+     |---|---|---|---|---|
+     | Soft light | 48 | +1.5 / +1.5 | none | 100% |
+     | Soft light | 16 | +0.5 / +0.5 | none | 100% |
+     | Blurred | 48 | +1 / +0.75 | 0.7 | 50% |
+     | Blurred | 16 | +0.5 / +0.4 | 0.25 | 50% |
 
+   - **Right or left?** Normally the shadow falls to the lower right. If the
+     object sticks out on the **right** of the object below, that side has no
+     surface to catch the shadow, so it hardly shows. Drop it to the lower
+     **left** instead: same values, negative x. Example: the cube in
+     `mime/virtualbox-hdd`. An object that sticks out on both sides, or only
+     on the left, keeps the shadow on the right.
    - **Clip it to the surface below.** It must never fall outside the icon's
      artwork, where the PNG shadow takes over.
    - **One shadow per object**, not per shape. Flat content gets none: text,
@@ -189,17 +205,15 @@ find icons-svg -iname '*<keyword>*'
    - **Match the family.** If the maintainer's own icons of the same family
      have no such shadow (batteries, `folder-music`, signal bars), leave it
      out of the generated siblings too, or ask.
-   - **How:** `cast_shadow()` in `icon_parts.py`, with the object's group.
+   - **How:** `cast_shadow()` in `icon_parts.py`, with the object's group,
+     and `soft_light=True` or `left=True` where the points above ask for it.
      By hand in Inkscape: duplicate, fill black, move, blur, clip. Never use
      an `feOffset` filter (6.1).
-   - **Soft light instead of blur:** `mime/theme-file` uses a sharp black
-     silhouette with `mix-blend-mode:soft-light`. That is fine on an evenly
-     coloured surface, but it is invisible on white and leaves dark stains on
-     saturated colours, so don't use it on Luna's window.
 
-   The generated icons made before this rule were checked on 2026-12-26 and
-   265 were corrected. Others may still lack it: add it when you change them
-   for another reason, not on your own initiative.
+   The generated icons made before this rule were checked on 2026-12-26. The
+   file icons (`mime/`) follow all of it. Elsewhere the shadow was added, but
+   icons whose object sticks out on the right still have it on the right, or
+   have none because it would not have shown.
 
 ### 5.1 Colour
 

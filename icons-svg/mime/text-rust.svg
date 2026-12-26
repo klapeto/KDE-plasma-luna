@@ -3,10 +3,7 @@
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
-   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
-   <feGaussianBlur stdDeviation="0.7" />
-  </filter>
+  <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
   </filter>
@@ -93,8 +90,8 @@
    </g>
   </g>
  </g>
- <g id="gear-shadow" mask="url(#gear-surface)">
-  <use xlink:href="#gear" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="gear-shadow" mask="url(#gear-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#gear" transform="translate(1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="gear">
   <path d="M33.94 25.81 L36.57 26.07 L36.57 27.93 L33.94 28.19 L33.56 30.09 L35.89 31.33 L35.18 33.06 L32.65 32.28 L31.57 33.89 L33.25 35.93 L31.93 37.25 L29.89 35.57 L28.28 36.65 L29.06 39.18 L27.33 39.89 L26.09 37.56 L24.19 37.94 L23.93 40.57 L22.07 40.57 L21.81 37.94 L19.91 37.56 L18.67 39.89 L16.94 39.18 L17.72 36.65 L16.11 35.57 L14.07 37.25 L12.75 35.93 L14.43 33.89 L13.35 32.28 L10.82 33.06 L10.11 31.33 L12.44 30.09 L12.06 28.19 L9.43 27.93 L9.43 26.07 L12.06 25.81 L12.44 23.91 L10.11 22.67 L10.82 20.94 L13.35 21.72 L14.43 20.11 L12.75 18.07 L14.07 16.75 L16.11 18.43 L17.72 17.35 L16.94 14.82 L18.67 14.11 L19.91 16.44 L21.81 16.06 L22.07 13.43 L23.93 13.43 L24.19 16.06 L26.09 16.44 L27.33 14.11 L29.06 14.82 L28.28 17.35 L29.89 18.43 L31.93 16.75 L33.25 18.07 L31.57 20.11 L32.65 21.72 L35.18 20.94 L35.89 22.67 L33.56 23.91 z" style="fill:url(#m);stroke:#4d1f00;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />

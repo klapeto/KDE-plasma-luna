@@ -1,31 +1,35 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <radialGradient id="i" cx="0.35" cy="0.3" r="0.8">
-   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
-   <stop offset="0.3" style="stop-color:#66cc4d;stop-opacity:1" />
-   <stop offset="1" style="stop-color:#1a6600;stop-opacity:1" />
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0"/><feGaussianBlur stdDeviation="0.7"/></filter><filter id="surface-white" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0"/></filter><mask id="object1-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0"><g style="filter:url(#surface-white)"><use xmlns:ns0="http://www.w3.org/1999/xlink" ns0:href="#threeballs-part"/></g></mask><mask id="object2-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0"><g style="filter:url(#surface-white)"><use xmlns:ns2="http://www.w3.org/1999/xlink" ns2:href="#threeballs-part"/><use xmlns:ns3="http://www.w3.org/1999/xlink" ns3:href="#object1"/></g></mask><mask id="object3-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0"><g style="filter:url(#surface-white)"><use xmlns:ns5="http://www.w3.org/1999/xlink" ns5:href="#threeballs-part"/><use xmlns:ns6="http://www.w3.org/1999/xlink" ns6:href="#object1"/><use xmlns:ns7="http://www.w3.org/1999/xlink" ns7:href="#object2"/></g></mask><radialGradient id="i" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1"/>
+   <stop offset="0.3" style="stop-color:#66cc4d;stop-opacity:1"/>
+   <stop offset="1" style="stop-color:#1a6600;stop-opacity:1"/>
   </radialGradient>
   <radialGradient id="j" cx="0.35" cy="0.3" r="0.8">
-   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
-   <stop offset="0.3" style="stop-color:#ff6659;stop-opacity:1" />
-   <stop offset="1" style="stop-color:#990000;stop-opacity:1" />
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1"/>
+   <stop offset="0.3" style="stop-color:#ff6659;stop-opacity:1"/>
+   <stop offset="1" style="stop-color:#990000;stop-opacity:1"/>
   </radialGradient>
   <radialGradient id="w" cx="0.35" cy="0.3" r="0.8">
-   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
-   <stop offset="0.3" style="stop-color:#b373e6;stop-opacity:1" />
-   <stop offset="1" style="stop-color:#4d1a80;stop-opacity:1" />
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1"/>
+   <stop offset="0.3" style="stop-color:#b373e6;stop-opacity:1"/>
+   <stop offset="1" style="stop-color:#4d1a80;stop-opacity:1"/>
   </radialGradient>
   <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
-   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
-   <stop offset="1" style="stop-color:#b4d9ff;stop-opacity:1" />
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1"/>
+   <stop offset="1" style="stop-color:#b4d9ff;stop-opacity:1"/>
   </linearGradient>
  </defs>
  <g id="three-balls">
-  <rect x="1" y="1" width="44" height="44" rx="5" style="fill:url(#a);stroke:#335c99;stroke-width:1.6" />
-  <circle cx="23" cy="14.4" r="8" style="fill:url(#i);stroke:#004d00;stroke-width:1.2" />
-  <circle cx="13" cy="31.6" r="8" style="fill:url(#j);stroke:#660000;stroke-width:1.2" />
-  <circle cx="33" cy="31.6" r="8" style="fill:url(#w);stroke:#330066;stroke-width:1.2" />
+  <rect x="1" y="1" width="44" height="44" rx="5" style="fill:url(#a);stroke:#335c99;stroke-width:1.6" id="threeballs-part"/>
+  <g id="object1-shadow" style="mask:url(#object1-surface)"><use xmlns:ns1="http://www.w3.org/1999/xlink" transform="translate(1.0,0.75)" style="filter:url(#object-shadow)" ns1:href="#object1"/></g>
+<circle cx="23" cy="14.4" r="8" style="fill:url(#i);stroke:#004d00;stroke-width:1.2" id="object1"/>
+  <g id="object2-shadow" style="mask:url(#object2-surface)"><use xmlns:ns4="http://www.w3.org/1999/xlink" transform="translate(1.0,0.75)" style="filter:url(#object-shadow)" ns4:href="#object2"/></g>
+<circle cx="13" cy="31.6" r="8" style="fill:url(#j);stroke:#660000;stroke-width:1.2" id="object2"/>
+  <g id="object3-shadow" style="mask:url(#object3-surface)"><use xmlns:ns8="http://www.w3.org/1999/xlink" transform="translate(1.0,0.75)" style="filter:url(#object-shadow)" ns8:href="#object3"/></g>
+<circle cx="33" cy="31.6" r="8" style="fill:url(#w);stroke:#330066;stroke-width:1.2" id="object3"/>
  </g>
 </svg>

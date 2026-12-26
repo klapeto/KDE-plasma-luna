@@ -3,10 +3,7 @@
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
-   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
-   <feGaussianBlur stdDeviation="0.25" />
-  </filter>
+  <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
   </filter>
@@ -69,8 +66,8 @@
    </g>
   </g>
  </g>
- <g id="calendar-shadow" mask="url(#calendar-surface)">
-  <use xlink:href="#calendar" transform="translate(0.5,0.4)" style="filter:url(#object-shadow)" />
+ <g id="calendar-shadow" mask="url(#calendar-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#calendar" transform="translate(0.5,0.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="calendar">
   <g transform="translate(7.5000,9.1000) scale(0.59947,0.59947) translate(-7.5067,-7.5067)">

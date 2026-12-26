@@ -3,15 +3,16 @@
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
-   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
-   <feGaussianBlur stdDeviation="0.7" />
-  </filter>
+  <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
   </filter>
   <mask id="film-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
    <g style="filter:url(#surface-white)"><use xlink:href="#page" /></g>
+  </mask>
+  <mask id="player-disc-surface" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+   <g style="filter:url(#surface-white)"><use xlink:href="#page" />
+   <use xlink:href="#film" /></g>
   </mask>
   <linearGradient id="page55-linearGradient111966">
    <stop style="stop-color:#8a91ba;stop-opacity:1" offset="0" id="page55-stop111962" />
@@ -123,8 +124,8 @@
    </g>
   </g>
  </g>
- <g id="film-shadow" mask="url(#film-surface)">
-  <use xlink:href="#film" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="film-shadow" mask="url(#film-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#film" transform="translate(1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="film">
   <rect x="5" y="13" width="27" height="22" rx="1" style="fill:url(#f);stroke:#004d66;stroke-width:1.2" />
@@ -137,6 +138,9 @@
   <rect x="28.2" y="25.57" width="2.4" height="2.2" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
   <rect x="28.2" y="30.9" width="2.4" height="2.2" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
   <path d="M14.5 18.0 V30.0 L24.5 24.0 z" style="fill:#ffffff;stroke:#004d66;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="player-disc-shadow" mask="url(#player-disc-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#player-disc" transform="translate(-1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="player-disc">
   <g transform="translate(34.0000,34.0565) scale(0.70588,0.70588) translate(-17.0000,-23.4000)">

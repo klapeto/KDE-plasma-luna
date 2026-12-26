@@ -151,7 +151,7 @@
   </g>
  </g>
  <g id="cup-shadow" mask="url(#cup-surface)">
-  <use xlink:href="#cup" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#cup" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="cup">
   <g transform="translate(33.4815,33.0000) scale(0.92593,0.92593) translate(-30.4800,-14.0400)">

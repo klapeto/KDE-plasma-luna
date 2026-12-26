@@ -3,10 +3,7 @@
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
-   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
-   <feGaussianBlur stdDeviation="0.7" />
-  </filter>
+  <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
   </filter>
@@ -102,8 +99,8 @@
    </g>
   </g>
  </g>
- <g id="film-shadow" mask="url(#film-surface)">
-  <use xlink:href="#film" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="film-shadow" mask="url(#film-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#film" transform="translate(1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="film">
   <g transform="translate(17.0000,20.0000) scale(0.43554,0.43554) translate(-23.0400,-23.0400)">
@@ -128,8 +125,8 @@
    </g>
   </g>
  </g>
- <g id="godot-shadow" mask="url(#godot-surface)">
-  <use xlink:href="#godot" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="godot-shadow" mask="url(#godot-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#godot" transform="translate(-1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="godot">
   <g transform="translate(33.0000,33.1154) scale(0.96154,0.96154) translate(-30.4800,-13.6400)">

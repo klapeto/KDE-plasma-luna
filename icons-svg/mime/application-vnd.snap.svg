@@ -151,7 +151,7 @@
   </g>
  </g>
  <g id="snap-shadow" mask="url(#snap-surface)">
-  <use xlink:href="#snap" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#snap" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="snap">
   <g transform="translate(32.0000,32.8260) scale(1.03245,1.03245) translate(-30.6000,-13.0800)">

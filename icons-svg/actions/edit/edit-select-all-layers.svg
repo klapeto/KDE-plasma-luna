@@ -1,32 +1,35 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <linearGradient id="layers39-g" x1="0" y1="0" x2="0.8" y2="1">
-   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
-   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
-   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0"/><feGaussianBlur stdDeviation="0.92"/></filter><filter id="surface-white" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0"/></filter><mask id="sheet1-surface" maskUnits="userSpaceOnUse" x="-400" y="-400" width="900" height="900"><g style="filter:url(#surface-white)"><use xmlns:ns0="http://www.w3.org/1999/xlink" ns0:href="#part-part"/></g></mask><mask id="sheet2-surface" maskUnits="userSpaceOnUse" x="-400" y="-400" width="900" height="900"><g style="filter:url(#surface-white)"><use xmlns:ns2="http://www.w3.org/1999/xlink" ns2:href="#part-part"/><use xmlns:ns3="http://www.w3.org/1999/xlink" ns3:href="#sheet1"/></g></mask><linearGradient id="layers39-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1"/>
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1"/>
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1"/>
   </linearGradient>
   <linearGradient id="layers39-b" x1="0" y1="0" x2="0.8" y2="1">
-   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
-   <stop offset="0.45" style="stop-color:#2da8ff;stop-opacity:1" />
-   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1"/>
+   <stop offset="0.45" style="stop-color:#2da8ff;stop-opacity:1"/>
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1"/>
   </linearGradient>
   <linearGradient id="layers39-y" x1="0" y1="0" x2="1" y2="1">
-   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
-   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1"/>
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1"/>
   </linearGradient>
  </defs>
  <g id="selection">
-  <path d="M1 10 V1 H10 M36 1 H45 V10 M45 36 V45 H36 M10 45 H1 V36" style="fill:none;stroke:#4d4d4d;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round;stroke-linejoin:miter;stroke-linecap:butt" />
+  <path d="M1 10 V1 H10 M36 1 H45 V10 M45 36 V45 H36 M10 45 H1 V36" style="fill:none;stroke:#4d4d4d;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round;stroke-linejoin:miter;stroke-linecap:butt"/>
  </g>
  <g id="layers">
   <g transform="translate(23.0000,23.0000) scale(0.76087,0.76087) translate(-23.0000,-22.6000)">
    <g id="layers39-layers">
     <g transform="translate(0,0) scale(1)">
-     <path d="M23 24.7 L45.3 36 L23 44.5 L.7 36 z" style="fill:url(#layers39-g);stroke:#006600;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" />
-     <path d="M23 12.7 L45.3 24 L23 32.5 L.7 24 z" style="fill:url(#layers39-y);stroke:#996600;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" />
-     <path d="M23 0.7000000000000002 L45.3 12 L23 20.5 L.7 12 z" style="fill:url(#layers39-b);stroke:#003399;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M23 24.7 L45.3 36 L23 44.5 L.7 36 z" style="fill:url(#layers39-g);stroke:#006600;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" id="part-part"/>
+     <g id="sheet1-shadow" style="mask:url(#sheet1-surface)"><use xmlns:ns1="http://www.w3.org/1999/xlink" transform="translate(1.3143,0.9857)" style="filter:url(#object-shadow)" ns1:href="#sheet1"/></g>
+<path d="M23 12.7 L45.3 24 L23 32.5 L.7 24 z" style="fill:url(#layers39-y);stroke:#996600;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" id="sheet1"/>
+     <g id="sheet2-shadow" style="mask:url(#sheet2-surface)"><use xmlns:ns4="http://www.w3.org/1999/xlink" transform="translate(1.3143,0.9857)" style="filter:url(#object-shadow)" ns4:href="#sheet2"/></g>
+<path d="M23 0.7000000000000002 L45.3 12 L23 20.5 L.7 12 z" style="fill:url(#layers39-b);stroke:#003399;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" id="sheet2"/>
     </g>
    </g>
   </g>

@@ -3,10 +3,7 @@
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
-   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
-   <feGaussianBlur stdDeviation="0.7" />
-  </filter>
+  <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
   </filter>
@@ -113,8 +110,8 @@
  <g id="template-band">
   <rect x="6.2" y="4.2" width="22.6" height="6" rx="0" style="fill:url(#t);stroke:#cc8800;stroke-width:1" />
  </g>
- <g id="globe-shadow" mask="url(#globe-surface)">
-  <use xlink:href="#globe" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="globe-shadow" mask="url(#globe-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#globe" transform="translate(1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="globe">
   <g transform="translate(23.0000,27.5000) scale(0.11205,0.11205) translate(-107.0933,-106.8800)">

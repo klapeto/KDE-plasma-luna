@@ -3,10 +3,7 @@
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
-   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
-   <feGaussianBlur stdDeviation="0.7" />
-  </filter>
+  <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
   </filter>
@@ -105,8 +102,8 @@
    </g>
   </g>
  </g>
- <g id="feed-shadow" mask="url(#feed-surface)">
-  <use xlink:href="#feed" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="feed-shadow" mask="url(#feed-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#feed" transform="translate(1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="feed">
   <g transform="translate(15.0000,23.0000) scale(0.43478,0.43478) translate(-23.0000,-23.0000)">
@@ -119,8 +116,8 @@
    </g>
   </g>
  </g>
- <g id="microphone-shadow" mask="url(#microphone-surface)">
-  <use xlink:href="#microphone" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+ <g id="microphone-shadow" mask="url(#microphone-surface)" style="mix-blend-mode:soft-light">
+  <use xlink:href="#microphone" transform="translate(-1.5,1.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="microphone">
   <g transform="translate(32.0000,31.5376) scale(0.64220,0.64220) translate(-23.8000,-22.5200)">

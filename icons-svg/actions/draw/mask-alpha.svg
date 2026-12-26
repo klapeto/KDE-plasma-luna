@@ -1,32 +1,34 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
- <defs id="defs" />
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+ <defs id="defs"><filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0"/><feGaussianBlur stdDeviation="0.7"/></filter><filter id="surface-white" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0"/></filter><mask id="disc-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0"><g style="filter:url(#surface-white)"><use xmlns:ns0="http://www.w3.org/1999/xlink" ns0:href="#paint-part"/><use xmlns:ns1="http://www.w3.org/1999/xlink" ns1:href="#paint-part2"/><use xmlns:ns2="http://www.w3.org/1999/xlink" ns2:href="#paint-part3"/><use xmlns:ns3="http://www.w3.org/1999/xlink" ns3:href="#paint-part4"/><use xmlns:ns4="http://www.w3.org/1999/xlink" ns4:href="#paint-part5"/><use xmlns:ns5="http://www.w3.org/1999/xlink" ns5:href="#paint-part6"/><use xmlns:ns6="http://www.w3.org/1999/xlink" ns6:href="#paint-part7"/><use xmlns:ns7="http://www.w3.org/1999/xlink" ns7:href="#paint-part8"/><use xmlns:ns8="http://www.w3.org/1999/xlink" ns8:href="#paint-part9"/><use xmlns:ns9="http://www.w3.org/1999/xlink" ns9:href="#paint-part10"/><use xmlns:ns10="http://www.w3.org/1999/xlink" ns10:href="#paint-part11"/><use xmlns:ns11="http://www.w3.org/1999/xlink" ns11:href="#paint-part12"/><use xmlns:ns12="http://www.w3.org/1999/xlink" ns12:href="#paint-part13"/><use xmlns:ns13="http://www.w3.org/1999/xlink" ns13:href="#paint-part14"/><use xmlns:ns14="http://www.w3.org/1999/xlink" ns14:href="#paint-part15"/><use xmlns:ns15="http://www.w3.org/1999/xlink" ns15:href="#paint-part16"/><use xmlns:ns16="http://www.w3.org/1999/xlink" ns16:href="#paint-part17"/><use xmlns:ns17="http://www.w3.org/1999/xlink" ns17:href="#paint-part18"/><use xmlns:ns18="http://www.w3.org/1999/xlink" ns18:href="#paint-part19"/></g></mask></defs>
  <g id="paint">
   <linearGradient id="h" x1="0" y1="0" x2="0" y2="1">
-   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
-   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1"/>
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1"/>
   </linearGradient>
-  <rect x="0.9" y="0.9" width="44.2" height="44.2" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
-  <rect x="0.9" y="8.27" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="0.9" y="23.0" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="0.9" y="37.73" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="8.27" y="0.9" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="8.27" y="15.63" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="8.27" y="30.36" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="15.63" y="8.27" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="15.63" y="23.0" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="15.63" y="37.73" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="23.0" y="0.9" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="23.0" y="15.63" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="23.0" y="30.36" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="30.36" y="8.27" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="30.36" y="23.0" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="30.36" y="37.73" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="37.73" y="0.9" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="37.73" y="15.63" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <rect x="37.73" y="30.36" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" />
-  <circle cx="23" cy="23" r="14.6" style="fill:url(#h);stroke:#003399;stroke-width:1.6" />
-  <rect x="0.9" y="0.9" width="44.2" height="44.2" rx="0" style="fill:none;stroke:#0052b3;stroke-width:1.8" />
+  <rect x="0.9" y="0.9" width="44.2" height="44.2" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" id="paint-part"/>
+  <rect x="0.9" y="8.27" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part2"/>
+  <rect x="0.9" y="23.0" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part3"/>
+  <rect x="0.9" y="37.73" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part4"/>
+  <rect x="8.27" y="0.9" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part5"/>
+  <rect x="8.27" y="15.63" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part6"/>
+  <rect x="8.27" y="30.36" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part7"/>
+  <rect x="15.63" y="8.27" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part8"/>
+  <rect x="15.63" y="23.0" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part9"/>
+  <rect x="15.63" y="37.73" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part10"/>
+  <rect x="23.0" y="0.9" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part11"/>
+  <rect x="23.0" y="15.63" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part12"/>
+  <rect x="23.0" y="30.36" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part13"/>
+  <rect x="30.36" y="8.27" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part14"/>
+  <rect x="30.36" y="23.0" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part15"/>
+  <rect x="30.36" y="37.73" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part16"/>
+  <rect x="37.73" y="0.9" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part17"/>
+  <rect x="37.73" y="15.63" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part18"/>
+  <rect x="37.73" y="30.36" width="7.366" height="7.366" rx="0" style="fill:#c4c4cc;stroke:none;stroke-width:0" id="paint-part19"/>
+  <g id="disc-shadow" style="mask:url(#disc-surface)"><use xmlns:ns19="http://www.w3.org/1999/xlink" transform="translate(1.0,0.75)" style="filter:url(#object-shadow)" ns19:href="#disc"/></g>
+<circle cx="23" cy="23" r="14.6" style="fill:url(#h);stroke:#003399;stroke-width:1.6" id="disc"/>
+  <rect x="0.9" y="0.9" width="44.2" height="44.2" rx="0" style="fill:none;stroke:#0052b3;stroke-width:1.8"/>
  </g>
 </svg>

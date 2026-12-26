@@ -1,37 +1,43 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <radialGradient id="w" cx="0.35" cy="0.3" r="0.8">
-   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
-   <stop offset="0.3" style="stop-color:#ff6659;stop-opacity:1" />
-   <stop offset="1" style="stop-color:#990000;stop-opacity:1" />
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0"/><feGaussianBlur stdDeviation="0.7"/></filter><filter id="surface-white" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0"/></filter><mask id="ball5-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0"><g style="filter:url(#surface-white)"><use xmlns:ns0="http://www.w3.org/1999/xlink" ns0:href="#boardwithballs-part"/><use xmlns:ns1="http://www.w3.org/1999/xlink" ns1:href="#boardwithballs-part2"/><use xmlns:ns2="http://www.w3.org/1999/xlink" ns2:href="#boardwithballs-part3"/><use xmlns:ns3="http://www.w3.org/1999/xlink" ns3:href="#boardwithballs-part4"/><use xmlns:ns4="http://www.w3.org/1999/xlink" ns4:href="#boardwithballs-part5"/></g></mask><mask id="ball6-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0"><g style="filter:url(#surface-white)"><use xmlns:ns6="http://www.w3.org/1999/xlink" ns6:href="#boardwithballs-part"/><use xmlns:ns7="http://www.w3.org/1999/xlink" ns7:href="#boardwithballs-part2"/><use xmlns:ns8="http://www.w3.org/1999/xlink" ns8:href="#boardwithballs-part3"/><use xmlns:ns9="http://www.w3.org/1999/xlink" ns9:href="#boardwithballs-part4"/><use xmlns:ns10="http://www.w3.org/1999/xlink" ns10:href="#boardwithballs-part5"/><use xmlns:ns11="http://www.w3.org/1999/xlink" ns11:href="#ball5"/></g></mask><mask id="ball7-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0"><g style="filter:url(#surface-white)"><use xmlns:ns13="http://www.w3.org/1999/xlink" ns13:href="#boardwithballs-part"/><use xmlns:ns14="http://www.w3.org/1999/xlink" ns14:href="#boardwithballs-part2"/><use xmlns:ns15="http://www.w3.org/1999/xlink" ns15:href="#boardwithballs-part3"/><use xmlns:ns16="http://www.w3.org/1999/xlink" ns16:href="#boardwithballs-part4"/><use xmlns:ns17="http://www.w3.org/1999/xlink" ns17:href="#boardwithballs-part5"/><use xmlns:ns18="http://www.w3.org/1999/xlink" ns18:href="#ball5"/><use xmlns:ns19="http://www.w3.org/1999/xlink" ns19:href="#ball6"/></g></mask><mask id="ball8-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0"><g style="filter:url(#surface-white)"><use xmlns:ns21="http://www.w3.org/1999/xlink" ns21:href="#boardwithballs-part"/><use xmlns:ns22="http://www.w3.org/1999/xlink" ns22:href="#boardwithballs-part2"/><use xmlns:ns23="http://www.w3.org/1999/xlink" ns23:href="#boardwithballs-part3"/><use xmlns:ns24="http://www.w3.org/1999/xlink" ns24:href="#boardwithballs-part4"/><use xmlns:ns25="http://www.w3.org/1999/xlink" ns25:href="#boardwithballs-part5"/><use xmlns:ns26="http://www.w3.org/1999/xlink" ns26:href="#ball5"/><use xmlns:ns27="http://www.w3.org/1999/xlink" ns27:href="#ball6"/><use xmlns:ns28="http://www.w3.org/1999/xlink" ns28:href="#ball7"/></g></mask><mask id="ball9-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0"><g style="filter:url(#surface-white)"><use xmlns:ns30="http://www.w3.org/1999/xlink" ns30:href="#boardwithballs-part"/><use xmlns:ns31="http://www.w3.org/1999/xlink" ns31:href="#boardwithballs-part2"/><use xmlns:ns32="http://www.w3.org/1999/xlink" ns32:href="#boardwithballs-part3"/><use xmlns:ns33="http://www.w3.org/1999/xlink" ns33:href="#boardwithballs-part4"/><use xmlns:ns34="http://www.w3.org/1999/xlink" ns34:href="#boardwithballs-part5"/><use xmlns:ns35="http://www.w3.org/1999/xlink" ns35:href="#ball5"/><use xmlns:ns36="http://www.w3.org/1999/xlink" ns36:href="#ball6"/><use xmlns:ns37="http://www.w3.org/1999/xlink" ns37:href="#ball7"/><use xmlns:ns38="http://www.w3.org/1999/xlink" ns38:href="#ball8"/></g></mask><radialGradient id="w" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1"/>
+   <stop offset="0.3" style="stop-color:#ff6659;stop-opacity:1"/>
+   <stop offset="1" style="stop-color:#990000;stop-opacity:1"/>
   </radialGradient>
   <radialGradient id="i" cx="0.35" cy="0.3" r="0.8">
-   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
-   <stop offset="0.3" style="stop-color:#4d88ff;stop-opacity:1" />
-   <stop offset="1" style="stop-color:#001a99;stop-opacity:1" />
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1"/>
+   <stop offset="0.3" style="stop-color:#4d88ff;stop-opacity:1"/>
+   <stop offset="1" style="stop-color:#001a99;stop-opacity:1"/>
   </radialGradient>
   <radialGradient id="o" cx="0.35" cy="0.3" r="0.8">
-   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
-   <stop offset="0.3" style="stop-color:#66cc4d;stop-opacity:1" />
-   <stop offset="1" style="stop-color:#1a6600;stop-opacity:1" />
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1"/>
+   <stop offset="0.3" style="stop-color:#66cc4d;stop-opacity:1"/>
+   <stop offset="1" style="stop-color:#1a6600;stop-opacity:1"/>
   </radialGradient>
   <linearGradient id="e" x1="0" y1="0" x2="0" y2="1">
-   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
-   <stop offset="1" style="stop-color:#d9d4bf;stop-opacity:1" />
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1"/>
+   <stop offset="1" style="stop-color:#d9d4bf;stop-opacity:1"/>
   </linearGradient>
  </defs>
  <g id="board-with-balls">
-  <rect x="1" y="1" width="44" height="44" rx="2" style="fill:url(#e);stroke:#806640;stroke-width:1.6" />
-  <rect x="2" y="16" width="14" height="14" rx="0" style="fill:#d9c299;stroke:none;stroke-width:0" />
-  <rect x="16" y="2" width="14" height="14" rx="0" style="fill:#d9c299;stroke:none;stroke-width:0" />
-  <rect x="16" y="30" width="14" height="14" rx="0" style="fill:#d9c299;stroke:none;stroke-width:0" />
-  <rect x="30" y="16" width="14" height="14" rx="0" style="fill:#d9c299;stroke:none;stroke-width:0" />
-  <circle cx="9" cy="37" r="5.6" style="fill:url(#w);stroke:#660000;stroke-width:1.1" />
-  <circle cx="23" cy="23" r="5.6" style="fill:url(#w);stroke:#660000;stroke-width:1.1" />
-  <circle cx="37" cy="9" r="5.6" style="fill:url(#w);stroke:#660000;stroke-width:1.1" />
-  <circle cx="9" cy="9" r="5.6" style="fill:url(#i);stroke:#001a66;stroke-width:1.1" />
-  <circle cx="37" cy="37" r="5.6" style="fill:url(#o);stroke:#004d00;stroke-width:1.1" />
+  <rect x="1" y="1" width="44" height="44" rx="2" style="fill:url(#e);stroke:#806640;stroke-width:1.6" id="boardwithballs-part"/>
+  <rect x="2" y="16" width="14" height="14" rx="0" style="fill:#d9c299;stroke:none;stroke-width:0" id="boardwithballs-part2"/>
+  <rect x="16" y="2" width="14" height="14" rx="0" style="fill:#d9c299;stroke:none;stroke-width:0" id="boardwithballs-part3"/>
+  <rect x="16" y="30" width="14" height="14" rx="0" style="fill:#d9c299;stroke:none;stroke-width:0" id="boardwithballs-part4"/>
+  <rect x="30" y="16" width="14" height="14" rx="0" style="fill:#d9c299;stroke:none;stroke-width:0" id="boardwithballs-part5"/>
+  <g id="ball5-shadow" style="mask:url(#ball5-surface)"><use xmlns:ns5="http://www.w3.org/1999/xlink" transform="translate(1.0,0.75)" style="filter:url(#object-shadow)" ns5:href="#ball5"/></g>
+<circle cx="9" cy="37" r="5.6" style="fill:url(#w);stroke:#660000;stroke-width:1.1" id="ball5"/>
+  <g id="ball6-shadow" style="mask:url(#ball6-surface)"><use xmlns:ns12="http://www.w3.org/1999/xlink" transform="translate(1.0,0.75)" style="filter:url(#object-shadow)" ns12:href="#ball6"/></g>
+<circle cx="23" cy="23" r="5.6" style="fill:url(#w);stroke:#660000;stroke-width:1.1" id="ball6"/>
+  <g id="ball7-shadow" style="mask:url(#ball7-surface)"><use xmlns:ns20="http://www.w3.org/1999/xlink" transform="translate(1.0,0.75)" style="filter:url(#object-shadow)" ns20:href="#ball7"/></g>
+<circle cx="37" cy="9" r="5.6" style="fill:url(#w);stroke:#660000;stroke-width:1.1" id="ball7"/>
+  <g id="ball8-shadow" style="mask:url(#ball8-surface)"><use xmlns:ns29="http://www.w3.org/1999/xlink" transform="translate(1.0,0.75)" style="filter:url(#object-shadow)" ns29:href="#ball8"/></g>
+<circle cx="9" cy="9" r="5.6" style="fill:url(#i);stroke:#001a66;stroke-width:1.1" id="ball8"/>
+  <g id="ball9-shadow" style="mask:url(#ball9-surface)"><use xmlns:ns39="http://www.w3.org/1999/xlink" transform="translate(1.0,0.75)" style="filter:url(#object-shadow)" ns39:href="#ball9"/></g>
+<circle cx="37" cy="37" r="5.6" style="fill:url(#o);stroke:#004d00;stroke-width:1.1" id="ball9"/>
  </g>
 </svg>

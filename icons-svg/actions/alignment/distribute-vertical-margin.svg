@@ -1,15 +1,18 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <linearGradient id="objects-yl" x1="0" y1="0" x2="1" y2="1">
-   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
-   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0"/><feGaussianBlur stdDeviation="0.7"/></filter><filter id="surface-white" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0"/></filter><mask id="object1-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0"><g style="filter:url(#surface-white)"><use xmlns:ns0="http://www.w3.org/1999/xlink" ns0:href="#objects-part"/></g></mask><mask id="object2-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0"><g style="filter:url(#surface-white)"><use xmlns:ns2="http://www.w3.org/1999/xlink" ns2:href="#objects-part"/><use xmlns:ns3="http://www.w3.org/1999/xlink" ns3:href="#object1"/></g></mask><linearGradient id="objects-yl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1"/>
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1"/>
   </linearGradient>
  </defs>
  <g id="objects">
-  <path d="M1.533 1.533 H44.467 V44.467 H1.533 z" style="fill:#ffffff;stroke:#000000;stroke-width:2.4;stroke-linejoin:miter" />
-  <path d="M10.733 10.733 H35.267 V19.933 H10.733 z" style="fill:#99ccff;stroke:#000000;stroke-width:2.4;stroke-linejoin:miter" />
-  <path d="M10.733 26.067 H35.267 V35.267 H10.733 z" style="fill:url(#objects-yl);stroke:#000000;stroke-width:2.4;stroke-linejoin:miter" />
+  <path d="M1.533 1.533 H44.467 V44.467 H1.533 z" style="fill:#ffffff;stroke:#000000;stroke-width:2.4;stroke-linejoin:miter" id="objects-part"/>
+  <g id="object1-shadow" style="mask:url(#object1-surface)"><use xmlns:ns1="http://www.w3.org/1999/xlink" transform="translate(1.0,0.75)" style="filter:url(#object-shadow)" ns1:href="#object1"/></g>
+<path d="M10.733 10.733 H35.267 V19.933 H10.733 z" style="fill:#99ccff;stroke:#000000;stroke-width:2.4;stroke-linejoin:miter" id="object1"/>
+  <g id="object2-shadow" style="mask:url(#object2-surface)"><use xmlns:ns4="http://www.w3.org/1999/xlink" transform="translate(1.0,0.75)" style="filter:url(#object-shadow)" ns4:href="#object2"/></g>
+<path d="M10.733 26.067 H35.267 V35.267 H10.733 z" style="fill:url(#objects-yl);stroke:#000000;stroke-width:2.4;stroke-linejoin:miter" id="object2"/>
  </g>
 </svg>

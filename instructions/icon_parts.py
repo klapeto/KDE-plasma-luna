@@ -264,16 +264,22 @@ def part(src, box, id, align=(.5, .5), rot=0, flip=False, drop=(), colours=None,
 SHADOW = {48: (1, .75, .7, .5), 16: (.5, .4, .25, .5)}
 
 
-def cast_shadow(obj, size=48, clip=None, soft_light=False, id=None):
+def cast_shadow(obj, size=48, clip=None, soft_light=False, id=None, left=False):
     """The internal shadow of obj, a <g> from part() or group(). Put it right before obj.
 
     It is obj's silhouette in black, moved to the lower right and slightly blurred.
     clip        path data of the object underneath, in canvas units: the shadow must
                 not fall outside it
-    soft_light  a sharp silhouette in soft light, as in mime/theme-file. It only shows
-                on coloured surfaces: on white, soft light has no effect
+    soft_light  a sharp silhouette in soft light, as in mime/theme-file: for objects on a
+                file page. On white, soft light has no effect
+    left        drop it to the lower left: for an object that sticks out on the right of
+                the object below, as the cube in mime/virtualbox-hdd
     """
     dx, dy, blur, alpha = SHADOW[size]
+    if soft_light:
+        dx = dy = 1.5 if size == 48 else .5
+    if left:
+        dx = -dx
     _count[0] += 1
     p = f'shadow{_count[0]}-'
     c = _prefix(copy.deepcopy(obj), p)

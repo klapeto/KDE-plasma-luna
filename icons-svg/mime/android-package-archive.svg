@@ -149,7 +149,7 @@
   </g>
  </g>
  <g id="android-shadow" mask="url(#android-surface)">
-  <use xlink:href="#android" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#android" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="android">
   <g transform="translate(33.0000,32.3846) scale(0.96154,0.96154) translate(-30.4800,-14.4000)">
