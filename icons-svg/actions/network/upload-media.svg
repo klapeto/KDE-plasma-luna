@@ -75,7 +75,7 @@
   </g>
  </g>
  <g id="arrow-shadow" mask="url(#arrow-surface)">
-  <use xlink:href="#arrow" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#arrow" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="arrow">
   <g transform="translate(32.5000,32.7134) scale(0.66700,0.66700) translate(-23.1200,-23.3600)">

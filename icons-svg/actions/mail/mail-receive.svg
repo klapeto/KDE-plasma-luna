@@ -1,34 +1,36 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <linearGradient id="envelope33-e1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="27.599999999999998" y2="46">
-   <stop offset="0" stop-color="#ffffff" />
-   <stop offset="1" stop-color="#ffe3a0" />
+  <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0"/><feGaussianBlur stdDeviation="0.7"/></filter><filter id="surface-white" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0"/></filter><mask id="arrow-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0"><g style="filter:url(#surface-white)"><use xmlns:ns0="http://www.w3.org/1999/xlink" ns0:href="#envelope"/></g></mask><linearGradient id="envelope33-e1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="27.599999999999998" y2="46">
+   <stop offset="0" stop-color="#ffffff"/>
+   <stop offset="1" stop-color="#ffe3a0"/>
   </linearGradient>
   <linearGradient id="envelope33-e2" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="27">
-   <stop offset="0" stop-color="#ffffff" />
-   <stop offset="1" stop-color="#ffd27a" />
+   <stop offset="0" stop-color="#ffffff"/>
+   <stop offset="1" stop-color="#ffd27a"/>
   </linearGradient>
   <linearGradient id="arrow34-a" x1="0" y1="0" x2="0.6" y2="1">
-   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
-   <stop offset="0.35" style="stop-color:#66cc33;stop-opacity:1" />
-   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1"/>
+   <stop offset="0.35" style="stop-color:#66cc33;stop-opacity:1"/>
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1"/>
   </linearGradient>
  </defs>
  <g id="envelope">
   <g transform="translate(20.0000,14.4652) scale(0.86957,0.86957) translate(-23.0000,-23.0000)">
    <g id="envelope33-envelope" transform="matrix(1.00000,0,0,1.00000,0,0)">
-    <rect x="0.5" y="7" width="45.0" height="32" rx="1.5" fill="url(#envelope33-e1)" stroke="#cc8020" stroke-width="1.0" />
-    <path d="M1.5,38 L17,22.5 M44.5,38 L29,22.5" stroke="#e0a850" stroke-width="1.0" fill="none" />
-    <path d="M1.5,7.5 H44.5 L25,26.5 Q23,28 21,26.5 Z" fill="url(#envelope33-e2)" stroke="#cc8020" stroke-width="1.0" stroke-linejoin="round" />
+    <rect x="0.5" y="7" width="45.0" height="32" rx="1.5" fill="url(#envelope33-e1)" stroke="#cc8020" stroke-width="1.0"/>
+    <path d="M1.5,38 L17,22.5 M44.5,38 L29,22.5" stroke="#e0a850" stroke-width="1.0" fill="none"/>
+    <path d="M1.5,7.5 H44.5 L25,26.5 Q23,28 21,26.5 Z" fill="url(#envelope33-e2)" stroke="#cc8020" stroke-width="1.0" stroke-linejoin="round"/>
    </g>
   </g>
  </g>
- <g id="arrow">
+ <g id="arrow-shadow" style="mask:url(#arrow-surface)"><use xmlns:ns1="http://www.w3.org/1999/xlink" transform="translate(-1.0,0.75)" style="filter:url(#object-shadow)" ns1:href="#arrow"/></g>
+<g id="arrow">
   <g transform="translate(33.2500,33.1181) scale(0.26379,0.26379) translate(-50.0000,-50.5000)">
-   <path d="M30 4 H70 V48 H96 L50 97 L4 48 H30 z" style="fill:url(#arrow34-a);stroke:#006600;stroke-width:4.5;stroke-linejoin:round;stroke-linecap:round" />
-   <path d="M35 9 H64" style="fill:none;stroke:#ffffff;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M30 4 H70 V48 H96 L50 97 L4 48 H30 z" style="fill:url(#arrow34-a);stroke:#006600;stroke-width:4.5;stroke-linejoin:round;stroke-linecap:round"/>
+   <path d="M35 9 H64" style="fill:none;stroke:#ffffff;stroke-width:3;stroke-linejoin:round;stroke-linecap:round"/>
   </g>
  </g>
 </svg>

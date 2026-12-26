@@ -53,7 +53,7 @@
   </g>
  </g>
  <g id="install-arrow-shadow" mask="url(#install-arrow-surface)">
-  <use xlink:href="#install-arrow" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#install-arrow" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="install-arrow">
   <g transform="translate(33.0000,33.2312) scale(0.64229,0.64229) translate(-23.1200,-23.8800)">

@@ -31,7 +31,7 @@
   <path d="M3 5.5 A5.5 5.5 0 0 1 8.5 11 M3 2.5 A8.5 8.5 0 0 1 11.5 11" style="fill:none;stroke:#ffffff;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
  </g>
  <g id="plus-shadow" mask="url(#plus-surface)">
-  <use xlink:href="#plus" transform="translate(0.5,0.4)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#plus" transform="translate(-0.5,0.4)" style="filter:url(#object-shadow)" />
  </g>
  <g id="plus">
   <g transform="translate(11.0000,11.0000) scale(0.66667,0.66667) translate(-8.0000,-8.0000)">

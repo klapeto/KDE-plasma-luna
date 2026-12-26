@@ -127,7 +127,7 @@
   </g>
 </g>
  <g id="brush-shadow" mask="url(#brush-surface)">
-  <use xlink:href="#brush" transform="translate(0.5,0.4)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#brush" transform="translate(-0.5,0.4)" style="filter:url(#object-shadow)" />
  </g>
 <g id="brush" transform="matrix(0.04691,0,0,0.04691,3.6000,4.8667)">
 <g id="p2-layer1" transform="translate(-12.567709)">

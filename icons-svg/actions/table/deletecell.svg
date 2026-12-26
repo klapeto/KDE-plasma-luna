@@ -32,7 +32,7 @@
   <rect x="13.7" y="13.7" width="12.8" height="12.8" rx="0" style="fill:url(#cells-r);stroke:#800000;stroke-width:1.7" />
  </g>
  <g id="cross-shadow" clip-path="url(#shadow3-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow3-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow3-blur);opacity:0.5">
    <g transform="translate(33.5906,33.5000) scale(0.10615,0.10615) translate(-122.8800,-125.0133)">
     <g id="shadow3-cross1-layer1" transform="translate(-91.93755,-88.636871)">
      <g transform="matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478)" id="shadow3-cross1-g903">

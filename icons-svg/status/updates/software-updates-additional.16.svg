@@ -140,7 +140,7 @@
     </g>
   </g>
  <g id="badge-shadow" mask="url(#badge-surface)">
-  <use xlink:href="#badge" transform="translate(0.5,0.4)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#badge" transform="translate(-0.5,0.4)" style="filter:url(#object-shadow)" />
  </g>
   <g id="badge" transform="matrix(0.71665,0,0,0.71665,4.9668,4.9667)">
     <g transform="translate(-91.93755,-88.636871)">

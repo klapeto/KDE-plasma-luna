@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient xlink:href="#page13-linearGradient861" id="page13-linearGradient1832" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.8634903,0,0,3.8634903,-389.1189,-322.7853)" x1="110.94085" y1="94.871544" x2="102.62605" y2="83.838333" />
   <linearGradient id="page13-linearGradient861">
@@ -106,7 +107,7 @@
   </g>
  </g>
  <g id="arrow-shadow" clip-path="url(#shadow15-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow15-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow15-blur);opacity:0.5">
    <path d="M14.5 14 V29 C14.5 35 17.5 37.4 23.5 37.4 H30.5 V43.6 L44.5 33 L30.5 22.4 V28.8 H25.1 C23.5 28.8 23.1 28.4 23.1 27 V14 z" style="fill:#000000;stroke:#000000;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round" />
   </g>
  </g>

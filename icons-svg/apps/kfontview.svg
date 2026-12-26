@@ -118,7 +118,7 @@
   </g>
  </g>
  <g id="magnifier-shadow" mask="url(#magnifier-surface)">
-  <use xlink:href="#magnifier" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#magnifier" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="magnifier">
   <g transform="translate(31.5000,31.6009) scale(0.63043,0.63043) translate(-23.0000,-22.8400)">

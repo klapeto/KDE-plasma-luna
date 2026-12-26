@@ -63,7 +63,7 @@
   </g>
  </g>
  <g id="plus-shadow" mask="url(#plus-surface)">
-  <use xlink:href="#plus" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#plus" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="plus">
   <g transform="translate(35.5000,10.5000) scale(0.52500,0.52500) translate(-24.0000,-24.0000)">

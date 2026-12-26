@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="repository33-linearGradient6">
    <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" id="repository33-stop7" />
@@ -44,7 +45,7 @@
   </g>
  </g>
  <g id="arrow-shadow" clip-path="url(#shadow35-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow35-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow35-blur);opacity:0.5">
    <g transform="rotate(180 33.6 32.4)">
     <path d="M33.6 19.7 L45.0 31.7 H38.6 V45.099999999999994 H28.6 V31.7 H22.200000000000003 z" style="fill:#000000;stroke:#000000;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round" />
    </g>

@@ -139,7 +139,7 @@
   </g>
  </g>
  <g id="note-shadow" mask="url(#note-surface)">
-  <use xlink:href="#note" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#note" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="note">
   <g transform="translate(36.5000,33.2655) scale(0.10603,0.10603) translate(-128.0000,-120.1067)">

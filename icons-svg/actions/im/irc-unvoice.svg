@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="megaphone-h" x1="0" y1="0" x2="0" y2="1">
    <stop offset="0" style="stop-color:#bfbfcd;stop-opacity:1" />
@@ -21,7 +22,7 @@
   <path d="M11 19.4 L24 12.6" style="fill:none;stroke-opacity:.8;stroke:#ffffff;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
  </g>
  <g id="prohibition-sign-shadow" clip-path="url(#shadow35-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow35-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow35-blur);opacity:0.5">
    <circle cx="34.6" cy="34.6" r="9" style="fill:#000000;stroke:none;stroke-width:0" />
    <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
    <circle cx="34.6" cy="34.6" r="9" style="fill:none;stroke:#000000;stroke-width:5.6" />

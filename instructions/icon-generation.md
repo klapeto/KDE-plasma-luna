@@ -174,13 +174,13 @@ find icons-svg -iname '*<keyword>*'
    of another object. It lifts the upper object off the surface.
    - **Look:** the object's silhouette in black, moved down and to the side,
      directly behind the object. There are two styles; the surface decides:
-     - **Soft light on a file page** (`mime/` icons, and other evenly pale
-       blue surfaces): a sharp silhouette with `mix-blend-mode:soft-light`,
+     - **Soft light on a file page** (`mime/` icons): a sharp silhouette with `mix-blend-mode:soft-light`,
        which turns the page a crisp darker blue. This is the maintainer's
        style, see `mime/theme-file` and `mime/key-file`. Use it for every
        object in such an icon, also where it covers a picture on the page.
      - **Black and blurred on everything else:** windows, tiles, boxes,
-       badges on other objects. Soft light is invisible on white and leaves
+       badges on other objects. The generated `actions/` icons with a page
+       use it too, so match their siblings. Soft light is invisible on white and leaves
        dark stains on saturated colours, so never use it on Luna's window.
 
      | Style | Canvas | Offset x / y | Blur (`stdDeviation`) | Opacity |
@@ -210,10 +210,10 @@ find icons-svg -iname '*<keyword>*'
      By hand in Inkscape: duplicate, fill black, move, blur, clip. Never use
      an `feOffset` filter (6.1).
 
-   The generated icons made before this rule were checked on 2026-12-26. The
-   file icons (`mime/`) follow all of it. Elsewhere the shadow was added, but
-   icons whose object sticks out on the right still have it on the right, or
-   have none because it would not have shown.
+   The generated icons made before this rule were checked on 2026-12-26 and
+   follow it, including the left shadow. Those without one have flat content
+   or belong to a family without it (security shields, network computers,
+   `document-encrypted` and its siblings, and those named above).
 
 ### 5.1 Colour
 

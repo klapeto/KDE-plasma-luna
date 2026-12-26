@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="table11-linearGradient34105">
    <stop style="stop-color:#fcfdfd;stop-opacity:1" offset="0" id="table11-stop34101" />
@@ -134,7 +135,7 @@
   </g>
  </g>
  <g id="tick-shadow" clip-path="url(#shadow19-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow19-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow19-blur);opacity:0.5">
    <g transform="translate(34.5000,34.5000) scale(0.49913,0.49913) translate(-23.0400,-23.0400)">
     <g id="shadow19-tick17-layer1" transform="translate(-12.567709)">
      <g id="shadow19-tick17-g3" transform="matrix(1.0219279,0,0,1.0219279,-0.23750519,0.03807831)">

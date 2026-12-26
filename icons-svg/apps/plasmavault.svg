@@ -101,7 +101,7 @@
   </g>
  </g>
  <g id="padlock-shadow" mask="url(#padlock-surface)">
-  <use xlink:href="#padlock" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#padlock" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="padlock">
   <g transform="translate(36.0870,31.0000) scale(0.65217,0.65217) translate(-24.0000,-23.0000)">

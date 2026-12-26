@@ -37,7 +37,7 @@
   </g>
  </g>
  <g id="clip-shadow" mask="url(#clip-surface)">
-  <use xlink:href="#clip" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#clip" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="clip">
   <g transform="translate(36.5000,30.9518) scale(0.65427,0.65427) translate(-23.0000,-23.0000)">

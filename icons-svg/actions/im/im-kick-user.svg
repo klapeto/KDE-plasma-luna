@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <radialGradient spreadMethod="pad" r="819.20001" id="person17-gradient0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.0208,0,0,0.0208,11.718027,21.957457)" cy="0" cx="0">
    <stop id="person17-stop51" stop-color="#ccffcc" offset="0.0" />
@@ -64,7 +65,7 @@
   </g>
  </g>
  <g id="arrow-shadow" clip-path="url(#shadow19-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow19-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow19-blur);opacity:0.5">
    <g transform="rotate(90 33 33.4)">
     <path d="M33 20.9 L43.6 32.3 H37.6 V45.9 H28.4 V32.3 H22.4 z" style="fill:#000000;stroke:#000000;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
    </g>

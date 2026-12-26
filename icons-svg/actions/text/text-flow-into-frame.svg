@@ -30,7 +30,7 @@
   <path d="M5 8 H33 M5 15 H33 M5 22 H27 M5 29 H33 M5 36 H33" style="fill:none;stroke:#000000;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
  </g>
  <g id="flow-arrow-shadow" mask="url(#flow-arrow-surface)">
-  <use xlink:href="#flow-arrow" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#flow-arrow" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="flow-arrow">
   <g transform="translate(32.0000,33.6345) scale(0.28426,0.28426) translate(-50.7500,-53.0000)">

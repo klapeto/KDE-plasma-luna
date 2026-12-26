@@ -120,7 +120,7 @@
   </g>
  </g>
  <g id="fountain-pen-shadow" mask="url(#fountain-pen-surface)">
-  <use xlink:href="#fountain-pen" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#fountain-pen" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="fountain-pen">
   <g transform="translate(4.4,-1.4) scale(.94)">

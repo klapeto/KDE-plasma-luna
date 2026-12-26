@@ -49,7 +49,7 @@
   </g>
  </g>
  <g id="flame-shadow" mask="url(#flame-surface)">
-  <use xlink:href="#flame" transform="translate(0.5,0.4)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#flame" transform="translate(-0.5,0.4)" style="filter:url(#object-shadow)" />
  </g>
  <g id="flame">
   <g transform="translate(10.9256,9.8000) scale(0.69767,0.69767) translate(-7.4933,-7.5067)">

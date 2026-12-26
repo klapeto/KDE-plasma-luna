@@ -23,7 +23,7 @@
   <path d="M2 3.5 H11 M2 6.5 H11 M2 9.5 H6" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
  </g>
  <g id="update-shadow" mask="url(#update-surface)">
-  <use xlink:href="#update" transform="translate(0.5,0.4)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#update" transform="translate(-0.5,0.4)" style="filter:url(#object-shadow)" />
  </g>
  <g id="update">
   <g transform="translate(11.8696,10.5000) scale(0.19565,0.19565) translate(-24.0000,-23.0000)">

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="banknote-back-ng" x1="0" y1="0" x2="0.6" y2="1">
    <stop offset="0" style="stop-color:#e6f7d9;stop-opacity:1" />
@@ -54,7 +55,7 @@
   </g>
  </g>
  <g id="banknote-front-shadow" clip-path="url(#shadow72-clip)">
-  <g transform="translate(0.5,0.4)" style="filter:url(#shadow72-blur);opacity:0.5">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow72-blur);opacity:0.5">
    <g transform="translate(0.150,0.150) scale(0.31957)">
     <rect x="7.2" y="18.4" width="38" height="21" rx="1" style="fill:#000000;stroke:#000000;stroke-width:2.850" />
     <rect x="10.2" y="21.4" width="32" height="15" rx="0" style="fill:none;stroke:#000000;stroke-width:1.100" />

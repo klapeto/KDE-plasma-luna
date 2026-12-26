@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <clipPath id="shadow22-clip">
    <path d="M0.000 1.630 L11.739 1.630 L11.739 13.370 L0.000 13.370 z" />
@@ -31,7 +32,7 @@
   </g>
  </g>
  <g id="arrow-shadow" clip-path="url(#shadow22-clip)">
-  <g transform="translate(0.5,0.4)" style="filter:url(#shadow22-blur);opacity:0.5">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow22-blur);opacity:0.5">
    <g transform="translate(0.150,0.150) scale(0.31957)">
     <g transform="rotate(90 33.1 23)">
      <path d="M33.1 11.0 L52.1 22.0 H41.1 V35.0 H25.1 V22.0 H14.100000000000001 z" style="fill:#000000;stroke:#000000;stroke-width:2.850;stroke-linejoin:round;stroke-linecap:round" />

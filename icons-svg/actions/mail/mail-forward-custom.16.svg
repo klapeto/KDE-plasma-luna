@@ -38,7 +38,7 @@
   </g>
  </g>
  <g id="forward-arrow-shadow" mask="url(#forward-arrow-surface)">
-  <use xlink:href="#forward-arrow" transform="translate(0.5,0.4)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#forward-arrow" transform="translate(-0.5,0.4)" style="filter:url(#object-shadow)" />
  </g>
  <g id="forward-arrow">
   <g transform="translate(10.5000,10.8600) scale(-0.37500,0.37500) translate(-12.0000,-34.4800)">

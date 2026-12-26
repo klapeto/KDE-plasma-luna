@@ -119,7 +119,7 @@
   </g>
  </g>
  <g id="active-shadow" mask="url(#active-surface)">
-  <use xlink:href="#active" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#active" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="active">
   <g transform="translate(34.5319,23.0000) scale(0.23404,0.23404) translate(-50.0000,-50.0000)">

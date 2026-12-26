@@ -32,7 +32,7 @@
     <path d="M16.5,26 L31.5,15.5 L20.2,27.8 L18,34 Z" fill="#a8cbe6" />
   </g>
  <g id="badge-shadow" mask="url(#badge-surface)">
-  <use xlink:href="#badge" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#badge" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
   <g id="badge" transform="matrix(0.51111,0,0,0.51111,23.0000,23.0000)">
     <g transform="translate(-12.567709)">

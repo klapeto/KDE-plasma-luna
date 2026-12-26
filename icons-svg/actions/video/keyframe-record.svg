@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
    <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
@@ -100,7 +101,7 @@
   </g>
  </g>
  <g id="record-shadow" mask="url(#record-surface)">
-  <use xlink:href="#record" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#record" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="record">
   <g transform="translate(34.0000,34.0000) scale(0.52174,0.52174) translate(-23.0000,-23.0000)">

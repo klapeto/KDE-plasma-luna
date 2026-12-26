@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="table-y4" x1="0" y1="0" x2="0" y2="1">
    <stop offset="0" style="stop-color:#ffe680;stop-opacity:1" />
@@ -65,7 +66,7 @@
   <path d="M1 12 H40.6 M14.2 12 V36 M27.4 12 V36 M1 20 H40.6 M1 28 H40.6" style="fill:none;stroke:#66a8eb;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
  </g>
  <g id="key-shadow" clip-path="url(#shadow27-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow27-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow27-blur);opacity:0.5">
    <g transform="translate(30.0000,30.5009) scale(0.69565,0.69565) translate(-23.0000,-22.2800)">
     <g id="shadow27-key25-layer1" transform="translate(-12.567709)">
      <path id="shadow27-key25-path269305" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 46.036459,1.9999996 c -6.6446,1.833e-4 -12.031067,5.3866501 -12.03125,12.0312504 0.0046,1.211995 0.147307,2.355794 0.511721,3.511716 v 0 L 13.067709,39 v 3.590412 l 1.252914,1.411978 4.747086,-0.0024 1,-1 h 1 v -5 h 4 v -1 h 2 v -4 h 1 v -1 h 5 v -3.5 h 1.5 V 27 h 2.5 l 2.735346,-2.700054 c 1.873986,1.144158 4.029433,1.755933 6.233404,1.762555 6.6446,-1.84e-4 12.031067,-5.386651 12.03125,-12.031251 C 58.067526,7.3866497 52.681059,2.0001829 46.036459,1.9999996 Z m 0.03125,7 c 1.656854,0 3,1.3431454 3,3.0000004 0,1.656854 -1.343146,3 -3,3 -1.656854,0 -3,-1.343146 -3,-3 0,-1.656855 1.343146,-3.0000004 3,-3.0000004 z" />

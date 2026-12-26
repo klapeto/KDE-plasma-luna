@@ -167,7 +167,7 @@
   </g>
 </g>
  <g id="gears-shadow" mask="url(#gears-surface)">
-  <use xlink:href="#gears" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#gears" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
 <g id="gears" transform="matrix(0.57778,0,0,0.57778,20.1444,20.0000)">
 <g id="p2-layer1" transform="translate(-12.567709)">

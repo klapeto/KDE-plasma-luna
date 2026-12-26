@@ -48,7 +48,7 @@
   </g>
  </g>
  <g id="bolt-shadow" mask="url(#bolt-surface)">
-  <use xlink:href="#bolt" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#bolt" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="bolt">
   <g transform="translate(35.0000,31.5848) scale(0.99278,0.99278) translate(-34.9200,-31.4800)">

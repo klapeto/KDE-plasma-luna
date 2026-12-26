@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
    <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
@@ -41,7 +42,7 @@
   <path d="M12.6 17 A8.6 8.6 0 0 1 19.6 11.4" style="fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
  </g>
  <g id="tick-shadow" mask="url(#tick-surface)">
-  <use xlink:href="#tick" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#tick" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="tick">
   <g transform="translate(33.5000,33.5000) scale(0.54253,0.54253) translate(-23.0400,-23.0400)">

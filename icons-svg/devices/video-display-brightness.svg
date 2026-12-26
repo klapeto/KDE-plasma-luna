@@ -73,7 +73,7 @@
     </g>
   </g>
  <g id="sun-shadow" mask="url(#sun-surface)">
-  <use xlink:href="#sun" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#sun" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
   <g id="sun" transform="matrix(0.99783,0,0,0.99783,-1.3220,0.0500) matrix(0.54348,0,0,0.54348,21,21)">
     <g fill="#ffcc00" stroke="#cc6600" stroke-width="1.840" stroke-linejoin="round">

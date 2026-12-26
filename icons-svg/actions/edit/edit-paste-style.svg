@@ -135,7 +135,7 @@
   </g>
  </g>
  <g id="brush-shadow" mask="url(#brush-surface)">
-  <use xlink:href="#brush" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#brush" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="brush">
   <g transform="translate(29.0000,33.6825) scale(0.13980,0.13980) translate(-121.6000,-128.2133)">

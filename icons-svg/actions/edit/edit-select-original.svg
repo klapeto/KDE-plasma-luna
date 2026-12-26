@@ -211,7 +211,7 @@
   </g>
  </g>
  <g id="cursor-shadow" mask="url(#cursor-surface)">
-  <use xlink:href="#cursor" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#cursor" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="cursor">
   <g transform="translate(33.7490,30.0000) scale(0.15690,0.15690) translate(-165.5467,-141.6533)">

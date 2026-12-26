@@ -56,7 +56,7 @@
   </g>
  </g>
  <g id="gift-shadow" mask="url(#gift-surface)">
-  <use xlink:href="#gift" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#gift" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="gift">
   <g transform="translate(21,19) scale(.54)">

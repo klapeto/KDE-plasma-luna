@@ -56,7 +56,7 @@
   </g>
  </g>
  <g id="cross-shadow" mask="url(#cross-surface)">
-  <use xlink:href="#cross" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#cross" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="cross">
   <g transform="translate(34.5833,34.5000) scale(0.09766,0.09766) translate(-122.8800,-125.0133)">

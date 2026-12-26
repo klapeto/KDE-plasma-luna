@@ -68,7 +68,7 @@
   </g>
  </g>
  <g id="balloon-shadow" mask="url(#balloon-surface)">
-  <use xlink:href="#balloon" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#balloon" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="balloon">
   <path d="M18 1 H42 Q45.2 1 45.2 4.2 V14.8 Q45.2 18 42 18 H29 L22.4 24.6 V18 H18 Q14.8 18 14.8 14.8 V4.2 Q14.8 1 18 1 z" style="fill:url(#a);stroke:#0066cc;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />

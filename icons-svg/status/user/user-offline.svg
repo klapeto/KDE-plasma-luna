@@ -1,39 +1,40 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
 <defs>
- <radialGradient spreadMethod="pad" r="819.20001" id="gradient0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.0208,0,0,0.0208,11.718027,21.957457)" cy="0" cx="0">
-<stop stop-color="#eeeeee" offset="0.0" />
-<stop stop-color="#8c8c94" offset="1.0" />
+ <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0"/><feGaussianBlur stdDeviation="0.7"/></filter><filter id="surface-white" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0"/></filter><mask id="cross-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0"><g style="filter:url(#surface-white)"><use xlink:href="#user"/></g></mask><radialGradient spreadMethod="pad" r="819.20001" id="gradient0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.0208,0,0,0.0208,11.718027,21.957457)" cy="0" cx="0">
+<stop stop-color="#eeeeee" offset="0.0"/>
+<stop stop-color="#8c8c94" offset="1.0"/>
 </radialGradient>
 <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="gradient1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-7e-4,0.0077,0.0063,5e-4,13.318027,27.107457)">
-<stop stop-color="#bbbbc4" offset="0.0" />
-<stop stop-color="#bbbbc4" offset="0.09411764705882353" />
-<stop stop-color="#ffffff" offset="0.396078431372549" />
-<stop stop-color="#eeeeee" offset="1.0" />
+<stop stop-color="#bbbbc4" offset="0.0"/>
+<stop stop-color="#bbbbc4" offset="0.09411764705882353"/>
+<stop stop-color="#ffffff" offset="0.396078431372549"/>
+<stop stop-color="#eeeeee" offset="1.0"/>
 </linearGradient>
 <radialGradient spreadMethod="pad" r="819.20001" id="gradient2" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.0277,0,0,0.0277,12.468027,2.257457)" cy="0" cx="0">
-<stop stop-color="#ffffff" offset="0.0" />
-<stop stop-color="#dddddd" offset="0.24313725490196078" />
-<stop stop-color="#aeaeb6" offset="0.7137254901960784" />
-<stop stop-color="#66666e" offset="1.0" />
+<stop stop-color="#ffffff" offset="0.0"/>
+<stop stop-color="#dddddd" offset="0.24313725490196078"/>
+<stop stop-color="#aeaeb6" offset="0.7137254901960784"/>
+<stop stop-color="#66666e" offset="1.0"/>
 </radialGradient>
 <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="gradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,0.0022,0.0096,0,14.168027,7.657457)">
-<stop stop-color="#aeaeb6" offset="0.0" />
-<stop stop-color="#aeaeb6" offset="0.48627450980392156" />
-<stop stop-color="#dddddd" offset="1.0" />
+<stop stop-color="#aeaeb6" offset="0.0"/>
+<stop stop-color="#aeaeb6" offset="0.48627450980392156"/>
+<stop stop-color="#dddddd" offset="1.0"/>
 </linearGradient>
 <radialGradient spreadMethod="pad" r="819.20001" id="gradient4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.016,0,0,0.016,13.068027,1.307457)" cy="0" cx="0">
-<stop stop-color="#eeeeee" offset="0.0" />
-<stop stop-color="#aaaaaa" offset="0.3803921568627451" />
-<stop stop-color="#66666e" offset="0.8196078431372549" />
-<stop stop-color="#666666" offset="1.0" />
+<stop stop-color="#eeeeee" offset="0.0"/>
+<stop stop-color="#aaaaaa" offset="0.3803921568627451"/>
+<stop stop-color="#66666e" offset="0.8196078431372549"/>
+<stop stop-color="#666666" offset="1.0"/>
 </radialGradient>
 <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="gradient5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.0075,0.0035,0.0026,0.0056,14.468027,6.057457)">
-<stop stop-color="#66666e" offset="0.0" />
-<stop stop-color="#eeeeee" offset="0.3411764705882353" />
-<stop stop-color="#aaaaaa" offset="0.6784313725490196" />
-<stop stop-color="#66666e" offset="1.0" />
+<stop stop-color="#66666e" offset="0.0"/>
+<stop stop-color="#eeeeee" offset="0.3411764705882353"/>
+<stop stop-color="#aaaaaa" offset="0.6784313725490196"/>
+<stop stop-color="#66666e" offset="1.0"/>
 </linearGradient> 
 <linearGradient id="badge" gradientUnits="userSpaceOnUse" x1="23.25" y1="23.25" x2="45.25" y2="45.25"><stop offset="0" stop-color="#ff794b"/><stop offset="0.35" stop-color="#ff3300"/><stop offset="1" stop-color="#990000"/></linearGradient>
 </defs>
@@ -45,6 +46,7 @@
 <path d="m 22.518027,10.357457 q -0.05,-8.55 -7.5,-9.75000003 -6.0999995,-0.9 -8.8999995,5.65000003 1.1,1.35 3.75,1.85 1.3999995,0.3 2.5999995,-0.25 1.85,-0.85 3.95,-1.15 2.9,-0.4 4.7,1.3 1.35,1.2 1.4,2.35" fill="url(#gradient4)" stroke="#333333" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="m 10.818027,7.757457 2.5,-1.05 q 1.65,-0.8 3.55,-0.8 4.25,0 5.15,3.75 0.5,-3.3 -2.8,-4.7 -3.6,-1.55 -6.15,-0.4 l -1.75,1.05 q -0.95,0.65 -1.4499995,0.75 -1.4,0.35 -2.1,0 l -0.4,-0.3 -0.3,-0.15 q 0,-0.75 -0.4,-0.1 -0.4,0.7 -0.05,1 0.6,0.5 1.9,0.8 l 2.2999995,0.15" fill="url(#gradient5)" stroke="none"/>
 </g>
+<g id="cross-shadow" style="mask:url(#cross-surface)"><use transform="translate(-1.0,0.75)" style="filter:url(#object-shadow)" xlink:href="#cross"/></g>
 <g id="cross">
 <path d="M 34.25,30.55 41.55,23.25 45.25,26.95 37.95,34.25 45.25,41.55 41.55,45.25 34.25,37.95 26.95,45.25 23.25,41.55 30.55,34.25 23.25,26.95 26.95,23.25 Z" fill="url(#badge)" stroke="#990000" stroke-width="1.3" stroke-linejoin="round"/>
 </g>

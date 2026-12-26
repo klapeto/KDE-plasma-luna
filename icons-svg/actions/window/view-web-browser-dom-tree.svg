@@ -67,7 +67,7 @@
   </g>
  </g>
  <g id="tree-shadow" mask="url(#tree-surface)">
-  <use xlink:href="#tree" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#tree" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="tree">
   <path d="M28 27 V41 H36 M28 32 H36" style="fill:none;stroke:#333333;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />

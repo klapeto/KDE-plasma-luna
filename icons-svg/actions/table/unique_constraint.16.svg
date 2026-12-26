@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="table30-linearGradient34105">
    <stop style="stop-color:#fcfdfd;stop-opacity:1" offset="0" id="table30-stop34101" />
@@ -49,7 +50,7 @@
   </g>
  </g>
  <g id="number-one-shadow" clip-path="url(#shadow32-clip)">
-  <g transform="translate(0.5,0.4)" style="filter:url(#shadow32-blur);opacity:0.5">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow32-blur);opacity:0.5">
    <g transform="translate(0.150,0.150) scale(0.31957)">
     <circle cx="33.6" cy="33.6" r="11.8" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
     <path d="m 117.1875,-129.88281 h 166.01562 v -471.19141 l -170.41015,35.15625 v -127.92969 l 169.43359,-35.15625 H 460.9375 v 599.1211 H 626.95312 V 0 H 117.1875 Z" transform="matrix(0.019449,0,0,0.019449,26.406,40.689)" style="fill:#000000;stroke:none" />

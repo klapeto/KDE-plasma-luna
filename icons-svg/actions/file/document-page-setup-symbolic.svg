@@ -112,7 +112,7 @@
   </g>
  </g>
  <g id="gear-shadow" mask="url(#gear-surface)">
-  <use xlink:href="#gear" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#gear" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="gear">
   <g transform="translate(33.9147,32.5000) scale(0.59947,0.59947) translate(-24.0000,-22.5200)">

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+  <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="slicer-cb" x1="0" y1="0" x2="1" y2="1">
    <stop offset="0" style="stop-color:#e6f3ff;stop-opacity:1" />
@@ -55,7 +56,7 @@
   <rect x="5.4" y="35.8" width="26" height="5.8" rx="1" style="fill:url(#slicer-cb);stroke:#0052b3;stroke-width:1.1" />
  </g>
  <g id="funnel-shadow" clip-path="url(#shadow37-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow37-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow37-blur);opacity:0.5">
    <g transform="translate(34.0000,35.7917) scale(0.52083,0.52083) translate(-23.0400,-24.0000)">
     <g transform="translate(-12.567709)" id="shadow37-funnel35-layer1">
      <g style="stroke-width:0.282909;stroke-miterlimit:4;stroke-dasharray:none" transform="matrix(3.3609911,0,0,3.3609911,-167.67477,-2.2451297)" id="shadow37-funnel35-g1218">
