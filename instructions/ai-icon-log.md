@@ -38,6 +38,31 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — actions/delete-off, actions/notification-warning, actions/profile-android, actions/table-view, actions/view-two-lists — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D08", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** tool windows and notifications of an IDE.
+  - `notification-warning`: the balloon of `notification-active` in yellow with an exclamation mark, sibling of `notification-error`.
+  - `delete-off`: the cross of `delete` in grey (not available). `table-view`: table and eye. `profile-android`: stopwatch and Android robot. `view-two-lists`: window with two lists side by side (file manager with two panes).
+- **Based on:** existing artwork: `actions/notification/notification-active`, `actions/edit/delete`, `actions/table/table`, `actions/view/view-visible`, `actions/chronometer/chronometer`, `places/folder-android`, `actions/window/window`. New: the exclamation mark, the lists and the divider.
+- **SVG:** `icons-svg/actions/`: `notification/notification-warning`, `edit/delete-off`, `table/table-view`, `run/profile-android`, `window/view-two-lists`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** the 5 icon names above (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 10 SVGs, 0 errors. `check-icon.py --png`: 50 PNGs, 0 errors, 0 warnings. All 5 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. After the first look, `delete-off` was lightened and the balloon got a stronger yellow.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
+### 2026-12-27 — places/folder-git — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D08"; intellij-luna-theme uses this folder now, and the maintainer had asked for this shadow on its other folders.
+- **Change:** in the `.16.svg`, the nodes have the blurred internal shadow of rule 8 (section 5) where they lie on the folder, to the lower left, as in `folder-module` and its siblings. The 48 px master is unchanged.
+- **SVG:** `icons-svg/places/folder-git.16.svg`
+- **PNGs:** rendered again; only 16 px differs, the other nine sizes are the same pixel for pixel.
+- **Verification:** `check-icon.py --ai` and `--png`: 0 errors. Compared before and after at 16 px, enlarged.
+- **Open issues:** none.
+
 ### 2026-12-27 — actions/dot — removed
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
