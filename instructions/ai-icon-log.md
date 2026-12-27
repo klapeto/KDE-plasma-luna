@@ -38,6 +38,32 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — class-table, method-reference, variable-key, table-search, file-locked, key-cap, plugin-download, plugin-off, plugin-restart, folder-blue-build, folder-extracted, folder-orange-build — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D12", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** code symbols, folders and plugin states of an IDE.
+  - `class-table` (model class), `method-reference`, `variable-key` (primary key), `table-search` (database schema), `file-locked`: an existing object with a second one in front.
+  - `plugin-download`, `plugin-restart`, `plugin-off`: plugin not installed, needing a restart, obsolete.
+  - `folder-blue-build`, `folder-orange-build`: siblings of `folder-green-build`. `folder-extracted`: folder with a green arrow. `key-cap`: an empty key of a keyboard.
+- **Based on:** existing artwork: `actions/code/code-class`, `code-function`, `code-variable`, `actions/table/table`, `actions/edit/search`, `objects/key`, `plugin`, `gears`, `emblems/shortcut`, `actions/refresh/refresh`, `actions/security/lock`, `mime/file`, `places/folder-blue`, `folder-orange`, `folder-closed`. New: the key cap; the arrow as in earlier batches.
+- **SVG:** `icons-svg/actions/code/`, `actions/table/table-search`, `mime/file-locked`, `objects/`, `places/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 8 in `actions/`, `mimetypes/file-locked`, 3 in `places/` (10 sizes each) · shadow navy, none under the lines of `class-table` (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 24 SVGs, 0 errors. `check-icon.py --png`: 120 PNGs, 0 errors, 0 warnings. All 12 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. `class-table` was rendered again without a shadow under its lines.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
+### 2026-12-27 — places/folder-important, folder-log, folder-tar, folder-text — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D12"; intellij-luna-theme uses these folders now, and the maintainer had asked for this shadow on its other folders.
+- **Change:** in the `.16.svg`, the object has the blurred internal shadow of rule 8 (section 5) where it lies on the folder, to the lower left, as in `folder-module` and its siblings. The 48 px masters are unchanged.
+- **SVG:** `icons-svg/places/folder-{important,log,tar,text}.16.svg`
+- **PNGs:** rendered again; only 16 px differs, the other nine sizes are the same pixel for pixel.
+- **Verification:** `check-icon.py --ai` and `--png`: 0 errors. Looked at at 16 px, enlarged.
+- **Open issues:** none.
+
 ### 2026-12-27 — folder-annotation, folder-edit, folder-green-build, folder-orange-module, folder-globe-remove, method-abstract, exception-abstract, favourites-list — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
