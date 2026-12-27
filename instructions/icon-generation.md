@@ -168,7 +168,9 @@ find icons-svg -iname '*<keyword>*'
    consumer-like.
 7. **Don't put a drop shadow in the SVG.** It is added to the PNGs (section 7).
    That is the shadow of the whole icon. Shadows *inside* the icon are rule 8.
-   **Leave the PNG shadow out at sizes where it makes the icon blurry** (section 7.3).
+   **Leave the PNG shadow out at every size for simple lines and plain letters
+   without a background, and for solid objects at the sizes where it makes the
+   icon blurry** (section 7.3).
 8. **Give an object that lies on another one an internal shadow.** This
    means an object in a window, on a page or on a tile, and a badge on top
    of another object. It lifts the upper object off the surface.
@@ -544,7 +546,9 @@ instructions/render-icon.sh <svg-dir>/<name> <context>/<icon-name>
   `shadow.<S>.asl` (7.1).
 - `--no-shadow-at SIZES` leaves the shadow out at small sizes where it
   would blur the icon (7.3).
-- `--no-shadow` (no size at all) exists only for when a human asks for it.
+- `--no-shadow` leaves it out at every size: for icons that are only simple
+  lines or plain letters (7.3), or when a human asks for it.
+- Objects marked `class="no-shadow"` in the SVG get no shadow, the others do (7.3).
 - Needs `inkscape` on PATH. It must be the system Inkscape, not Krita's.
 
 **Finding Krita.** The script looks for Krita in this order:
@@ -575,21 +579,49 @@ Don't use it.
 Never leave a partial PNG set in the theme tree, nor unshadowed PNGs of
 an icon that needs a shadow.
 
-### 7.3 Leave the shadow out where it makes the icon blurry
+### 7.3 Leave the shadow out for simple lines, and where it makes the icon blurry
 
-The shadow is about 2 px wide at every size from 16 to 48 (7.1), so the
-smaller the icon, the larger the shadow is in proportion. Where the
-icon's lines, letters or gaps are not wider than the shadow, it fills the
-gaps and smears the edges. **Leave it out at the sizes where that
-happens, and keep it at all others.** This applies to any icon.
+The shadow lifts solid objects off the background. Under a thin line or a
+letter it only makes the stroke look heavier and smears its edge, at large
+sizes too. At small sizes it can also blur solid icons: it is about 2 px wide
+at every size from 16 to 48 (7.1), so it fills gaps that are no wider. Hence
+two rules:
+
+**A. Simple lines and plain letters without a background: no shadow at any
+size**, from 16 to 512 px. This is decided **per shape**, not per icon:
+
+- **No shadow:** thin lines, curves, dashes and line arrows (`draw-arrow`),
+  rows of text lines, small nodes and bullets on or beside lines, corner marks,
+  and plain letters, digits and signs in one flat colour
+  (`format-text-subscript`).
+- **Shadow as usual:** every solid object in the same icon, such as the pen of
+  `draw-path`, a glossy arrow, a badge, a filled box, scissors or a pointer.
+- **Doesn't count as a line:** lines and letters **on** a background (a page,
+  window, tile, disc), where the background casts the shadow; a line that is a
+  detail of a solid object, such as a cable, sound waves or speed lines; glossy
+  letters with an outline.
+
+How:
+
+- **Only lines or letters:** `render-icon.sh --no-shadow`, or in a batch
+  `batch-icons.py render … --flat <icon>=all`.
+- **Lines and solid objects:** add `class="no-shadow"` to the line objects (a
+  group or a single shape) in the SVG, e.g. `<g id="lines" class="no-shadow">`,
+  and render as usual. `render-icon.sh` sees the marks and lets
+  `krita-shadow.py` render lines and solid objects separately. Usually rule B
+  applies too (`text-wrap`: `--no-shadow-at 16,22,24,32`). If a size with a
+  shadow is drawn from a `.16.svg`, mark that file as well; the script stops if
+  you forget.
+- Icons of one family are treated alike. Write "none (7.3 A)" or "lines without
+  shadow (7.3 A)" in the log's PNGs field.
+
+**B. Everything else: leave the shadow out only at the sizes where it blurs the
+icon, and keep it at all others.** The rest of this section is about this rule.
 
 - **Which icons:** judge by the picture, not by the subject. Typical cases:
-  - thin lines, curves, dashes, line arrows and small nodes (`draw-arrow`)
-  - rows of text lines (`format-list-ordered`)
-  - flat letters, digits and signs (`format-text-subscript`)
   - many small parts close together, or narrow gaps that carry the meaning
     (`drag-surface`, `distribute-graph`, `fingerprint`)
-  - any of these next to an arrow or badge (`text-wrap`, `format-add-node`)
+  - solid objects next to lines or letters (`text-wrap`, `format-add-node`)
 
   Icons that are mainly one solid object (a box, disc, page, window, cloud)
   usually keep the shadow at every size.
@@ -597,8 +629,8 @@ happens, and keep it at all others.** This applies to any icon.
   `distribute-*` tools, use the same sizes. If the siblings are the
   maintainer's own, match them or ask.
 - **Which sizes:** those where the thinnest important line or gap is about
-  2 px or less. For lines and letters drawn at 2.4 to 3.4 units in the 48
-  master, these are **16, 22, 24 and 32**. From 48 px up the shadow stays.
+  2 px or less. For solid objects next to lines or letters these are mostly
+  **16, 22, 24 and 32**. From 48 px up the shadow stays.
   Sturdier icons, such as glossy arrows or small boxes close together, need
   it only at **16, 22 and 24**, or only at 16.
 - **Check:** look at the rendered 16, 22, 24 and 32 PNGs. If in doubt,
@@ -610,6 +642,9 @@ happens, and keep it at all others.** This applies to any icon.
   `batch-icons.py render … --flat <icon>` (these four sizes) or
   `--flat <icon>=16,22`. The SVG keeps its normal content box (6.2).
 - Note the sizes in the log's PNGs field, e.g. "navy, none at 16–32 (7.3)".
+
+Rule A was added on 2026-12-27, and 194 AI-made icons were re-rendered for it.
+The maintainer's own icons were left as they are.
 
 Icons made before this rule (2026-12-25) may still be blurry at small
 sizes. The AI-made ones were checked at 16 px on 2026-12-26 and 177 were corrected.
@@ -704,7 +739,7 @@ git status --short   # only the intended SVGs, PNGs and symlinks; no raster/ fol
 
 This checks that all ten exist and are S×S RGBA with transparent
 corners and anti-aliased alpha. Open the 48 and 16 PNGs and confirm
-the shadow is present (or absent at the sizes chosen in 7.3) and not cut off at the right or bottom edge. If it
+the shadow is present (or absent as 7.3 says) and not cut off at the right or bottom edge. If it
 is cut off, shrink the SVG artwork and render again.
 
 If any check fails, fix the **SVG** and render again. Never retouch PNGs.

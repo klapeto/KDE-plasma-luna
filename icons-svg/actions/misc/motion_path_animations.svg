@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="path-yl" x1="0" y1="0" x2="1" y2="1">
    <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
@@ -12,7 +13,7 @@
   </linearGradient>
  </defs>
  <g id="path">
-  <path d="M5 40.4 H40.4 V5" style="fill:none;stroke:#0066cc;stroke-width:3;stroke-linejoin:round;stroke-linecap:butt" />
+  <path d="M5 40.4 H40.4 V5" style="fill:none;stroke:#0066cc;stroke-width:3;stroke-linejoin:round;stroke-linecap:butt" class="no-shadow" />
   <path d="M19.00 1.20 L23.76 13.05 L36.50 13.91 L26.70 22.10 L29.82 34.49 L19.00 27.70 L8.18 34.49 L11.30 22.10 L1.50 13.91 L14.24 13.05 z" style="fill:url(#path-yl);stroke:#994d00;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
   <circle cx="5.4" cy="40.4" r="4.4" style="fill:url(#path-h);stroke:#003399;stroke-width:1.6" />
   <circle cx="40.4" cy="40.4" r="4.4" style="fill:url(#path-h);stroke:#003399;stroke-width:1.6" />

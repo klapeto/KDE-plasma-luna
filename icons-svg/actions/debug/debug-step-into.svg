@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="step1-linearGradient40991">
    <stop stop-color="#5080e0" offset="0" />
@@ -13,7 +14,7 @@
    <g transform="translate(-12.568)">
     <g transform="translate(0 25.111)">
      <g transform="matrix(15.829 0 0 15.829 449.53 183.41)" fill="none" stroke-linecap="round">
-      <g stroke="#000" stroke-width="1px">
+      <g stroke="#000" stroke-width="1px" class="no-shadow">
        <path d="m-11.932-9.6114h-7" />
        <path d="m-11.932-1.6114h-7" />
        <path d="m-11.932-7.6114h-4" />

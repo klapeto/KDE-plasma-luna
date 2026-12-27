@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="checkmark3-linearGradient1">
    <stop style="stop-color:#009900;stop-opacity:1" offset="0" id="checkmark3-stop1" />
@@ -14,7 +15,7 @@
   </linearGradient>
   <linearGradient xlink:href="#checkmark3-linearGradient1" id="checkmark3-linearGradient2" x1="23.637651" y1="3.9328227" x2="51.415421" y2="36.92701" gradientUnits="userSpaceOnUse" />
  </defs>
- <g id="letter">
+ <g id="letter" class="no-shadow">
   <path d="M 208.98437,-35.644531 V 0 H 9.765625 V -35.644531 L 58.59375,-48.828125 291.50391,-660.15625 h 141.60156 l 231.93359,611.328125 49.80469,13.183594 V 0 H 423.33984 v -35.644531 l 75.6836,-13.183594 -62.5,-169.433595 H 185.05859 L 125,-48.828125 Z M 312.98828,-561.52344 205.07812,-271.97266 h 212.89063 z" transform="matrix(0.059568,0,0,0.059568,-0.582,39.324)" style="fill:#000000;stroke:none" />
  </g>
  <g id="checkmark">

@@ -13,7 +13,8 @@ Usage (from the repository root; BATCH is an ID such as D03 or A01):
                                               render-icon.sh for each icon that has icons-svg/D/<name>.svg,
                                               strictly one at a time; skips finished icons unless --force.
                                               --flat: no shadow at these sizes (default 16,22,24,32), for
-                                              icons that the shadow makes blurry there (guide 7.3)
+                                              icons that the shadow makes blurry there; ICON=all: at no
+                                              size, for only simple lines or plain letters (guide 7.3)
     batch-icons.py link   BATCH [--to NAME=TARGET ...] [--skip NAME ...] [-n]
                                               make the aliases. --to points a name elsewhere, e.g. an icon
                                               that needs no drawing. Never overwrites anything. -n = dry run
@@ -224,7 +225,7 @@ def cmd_render(a):
             for svg, icon in jobs:                       # never in parallel: Krita shows error dialogs
                 for _ in range(2):
                     r = subprocess.run(['instructions/render-icon.sh', *(['--black'] if a.black else []),
-                                        *(['--no-shadow-at', flat[icon]] if icon in flat else []), svg, icon],
+                                        *([] if icon not in flat else ['--no-shadow'] if flat[icon] == 'all' else ['--no-shadow-at', flat[icon]]), svg, icon],
                                        env=env, capture_output=True, text=True, stdin=subprocess.DEVNULL)
                     if r.returncode == 0:
                         break

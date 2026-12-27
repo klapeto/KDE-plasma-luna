@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="scissors1-linearGradient1666">
    <stop id="scissors1-stop1662" offset="0" style="stop-color:#0149ae;stop-opacity:1" />
@@ -23,7 +24,7 @@
   <linearGradient gradientTransform="matrix(1.9292745,1.0082727,-1.0082727,1.9292745,21.558754,-6.0476649)" gradientUnits="userSpaceOnUse" y2="6.6588454" x2="1.5395368" y1="8.7345085" x1="1.2808964" id="scissors1-linearGradient1668" xlink:href="#scissors1-linearGradient1666" />
   <linearGradient y2="6.6588454" x2="1.5395368" y1="8.7345085" x1="1.2808964" gradientTransform="matrix(-1.9292745,1.0082727,1.0082727,1.9292745,16.276665,-6.0476649)" gradientUnits="userSpaceOnUse" id="scissors1-linearGradient1789" xlink:href="#scissors1-linearGradient1666" />
  </defs>
- <g id="path">
+ <g id="path" class="no-shadow">
   <path d="M4.6 41.4 A36.8 36.8 0 0 1 41.4 4.6" style="fill:none;stroke:#0066cc;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round" />
   <rect x="1.533" y="38.333" width="6.13" height="6.13" style="fill:#ffffff;stroke:#000000;stroke-width:2.7" />
   <rect x="38.333" y="1.533" width="6.13" height="6.13" style="fill:#ffffff;stroke:#000000;stroke-width:2.7" />

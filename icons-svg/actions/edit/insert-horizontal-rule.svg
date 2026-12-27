@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="b" x1="0" y1="0" x2="0.8" y2="1">
    <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
@@ -14,7 +15,7 @@
   </linearGradient>
   <radialGradient gradientTransform="matrix(-0.0727345,23.294554,-23.221695,-0.07250649,2207.3412,-2095.1581)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="plus79-radialGradient920" xlink:href="#plus79-linearGradient855" />
  </defs>
- <g id="lines">
+ <g id="lines" class="no-shadow">
   <path d="M0.3 3 H45.7 M0.3 11 H45.7" style="fill:none;stroke:#000000;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
   <path d="M0.3 34 H18 M0.3 42 H18" style="fill:none;stroke:#000000;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
  </g>

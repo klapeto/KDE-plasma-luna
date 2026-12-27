@@ -17,7 +17,8 @@ Usage (see instructions/icon-generation.md, section 7):
 
 Optional keys: "noShadow" (default false), "noShadowSizes" (list of sizes
 that get no shadow, default none), "outBasePath" (default: the theme
-tree; point it at a scratch copy for previews), "repo" (default: this
+tree; point it at a scratch copy for previews), "svgBasePath" (default:
+<repo>/icons-svg; the layers of shadow_layers.py use it), "repo" (default: this
 file's repository).
 """
 import json
@@ -55,7 +56,7 @@ def _settings():
         "outFileName": cfg["outFileName"],
         "altShadow": bool(cfg["altShadow"]),
         "noShadow": bool(cfg.get("noShadow", False)),
-        "svgBasePath": os.path.join(repo, "icons-svg") + "/",
+        "svgBasePath": os.path.abspath(cfg.get("svgBasePath", os.path.join(repo, "icons-svg"))) + "/",
         "outBasePath": os.path.abspath(cfg.get("outBasePath", os.path.join(repo, "home/dot-local/icons/Luna"))) + "/",
         "styleBasePath": os.path.join(repo, "shadow-styles") + "/",
     }
