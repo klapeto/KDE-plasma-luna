@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="check-box36-check-box-wt" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#dcdcd7;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="check-box36-check-box-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="carets37-linearGradient924">
+   <stop id="carets37-stop920" offset="0" style="stop-color:#9a9aff;stop-opacity:1" />
+   <stop style="stop-color:#cacaff;stop-opacity:1" offset="0.5" id="carets37-stop928" />
+   <stop id="carets37-stop922" offset="1" style="stop-color:#fcfcff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(16.03252,0,0,16.03252,-1326.3153,-1332.4355)" gradientUnits="userSpaceOnUse" y2="89.033745" x2="99.478172" y1="100.01395" x1="103.44692" id="carets37-linearGradient926" xlink:href="#carets37-linearGradient924" />
+  <linearGradient xlink:href="#carets37-linearGradient924" id="carets37-linearGradient1015" gradientUnits="userSpaceOnUse" gradientTransform="matrix(16.03252,0,0,16.03252,-1414.6723,-1332.4355)" x1="103.44692" y1="100.01395" x2="99.478172" y2="89.033745" />
+ </defs>
+ <g id="check-box">
+  <g transform="translate(12.0000,12.0000) scale(0.52174,0.52174) translate(-23.0000,-23.0000)">
+   <g id="check-box36-check-box">
+    <rect x="1.5" y="1.5" width="43" height="43" rx="0" style="fill:url(#check-box36-check-box-wt);stroke:#1c5180;stroke-width:3" />
+    <path d="M10.6 20 V30.4 L19 38.8 L36 21.8 V11.4 L19 28.4 z" style="fill:url(#check-box36-check-box-g);stroke:#006600;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="carets">
+  <g transform="translate(32.5000,30.5065) scale(0.16394,0.16394) translate(-164.2667,-94.5067)">
+   <g id="carets37-layer1" transform="translate(-91.93755,-88.636871)">
+    <path style="fill:url(#carets37-linearGradient926);fill-opacity:1;stroke:#212121;stroke-width:4.24195px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 289.78032,116.20947 c -7.42455,-6.12981 -21.18833,-7.20513 -25.45161,-8.48389 V 90.757844 c 21.20973,0 27.20298,5.309006 36.05646,12.725806 9.48951,-8.428995 19.08881,-12.725806 36.05649,-12.725806 v 16.967736 c -4.26336,1.27876 -20.7863,2.47613 -25.45163,8.48389 V 249.8305 c 7.21945,6.06997 21.18827,7.20507 25.45163,8.4839 v 16.96777 c -19.08877,0 -27.53472,-5.39863 -36.05649,-12.72586 -9.00384,6.89226 -16.96768,12.72586 -36.05646,12.72586 v -16.96781 c 4.26328,-1.27876 17.5203,-2.95867 25.45161,-8.48386 z" id="carets37-path877-6" />
+    <path style="fill:url(#carets37-linearGradient1015);fill-opacity:1;stroke:#212121;stroke-width:4.24195px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 201.42329,116.20947 c -7.42455,-6.12981 -21.18833,-7.20513 -25.45161,-8.48389 V 90.757844 c 21.20973,0 27.20298,5.309006 36.05647,12.725806 9.4895,-8.428995 19.0888,-12.725806 36.05648,-12.725806 v 16.967736 c -4.26336,1.27876 -20.7863,2.47613 -25.45163,8.48389 V 249.8305 c 7.21945,6.06997 21.18827,7.20507 25.45163,8.4839 v 16.96777 c -19.08877,0 -27.53472,-5.39863 -36.05648,-12.72586 -9.00385,6.89226 -16.96768,12.72586 -36.05647,12.72586 v -16.96781 c 4.26328,-1.27876 17.5203,-2.95867 25.45161,-8.48386 z" id="carets37-path1011" />
+    <clipPath id="carets37-shadow-clip1">
+     <use xlink:href="#carets37-path877-6" />
+     <use xlink:href="#carets37-path1011" />
+    </clipPath>
+    <g clip-path="url(#carets37-shadow-clip1)" />
+   </g>
+  </g>
+ </g>
+</svg>

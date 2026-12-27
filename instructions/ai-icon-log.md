@@ -38,6 +38,25 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — actions/bulb-off, actions/bulb-wand, actions/check-multicaret, actions/clipboard-diff, actions/dependency-analyzer, actions/diagram-diff, actions/find-backward, actions/find-both-ways, actions/find-dynamic-usages, actions/find-forward, actions/group-by-class, actions/group-by-file, actions/group-by-folder, actions/group-by-function, actions/group-by-module, actions/group-by-module-group, actions/group-by-prefix, actions/group-by-test, actions/match-case, actions/text-in-selection — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D01", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** editor actions of an IDE.
+  - `find-forward`, `find-backward`, `find-both-ways`: magnifier and a green arrow to the right, to the left, both ways.
+  - `find-dynamic-usages`: magnifier and the lightning of `event` (usages found while the program runs). `dependency-analyzer`: bar chart under the magnifier.
+  - `group-by-*`: one object between two dark blue square brackets: class tiles, page, folder, red cube with speed lines, three module tiles, stacked package tiles, a green and a yellow cube (tests and production), and rows with a blue beginning (prefix).
+  - `diagram-diff`, `clipboard-diff`: the green and red arrows of `vcs-diff` on a diagram page and on the clipboard.
+  - `bulb-off`: the bulb of `games-hint` in silver. `bulb-wand`: the yellow bulb with the magic wand (suggestion by an assistant).
+  - `check-multicaret`: check box and two text carets. `text-in-selection`: text rows, two of them selected, and a caret. `match-case`: a capital and a small letter.
+- **Based on:** existing artwork: `actions/edit/search`, `edit/paste`, `code/event`, `code/code-class`, `code/code-function`, `code/module`, `code/package`, `code/unit-test`, `mime/document`, `mime/schema`, `places/folder-closed`, `actions/vcs/vcs-diff`, `graphs/office-chart-bar`, `games/games-hint`, `objects/wand`, `gnumeric/gnumeric-object-checkbox`, `text/add-multicaret`, `text/format-text-capitalize`. New: the green arrows, the brackets, the text rows and the 16 px carets.
+- **SVG:** `icons-svg/actions/code/` (`bulb-*`, `dependency-analyzer`, `find-dynamic-usages`, `group-by-*`), `actions/edit/` (`clipboard-diff`, `find-forward`, `find-backward`, `find-both-ways`), `actions/file/diagram-diff`, `actions/selection/text-in-selection`, `actions/text/` (`check-multicaret`, `match-case`); each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** the 20 icon names above (10 sizes each) · shadow navy; none for `group-by-prefix` and `match-case` (only lines or letters, 7.3 A); none at 16 to 32 px for the other `group-by-*`, `text-in-selection` and `check-multicaret` (7.3 B), and at the larger sizes the brackets and text rows have none · Krita found at a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 40 SVGs, 0 errors. `check-icon.py --png`: 200 PNGs, 0 errors; 3 warnings that the alpha is 1-bit (`group-by-prefix` at 16 and 96 px, `text-in-selection` at 16 px), expected for straight lines without shadow. All 20 were looked at on one sheet as SVG at 48, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was run for `find-both-ways` and `bulb-off` only. Silhouette: magnifier and arrow stay apart, the bulb keeps its screw base. Look-alike: the three `find-*` differ only by the arrow, the `group-by-*` only by the object, on purpose. 16 px: the wand of `bulb-wand` and the boxes of `diagram-diff` are the weakest parts; the lowest box was left out there. Colours from the Luna palette.
+- **Deviations:** `match-case` consists of letters, because the letter case is its subject (as in `format-text-capitalize`).
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-27 — actions/draw-path: shadow on the pen — modified, re-rendered
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

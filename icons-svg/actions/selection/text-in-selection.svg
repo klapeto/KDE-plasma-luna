@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="caret39-linearGradient924">
+   <stop id="caret39-stop920" offset="0" style="stop-color:#9a9aff;stop-opacity:1" />
+   <stop style="stop-color:#cacaff;stop-opacity:1" offset="0.5" id="caret39-stop928" />
+   <stop id="caret39-stop922" offset="1" style="stop-color:#fcfcff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(16.03252,0,0,16.03252,-1326.3153,-1332.4355)" gradientUnits="userSpaceOnUse" y2="89.033745" x2="99.478172" y1="100.01395" x1="103.44692" id="caret39-linearGradient926" xlink:href="#caret39-linearGradient924" />
+ </defs>
+ <g id="rows" class="no-shadow">
+  <rect x="0" y="11" width="33" height="20" style="fill:#99ccff;stroke:none" />
+  <rect x="0" y="2" width="40" height="4" style="fill:#000000;stroke:none" />
+  <rect x="2" y="14" width="28" height="4" style="fill:#003399;stroke:none" />
+  <rect x="2" y="24" width="20" height="4" style="fill:#003399;stroke:none" />
+  <rect x="0" y="36" width="26" height="4" style="fill:#000000;stroke:none" />
+ </g>
+ <g id="caret">
+  <g transform="translate(39.3330,27.5000) scale(0.17459,0.17459) translate(-208.4267,-94.5067)">
+   <g id="caret39-layer1" transform="translate(-91.93755,-88.636871)">
+    <path style="fill:url(#caret39-linearGradient926);fill-opacity:1;stroke:#212121;stroke-width:4.24195px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 289.78032,116.20947 c -7.42455,-6.12981 -21.18833,-7.20513 -25.45161,-8.48389 V 90.757844 c 21.20973,0 27.20298,5.309006 36.05646,12.725806 9.48951,-8.428995 19.08881,-12.725806 36.05649,-12.725806 v 16.967736 c -4.26336,1.27876 -20.7863,2.47613 -25.45163,8.48389 V 249.8305 c 7.21945,6.06997 21.18827,7.20507 25.45163,8.4839 v 16.96777 c -19.08877,0 -27.53472,-5.39863 -36.05649,-12.72586 -9.00384,6.89226 -16.96768,12.72586 -36.05646,12.72586 v -16.96781 c 4.26328,-1.27876 17.5203,-2.95867 25.45161,-8.48386 z" id="caret39-path877-6" />
+    <clipPath id="caret39-shadow-clip1">
+     <use xlink:href="#caret39-path877-6" />
+     <use xlink:href="#caret39-path1011" />
+    </clipPath>
+    <g clip-path="url(#caret39-shadow-clip1)" />
+   </g>
+  </g>
+ </g>
+</svg>
