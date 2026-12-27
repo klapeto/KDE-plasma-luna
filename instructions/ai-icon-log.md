@@ -38,6 +38,24 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — actions/dislike, actions/dislike-off, actions/dot, actions/gift, actions/like-off, actions/media-record-off, actions/rated-quarter, actions/rated-three-quarters, actions/scope, actions/scope-shared, actions/view-syntax — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D06", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** feedback, ratings and status of an IDE.
+  - `like-off`: the outline of the `like-liked` heart (not chosen). `dislike`, `dislike-off`: a broken heart, red or as an outline.
+  - `rated-quarter`, `rated-three-quarters`: siblings of `rated-half`.
+  - `media-record-off`: `media-record` in silver (the unlit half of blinking). `dot`: grey ball (neutral status).
+  - `view-syntax`: the eye above blue braces (only syntax is highlighted). `gift`: blue box with a yellow ribbon.
+  - `scope`: blue target. `scope-shared`: the target on the hand of `shared`.
+- **Based on:** existing artwork: `actions/favourites/like-liked`, `favourites/unrated`, `favourites/favourites`, `actions/player/media-record`, `actions/view/view-visible`, `actions/network/shared`. New: the crack, the ball, the braces, the gift and the target.
+- **SVG:** `icons-svg/actions/`: `favourites/` (`like-off`, `dislike*`, `rated-*`), `player/media-record-off`, `symbols/dot`, `view/view-syntax`; `icons-svg/objects/` (`gift`, `scope`, `scope-shared`); each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** the 11 icon names above (10 sizes each) · shadow navy; none for `like-off` and `dislike-off` (7.3 A), not under the braces of `view-syntax` (`class="no-shadow"`) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 22 SVGs, 0 errors. `check-icon.py --png`: 110 PNGs, 0 errors, 0 warnings. All 11 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. After the first look, the crack of `dislike-off` became a single line, `media-record-off` was lightened and `dot` was enlarged to the full size.
+- **Deviations:** `view-syntax` shows braces, because the code syntax is its subject.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-27 — places/folder-android, places/folder-module, places/folder-project, places/folder-windows — modified
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
