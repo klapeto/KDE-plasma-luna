@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — coffee-bean, factory — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D10", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** `coffee-bean`: a roasted bean with its groove (a Java bean). `factory`: red brick building with a saw-tooth roof, windows, a door and a chimney (a factory in code that makes objects). That theme uses both as small corner marks.
+- **Based on:** drawn new; palette, outlines and light of the rulebook.
+- **SVG:** `icons-svg/objects/coffee-bean.svg`, `icons-svg/objects/factory.svg`, each with a `.16.svg`.
+- **PNGs:** `actions/coffee-bean`, `actions/factory` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 4 SVGs, 0 errors. `check-icon.py --png`: 20 PNGs, 0 errors, 0 warnings. Both were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-27 — array, database-table, globe-user, hierarchy-up, interface-home, method-implemented, method-implementing-anonymous, method-implementing-sibling, method-recursive, module-web, refactor-code-off, run-scheduled, run-success, run-warning, table-column — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
