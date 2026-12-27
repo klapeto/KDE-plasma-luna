@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — actions/draw-path: shadow on the pen — modified, re-rendered
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "add the pen shadow to draw-path".
+- **Concept:** unchanged. The pen is a solid object and gets the shadow; the lines and nodes have none (guide 7.3 A).
+- **Based on:** the maintainer's own master.
+- **SVG:** `icons-svg/actions/draw/draw-path.svg`: `class="no-shadow"` on the line and the two nodes, and the AI marker; the drawing is unchanged. `draw-path.16.svg` unchanged.
+- **PNGs:** 48, 64, 96, 128, 256 and 512 px replaced · shadow navy, lines without shadow (7.3 A) · Krita AppImage, mounted temporarily. The maintainer's PNGs at 16, 22, 24 and 32 px, which have no shadow, were kept.
+- **Aliases:** none changed; createpath, mpost, path-mode-bezier and the `-symbolic` names show the new picture.
+- **Verification:** compared with the previous PNGs at every size; `check-icon.py --png`: 0 errors. `--ai` reports that the long side is 43.24 instead of 46 px, which was so before.
+- **Deviations:** the drawing is slightly smaller than the guide asks (6.2); not changed, because it is the maintainer's.
+- **Open issues:** none.
+
 ### 2026-12-27 — 194 line and letter icons in actions: no shadow on simple lines — re-rendered, modified
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

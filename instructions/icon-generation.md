@@ -644,7 +644,7 @@ icon, and keep it at all others.** The rest of this section is about this rule.
 - Note the sizes in the log's PNGs field, e.g. "navy, none at 16–32 (7.3)".
 
 Rule A was added on 2026-12-27, and 194 AI-made icons were re-rendered for it.
-The maintainer's own icons were left as they are.
+The maintainer's own icons were left as they are, except `draw-path`.
 
 Icons made before this rule (2026-12-25) may still be blurry at small
 sizes. The AI-made ones were checked at 16 px on 2026-12-26 and 177 were corrected.
