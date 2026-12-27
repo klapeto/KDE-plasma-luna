@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="arrows7-arrows66-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow8-clip">
+   <path d="M0 0 H40 V42 H0 z" />
+  </clipPath>
+  <filter id="shadow8-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="stop6-linearGradient1024">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="stop6-stop1020" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="stop6-stop1022" />
+  </linearGradient>
+  <linearGradient id="stop6-linearGradient1018">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="stop6-stop1012" />
+   <stop id="stop6-stop1014" offset="0.69999999" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="stop6-stop1016" />
+  </linearGradient>
+  <linearGradient xlink:href="#stop6-linearGradient1018" id="stop6-linearGradient1492-3" x1="-0.98493528" y1="7.7993326" x2="-4.1303921" y2="3.9215407" gradientUnits="userSpaceOnUse" gradientTransform="matrix(7.5832234,0,0,7.5832234,54.448793,-22.323534)" />
+  <linearGradient xlink:href="#stop6-linearGradient1024" id="stop6-linearGradient903-3" x1="28.650116" y1="12.930144" x2="18.283899" y2="1.4135063" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.7548727,0,0,2.7548727,-26.377534,-0.62743723)" />
+ </defs>
+ <g id="arrows">
+  <g transform="translate(17.7509,20.0000) scale(0.86505,0.86505) translate(-23.0000,-23.1200)">
+   <g id="arrows7-arrows">
+    <g transform="translate(23.0000,23.0000) scale(0.46000,0.46000) translate(-50.0000,-50.0000)">
+     <path d="M8 46 C8 24 22 14 40 14 H58 V2 L88 24 L58 46 V34 H42 C34 34 28 38 28 46 z" style="fill:url(#arrows7-arrows66-g);stroke:#006600;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M92 54 C92 76 78 86 60 86 H42 V98 L12 76 L42 54 V66 H58 C66 66 72 62 72 54 z" style="fill:url(#arrows7-arrows66-g);stroke:#006600;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="stop-shadow" clip-path="url(#shadow8-clip)">
+  <g transform="translate(1,0.75)" style="filter:url(#shadow8-blur);opacity:0.5">
+   <g transform="translate(34.0000,34.0000) scale(0.53763,0.53763) translate(-22.3200,-22.3200)">
+    <g id="shadow8-stop6-layer1" transform="translate(-12.567709)">
+     <path id="shadow8-stop6-path905" d="M 30.324992,32.476543 V 11.796896 L 42.724291,22.82604 Z" style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.86253;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <circle style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="shadow8-stop6-path1464-9" cx="34.886444" cy="22.318733" r="21.568733" />
+     <rect y="13.937335" x="26.505043" height="16.762796" width="16.762796" id="shadow8-stop6-rect1169" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.86253;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="stop">
+  <g transform="translate(34.0000,34.0000) scale(0.53763,0.53763) translate(-22.3200,-22.3200)">
+   <g id="stop6-layer1" transform="translate(-12.567709)">
+    <path id="stop6-path905" d="M 30.324992,32.476543 V 11.796896 L 42.724291,22.82604 Z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.86253;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <circle style="fill:url(#stop6-linearGradient1492-3);fill-opacity:1;stroke:url(#stop6-linearGradient903-3);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="stop6-path1464-9" cx="34.886444" cy="22.318733" r="21.568733" />
+    <rect y="13.937335" x="26.505043" height="16.762796" width="16.762796" id="stop6-rect1169" style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.86253;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+   </g>
+  </g>
+ </g>
+</svg>

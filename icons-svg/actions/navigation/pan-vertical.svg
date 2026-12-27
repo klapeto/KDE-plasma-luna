@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="up48-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#3e9ade;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#003399;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="down49-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#3e9ade;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#003399;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="up">
+  <g transform="translate(23.0000,10.5000) scale(0.81269,0.81269) translate(-23.0000,-23.0000)">
+   <g id="up48-triangle">
+    <path d="M1 35 H45 L23 11 z" style="fill:url(#up48-b);stroke:#003399;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="down">
+  <g transform="translate(23.0000,35.5000) scale(0.81269,0.81269) translate(-23.0000,-23.0000)">
+   <g id="down49-triangle">
+    <path d="M1 11 H45 L23 35 z" style="fill:url(#down49-b);stroke:#003399;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

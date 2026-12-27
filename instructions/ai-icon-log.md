@@ -38,6 +38,24 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — actions/bug-disabled, actions/editor-preview, actions/editor-preview-bottom, actions/find-shortcut, actions/go-first-off, actions/go-last-off, actions/java-add, actions/match-words, actions/memory-profile, actions/pan-horizontal, actions/pan-vertical, actions/rerun-auto, actions/restart-frame, actions/run-all, actions/step-out-block, actions/stop-and-restart — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D03", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** running, debugging and editor actions of an IDE.
+  - `rerun-auto`: blue `repeat` arrows and a green run triangle. `stop-and-restart`: green `repeat` arrows and the stop disc. `run-all`: a blue and a green run triangle. `memory-profile`: memory chip and a green run triangle.
+  - `restart-frame`: the three stacked bars of `drop-frame` (stack frames) with the `repeat` arrows. `step-out-block`: braces and a blue arrow up. `bug-disabled`: a red ladybug with a red cross (debugging off).
+  - `find-shortcut`: magnifier and a keyboard key. `match-words`: a capital and a small letter above a blue bracket (whole word). `java-add`: the coffee cup of `folder-java` and a green plus.
+  - `go-first-off`, `go-last-off`: `go-first` and `go-last` in silver. `pan-horizontal`, `pan-vertical`: two `pan-*` triangles pointing apart.
+  - `editor-preview`, `editor-preview-bottom`: window with text rows and a blue preview pane on the right or below.
+- **Based on:** existing artwork: `actions/player/repeat`, `player/stop`, `devices/dram`, `devices/keyboard-enter`, `actions/edit/search`, `code/code-context`, `places/folder-java`, `symbols/add`, `navigation/go-first`, `go-last`, `pan-*-symbolic`, `window/window`, `text/match-case`. New: the ladybug, the cross, the triangles, bars, panes and text rows, the blue arrow.
+- **SVG:** `icons-svg/actions/run/` (`rerun-auto`, `stop-and-restart`, `run-all`, `memory-profile`), `actions/code/` (`restart-frame`, `step-out-block`, `java-add`), `actions/debug/bug-disabled`, `actions/edit/find-shortcut`, `actions/text/match-words`, `actions/navigation/`, `actions/window/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** the 16 icon names above (10 sizes each) · shadow navy; none for `match-words` (7.3 A); for `step-out-block` none at 16 to 32 px (7.3 B) and none on the braces at any size (7.3 A) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 32 SVGs, 0 errors. `check-icon.py --png`: 160 PNGs, 0 errors, 0 warnings. All 16 were looked at on one sheet as SVG at 48, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The ladybug has six legs, two feelers and four spots, and reads as a bug at 16 px too. 16 px: straight lines and bars lie on whole pixel rows; the white glyph of `go-first-off` and `go-last-off` keeps the 1.76 px strokes of `go-first` and `go-last` (stroke exception); the chip of `memory-profile` is the weakest part. Colours from the Luna palette.
+- **Deviations:** `match-words` contains letters, because the word is its subject.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-27 — actions/view-split-top-bottom: sharp lines at 16 px — re-rendered
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

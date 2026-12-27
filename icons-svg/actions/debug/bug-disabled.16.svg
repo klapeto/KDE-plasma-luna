@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="bug59-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ff9999;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#990000;stop-opacity:1" />
+  </radialGradient>
+  <linearGradient id="cross60-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ff9999;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="bug">
+  <g transform="translate(6.5000,6.2725) scale(0.13000,0.13000) translate(-50.0000,-48.2500)">
+   <path d="M27 32 L10 22 M22 53 H3 M27 72 L10 86 M73 32 L90 22 M78 53 H97 M73 72 L90 86 M42 14 L33 3 M58 14 L67 3" style="fill:none;stroke:#000000;stroke-width:7;stroke-linecap:round" />
+   <circle cx="50" cy="22" r="14" style="fill:#333333;stroke:#000000;stroke-width:3" />
+   <ellipse cx="50" cy="58" rx="31" ry="36" style="fill:url(#bug59-a);stroke:#700000;stroke-width:5" />
+   <path d="M50 24 V93" style="fill:none;stroke:#700000;stroke-width:5" />
+   <circle cx="35" cy="45" r="7.5" style="fill:#000000;stroke:none" />
+   <circle cx="65" cy="45" r="7.5" style="fill:#000000;stroke:none" />
+   <circle cx="35" cy="70" r="7.5" style="fill:#000000;stroke:none" />
+   <circle cx="65" cy="70" r="7.5" style="fill:#000000;stroke:none" />
+  </g>
+ </g>
+ <g id="cross">
+  <g transform="translate(11.2500,11.2500) scale(0.07812,0.07812) translate(-50.0000,-50.0000)">
+   <path d="M20 5 L50 35 L80 5 L95 20 L65 50 L95 80 L80 95 L50 65 L20 95 L5 80 L35 50 L5 20 z" style="fill:url(#cross60-a);stroke:#990000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>
