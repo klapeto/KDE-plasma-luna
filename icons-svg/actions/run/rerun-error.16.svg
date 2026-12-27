@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="arrows18-first57-linearGradient13090">
+   <stop style="stop-color:#0d6c00;stop-opacity:1" offset="0" id="arrows18-first57-stop13086" />
+   <stop style="stop-color:#1acc00;stop-opacity:1" offset="1" id="arrows18-first57-stop13088" />
+  </linearGradient>
+  <linearGradient id="arrows18-first57-linearGradient1698">
+   <stop style="stop-color:#129900;stop-opacity:1" offset="0" id="arrows18-first57-stop1694" />
+   <stop style="stop-color:#9dff7e;stop-opacity:1" offset="1" id="arrows18-first57-stop1696" />
+  </linearGradient>
+  <linearGradient xlink:href="#arrows18-first57-linearGradient1698" id="arrows18-first57-linearGradient1700" x1="317.28595" y1="273.63574" x2="260.22446" y2="181.2579" gradientUnits="userSpaceOnUse" gradientTransform="translate(-162.49525,-122)" />
+  <linearGradient xlink:href="#arrows18-first57-linearGradient13090" id="arrows18-first57-linearGradient13092" x1="147.63657" y1="169.41605" x2="106.65976" y2="38.476788" gradientUnits="userSpaceOnUse" gradientTransform="translate(-10.520651,6.0706721)" />
+  <linearGradient id="arrows18-second58-linearGradient13090">
+   <stop style="stop-color:#0d6c00;stop-opacity:1" offset="0" id="arrows18-second58-stop13086" />
+   <stop style="stop-color:#1acc00;stop-opacity:1" offset="1" id="arrows18-second58-stop13088" />
+  </linearGradient>
+  <linearGradient id="arrows18-second58-linearGradient1698">
+   <stop style="stop-color:#129900;stop-opacity:1" offset="0" id="arrows18-second58-stop1694" />
+   <stop style="stop-color:#9dff7e;stop-opacity:1" offset="1" id="arrows18-second58-stop1696" />
+  </linearGradient>
+  <linearGradient xlink:href="#arrows18-second58-linearGradient1698" id="arrows18-second58-linearGradient1700" x1="317.28595" y1="273.63574" x2="260.22446" y2="181.2579" gradientUnits="userSpaceOnUse" gradientTransform="translate(-162.49525,-122)" />
+  <linearGradient xlink:href="#arrows18-second58-linearGradient13090" id="arrows18-second58-linearGradient13092" x1="147.63657" y1="169.41605" x2="106.65976" y2="38.476788" gradientUnits="userSpaceOnUse" gradientTransform="translate(-10.520651,6.0706721)" />
+  <linearGradient id="error19-linearGradient1053">
+   <stop style="stop-color:#fc4c4c;stop-opacity:1" offset="0" id="error19-stop1047" />
+   <stop id="error19-stop1049" offset="0.53080672" style="stop-color:#ce0000;stop-opacity:1" />
+   <stop style="stop-color:#9e0000;stop-opacity:1" offset="0.83750206" id="error19-stop1055" />
+   <stop style="stop-color:#770101;stop-opacity:1" offset="1" id="error19-stop1051" />
+  </linearGradient>
+  <radialGradient xlink:href="#error19-linearGradient1053" id="error19-radialGradient892-1" cx="-73.449471" cy="6.6143513" fx="-73.449471" fy="6.6143513" r="22.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.8635202,9.282772,-7.848616,3.26662,431.96578,673.89845)" />
+ </defs>
+ <g id="arrows">
+  <g transform="translate(5.5098,5.5000) scale(0.73399,0.73399) translate(-7.5067,-7.4933)">
+   <g id="arrows18-first">
+    <g transform="translate(3.6574,7.5000) scale(0.07234,0.07234) translate(-127.7867,-128.0000)">
+     <g transform="translate(-12.567709)" id="arrows18-first57-layer1">
+      <path style="opacity:1;fill:url(#arrows18-first57-linearGradient1700);fill-opacity:1;stroke:url(#arrows18-first57-linearGradient13092);stroke-width:5.6501;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 92.572459,30.499998 V 225.5 L 187.57246,128 Z" id="arrows18-first57-path969" />
+     </g>
+    </g>
+   </g>
+   <g id="arrows18-second">
+    <g transform="translate(11.3426,7.5000) scale(0.07234,0.07234) translate(-127.7867,-128.0000)">
+     <g transform="translate(-12.567709)" id="arrows18-second58-layer1">
+      <path style="opacity:1;fill:url(#arrows18-second58-linearGradient1700);fill-opacity:1;stroke:url(#arrows18-second58-linearGradient13092);stroke-width:5.6501;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 92.572459,30.499998 V 225.5 L 187.57246,128 Z" id="arrows18-second58-path969" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="error">
+  <g transform="translate(11.0000,11.0000) scale(0.17762,0.17762) translate(-22.5200,-22.5200)">
+   <g id="error19-layer1" transform="translate(-12.567709)">
+    <g id="error19-g1131" transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">
+     <circle style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke-width:25.196;stroke-linecap:round;stop-color:#000000" id="error19-path855" cx="135.4584" cy="119.19077" r="100.98163" />
+     <clipPath id="error19-shadow-clip1">
+      <use xlink:href="#error19-path855" />
+     </clipPath>
+     <g clip-path="url(#error19-shadow-clip1)" />
+     <path id="error19-path884-4" style="fill:url(#error19-radialGradient892-1);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:190.545;stroke-linecap:round;stop-color:#000000" d="M 133.5677,-3.613399e-6 A 121,121 0 0 0 12.567705,121 121,121 0 0 0 133.5677,242 a 121,121 0 0 0 121,-121 121,121 0 0 0 -121,-121.000003613399 z M 86.354581,52.286299 l 46.456849,46.456849 46.45684,-46.456849 24.2,24.2 -46.45685,46.456851 46.45685,46.45685 -24.2,24.2 -46.45684,-46.45685 -46.456849,46.45685 -24.2,-24.2 46.456849,-46.45685 -46.456849,-46.456851 z" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -38,6 +38,23 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — code-context-off, function-watch, stream-trace, variable-off, remote-debug, filter-check, rerun-error, skipped, pin-off, tree-node-collapse, tree-node-expand, window-globe, checkmark-cancel, folder-run — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D16", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** test states, run configurations and debugger tools.
+  - `checkmark-cancel` (passed, some ignored), `skipped`, `rerun-error` (run failed tests again), `filter-check` (hide passed).
+  - `folder-run` (several configurations as one), `remote-debug`, `window-globe` (web application).
+  - `function-watch` (return value), `code-context-off`, `stream-trace` (values before and after a step), and the grey `variable-off` and `pin-off`.
+  - `tree-node-expand`, `tree-node-collapse`: the plus and minus boxes of a Windows XP tree.
+- **Based on:** existing artwork: `emblems/checkmark`, `actions/symbols/cancel`, `error`, `actions/run/rerun`, `actions/edit/filter`, `apps/remote-desktop`, `actions/debug/bug`, `actions/window/window`, `network/globe`, `actions/code/code-function`, `watch`, `code-context`, `code-variable`, `actions/tools/pin`, `places/folder-closed`; the diamond of `breakpoint-method`. New: `stream-trace` and the tree boxes.
+- **SVG:** `icons-svg/actions/` (`code`, `debug`, `edit`, `run`, `symbols`, `tools`, `window`), `emblems/`, `places/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 13 in `actions/`, 1 in `places/` (10 sizes each) · shadow navy, none under glasses, braces and the lines of `stream-trace` (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 28 SVGs, 0 errors. `check-icon.py --png`: 140 PNGs, 0 errors. All 14 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — stack-frame-current, stack-frame, threads-check, variable-reference, variable-star, breakpoint-field-yellow-valid, breakpoint-lambda, breakpoint-method-yellow-valid, breakpoint-multiple-all-disabled, breakpoint-multiple-grey, breakpoint-multiple, breakpoint-mute, breakpoint-yellow-valid, debug-execute-to-cursor-forced, debug-step-into-forced, debug-step-into-function, debug-step-into-user, debug-step-over-forced, next-statement, raindrop-single, snowflakes, snowflake — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
