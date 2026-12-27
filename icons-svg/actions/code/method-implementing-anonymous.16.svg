@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="method9-linearGradient1828">
+   <stop stop-color="#f7f0ab" offset="0" />
+   <stop stop-color="#8a99ae" offset="1" />
+  </linearGradient>
+  <linearGradient id="method9-linearGradient1830" x1="68.234" x2="117.11" y1="104" y2="104" gradientUnits="userSpaceOnUse" xlink:href="#method9-linearGradient1828" />
+  <linearGradient id="method9-linearGradient1838" x1="36.643" x2="117.28" y1="136" y2="136" gradientUnits="userSpaceOnUse" xlink:href="#method9-linearGradient1828" />
+  <linearGradient id="method9-linearGradient1846" x1="52.042" x2="117.16" y1="168" y2="168" gradientUnits="userSpaceOnUse" xlink:href="#method9-linearGradient1828" />
+  <linearGradient id="arrow10-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="method">
+  <g transform="translate(6.2500,9.8307) scale(0.05222,0.05222) translate(-119.6800,-128.0000)">
+   <g transform="translate(-12.568)">
+    <g transform="translate(-.2439 -7.2607)">
+     <g transform="translate(-16.331)" stroke-linejoin="round" stroke-width="5">
+      <path d="m140.91 92.892 53.924-53.924 70.982 71.532-53.374 48.972z" fill="#ccc7cc" stroke="#9999cc" stroke-linecap="round" style="stroke-width:5.7449" />
+      <path d="m212.44 159.47-71.532-66.58v70.431l71.532 68.23z" fill="#a1a1a1" stroke="#9999cc" stroke-linecap="round" style="stroke-width:5.7449" />
+      <path d="m212.44 159.47 53.374-48.972v71.532l-53.374 49.522z" fill="#6d6c6d" stroke="#333399" style="stroke-width:5.7449" />
+     </g>
+     <g transform="translate(-16.331)" fill="none" stroke-linecap="round" stroke-width="15">
+      <path d="m68.234 104h48.88" stroke="url(#method9-linearGradient1830)" />
+      <path d="m36.643 136h80.638" stroke="url(#method9-linearGradient1838)" />
+      <path d="m52.042 168h65.122" stroke="url(#method9-linearGradient1846)" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="arrow">
+  <g transform="translate(11.2500,4.1250) scale(0.08333,0.08333) translate(-50.0000,-49.5000)">
+   <path d="M32 96 V52 H8 L50 3 L92 52 H68 V96 z" style="fill:url(#arrow10-a);stroke:#003399;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

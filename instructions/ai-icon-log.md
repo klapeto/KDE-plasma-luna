@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — array, database-table, globe-user, hierarchy-up, interface-home, method-implemented, method-implementing-anonymous, method-implementing-sibling, method-recursive, module-web, refactor-code-off, run-scheduled, run-success, run-warning, table-column — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D09", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** symbols in the editor margin and the class hierarchy of an IDE.
+  - `method-implemented`, `method-implementing-anonymous`, `method-implementing-sibling`, `method-recursive`: siblings of `method-implementing`: interface or method with arrows down, up, both ways and in a circle.
+  - `run-success`, `run-warning`, `run-scheduled`: siblings of `run-error` with check mark, warning sign and clock. `refactor-code-off`: `refactor-code` in grey.
+  - `hierarchy-up`: `hierarchy` upside down. `array`: square brackets. `table-column`: table with a yellow column. `interface-home`, `module-web`, `database-table`, `globe-user`: two existing objects each.
+- **Based on:** existing artwork: `actions/code/interface`, `anonymous-method`, `code-function`, `module`, `refactor-code`, `actions/refresh/refresh`, `emblems/checkmark`, `actions/symbols/warning`, `objects/clock`, `actions/window/window`, `actions/table/table`, `objects/database`, `places/home`, `network/globe`, `actions/user/user`; arrows and run triangle as in the earlier batches. New: the brackets, the column and the connecting lines.
+- **SVG:** `icons-svg/actions/code/`, `actions/run/`, `actions/table/table-column`, `actions/network/globe-user`, `objects/database-table`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `actions/` and the 15 names above (10 sizes each) · shadow navy; none for `array` (7.3 A), none at 16 to 32 px for `refactor-code-off` (7.3 B, as `refactor-code`), none under the lines of `hierarchy-up` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 30 SVGs, 0 errors. `check-icon.py --png`: 150 PNGs, 0 errors, 3 warnings for `array` (no soft edges: straight lines on whole pixels without a shadow, as intended). All 15 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. After the first look, `array` was put on whole pixels and `hierarchy-up` widened.
+- **Deviations:** `array` shows brackets, which are characters, because they are the subject, as in `code-context`.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-27 — actions/delete-off, actions/notification-warning, actions/profile-android, actions/table-view, actions/view-two-lists — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
