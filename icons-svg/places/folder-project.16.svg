@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="folder103-linearGradient1">
    <stop style="stop-color:#cc9900;stop-opacity:1" offset="0" id="folder103-stop1" />
@@ -70,6 +71,14 @@
    </g>
   </g>
  </g>
+ <g id="project-shadow" clip-path="url(#shadow4-clip)"><defs><clipPath id="shadow4-clip"><path d="M0 0 H6 L7.6 1.4 H12.2 L13 2.6 V10.8 H.4 L0 10 z" /></clipPath><filter id="shadow4-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25" /></filter></defs><g transform="translate(-0.5,0.4)" style="filter:url(#shadow4-blur);opacity:0.5">
+  <g transform="translate(9.8000,10.1417) scale(0.69272,0.69272) translate(-7.5067,-8.0000)">
+   <path d="m 14.5,3.5 v 11 h -14 v -11 z" stroke-linecap="round" stroke-linejoin="round" id="shadow4-project102-path77" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-dasharray:none" />
+   <path d="m 13.5,4 v 9" fill="none" id="shadow4-project102-path79" style="stroke:#000000;stroke-width:1;stroke-dasharray:none" />
+   <path d="M 13,13.5 H 1" fill="none" id="shadow4-project102-path81" style="stroke:#000000;stroke-width:1;stroke-dasharray:none" />
+   <path d="m 0.5,1.5 h 14 v 2 h -14 z" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.357139" id="shadow4-project102-path85" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-dasharray:none" />
+  </g>
+ </g></g>
  <g id="project">
   <g transform="translate(9.8000,10.1417) scale(0.69272,0.69272) translate(-7.5067,-8.0000)">
    <path d="m 14.5,3.5 v 11 h -14 v -11 z" fill="url(#project102-linearGradient2243)" stroke="url(#project102-linearGradient2235)" stroke-linecap="round" stroke-linejoin="round" id="project102-path77" style="fill:url(#project102-linearGradient2243);stroke:url(#project102-linearGradient2235);stroke-width:1;stroke-dasharray:none" />

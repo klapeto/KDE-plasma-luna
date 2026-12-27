@@ -38,6 +38,17 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — places/folder-android, places/folder-module, places/folder-project, places/folder-windows — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "fix the folders", after the same change in `folder-build`.
+- **Change:** in the `.16.svg`, where the object lies on the closed folder, it has the blurred internal shadow of rule 8 (section 5), clipped to the folder. It falls to the lower left, because the objects stick out on the right of the folder. The 48 px masters are unchanged: there the objects stand inside the folder.
+- **SVG:** the four `.16.svg` files in `icons-svg/places/`
+- **PNGs:** the four icons rendered again; only 16 px differs, the other nine sizes are the same pixel for pixel. The `-symbolic` aliases of `folder-android` and `folder-windows` link to them.
+- **Decision:** the maintainer compared the blurred black shadow with soft light on these four and `folder-build`, and kept the blurred black one for folders.
+- **Verification:** `check-icon.py --ai` and `--png`: 0 errors. Both sides compared at 16 px, enlarged, before choosing the left one.
+- **Open issues:** the other generated folders of this kind have no such shadow at 16 px yet.
+
 ### 2026-12-27 — places/folder-build — modified
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
