@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="tab19-linearGradient3">
+   <stop style="stop-color:#f4f3ee;stop-opacity:1;" offset="0" id="tab19-stop3" />
+   <stop style="stop-color:#ffffff;stop-opacity:1;" offset="1" id="tab19-stop4" />
+  </linearGradient>
+  <linearGradient id="tab19-linearGradient987">
+   <stop style="stop-color:#f0f0ea;stop-opacity:1" offset="0" id="tab19-stop983" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="tab19-stop985" />
+  </linearGradient>
+  <linearGradient y2="8" x2="-27.932291" y1="12" x1="-27.932291" gradientTransform="matrix(1.4516128,0,0,1.4516128,63.086584,0.37096873)" gradientUnits="userSpaceOnUse" id="tab19-linearGradient1633" xlink:href="#tab19-linearGradient987" />
+  <linearGradient xlink:href="#tab19-linearGradient3" id="tab19-linearGradient4" x1="42.067711" y1="40" x2="42.067711" y2="7.5" gradientUnits="userSpaceOnUse" />
+  <clipPath id="shadow20-clip">
+   <path d="M0 0 H46 V40 H0 z" />
+  </clipPath>
+  <filter id="shadow20-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="arrow18-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#3e9ade;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#003399;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="tab">
+  <g transform="translate(22.4750,20.0000) scale(0.99800,0.99800) translate(-22.5200,-23.0000)">
+   <g transform="translate(-12.567709)" id="tab19-layer1">
+    <path id="tab19-rect980-9" style="fill:url(#tab19-linearGradient1633);fill-opacity:1;fill-rule:evenodd;stroke:#808588;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 14.567709,10.5 h 15.5 c 0.804193,0 1.181681,0.679678 1.181681,1.483871 v 7.258064 L 13.067709,19.218191 V 12 c 0,-0.804193 0.695807,-1.5 1.5,-1.5 z" />
+    <path id="tab19-path1550-5" style="fill:url(#tab19-linearGradient4);fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 32.067709,3.5 c -1.451615,0 -2.996094,1.9507324 -2.996094,3.4023438 V 18.515625 H 13.104818 v 5.082031 18.869141 l 43.962891,0.09766 V 23.695312 7 c 0,-1.4516107 -1.774951,-3.5 -3.226562,-3.5 z" />
+    <path style="fill:none;stroke:#b9bfb4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 13.067709,22.5 h 44" id="tab19-path924-4" />
+    <path id="tab19-path924-3-8" d="M 13.10423,23.5 H 56.652614" style="fill:none;stroke:#ffffff;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" />
+    <path style="fill:none;stroke:#d5d8be;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 13.567709,41.5 h 43.5" id="tab19-path924-3-6-7" />
+    <g id="tab19-path924-3-7-1">
+     <path style="color:#000000;fill:#ffcc66;-inkscape-stroke:none" d="M 55.567709,4.9999999 H 29.797777" id="tab19-path1" />
+     <path style="color:#000000;fill:#ffc73c;fill-opacity:1;-inkscape-stroke:none" d="m 31.567709,3.5 -1.769932,1.4999999 -0.730068,1.5 V 7 h 28 V 6.4999999 L 56.421007,4.8324212 55.067709,3.618714 Z" id="tab19-path2" />
+    </g>
+    <path id="tab19-rect895-7" style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#576b8c;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 32.567709,3.5 h 21 c 2,0 3.5,1.5 3.5,3.5 v 35.500001 h -44 l -2e-6,-24.007616 16.000002,0.0075 0.0043,-11.5966587 C 29.067709,5 30.567709,3.5 32.567709,3.5 Z" />
+   </g>
+  </g>
+ </g>
+ <g id="arrow-shadow" clip-path="url(#shadow20-clip)">
+  <g transform="translate(1,0.75)" style="filter:url(#shadow20-blur);opacity:0.5">
+   <g transform="translate(33.0000,38.6719) scale(0.56719,0.56719) translate(-23.0000,-23.0000)">
+    <g id="shadow20-arrow18-triangle">
+     <path d="M1 11 H45 L23 35 z" style="fill:#000000;stroke:#000000;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="arrow">
+  <g transform="translate(33.0000,38.6719) scale(0.56719,0.56719) translate(-23.0000,-23.0000)">
+   <g id="arrow18-triangle">
+    <path d="M1 11 H45 L23 35 z" style="fill:url(#arrow18-b);stroke:#003399;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

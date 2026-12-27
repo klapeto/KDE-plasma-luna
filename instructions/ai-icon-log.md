@@ -38,6 +38,24 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — actions/asterisk, actions/error-warning, actions/hash-sign, actions/method-implementing, actions/method-overridden, actions/method-overriding, actions/refresh-auto, actions/run-with-coverage, actions/select-in, actions/separator, actions/tab-list, actions/todo-important, actions/todo-question, actions/window-bars, actions/window-bars-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D04", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** editor controls and general controls of an IDE.
+  - `error-warning`: the error disc in front of the warning triangle (both kinds of problem). `todo-important`, `todo-question`: the list tile of `activities` with the yellow exclamation disc or a green question disc.
+  - `method-overridden`, `method-overriding`: the method cube with a blue arrow down or up. `method-implementing`: the interface with a green arrow up.
+  - `refresh-auto`: the green refresh arrows and a clock. `run-with-coverage`: the four-colour shield and a green run triangle.
+  - `select-in`: a window and a green arrow pointing into it. `window-bars`, `window-bars-off`: a window with a bar on both sides, blue (shown) or silver (hidden).
+  - `tab-list`: a tab and a blue drop-down triangle. `asterisk`: blue asterisk (modified file). `hash-sign`: white hash sign on a blue tile. `separator`: three dashes.
+- **Based on:** existing artwork: `actions/symbols/warning`, `symbols/error`, `actions/system/activities`, `emblems/important`, `actions/code/code-function`, `code/interface`, `actions/refresh/refresh`, `objects/clock`, `preferences/security`, `actions/window/window`, `actions/tab/tab`, `navigation/pan-down-symbolic`. New: the arrows, the asterisk, the hash tile, the green question disc, the bars, the run triangle and the dashes.
+- **SVG:** `icons-svg/actions/`: `symbols/` (`error-warning`, `asterisk`), `system/` (`todo-*`), `code/` (`method-*`), `refresh/refresh-auto`, `run/run-with-coverage`, `window/` (`select-in`, `window-bars*`), `tab/tab-list`, `text/hash-sign`, `menu/separator`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** the 15 icon names above (10 sizes each) · shadow navy; none for `separator` (7.3 A) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 30 SVGs, 0 errors. `check-icon.py --png`: 150 PNGs, 0 errors; 4 warnings about hard edges of `separator`, expected for straight dashes without a shadow. All 15 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. 16 px: straight lines and bars lie on whole pixel rows; the question mark of `todo-question` is the weakest part, there the green disc carries the meaning.
+- **Deviations:** `hash-sign` shows a character, because the character is its subject.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-27 — actions/bug-disabled, actions/editor-preview, actions/editor-preview-bottom, actions/find-shortcut, actions/go-first-off, actions/go-last-off, actions/java-add, actions/match-words, actions/memory-profile, actions/pan-horizontal, actions/pan-vertical, actions/rerun-auto, actions/restart-frame, actions/run-all, actions/step-out-block, actions/stop-and-restart — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
