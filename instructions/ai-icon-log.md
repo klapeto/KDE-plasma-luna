@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — stack-frame-current, stack-frame, threads-check, variable-reference, variable-star, breakpoint-field-yellow-valid, breakpoint-lambda, breakpoint-method-yellow-valid, breakpoint-multiple-all-disabled, breakpoint-multiple-grey, breakpoint-multiple, breakpoint-mute, breakpoint-yellow-valid, debug-execute-to-cursor-forced, debug-step-into-forced, debug-step-into-function, debug-step-into-user, debug-step-over-forced, next-statement, raindrop-single, snowflakes, snowflake — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D15", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** stepping, stack frames, threads and breakpoints of a debugger.
+  - More of the breakpoint family: `-yellow-valid`, `-method-yellow-valid`, `-field-yellow-valid`, `-multiple`, `-multiple-all-disabled`, `-multiple-grey`, `-mute`, `-lambda`.
+  - `debug-step-into-forced`, `debug-step-over-forced`, `debug-execute-to-cursor-forced`: red siblings of the blue ones. `debug-step-into-function`, `debug-step-into-user`: with a method or a user in front. `next-statement`: yellow arrow.
+  - `stack-frame`, `stack-frame-current`, `threads-check`, `variable-reference`, `variable-star`; `snowflake`, `snowflakes`, `raindrop-single` (freeze and thaw).
+- **Based on:** existing artwork: the breakpoints, `actions/debug/debug-step-into`, `debug-step-over`, `debug-execute-to-cursor`, `actions/code/code-function`, `code-variable`, `threads`, `actions/user/user`, `actions/symbols/approved`, `cancel`, `emblems/checkmark`, `shortcut`, `actions/photo/raindrop`; the bars of `drop-frame`. New: the snowflake and the stars. The 16 px step-into lines are drawn again on whole pixels.
+- **SVG:** `icons-svg/actions/debug/`, `actions/code/`, `actions/photo/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 22 in `actions/` (10 sizes each) · shadow navy, none under step lines, text cursor, tick and snowflakes (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 44 SVGs, 0 errors. `check-icon.py --png`: 220 PNGs, 0 errors. All 22 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** `breakpoint-lambda` has the letter λ, because the sign itself is the subject.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — class-watch, watch-add, breakpoint-dependent, breakpoint-disabled, breakpoint-field-dependent, breakpoint-field-disabled, breakpoint-field-grey-dependent, breakpoint-field-grey-disabled, breakpoint-field-grey, breakpoint-field, breakpoint-field-valid, breakpoint-field-yellow-disabled, breakpoint-field-yellow, breakpoint-grey-dependent, breakpoint-grey-disabled, breakpoint-method-dependent, breakpoint-method-disabled, breakpoint-method-grey-dependent, breakpoint-method-grey-disabled, breakpoint-method-grey, breakpoint-method, breakpoint-method-valid, breakpoint-method-yellow-disabled, breakpoint-method-yellow, breakpoint-multiple-disabled, breakpoint-obsolete, breakpoint-star, breakpoint, breakpoint-valid, breakpoint-yellow-disabled, breakpoint-yellow-star, breakpoint-yellow, bug-attach, cancel-off, exception-off — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
