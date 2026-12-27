@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="triangle14-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow15-clip">
+   <path d="M2 2 L31 18 L2 35 z" />
+  </clipPath>
+  <filter id="shadow15-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="plus13-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="plus13-stop853" />
+   <stop id="plus13-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="plus13-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.0727345,23.294554,-23.221695,-0.07250649,2207.3412,-2095.1581)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="plus13-radialGradient920" xlink:href="#plus13-linearGradient855" />
+ </defs>
+ <g id="triangle">
+  <g transform="translate(15.5000,18.1145) scale(0.37349,0.37349) translate(-52.0000,-50.0000)">
+   <path d="M14 5 L90 50 L14 95 z" style="fill:url(#triangle14-a);stroke:#006600;stroke-width:7;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="plus-shadow" clip-path="url(#shadow15-clip)">
+  <g transform="translate(1,0.75)" style="filter:url(#shadow15-blur);opacity:0.5">
+   <g transform="translate(35.0000,35.0000) scale(0.55000,0.55000) translate(-24.0000,-24.0000)">
+    <g transform="translate(-91.93755,-88.636871)" id="shadow15-plus13-layer1">
+     <path d="m 110.93755,93.636871 v 13.999999 h -14 v 10 h 14 v 14.00496 l 10,-0.005 v -14 l 14,4e-5 v -10 l -14,-4e-5 V 93.636871 Z" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="shadow15-plus13-rect849" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="plus">
+  <g transform="translate(35.0000,35.0000) scale(0.55000,0.55000) translate(-24.0000,-24.0000)">
+   <g transform="translate(-91.93755,-88.636871)" id="plus13-layer1">
+    <path d="m 110.93755,93.636871 v 13.999999 h -14 v 10 h 14 v 14.00496 l 10,-0.005 v -14 l 14,4e-5 v -10 l -14,-4e-5 V 93.636871 Z" style="fill:url(#plus13-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:2;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="plus13-rect849" />
+   </g>
+  </g>
+ </g>
+</svg>

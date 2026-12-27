@@ -38,6 +38,24 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — actions/bug, actions/bug-restart, actions/class-add, actions/database-add, actions/regex-add, actions/run-add, actions/server-deploy, actions/server-undeploy, actions/table-pages, actions/variable-read, actions/variable-write, places/folder-orange-add — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D05", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** debugging, "add" buttons and other controls of an IDE.
+  - `bug`: the red ladybug of `bug-disabled` without the cross (debug). `bug-restart`: green `repeat` arrows and the ladybug.
+  - `class-add`, `regex-add`, `database-add`, `run-add`, `folder-orange-add`: the existing picture and the green plus.
+  - `server-deploy`, `server-undeploy`: a server with a green arrow up or a red arrow down.
+  - `variable-read`, `variable-write`: the variable cube with a green arrow pointing out of it or a red one pointing into it.
+  - `table-pages`: a table above two `pan-*` triangles (pages of a table).
+- **Based on:** existing artwork: `actions/debug/bug-disabled`, `player/repeat`, `code/code-class`, `code/regex.16`, `code/code-variable`, `objects/database`, `places/folder-orange`, `devices/server`, `actions/table/table`, `navigation/pan-*-symbolic`, `symbols/add`. New: the arrows, the run triangle and the 16 px table.
+- **SVG:** `icons-svg/actions/`: `debug/` (`bug`, `bug-restart`), `code/` (`class-add`, `regex-add`, `variable-*`), `database/database-add`, `run/run-add`, `network/server-*`, `table/table-pages`; `icons-svg/places/folder-orange-add`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** the 12 icon names above (10 sizes each) · shadow navy, not under the connecting lines of `class-add` and the sign of `regex-add` (`class="no-shadow"`, 7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 24 SVGs, 0 errors. `check-icon.py --png`: 120 PNGs, 0 errors, 0 warnings. All 12 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. After the first look, the plus of `class-add` moved to the free corner, the parts of `regex-add` and `run-add` were rearranged, and the 16 px table was drawn on whole pixels.
+- **Deviations:** the master of `regex-add` enlarges the 16 px drawing of `regex`, which has no 48 px master.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-27 — actions/asterisk, actions/error-warning, actions/hash-sign, actions/method-implementing, actions/method-overridden, actions/method-overriding, actions/refresh-auto, actions/run-with-coverage, actions/select-in, actions/separator, actions/tab-list, actions/todo-important, actions/todo-question, actions/window-bars, actions/window-bars-off — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

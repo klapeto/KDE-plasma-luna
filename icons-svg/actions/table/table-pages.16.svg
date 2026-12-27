@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="left56-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#3e9ade;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#003399;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="right57-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#3e9ade;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#003399;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="table">
+  <rect x=".5" y=".5" width="14" height="8" style="fill:#ffffff;stroke:#0066cc;stroke-width:1" />
+  <rect x="1" y="1" width="13" height="2" style="fill:#3399ff;stroke:none" />
+  <path d="M1 5.5 H14 M5.5 3 V8 M9.5 3 V8" style="fill:none;stroke:#99ccff;stroke-width:1" />
+ </g>
+ <g id="left">
+  <g transform="translate(5.4544,12.2500) scale(0.37637,0.37637) translate(-7.3067,-7.4933)">
+   <g id="left56-triangle">
+    <path d="M11 .6 V14.4 L3.6 7.5 z" style="fill:url(#left56-b);stroke:#003399;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="right">
+  <g transform="translate(9.5456,12.2500) scale(0.37637,0.37637) translate(-7.7067,-7.4933)">
+   <g id="right57-triangle">
+    <path d="M4 .6 V14.4 L11.4 7.5 z" style="fill:url(#right57-b);stroke:#003399;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>
