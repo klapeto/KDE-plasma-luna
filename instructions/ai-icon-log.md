@@ -38,6 +38,23 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — actions/ant, actions/console-recent, actions/gears, actions/hierarchy, actions/notification-blank, actions/notification-error, actions/notification-info, actions/run-error, actions/transfer, actions/web-server, status/process-idle, status/process-working-1, status/process-working-2, status/process-working-3, status/process-working-4, status/process-working-5, status/process-working-6, status/process-working-7, status/process-working-8 — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D07", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** tool windows, progress and notifications of an IDE.
+  - `process-working-1` to `-8`: a ring of eight balls, the dark one moves clockwise (frames of a spinner). `process-idle`: the same ring, all pale.
+  - `notification-info`: the balloon of `notification-active` without the star. `notification-error`: the balloon in red with an exclamation mark. `notification-blank`: the balloon in silver, empty.
+  - `transfer`: green arrow up, blue arrow down. `web-server`: server and globe. `console-recent`: console and clock (scratch files). `run-error`: run triangle and error disc (still running, already failed).
+  - `gears`: the two gears of `application-engineering` without the window. `hierarchy`: the three boxes of `mime/schema` without the page. `ant`: an ant.
+- **Based on:** existing artwork: `actions/notification/notification-active`, `devices/server`, `network/globe`, `apps/console`, `objects/clock`, `actions/symbols/error`, `objects/application-engineering`, `mime/schema`. New: the balls, the arrows, the run triangle, the exclamation mark, the ant and the 16 px boxes.
+- **SVG:** `icons-svg/`: `status/process/process-*`, `actions/notification/notification-*`, `actions/network/transfer`, `actions/run/run-error`, `actions/code/hierarchy`, `network/web-server`, `apps/console-recent`, `objects/gears`, `objects/ant`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** the 19 icon names above (10 sizes each) · shadow navy; `process-*` without it at 16 to 32 px (7.3 B), `hierarchy` not under its lines (`class="no-shadow"`) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 38 SVGs, 0 errors. `check-icon.py --png`: 190 PNGs, 0 errors, 0 warnings. All 19 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-27 — actions/dislike, actions/dislike-off, actions/dot, actions/gift, actions/like-off, actions/media-record-off, actions/rated-quarter, actions/rated-three-quarters, actions/scope, actions/scope-shared, actions/view-syntax — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
