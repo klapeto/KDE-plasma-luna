@@ -38,6 +38,21 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — folder-annotation, folder-edit, folder-green-build, folder-orange-module, folder-globe-remove, method-abstract, exception-abstract, favourites-list — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D11", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** folders and code symbols of an IDE.
+  - `folder-annotation`, `folder-edit`: open folder with an annotation page or a pencil. `folder-green-build` (generated tests), `folder-orange-module` (unloaded module): coloured folder with gears or module tiles. `folder-globe-remove`: web folder with a red cross.
+  - `method-abstract`, `exception-abstract`: method and exception with the blue A of `code-abstract-class`. `favourites-list`: list with a star.
+- **Based on:** existing artwork: `places/folder-closed`, `folder-green`, `folder-orange`, `downloads`, `places/my-music` (open folder), `actions/code/annotation`, `abstract`, `code-function`, `module`, `actions/uml/exception`, `actions/draw/pencil`, `actions/edit/delete`, `actions/favourites/favourites`, `objects/gears`. New: the list lines.
+- **SVG:** `icons-svg/places/`, `icons-svg/actions/code/method-abstract`, `actions/uml/exception-abstract`, `actions/favourites/favourites-list`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 5 in `places/`, 3 in `actions/` (10 sizes each) · shadow navy, none under the A and the list lines (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 16 SVGs, 0 errors. `check-icon.py --png`: 80 PNGs, 0 errors, 0 warnings. All 8 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. After the first look, `folder-green-build` got the violet gears, because the green ones vanished on the green folder; the two icons with the A were rendered again without a shadow under it.
+- **Deviations:** the letter A in two icons, as in `code-abstract-class`.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-27 — coffee-bean, factory — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
