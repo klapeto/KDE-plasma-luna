@@ -38,6 +38,15 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — actions/dot — removed
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Do both", after the agent reported the duplicate it had made in batch D06.
+- **Change:** nearly the same grey ball as the older `actions/notification-progress-inactive`; at 16 px they differ by at most 7 of 255 levels. intellij-luna-theme uses the older one now.
+- **SVG:** `icons-svg/actions/symbols/dot.svg` and `dot.16.svg` removed.
+- **PNGs:** `actions/dot` removed in all ten sizes. No alias linked to it.
+- **Open issues:** none.
+
 ### 2026-12-27 — actions/ant, actions/console-recent, actions/gears, actions/hierarchy, actions/notification-blank, actions/notification-error, actions/notification-info, actions/run-error, actions/transfer, actions/web-server, status/process-idle, status/process-working-1, status/process-working-2, status/process-working-3, status/process-working-4, status/process-working-5, status/process-working-6, status/process-working-7, status/process-working-8 — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
