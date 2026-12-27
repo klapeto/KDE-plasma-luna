@@ -47,6 +47,13 @@
    </g>
   </g>
  </g>
+ <g id="set-square-shadow" clip-path="url(#shadow1-clip)"><defs><clipPath id="shadow1-clip"><path d="M0 0 H6 L7.6 1.4 H12.2 L13 2.6 V10.8 H.4 L0 10 z" /></clipPath><filter id="shadow1-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25" /></filter></defs><g transform="translate(-0.5,0.4)" style="filter:url(#shadow1-blur);opacity:0.5">
+  <g transform="translate(9.5000,9.7000) scale(0.11501) translate(-50.5833,-49.4167)">
+   <path d="M6 94 V8 Q6 2 11 7 L93 88 Q98 94 92 94 z M24 76 H54 L24 46 z" style="fill:#000000;stroke:#000000;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+   <path d="M10.5 88 V14 L84 88" style="fill:none;stroke:#000000;stroke-width:2.6085;stroke-linejoin:round;stroke-linecap:round;stroke-opacity:.9" />
+   <path d="M18 94 v-8 M28 94 v-5 M38 94 v-8 M48 94 v-5 M58 94 v-8 M68 94 v-5 M78 94 v-8" style="fill:none;stroke:#000000;stroke-width:2.6085;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g></g>
  <g id="set-square">
   <g transform="translate(9.5000,9.7000) scale(0.11501) translate(-50.5833,-49.4167)">
    <path d="M6 94 V8 Q6 2 11 7 L93 88 Q98 94 92 94 z M24 76 H54 L24 46 z" style="fill:url(#set-square112-p);stroke:#003399;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />

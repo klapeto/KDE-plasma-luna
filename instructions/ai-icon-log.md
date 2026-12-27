@@ -38,6 +38,32 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — group-by-severity, package-abbreviate, property, unit-test-ignored, variable-read-write, sort-by-usage, sort-by-visibility, view-list-tree-compact, view-list-tree-module, view-list-tree-package, globe-headphones, globe-transfer, folder-test — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D13", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** code symbols and view options of an IDE.
+  - `property` (variable with a gear), `variable-read-write`, `unit-test-ignored`, `folder-test`, `package-abbreviate` (shorten package names).
+  - `group-by-severity`: sibling of the other `group-by-` icons. `sort-by-usage`, `sort-by-visibility`: the sort icon with a chart or a lock.
+  - `view-list-tree-compact`, `-module`, `-package`: options of a tree view. `globe-headphones` (web listener), `globe-transfer` (web socket).
+- **Based on:** existing artwork: `actions/code/code-variable`, `group-by-test`, `package`, `module`, `unit-test`, `actions/tools/configure`, `actions/symbols/cancel`, `error`, `warning`, `actions/sort/sort`, `actions/graphs/office-chart-bar`, `actions/security/lock`, `actions/window/view-list-tree`, `actions/edit/cut`, `actions/network/transfer`, `network/globe`, `devices/audio-headphones`, `places/folder-closed`; the arrows as in earlier batches.
+- **SVG:** `icons-svg/actions/code/`, `actions/sort/`, `actions/window/`, `network/`, `places/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 12 in `actions/`, 1 in `places/` (10 sizes each) · shadow navy, none under the brackets of `group-by-severity` (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 26 SVGs, 0 errors. `check-icon.py --png`: 130 PNGs, 0 errors, 0 warnings. All 13 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
+### 2026-12-28 — places/folder-templates, actions/navigation/go-parent-folder — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D13"; intellij-luna-theme uses these folders now, and the maintainer had asked for this shadow on its other folders.
+- **Change:** in the `.16.svg`, the object has the blurred internal shadow of rule 8 (section 5) where it lies on the folder, to the lower left, as in `folder-module` and its siblings. The 48 px masters are unchanged.
+- **SVG:** `icons-svg/places/folder-templates.16.svg`, `icons-svg/actions/navigation/go-parent-folder.16.svg`
+- **PNGs:** rendered again; only 16 px differs, the other nine sizes are the same pixel for pixel.
+- **Verification:** `check-icon.py --ai` and `--png`: 0 errors. Looked at at 16 px, enlarged.
+- **Open issues:** none.
+
 ### 2026-12-27 — class-table, method-reference, variable-key, table-search, file-locked, key-cap, plugin-download, plugin-off, plugin-restart, folder-blue-build, folder-extracted, folder-orange-build — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
