@@ -38,6 +38,16 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — places/folder-build — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "folder-build needs some inner shadow"
+- **Change:** in the `.16.svg`, where the gears lie on the folder, they have the blurred internal shadow of rule 8 (section 5), clipped to the folder. The 48 px master is unchanged: there the gears stand inside the folder.
+- **SVG:** `icons-svg/places/folder-build.16.svg`
+- **PNGs:** `places/folder-build` rendered again; only 16 px differs, the other nine sizes are the same pixel for pixel. The alias `folder-build-symbolic` links to it.
+- **Verification:** `check-icon.py --ai` and `--png`: 0 errors. Compared before and after at 16 px, enlarged.
+- **Open issues:** other generated folders with an object lying on them at 16 px (`folder-module`, `folder-android`, `folder-project` and their siblings) have no such shadow yet.
+
 ### 2026-12-27 — actions/bug, actions/bug-restart, actions/class-add, actions/database-add, actions/regex-add, actions/run-add, actions/server-deploy, actions/server-undeploy, actions/table-pages, actions/variable-read, actions/variable-write, places/folder-orange-add — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
