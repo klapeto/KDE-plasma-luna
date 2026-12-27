@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — actions/view-split-top-bottom: sharp lines at 16 px — re-rendered
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Re-render and commit"
+- **Concept:** unchanged.
+- **Based on:** the maintainer's own edit of the SVG, made because the grey lines looked blurry at 16 px.
+- **SVG:** `icons-svg/actions/window/view-split-top-bottom.16.svg`, edited by the maintainer in Inkscape: the two grey lines and the bar now lie inside whole pixel rows.
+- **PNGs:** 16 px replaced · shadow navy · Krita found as a local AppImage. The other sizes come from the unchanged master and were kept.
+- **Aliases:** none changed; `view-split-top-bottom-symbolic` shows the new picture.
+- **Verification:** `check-icon.py --png`: 0 errors; compared with the previous PNG.
+- **Deviations:** none.
+- **Open issues:** none.
+
 ### 2026-12-27 — actions/bulb-error, actions/bulb-error-off, actions/drop-frame, actions/find-and-replace, actions/move-to-corner, actions/play-backward, actions/preserve-case, actions/profile, actions/profile-blue, actions/profile-red, actions/profile-yellow, actions/radar, actions/radar-off, actions/rebuild, actions/refactor-code, actions/rerun, actions/window-minimap, actions/window-pane-bottom-left, actions/window-pane-bottom-right, actions/window-pane-center, actions/window-pane-left, actions/window-pane-left-bottom, actions/window-pane-left-top, actions/window-pane-right, actions/window-pane-right-bottom, actions/window-pane-right-top, actions/window-pane-top-left, actions/window-pane-top-right, actions/window-popup-bottom-left, actions/window-popup-bottom-right, actions/window-popup-top-left, actions/window-popup-top-right, places/folder-module, places/folder-project — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
