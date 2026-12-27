@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="radar65-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#d3d3e1;stop-opacity:1" />
+   <stop offset="0.55" style="stop-color:#81818f;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#262634;stop-opacity:1" />
+  </radialGradient>
+  <linearGradient id="radar65-s" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#d3d3e1;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="radar">
+  <g transform="translate(23.0000,23.0000) scale(0.46939,0.46939) translate(-50.0000,-50.0000)">
+   <circle cx="50" cy="50" r="46" style="fill:url(#radar65-a);stroke:#262634;stroke-width:6" />
+   <path d="M50 50 L50 10 A40 40 0 0 1 86 34 z" style="fill:url(#radar65-s);stroke:none;opacity:.75" />
+   <circle cx="50" cy="50" r="28" style="fill:none;stroke:#ebebf9;stroke-width:4.5" />
+   <circle cx="50" cy="50" r="12" style="fill:none;stroke:#ebebf9;stroke-width:4.5" />
+   <path d="M50 50 V9" style="fill:none;stroke:#ffffff;stroke-width:5;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>
