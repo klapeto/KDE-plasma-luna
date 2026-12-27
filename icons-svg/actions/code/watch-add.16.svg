@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="glasses109-linearGradient2043">
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="0" id="glasses109-stop2039" />
+   <stop style="stop-color:#ffffff;stop-opacity:1;" offset="1" id="glasses109-stop2041" />
+  </linearGradient>
+  <linearGradient xlink:href="#glasses109-linearGradient2043" id="glasses109-linearGradient2035" x1="24.567709" y1="36.264584" x2="20.067709" y2="29.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#glasses109-linearGradient2043" id="glasses109-linearGradient2037" x1="40.067711" y1="35.5" x2="35.067711" y2="29" gradientUnits="userSpaceOnUse" />
+  <linearGradient id="plus110-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="plus110-stop853" />
+   <stop id="plus110-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="plus110-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.02181737,6.9874125,-6.9655578,-0.02174898,727.27302,-565.41201)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="plus110-radialGradient920" xlink:href="#plus110-linearGradient855" />
+ </defs>
+ <g id="glasses" class="no-shadow">
+  <g transform="translate(7.5000,3.4555) scale(0.98168,0.98168) translate(-7.8267,-8.0000)">
+   <g transform="translate(-12.567709)" id="glasses109-layer1">
+    <g id="glasses109-g2793" transform="matrix(0.39601462,0,0,0.39601462,6.1832015,-3.7030007)" style="stroke-width:1.89387;stroke-dasharray:none">
+     <path style="fill:none;stroke:#666699;stroke-width:1.89387;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 19.567709,28.5 9.5,-6.5 c 2.317992,-1.585995 5.530331,1.94285 3.739064,4.055782" id="glasses109-path1087" />
+     <circle style="opacity:1;fill:url(#glasses109-linearGradient2035);fill-opacity:1;stroke:#666699;stroke-width:1.89387;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stop-color:#000000" id="glasses109-path399" cx="22.567709" cy="32.5" r="5" />
+     <path style="fill:none;stroke:#666699;stroke-width:1.89387;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 41.769724,29.504333 8.148538,-5.575315 c 2.317992,-1.585995 5.530331,1.94285 3.739064,4.055782" id="glasses109-path1087-6" />
+     <circle style="opacity:1;fill:url(#glasses109-linearGradient2037);fill-opacity:1;stroke:#666699;stroke-width:1.89387;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stop-color:#000000" id="glasses109-path399-3" cx="37.567711" cy="32.5" r="5" />
+     <path style="fill:none;stroke:#666699;stroke-width:1.89387;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="M 27.509488,30.977782 C 28.567709,30 31.62593,30.022218 32.567709,31" id="glasses109-path1085" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="plus">
+  <g transform="translate(11.2500,11.2500) scale(0.62500,0.62500) translate(-8.0000,-8.0000)">
+   <g transform="translate(-91.93755,-88.636871)" id="plus110-layer1">
+    <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:url(#plus110-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="plus110-rect849" />
+   </g>
+  </g>
+ </g>
+</svg>

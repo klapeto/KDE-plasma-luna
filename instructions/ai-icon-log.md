@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — class-watch, watch-add, breakpoint-dependent, breakpoint-disabled, breakpoint-field-dependent, breakpoint-field-disabled, breakpoint-field-grey-dependent, breakpoint-field-grey-disabled, breakpoint-field-grey, breakpoint-field, breakpoint-field-valid, breakpoint-field-yellow-disabled, breakpoint-field-yellow, breakpoint-grey-dependent, breakpoint-grey-disabled, breakpoint-method-dependent, breakpoint-method-disabled, breakpoint-method-grey-dependent, breakpoint-method-grey-disabled, breakpoint-method-grey, breakpoint-method, breakpoint-method-valid, breakpoint-method-yellow-disabled, breakpoint-method-yellow, breakpoint-multiple-disabled, breakpoint-obsolete, breakpoint-star, breakpoint, breakpoint-valid, breakpoint-yellow-disabled, breakpoint-yellow-star, breakpoint-yellow, bug-attach, cancel-off, exception-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D14", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** breakpoints and watches of a debugger.
+  - Three glossy shapes: disc (line), diamond (method, `-method`), eye (field, `-field`). Red is active, `-grey` muted, `-yellow` doesn't suspend.
+  - `-disabled` has a white hole, `-dependent` a grey ball in front, `-valid` a check mark, `-star` a blue star, `-obsolete` a white exclamation mark. `breakpoint-multiple-disabled`: an active and a disabled one.
+  - `bug-attach` (attach to a process), `watch-add`, `class-watch`, and the grey `cancel-off` and `exception-off`.
+- **Based on:** the three shapes and the blue star are new, in the colours and light of `actions/system/notification-progress-inactive`. Existing artwork: that ball, `emblems/checkmark`, `emblems/shortcut`, `actions/debug/bug`, `actions/symbols/cancel`, `add`, `actions/uml/exception`, `actions/code/watch`, `code-class`.
+- **SVG:** `icons-svg/actions/debug/`, `actions/code/`, `actions/symbols/`, `actions/uml/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 35 in `actions/` (10 sizes each) · shadow navy, none under the glasses and the lines of `class-watch` (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. The muted line breakpoint is `notification-progress-inactive`. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 70 SVGs, 0 errors. `check-icon.py --png`: 350 PNGs, 0 errors. All 35 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — group-by-severity, package-abbreviate, property, unit-test-ignored, variable-read-write, sort-by-usage, sort-by-visibility, view-list-tree-compact, view-list-tree-module, view-list-tree-package, globe-headphones, globe-transfer, folder-test — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
