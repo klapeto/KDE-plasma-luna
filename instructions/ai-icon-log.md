@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — lambda-wand, document-nested, cs-script-file, database-class — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D42", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `lambda-wand`: a compiler extension that writes code. `document-nested`: files shown below the file they belong to. `cs-script-file`: a single C# file that runs as a program. `database-class`: classes mapped to a database.
+- **Based on:** the maintainer's `mime/file`, `mime/cs-source-file`, `actions/code/run`, `actions/code/code-class`, `objects/database`, and the existing `actions/code/lambda`, `objects/wand`.
+- **SVG:** `icons-svg/actions/code/`, `actions/file/`, `mime/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 3 in `actions/`, 1 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 8 SVGs, 0 errors. `check-icon.py --png`: 40 PNGs, 0 errors. All 4 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** the lambda and "C#" are letters, taken over from `lambda` and `cs-source-file`.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — lambda, lambda-hourglass, lambda-hourglass-red, lambda-important, lambda-off, cpu-bug, binary-bug, globe-gear, globe-upload, pencils-selected-all, pencils-selected-all-off, pencils-selected-two, pencils-selected-two-off — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
