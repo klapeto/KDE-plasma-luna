@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow3-clip"><path d="M 8.748 6 C 7.246 6 6 7.246 6 8.748 L 6 43.248 C 6 44.75 7.246 46.002 8.748 46.002 L 19.248 46.002 C 20.75 46.002 22.002 44.75 22.002 43.248 L 22.002 8.748 C 22.002 7.246 20.75 6 19.248 6 L 8.748 6 z M 32.748 6 C 31.246 6 30 7.246 30 8.748 L 30 43.248 C 30 44.75 31.246 46.002 32.748 46.002 L 43.248 46.002 C 44.75 46.002 46.002 44.75 46.002 43.248 L 46.002 8.748 C 46.002 7.246 44.75 6 43.248 6 L 32.748 6 z " transform="scale(3) scale(0.33333333)"/></clipPath>
+  <filter id="shadow3-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <radialGradient id="ball1-ball5-q" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#808080;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="bars">
+  <rect x="7.25" y="7.25" width="13.5" height="37.5" rx="1.5" style="fill:url(#bar);stroke:#996600;stroke-width:2.5;stroke-linejoin:round" />
+  <rect x="12" y="12" width="4.0" height="28" style="fill:#ffffff;stroke:#996600;stroke-width:1.5" />
+  <rect x="31.25" y="7.25" width="13.5" height="37.5" rx="1.5" style="fill:url(#bar);stroke:#996600;stroke-width:2.5;stroke-linejoin:round" />
+  <rect x="36.0" y="12" width="4.0" height="28" style="fill:#ffffff;stroke:#996600;stroke-width:1.5" />
+ </g>
+ <g id="ball-shadow" clip-path="url(#shadow3-clip)">
+  <g transform="translate(1,0.75)" style="filter:url(#shadow3-blur);opacity:0.5">
+   <g transform="translate(10.0000,10.0000) scale(1.00000,1.00000) translate(-10.0000,-10.0000)">
+    <g id="shadow3-ball1-ball">
+     <g transform="translate(10.0000,10.0000) scale(0.43478,0.43478) translate(-23.0000,-23.0000)">
+      <g id="shadow3-ball1-ball5-disc">
+       <circle cx="23" cy="23" r="22.2" style="fill:#000000;stroke:#000000;stroke-width:1.6" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="ball">
+  <g transform="translate(10.0000,10.0000) scale(1.00000,1.00000) translate(-10.0000,-10.0000)">
+   <g id="ball1-ball">
+    <g transform="translate(10.0000,10.0000) scale(0.43478,0.43478) translate(-23.0000,-23.0000)">
+     <g id="ball1-ball5-disc">
+      <circle cx="23" cy="23" r="22.2" style="fill:url(#ball1-ball5-q);stroke:#666666;stroke-width:1.6" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

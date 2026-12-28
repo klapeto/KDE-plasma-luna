@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — seven pausepoints, filter-run, filter-refresh, five cameras with a sign, folder-axes, folder-cube — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D81", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/debug/pausepoint-yellow`, `-yellow-valid`, `-disabled`, `-dependent`, `-grey`, `-grey-disabled` and `-grey-dependent`; `actions/edit/filter-run` and `filter-refresh`; `devices/camera-photo-cancel`, `-check`, `-hourglass`, `-question` and `-star`; `places/folder-axes` and `folder-cube`.
+- **Concept:** a pausepoint pauses the game at a line, so it is a pause sign in the colours of the breakpoints; hollow means switched off or waiting for another one. Filters for what happened before a start or a refresh. The state of a snapshot. Folders for game objects and for helper drawings in a 3D scene.
+- **Based on:** `actions/debug/breakpoint-*` (ball, checkmark, colours), `actions/edit/filter`, `actions/code/run`, `actions/refresh/refresh`, `devices/camera-photo`, `actions/symbols/cancel` and `question`, `objects/hourglass`, `cube` and `ball-axes`, `actions/code/variable-star`, `actions/navigation/go-parent-folder`; the bars are new.
+- **SVG:** `icons-svg/actions/debug/`, `icons-svg/actions/edit/`, `icons-svg/devices/`, `icons-svg/places/`; each with a `.16.svg`, which intellij-luna-theme needs. The bars are drawn on whole pixels at 16 px.
+- **PNGs:** 9 in `actions/`, 5 in `devices/`, 2 in `places/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 32 SVGs, 0 errors. `check-icon.py --png`: 160 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — table-edit, table-column-edit, table-column-clock, table-number-edit, database-index-edit, function-edit, two relations, databases — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="folder58-linearGradient1">
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="0" id="folder58-stop1" />
+   <stop style="stop-color:#996600;stop-opacity:1" offset="1" id="folder58-stop2" />
+  </linearGradient>
+  <linearGradient id="folder58-linearGradient99492">
+   <stop style="stop-color:#d3a03a;stop-opacity:1" offset="0" id="folder58-stop99488" />
+   <stop style="stop-color:#f8c55f;stop-opacity:1" offset="1" id="folder58-stop99490" />
+  </linearGradient>
+  <linearGradient id="folder58-linearGradient70027">
+   <stop style="stop-color:#ffcc66;stop-opacity:1" offset="0" id="folder58-stop70023" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="1" id="folder58-stop70025" />
+  </linearGradient>
+  <linearGradient id="folder58-linearGradient17863">
+   <stop style="stop-color:#ffcc66;stop-opacity:1" offset="0" id="folder58-stop17859" />
+   <stop style="stop-color:#ffd46e;stop-opacity:1" offset="0.5" id="folder58-stop30484" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="1" id="folder58-stop17861" />
+  </linearGradient>
+  <linearGradient xlink:href="#folder58-linearGradient17863" id="folder58-linearGradient17865" x1="-3.932291" y1="12.5" x2="-3.932291" y2="4.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(18)" />
+  <linearGradient xlink:href="#folder58-linearGradient70027" id="folder58-linearGradient70029" x1="-1.432291" y1="15.5" x2="-1.432291" y2="11.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(22,-3)" />
+  <linearGradient xlink:href="#folder58-linearGradient99492" id="folder58-linearGradient99494" x1="7.067709" y1="12.5" x2="7.067709" y2="8.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(18)" />
+  <linearGradient xlink:href="#folder58-linearGradient1" id="folder58-linearGradient2" x1="18.067709" y1="2.5" x2="26.067709" y2="13.5" gradientUnits="userSpaceOnUse" />
+  <clipPath id="shadow56-clip"><path d="M 14.569 1.999 L 14.569 2.999 L 13.567 2.999 L 13.567 4.001 L 12.567 4.001 L 12.567 5.5 L 12.567 13 L 13.567 13 L 13.567 14 L 16.068 14 L 25.567 14 L 26.567 14 L 26.567 13.5 L 26.569 13.5 L 26.569 13 L 27.569 13 L 27.569 6 L 25.567 6 L 25.567 4.001 L 21.069 4.001 L 20.005 4.001 L 19.567 4.001 L 19.567 2.999 L 18.567 2.999 L 18.567 1.999 L 14.569 1.999 z " transform="translate(6.6200,5.2953) scale(0.87922,0.87922) translate(-7.5067,-8.0000) translate(-12.567709)"/></clipPath>
+  <filter id="shadow56-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+ </defs>
+ <g id="folder">
+  <g transform="translate(6.6200,5.2953) scale(0.87922,0.87922) translate(-7.5067,-8.0000)">
+   <g id="folder58-layer1" transform="translate(-12.567709)">
+    <path id="folder58-path50157" style="fill:url(#folder58-linearGradient17865);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 15.067709,2.5 h 3 l 1.937779,2 h 5.062221 v 9 h -11 l -1,-1 v -8 z" />
+    <path style="fill:none;stroke:#ffffff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 19.567709,5.5 h 5.5" id="folder58-path50009" />
+    <path id="folder58-rect51881" style="fill:url(#folder58-linearGradient70029);fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 16.067709,6.5 h 10 c 0.554,0 1,0.446 1,1 v 5 l -1,1 h -10 c -0.554,0 -1,-0.446 -1,-1 v -5 z" />
+    <path style="fill:none;fill-opacity:1;stroke:#ffff99;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 16.067709,7.5 v 6" id="folder58-path90149" />
+    <path style="fill:none;fill-opacity:1;stroke:#ffff99;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 26.067709,7.5 v 6" id="folder58-path90149-3" />
+    <path style="fill:none;stroke:#ffffff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 15.067709,7.5 h 12" id="folder58-path84301" />
+    <path style="fill:none;stroke:url(#folder58-linearGradient99494);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 25.067709,6.5 v 7" id="folder58-path99486" />
+    <rect style="fill:#ffe680;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="folder58-rect109807" width="1" height="1" x="24.567709" y="7" />
+    <rect style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:miter" id="folder58-rect1-3-6" width="1" height="1" x="18.567709" y="4" />
+    <rect style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:miter" id="folder58-rect1-3-6-6" width="1" height="1" x="13.567709" y="4" />
+    <path id="folder58-rect1-3-0" style="fill:#ffffff" d="m 14.567709,3 h 4 v 1 h -4 z" />
+    <path id="folder58-rect1" style="fill:url(#folder58-linearGradient2);stroke:none;stroke-width:0.1;stroke-dasharray:none;stroke-opacity:1" d="m 14.567709,2 v 1 h 4 V 2 Z m 4,1 v 1 h 1 V 3 Z m -3,10 V 7 h -1 v 6 h -1.000004 v 1 h 2.5 9.5 1 v -1 m 0,-6 v 6 h 1 V 6 h -2 V 4 h -4.5 -1.0625 -0.4375 v 1 h 0.4375 1.0625 3.5 v 1 h -9 v 1 m -2,6 V 4.5 4 h -1 V 5.5 13 Z m 0,-9 h 1 V 3 h -1 z" />
+   </g>
+  </g>
+ </g>
+ <g id="cube-shadow" clip-path="url(#shadow56-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow56-blur);opacity:0.5">
+   <g transform="translate(11.7938,10.0000) scale(0.60268,0.60268) translate(-7.5067,-7.4933)">
+    <g id="shadow56-cube55-cube">
+     <g transform="translate(7.5000,7.5000) scale(1.06939,1.06939) translate(-8.0000,-7.2533)">
+      <g id="shadow56-cube55-cube46-layer1" transform="translate(-12.567709)">
+       <g id="shadow56-cube55-cube46-g1867" transform="matrix(-0.07290288,0,0,0.07290288,35.393501,-2.5908886)" style="stroke-width:13.7169;stroke-dasharray:none">
+        <path id="shadow56-cube55-cube46-path1781" d="m 141.63764,86.977204 54.86752,-41.150637 68.58439,61.725953 -52.6469,51.91913 z" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:12.827;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path id="shadow56-cube55-cube46-path1779" d="m 210.22204,148.70316 -68.5844,-61.725956 v 75.442836 l 68.5844,61.72596 z" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:12.827;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path id="shadow56-cube55-cube46-path1777" d="m 210.22204,148.70316 54.86751,-41.15064 v 75.44284 L 210.22204,224.146 Z" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:12.827;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="cube">
+  <g transform="translate(11.7938,10.0000) scale(0.60268,0.60268) translate(-7.5067,-7.4933)">
+   <g id="cube55-cube">
+    <g transform="translate(7.5000,7.5000) scale(1.06939,1.06939) translate(-8.0000,-7.2533)">
+     <g id="cube55-cube46-layer1" transform="translate(-12.567709)">
+      <g id="cube55-cube46-g1867" transform="matrix(-0.07290288,0,0,0.07290288,35.393501,-2.5908886)" style="stroke-width:13.7169;stroke-dasharray:none">
+       <path id="cube55-cube46-path1781" d="m 141.63764,86.977204 54.86752,-41.150637 68.58439,61.725953 -52.6469,51.91913 z" style="fill:#e6e6ff;fill-opacity:1;stroke:#b3b3e6;stroke-width:12.827;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       <path id="cube55-cube46-path1779" d="m 210.22204,148.70316 -68.5844,-61.725956 v 75.442836 l 68.5844,61.72596 z" style="fill:#4d4d99;fill-opacity:1;stroke:#333366;stroke-width:12.827;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       <path id="cube55-cube46-path1777" d="m 210.22204,148.70316 54.86751,-41.15064 v 75.44284 L 210.22204,224.146 Z" style="fill:#b3b3e6;fill-opacity:1;stroke:#8080cc;stroke-width:12.827;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
