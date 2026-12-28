@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — pill-empty, tiles-one, tiles-two, warning-multiple, gem, cellphone-run, document-android, folder-event, folder-plugin — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D100", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/layout/pill-empty`, `tiles-one`, `tiles-two`, `actions/symbols/warning-multiple`, `objects/gem`, `devices/cellphone-run`, `mime/document-android`, `places/folder-event`, `places/folder-plugin`.
+- **Concept:** a property that is not bound to a value, one variant or one group of variants out of four, several warnings, the quality of an app, running on a phone, an Android file, and folders of modules that start at once or are added on demand.
+- **Based on:** `actions/symbols/warning`; `devices/cellphone` with `actions/player/start`; `mime/document` with the robot of `devices/cellphone-android`; the folder with `actions/code/event` or `objects/plugin`. The pill, the tiles and the gem are drawn from scratch.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 5 in `actions/`, 1 in `devices/`, 1 in `mimetypes/` and 2 in `places/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 18 SVGs, 0 errors. `check-icon.py --png`: 90 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — android, smartwatch, error-multiple, completion-pause, completion-refresh, pill-full, pill-full-focus, pill-empty-focus — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
