@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — server-monitor, application-monitor, windows-monitor, globe-monitor, gears-monitor, stack-frame-external-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D85", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `devices/server-monitor`, `apps/application-monitor`, `apps/windows-monitor`, `network/globe-monitor`, `objects/gears-monitor` and `actions/code/stack-frame-external-off`.
+- **Concept:** a server, program, Windows program, website or service on another computer; the way back through the stack frames, switched off.
+- **Based on:** `devices/server`, `objects/window-xp`, `logos/windows`, `network/globe`, `objects/gears`, each with `devices/monitor`; `actions/code/stack-frame-external`, in light grey.
+- **SVG:** `icons-svg/devices/`, `apps/`, `network/`, `objects/`, `actions/code/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 5 in `actions/`, 1 in `devices/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 12 SVGs, 0 errors. `check-icon.py --png`: 60 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below; in `windows-monitor` to the yellow pane, drawn by hand.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — profile-attach, profile-function, profile-lines, profile-warning, dotnet-monitor, monitor-server — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
