@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — user-follow-force, user-follow-me, user-follow, users-blocked, users-online, users-sync, monitor-share-off, monitor-share, key-denied, key-granted, camera-video-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D22", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** working together on one screen.
+  - `users-online`, `users-blocked`, `users-sync`: guests may join, may not, or see the same.
+  - `user-follow`: follow a person; `user-follow-me`: others follow; `user-follow-force`: they have to.
+  - `camera-video-off`; `key-granted`, `key-denied`: a permission; `monitor-share`, `monitor-share-off`: show the screen to others.
+- **Based on:** existing artwork: `actions/user/user`, `users`, `actions/refresh/refresh`, `devices/camera-video`, `monitor`, `objects/key`, `emblems/checkmark`, `actions/symbols/cancel`, `actions/edit/delete`. The arrows are new, in Luna colours.
+- **SVG:** `icons-svg/actions/user/`, `status/camera/`, `objects/`, `devices/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 10 in `actions/`, 1 in `status/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 22 SVGs, 0 errors. `check-icon.py --png`: 110 PNGs, 0 errors. All 11 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — assembly-file, outline-file, script-test — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
