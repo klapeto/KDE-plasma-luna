@@ -38,6 +38,23 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — lambda, lambda-hourglass, lambda-hourglass-red, lambda-important, lambda-off, cpu-bug, binary-bug, globe-gear, globe-upload, pencils-selected-all, pencils-selected-all-off, pencils-selected-two, pencils-selected-two-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D41", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `lambda`: the code analysis of the compiler; `lambda-off`: switched off; `lambda-important`: with issues; `lambda-hourglass`: updating; `lambda-hourglass-red`: updating, with issues.
+  - `globe-gear`: the settings for publishing on the web. `globe-upload`: publish on the web.
+  - `cpu-bug`, `binary-bug`: debug a memory dump of native or managed code.
+  - `pencils-selected-two`, `pencils-selected-all` and the grey `-off` versions: the rest of the family `pencils`.
+- **Based on:** the maintainer's `network/globe-light`, `actions/tools/configure`, `emblems/important`, `mime/binary`, and the existing `devices/cpu`, `actions/debug/bug`, `objects/hourglass`, `objects/pencils`. The lambda has the shape of the one in `actions/debug/breakpoint-lambda`; the arrow of `globe-upload` is drawn for this family.
+- **SVG:** `icons-svg/actions/code/`, `devices/`, `mime/`, `network/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 11 in `actions/`, 1 in `devices/`, 1 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 26 SVGs, 0 errors. `check-icon.py --png`: 130 PNGs, 0 errors. All 13 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** the lambda is a letter; it is the subject, as in `breakpoint-lambda`.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — class-document, class-key, class-transfer, solution-filter, remote-desktop-off, pencils, pencils-off, pencils-selected, pencils-selected-off, folder-filter — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

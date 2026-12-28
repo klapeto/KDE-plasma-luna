@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#d7d7e5;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#afafbd;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#41414f;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="yellow" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#f5f5ff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#d5d5e3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b9b9c7;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#d3d3e1;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#9898a6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#383846;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="pencils">
+  <path d="M1 26 L7.0 14 L13 26 V45 H1 z" style="fill:#e9e9f7;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M1 26 H13 V45 H1 z" style="fill:url(#blue);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M4.48 19.04 L7.0 14 L9.52 19.04 z" style="fill:#232331;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M1 26 L7.0 14 L13 26 V45 H1 z" style="fill:none;stroke:#232331;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M17 13 L23.0 1 L29 13 V45 H17 z" style="fill:#e9e9f7;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M17 13 H29 V45 H17 z" style="fill:url(#yellow);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M20.48 6.04 L23.0 1 L25.52 6.04 z" style="fill:#91919f;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M17 13 L23.0 1 L29 13 V45 H17 z" style="fill:none;stroke:#91919f;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M33 13 L39.0 1 L45 13 V45 H33 z" style="fill:#e9e9f7;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M33 13 H45 V45 H33 z" style="fill:url(#red);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M36.48 6.04 L39.0 1 L41.52 6.04 z" style="fill:#282836;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M33 13 L39.0 1 L45 13 V45 H33 z" style="fill:none;stroke:#282836;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>
