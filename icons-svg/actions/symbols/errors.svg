@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="back3-linearGradient1053">
+   <stop style="stop-color:#fc4c4c;stop-opacity:1" offset="0" id="back3-stop1047" />
+   <stop id="back3-stop1049" offset="0.53080672" style="stop-color:#ce0000;stop-opacity:1" />
+   <stop style="stop-color:#9e0000;stop-opacity:1" offset="0.83750206" id="back3-stop1055" />
+   <stop style="stop-color:#770101;stop-opacity:1" offset="1" id="back3-stop1051" />
+  </linearGradient>
+  <radialGradient xlink:href="#back3-linearGradient1053" id="back3-radialGradient892-1" cx="-73.449471" cy="6.6143513" fx="-73.449471" fy="6.6143513" r="22.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.8635202,9.282772,-7.848616,3.26662,431.96578,673.89845)" />
+  <clipPath id="shadow4-clip">
+   <path d="M14 16 a16 16 0 1 0 32 0 a16 16 0 1 0 -32 0 z" />
+  </clipPath>
+  <filter id="shadow4-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="front1-linearGradient1053">
+   <stop style="stop-color:#fc4c4c;stop-opacity:1" offset="0" id="front1-stop1047" />
+   <stop id="front1-stop1049" offset="0.53080672" style="stop-color:#ce0000;stop-opacity:1" />
+   <stop style="stop-color:#9e0000;stop-opacity:1" offset="0.83750206" id="front1-stop1055" />
+   <stop style="stop-color:#770101;stop-opacity:1" offset="1" id="front1-stop1051" />
+  </linearGradient>
+  <radialGradient xlink:href="#front1-linearGradient1053" id="front1-radialGradient892-1" cx="-73.449471" cy="6.6143513" fx="-73.449471" fy="6.6143513" r="22.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.8635202,9.282772,-7.848616,3.26662,431.96578,673.89845)" />
+ </defs>
+ <g id="back">
+  <g transform="translate(30.0000,16.0000) scale(0.71048,0.71048) translate(-22.5200,-22.5200)">
+   <g id="back3-layer1" transform="translate(-12.567709)">
+    <g id="back3-g1131" transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">
+     <circle style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke-width:25.196;stroke-linecap:round;stop-color:#000000" id="back3-path855" cx="135.4584" cy="119.19077" r="100.98163" />
+     <clipPath id="back3-shadow-clip1">
+      <use xlink:href="#back3-path855" />
+     </clipPath>
+     <g clip-path="url(#back3-shadow-clip1)" />
+     <path id="back3-path884-4" style="fill:url(#back3-radialGradient892-1);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:190.545;stroke-linecap:round;stop-color:#000000" d="M 133.5677,-3.613399e-6 A 121,121 0 0 0 12.567705,121 121,121 0 0 0 133.5677,242 a 121,121 0 0 0 121,-121 121,121 0 0 0 -121,-121.000003613399 z M 86.354581,52.286299 l 46.456849,46.456849 46.45684,-46.456849 24.2,24.2 -46.45685,46.456851 46.45685,46.45685 -24.2,24.2 -46.45684,-46.45685 -46.456849,46.45685 -24.2,-24.2 46.456849,-46.45685 -46.456849,-46.456851 z" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-shadow" clip-path="url(#shadow4-clip)">
+  <g transform="translate(1,0.75)" style="filter:url(#shadow4-blur);opacity:0.5">
+   <g transform="translate(16.0000,30.0000) scale(0.71048,0.71048) translate(-22.5200,-22.5200)">
+    <g id="shadow4-front1-layer1" transform="translate(-12.567709)">
+     <g id="shadow4-front1-g1131" transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">
+      <circle style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke-width:25.196;stroke-linecap:round;stop-color:#000000" id="shadow4-front1-path855" cx="135.4584" cy="119.19077" r="100.98163" />
+      <clipPath id="shadow4-front1-shadow-clip1">
+       <use xlink:href="#shadow4-front1-path855" />
+      </clipPath>
+      <g clip-path="url(#shadow4-front1-shadow-clip1)" />
+      <path id="shadow4-front1-path884-4" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:190.545;stroke-linecap:round;stop-color:#000000" d="M 133.5677,-3.613399e-6 A 121,121 0 0 0 12.567705,121 121,121 0 0 0 133.5677,242 a 121,121 0 0 0 121,-121 121,121 0 0 0 -121,-121.000003613399 z M 86.354581,52.286299 l 46.456849,46.456849 46.45684,-46.456849 24.2,24.2 -46.45685,46.456851 46.45685,46.45685 -24.2,24.2 -46.45684,-46.45685 -46.456849,46.45685 -24.2,-24.2 46.456849,-46.45685 -46.456849,-46.456851 z" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front">
+  <g transform="translate(16.0000,30.0000) scale(0.71048,0.71048) translate(-22.5200,-22.5200)">
+   <g id="front1-layer1" transform="translate(-12.567709)">
+    <g id="front1-g1131" transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">
+     <circle style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke-width:25.196;stroke-linecap:round;stop-color:#000000" id="front1-path855" cx="135.4584" cy="119.19077" r="100.98163" />
+     <clipPath id="front1-shadow-clip1">
+      <use xlink:href="#front1-path855" />
+     </clipPath>
+     <g clip-path="url(#front1-shadow-clip1)" />
+     <path id="front1-path884-4" style="fill:url(#front1-radialGradient892-1);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:190.545;stroke-linecap:round;stop-color:#000000" d="M 133.5677,-3.613399e-6 A 121,121 0 0 0 12.567705,121 121,121 0 0 0 133.5677,242 a 121,121 0 0 0 121,-121 121,121 0 0 0 -121,-121.000003613399 z M 86.354581,52.286299 l 46.456849,46.456849 46.45684,-46.456849 24.2,24.2 -46.45685,46.456851 46.45685,46.45685 -24.2,24.2 -46.45684,-46.45685 -46.456849,46.45685 -24.2,-24.2 46.456849,-46.45685 -46.456849,-46.456851 z" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
