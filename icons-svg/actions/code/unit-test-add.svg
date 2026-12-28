@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <clipPath id="shadow16-clip"><path d="M 140.858 90.413 A 2.47 2.47 0 0 1 142.595 91.074 L 212.445 156.1 L 264.156 108.688 A 2.47 2.47 0 0 1 266.803 108.247 A 2.47 2.47 0 0 1 268.291 110.507 L 268.291 182.038 A 2.47 2.47 0 0 1 267.492 183.83 L 214.126 233.364 A 2.47 2.47 0 0 1 212.941 233.971 A 2.47 2.47 0 0 1 212.913 233.971 A 2.47 2.47 0 0 1 210.956 233.53 A 2.47 2.47 0 0 1 210.736 233.337 L 210.708 233.309 L 139.205 165.114 A 2.47 2.47 0 0 1 138.433 163.322 L 138.433 92.893 A 2.47 2.47 0 0 1 139.921 90.633 A 2.47 2.47 0 0 1 140.858 90.413 z " transform="scale(3) scale(0.33333333) translate(13.8600,21.0000) scale(1.05000,1.05000) translate(-24.0000,-24.0000) translate(-12.567709) matrix(-0.20244395,0,0,0.20244395,77.737439,-3.3827167)"/></clipPath>
+  <filter id="shadow16-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="add13-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="add13-stop853" />
+   <stop id="add13-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="add13-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.0727345,23.294554,-23.221695,-0.07250649,2207.3412,-2095.1581)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="add13-radialGradient920" xlink:href="#add13-linearGradient855" />
+ </defs>
+ <g id="test">
+  <g transform="translate(13.8600,21.0000) scale(1.05000,1.05000) translate(-24.0000,-24.0000)">
+   <g id="test15-layer1" transform="translate(-12.567709)">
+    <g id="test15-g1867" transform="matrix(-0.20244395,0,0,0.20244395,77.737439,-3.3827167)" style="stroke-width:4.93963885;stroke-dasharray:none">
+     <path id="test15-path1781" d="m 140.91072,92.891924 53.92407,-53.924073 70.98169,71.531939 -53.37383,48.97186 z" style="fill:#99ff66;fill-opacity:1;stroke:#66cc33;stroke-width:4.93963885;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path id="test15-path1779" d="M 212.44265,159.47165 140.91072,92.891924 v 70.431446 l 71.53193,68.23046 z" style="fill:#006600;fill-opacity:1;stroke:#2a4b2a;stroke-width:4.93963885;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path id="test15-path1777" d="m 212.44265,159.47165 53.37383,-48.97186 v 71.53193 l -53.37383,49.52211 z" style="fill:#66cc33;fill-opacity:1;stroke:#009900;stroke-width:4.93963885;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="add-shadow" clip-path="url(#shadow16-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow16-blur);opacity:0.5">
+   <g transform="translate(34.0000,34.0000) scale(0.60000,0.60000) translate(-24.0000,-24.0000)">
+    <g transform="translate(-91.93755,-88.636871)" id="shadow16-add13-layer1">
+     <path d="m 110.93755,93.636871 v 13.999999 h -14 v 10 h 14 v 14.00496 l 10,-0.005 v -14 l 14,4e-5 v -10 l -14,-4e-5 V 93.636871 Z" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="shadow16-add13-rect849" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="add">
+  <g transform="translate(34.0000,34.0000) scale(0.60000,0.60000) translate(-24.0000,-24.0000)">
+   <g transform="translate(-91.93755,-88.636871)" id="add13-layer1">
+    <path d="m 110.93755,93.636871 v 13.999999 h -14 v 10 h 14 v 14.00496 l 10,-0.005 v -14 l 14,4e-5 v -10 l -14,-4e-5 V 93.636871 Z" style="fill:url(#add13-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:2;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="add13-rect849" />
+   </g>
+  </g>
+ </g>
+</svg>
