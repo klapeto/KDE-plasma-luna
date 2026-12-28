@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — assembly-file, outline-file, script-test — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D21", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** file types.
+  - `assembly-file`: assembler source, a page with a chip.
+  - `outline-file`: indented data such as YAML.
+  - `script-test`: a script that contains tests.
+- **Based on:** existing artwork: `mime/file`, `mime/script-file`, `devices/cpu`, `actions/code/unit-test`. The outline is new, in Luna colours.
+- **SVG:** `icons-svg/mime/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 3 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 6 SVGs, 0 errors. `check-icon.py --png`: 30 PNGs, 0 errors. All 3 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — file-user, http-file, interface-file, java-web-file, json-schema, profile-file, regex-file — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
