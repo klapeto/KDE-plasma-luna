@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — table-edit, table-column-edit, table-column-clock, table-number-edit, database-index-edit, function-edit, two relations, databases — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D80", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/table/table-edit`, `table-column-edit`, `table-column-clock` and `table-number-edit`; `actions/database/database-index-edit`, `relation-one-to-many` and `relation-one-to-one`; `actions/code/function-edit`; `objects/databases`.
+- **Concept:** rename a part of a database; a column that isn't stored; a function that changes data; relations between tables, matching `relation-many-to-many`; several databases.
+- **Based on:** `actions/table/table`, `table-column` and `table-number`, `actions/database/database-index`, `actions/code/code-function`, `actions/draw/pencil`, `objects/clock`, `objects/database`; the relations are new.
+- **SVG:** `icons-svg/actions/table/`, `icons-svg/actions/database/`, `icons-svg/actions/code/`, `icons-svg/objects/`; each with a `.16.svg`, which intellij-luna-theme needs. The relations are drawn on whole pixels at 16 px.
+- **PNGs:** 9 in `actions/` (10 sizes each) · shadow navy, none for the relations (`--no-shadow`) · Krita found as a local AppImage. `table-edit` and `table-column-edit` were rendered twice: their internal shadow was hidden on the left and now falls to the right.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 18 SVGs, 0 errors. `check-icon.py --png`: 90 PNGs, 0 errors, 2 warnings: `relation-one-to-one` has no soft edges at 16 and 96 px, because it has only straight lines on whole pixels. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — three change logs, database-index-add and -delete, two relations, three check constraints, table-delete, table-number-add and -delete, database-camera — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
