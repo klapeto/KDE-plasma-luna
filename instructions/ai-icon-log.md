@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — profile-attach, profile-function, profile-lines, profile-warning, dotnet-monitor, monitor-server — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D84", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/run/profile-attach`, `profile-function`, `profile-lines` and `profile-warning`; `apps/dotnet-monitor`; `devices/monitor-server`.
+- **Concept:** measuring a running program, its functions, its lines, or in an outdated way; a .NET program on another computer; a small server on one's own computer.
+- **Based on:** `actions/chronometer/chronometer`, `actions/debug/bug-attach` (arrow), `actions/code/code-variable` (in red, as the function), the warning sign, `apps/dotnet`, `devices/monitor`, `devices/server`. The three lines of `profile-lines` are drawn new.
+- **SVG:** `icons-svg/actions/run/`, `icons-svg/apps/`, `icons-svg/devices/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 5 in `actions/`, 1 in `devices/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 12 SVGs, 0 errors. `check-icon.py --png`: 60 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — shield-red-hourglass, shield-green-hourglass, shield-refresh, filter-tools — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
