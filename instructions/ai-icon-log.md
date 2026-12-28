@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — checkbox-empty, checkbox-partial, arrow-double-both, arrow-double-left, arrow-double-right, down-left, approved-edit, compare-3-left-middle, compare-3-left-right, compare-3-middle-right, compare-4-left-bottom, compare-4-left-middle, compare-4-left-right, compare-4-middle-bottom, compare-4-middle-right, compare-4-right-bottom — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D17", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** comparing and merging files.
+  - `arrow-double-right` (green), `arrow-double-left` (blue), `arrow-double-both`: take over all changes from one side or both; `down-left`: the counterpart of `down-right`.
+  - `compare-3-*`, `compare-4-*`: three or four panes, the two compared ones blue.
+  - `checkbox-empty`, `checkbox-partial` (the green square of Windows XP), `approved-edit` (change the last commit).
+- **Based on:** existing artwork: the check box of `actions/gnumeric/gnumeric-object-checkbox`, `actions/symbols/approved`, the pencil of `actions/file/document-edit`; `down-left` follows `actions/navigation/down-right`. New: the double arrows and the panes, in the Luna palette.
+- **SVG:** `icons-svg/actions/` (`layout`, `navigation`, `symbols`, `window`); each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 16 in `actions/` (10 sizes each) · shadow navy, none under the tick of `approved-edit` (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 32 SVGs, 0 errors. `check-icon.py --png`: 160 PNGs, 0 errors. All 16 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — code-context-off, function-watch, stream-trace, variable-off, remote-debug, filter-check, rerun-error, skipped, pin-off, tree-node-collapse, tree-node-expand, window-globe, checkmark-cancel, folder-run — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
