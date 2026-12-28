@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — input-touchscreen-add, curve-connector-add, auto-transition-add, diamond, advertisement — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D102", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `devices/input-touchscreen-add`, `actions/draw/curve-connector-add`, `actions/video/auto-transition-add`, `objects/diamond`, `objects/advertisement`.
+- **Concept:** adding a gesture, a set of constraints or a transition to an animation, a keyframe on a timeline, and an advertisement.
+- **Based on:** `devices/input-touchscreen`, `actions/draw/curve-connector`, `actions/video/auto-transition` and the plus of the other `-add` icons. The violet diamond and the yellow plate with "Ad" are drawn from scratch; at 16 px the letters are on whole pixels.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 4 in `actions/` and 1 in `devices/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 10 SVGs, 0 errors. `check-icon.py --png`: 50 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — document-cube, database-search, android-off, detective, window-search, build-module, office-chart-area-run, cellphone-search, cellphone-link, tablet-cellphone, smartwatch-list, smartwatch-dots — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

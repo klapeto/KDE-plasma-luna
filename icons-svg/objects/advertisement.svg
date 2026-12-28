@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="t" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="ad">
+  <rect x="1" y="5" width="44" height="36" rx="4" style="fill:url(#t);stroke:#996600;stroke-width:2" />
+  <path fill-rule="evenodd" d="M6.5 33.5 L14 12.5 H18.5 L26 33.5 H21.5 L19.9 28.7 H12.6 L11 33.5 z M13.8 25 H18.7 L16.25 17.6 z" style="fill:#003399" />
+  <path fill-rule="evenodd" d="M36.2 12.5 H40.2 V33.5 H36.4 V31.8 C35.2 33.2 33.8 33.9 32.2 33.9 C28.9 33.9 26.9 30.9 26.9 26.2 C26.9 21.4 29 18.4 32.3 18.4 C33.8 18.4 35.1 19 36.2 20.2 z M33.6 21.9 C31.9 21.9 31 23.4 31 26.1 C31 28.9 31.9 30.4 33.6 30.4 C35.4 30.4 36.3 28.9 36.3 26.1 C36.3 23.4 35.4 21.9 33.6 21.9 z" style="fill:#003399" />
+ </g>
+</svg>
