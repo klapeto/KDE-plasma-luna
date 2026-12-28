@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — function-pause, window-mac, rust-refresh — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D74", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** `function-pause`: a function that can be suspended. `window-mac`: a program for macOS. `rust-refresh`: load a Rust project again.
+- **Based on:** `actions/code/code-function`, `actions/player/pause`, the window of `places/folder-mac`, `mime/text-rust`, the green arrows of `emblems/modified`.
+- **SVG:** `icons-svg/actions/code/`, `icons-svg/apps/`, `icons-svg/mime/`; each with a `.16.svg`, which intellij-luna-theme needs. At 16 px the pause button and the X of the window are drawn on whole pixels, because the scaled ones were blurred.
+- **PNGs:** 2 in `actions/`, 1 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 6 SVGs, 0 errors. `check-icon.py --png`: 30 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — variable-abstract, constant-abstract, code-typedef-abstract, function-warning, package-lock, bug-search, bug-record, configure-cancel, go-module, go-lock, go-workspace — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
