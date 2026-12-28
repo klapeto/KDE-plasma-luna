@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — run-cross, run-question, run-cancel, unit-test-run, unit-test-hourglass, unit-test-link — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D61", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** results of tests that can be run again, next to `run-error`, `run-warning` and `run-success`: aborted, inconclusive and ignored. `unit-test-run`: the test runner; its arrow is blue, because a green one could not be told from the green cube at 16 px. `unit-test-hourglass`: a test that is running. `unit-test-link`: linking tests and code.
+- **Based on:** `actions/run/run-error` (the triangle), `actions/code/unit-test`, `actions/edit/delete`, `actions/symbols/question`, `actions/symbols/cancel`, `objects/hourglass`, `actions/network/remove-link` (the chain).
+- **SVG:** `icons-svg/actions/run/`, `actions/code/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 6 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 12 SVGs, 0 errors. `check-icon.py --png`: 60 PNGs, 0 errors. All 6 were looked at on one sheet as SVG and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — todo-edit, todo-error, todo-information — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

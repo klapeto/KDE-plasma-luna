@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="triangle3-triangle34-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow4-clip"><path d="M 14.032 1.5 A 3.5 3.5 0 0 0 12.273 1.96 A 3.5 3.5 0 0 0 10.5 5.005 L 10.5 94.995 A 3.5 3.5 0 0 0 15.778 98.013 L 91.789 53.018 A 3.5 3.5 0 0 0 91.789 46.982 L 15.778 1.987 A 3.5 3.5 0 0 0 14.032 1.5 z " transform="scale(3) scale(0.33333333) translate(18.0000,21.0000) scale(1.00000,1.00000) translate(-18.0000,-21.0000) translate(17.9691,21.0000) scale(0.43299,0.43299) translate(-52.0000,-50.0000)"/></clipPath>
+  <filter id="shadow4-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+ </defs>
+ <g id="triangle">
+  <g transform="translate(18.0000,21.0000) scale(1.00000,1.00000) translate(-18.0000,-21.0000)">
+   <g id="triangle3-triangle">
+    <g transform="translate(17.9691,21.0000) scale(0.43299,0.43299) translate(-52.0000,-50.0000)">
+     <path d="M14 5 L90 50 L14 95 z" style="fill:url(#triangle3-triangle34-a);stroke:#006600;stroke-width:7;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="cross-shadow" clip-path="url(#shadow4-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow4-blur);opacity:0.5">
+   <g transform="translate(34.0870,34.0000) scale(0.10190,0.10190) translate(-122.8800,-125.0133)">
+    <g id="shadow4-cross1-layer1" transform="translate(-91.93755,-88.636871)">
+     <g transform="matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478)" id="shadow4-cross1-g903">
+      <g transform="matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)" id="shadow4-cross1-g887">
+       <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 116.89755,98.905633 c 1.15707,0.97636 0.20884,1.235957 -0.36722,0.838765 -2.73123,-1.883167 -8.31026,-7.667944 -8.89799,-8.329206 -1.11491,-1.254407 0.49862,-2.006363 1.10785,-1.204199 1.71819,2.262336 4.57011,5.66767 8.15736,8.69464 z" id="shadow4-cross1-path883" />
+       <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 109.13547,100.01395 c 1.21708,-3.042704 5.42396,-6.349996 7.33047,-7.783505 0.65518,-0.492626 -0.0685,-1.055612 -0.62653,-0.607046 -2.86749,2.305139 -5.97055,4.467639 -8.09533,7.33124 -0.91818,1.237451 1.25909,1.390041 1.39139,1.059311 z" id="shadow4-cross1-path885" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="cross">
+  <g transform="translate(34.0870,34.0000) scale(0.10190,0.10190) translate(-122.8800,-125.0133)">
+   <g id="cross1-layer1" transform="translate(-91.93755,-88.636871)">
+    <g transform="matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478)" id="cross1-g903">
+     <g transform="matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)" id="cross1-g887">
+      <path style="fill:#d82000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 116.89755,98.905633 c 1.15707,0.97636 0.20884,1.235957 -0.36722,0.838765 -2.73123,-1.883167 -8.31026,-7.667944 -8.89799,-8.329206 -1.11491,-1.254407 0.49862,-2.006363 1.10785,-1.204199 1.71819,2.262336 4.57011,5.66767 8.15736,8.69464 z" id="cross1-path883" />
+      <path style="fill:#d82000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 109.13547,100.01395 c 1.21708,-3.042704 5.42396,-6.349996 7.33047,-7.783505 0.65518,-0.492626 -0.0685,-1.055612 -0.62653,-0.607046 -2.86749,2.305139 -5.97055,4.467639 -8.09533,7.33124 -0.91818,1.237451 1.25909,1.390041 1.39139,1.059311 z" id="cross1-path885" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
