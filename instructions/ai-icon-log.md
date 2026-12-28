@@ -38,6 +38,30 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — folder-table — changed
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** part of "do D26" of the intellij-luna-theme repository, which uses this folder.
+- **Change:** the blurred internal shadow under the table at 16 px, to the lower left, like the other folders (rule 8).
+- **PNGs:** only the 16 px one of `places/folder-table` changed.
+- **Verification:** `check-icon.py --ai`: 0 errors.
+
+### 2026-12-28 — code-context-sort-key, code-context-sort, media-seek-forward-key, column-violet, table-number, table-row-view, table-search-violet, tables, table-trigger, text-key, script-function, text-refresh, key-violet, folder-scroll, folder-server, shield — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D23", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** database tools.
+  - `table-number` (sequence), `table-trigger`, `table-row-view` (one record), `tables` (cluster), `column-violet`, `key-violet`, `table-search-violet`: virtual column, key and view.
+  - `code-context-sort`, `code-context-sort-key`: a sorted set, with a key. `media-seek-forward-key`: a stream with a key. `text-key`: a text with a key.
+  - `text-refresh`: text that is generated again. `script-function`: script of a function. `folder-server`, `folder-scroll`. `shield`: a neutral shield.
+- **Based on:** existing artwork: `actions/table/table`, `table-column`, `table-view`, `table-search`, `actions/draw/draw-number`, `actions/uml/exception`, `actions/code/code-context`, `code-function`, `actions/player/media-seek-forward`, `actions/refresh/refresh`, `objects/key`, `script`, `devices/server`, `mime/document`, `script-file`, `status/security/shield-high`. The violet ones are recoloured. The text lines, the marked row and the down arrow are new.
+- **SVG:** `icons-svg/actions/`, `objects/`, `mime/`, `places/`, `status/security/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 11 in `actions/`, 2 in `mimetypes/`, 2 in `places/`, 1 in `status/` (10 sizes each) · shadow navy, none under braces and text lines (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 32 SVGs, 0 errors. `check-icon.py --png`: 160 PNGs, 0 errors. All 16 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — array-key, code-context-key, operator-class, operator-family, operator, procedure, type-cast, table-camera-refresh, table-camera, table-partition, table-projection, user-key, view-upload, document-camera, database-run, database-tools, factory-user, folder-function, level-auto, level-empty-red, level-full-blue, level-full, level-full-yellow, level-half-blue, level-half, level-half-yellow, level-low-blue, level-low-yellow — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
@@ -86,7 +110,7 @@ Write "none" rather than deleting a line.
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
 - **Requested by / request:** maintainer (klapeto): "do D23", a batch of the intellij-luna-theme repository, whose new designs are made here first.
 - **Concept:** database tools.
-  - `column-*`: a column of a table. `-index`: green instead of gold. `-key-gold`, `-key-blue`, `-key-gold-blue`, `-key-grey`: primary, foreign, both, virtual key. `-dot`: not null. `column-filter`: filter by it.
+  - `column-*`: a column of a table. `-index`: green instead of gold. `-key-gold`, `-key-blue`, `-key-gold-blue`, `-key-grey`: primary, foreign, both, grey key. `-dot`: not null. `column-filter`: filter by it.
   - `database-speed` (query plan), `database-plug` (external), `database-link`, `database-share`, `database-script`, `console-database` (output), `table-download`.
   - `function-info`, `class-info`: details of a method and a class. `script-plug`: an adapter script.
 - **Based on:** existing artwork: `actions/table/table-column`, `table`, `objects/key`, `database`, `speedometer`, `script`, `actions/network/connect`, `shared`, `emblems/shortcut`, `info`, `actions/edit/filter`, `actions/system/notification-progress-inactive`, `actions/code/code-function`, `code-class`, `mime/script-file`, `apps/console`. The keys and the green column are recoloured. The down arrow is new, in Luna colours.

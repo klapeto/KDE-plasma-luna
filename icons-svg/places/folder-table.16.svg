@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="folder106-linearGradient1">
    <stop style="stop-color:#cc9900;stop-opacity:1" offset="0" id="folder106-stop1" />
@@ -62,6 +63,21 @@
    </g>
   </g>
  </g>
+ <g id="table-shadow" clip-path="url(#shadow1-clip)"><defs><clipPath id="shadow1-clip"><path d="M0 0 H6 L7.6 1.4 H12.2 L13 2.6 V10.8 H.4 L0 10 z" /></clipPath><filter id="shadow1-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25" /></filter></defs><g transform="translate(-0.5,0.4)" style="filter:url(#shadow1-blur);opacity:0.5">
+  <g transform="translate(9.8000,10.5040) scale(0.70397) translate(-7.4933,-7.5067)">
+   <g transform="translate(-12.567709)" id="shadow1-table105-layer1">
+    <g id="shadow1-table105-g34295" transform="matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" style="stroke-width:0.65877773;stroke-miterlimit:4;stroke-dasharray:none">
+     <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.65877773;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="shadow1-table105-rect931" width="12.297184" x="19.857172" y="7.1070185" height="8.7837029" />
+     <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.65877773;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="shadow1-table105-rect1302" width="12.297184" height="2.6351111" x="19.857172" y="5.3502779" />
+    </g>
+    <path style="fill:none;stroke:#000000;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 16.067709,5 v 8" id="shadow1-table105-path34456-3" />
+    <path style="fill:none;stroke:#000000;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 20.067709,5 v 8" id="shadow1-table105-path34456-3-6" />
+    <path style="fill:none;stroke:#000000;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 24.067709,5 v 8" id="shadow1-table105-path34456-3-2" />
+    <path style="fill:none;stroke:#000000;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 13.567709,7.5 h 13" id="shadow1-table105-path34456-3-5" />
+    <path style="fill:none;stroke:#000000;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 13.567709,10.5 h 13" id="shadow1-table105-path34456-3-5-3" />
+   </g>
+  </g>
+ </g></g>
  <g id="table">
   <g transform="translate(9.8000,10.5040) scale(0.70397) translate(-7.4933,-7.5067)">
    <g transform="translate(-12.567709)" id="table105-layer1">
