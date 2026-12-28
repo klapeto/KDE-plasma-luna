@@ -38,6 +38,21 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — symbols of 94 pages kept inside the border at 16 px — edited
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "some mime 16x16 icons have its inner object very close to bounds. the inner object should be inside the borders"
+- **Concept:** unchanged. At 16 px the symbols of these AI-made pages had been drawn so large that they lay on the page's border or crossed it. They now stay about 1.5–2 px away from the page's outer edge, as in the maintainer's own pages and in the 48 px masters.
+- **Based on:** the same drawings.
+- **SVG:** only `icons-svg/mime/*.16.svg`. Most symbols were made smaller together with their internal shadow. Redrawn on whole pixels: the letters F#, JS, TS, VB and GO, the `P` of PHP (was `php`), the `R` of Rust, the Mustache braces, film strips, Flash, piano keys, blueprint, Markdown, vocabulary cards, contact card, windows of MacBinary and QML, half envelope, ROOT, and the curves of WMF, SVGZ and QPicture. `text-vnd.abc` shows two lines instead of "abc". Signs in a corner, letter tiles and template bands go over the edge on purpose and are unchanged.
+- **Icons:** `application-vnd.oasis.opendocument.formula`, `application-vnd.oasis.opendocument.formula-template`, `application-vnd.oasis.opendocument.presentation-template`, `application-x-audacity-project`, `application-x-cda`, `application-x-designer`, `application-x-desktop`, `application-x-fictionbook+xml`, `application-x-font-afm`, `application-x-font-bdf`, `application-x-font-otf`, `application-x-font-type1`, `application-x-gettext-translation`, `application-x-godot-project`, `application-x-java`, `application-x-kdenlivetitle`, `application-x-kplato`, `application-x-kvtml`, `application-x-macbinary`, `application-x-marble`, `application-xmind`, `application-x-php`, `application-x-plasma`, `application-x-python-bytecode`, `application-x-rdata`, `application-x-root`, `application-x-shockwave-flash`, `application-x-smb-workgroup`, `application-x-wmf`, `application-x-xliff`, `audio-midi`, `audio-x-wav`, `cmake-bug`, `cmake-refresh`, `fs-project-file`, `fs-project-file-clock`, `fs-script-file`, `fs-signature-file`, `fs-source-file`, `go-lock`, `go-module`, `go-workspace`, `image-bmp`, `image-svg+xml-compressed`, `image-vnd.dwg`, `image-x-ico`, `image-x-vnd.trolltech.qpicture`, `interface-file`, `java-web-file`, `js-source-file`, `message-news`, `message-partial`, `message-rfc822`, `mustache-file`, `rust-refresh`, `text-dockerfile`, `text-rust`, `text-vnd.abc`, `text-x-adasrc`, `text-x-changelog`, `text-x-cmake`, `text-x-go`, `text-x-haskell`, `text-x-install`, `text-x-kotlin`, `text-x-lua`, `text-x-markdown`, `text-x-nim`, `text-x-pascal`, `text-x-python`, `text-x-qml`, `text-x-scala`, `text-x-tcl`, `text-x-texinfo`, `ts-source-file`, `ts-source-file-gear`, `ts-source-file-gear-off`, `vb-project-file`, `vb-project-file-clock`, `vb-source-file`, `video-mp4`, `video-webm`, `video-x-matroska`, `video-x-theora+ogg`, `video-x-wmv`, `virtualbox-hdd`, `virtualbox-vbox`, `virtualbox-vdi`, `virtualbox-vmdk`, `x-office-address-book`, `x-office-calendar`, `x-office-contact`, `x-office-drawing`, `x-office-presentation`.
+- **PNGs:** the 16 px PNG of each in `mimetypes/`; the other nine sizes are not affected · shadow navy · Krita found as a local AppImage.
+- **Aliases:** unchanged; links to these PNGs show the new drawing.
+- **Rule added:** `icon-generation.md`, section 6.4.
+- **Verification:** `check-icon.py --ai`: 0 errors. All 94 compared before and after at 16 px on one sheet; the distance to the border was measured for every page. `check-icon.py --png` on the new PNGs: 0 errors. `preview-icon.py` was not run for each.
+- **Deviations:** `mustache-file` keeps 1 px on the right, because two pairs of braces need 9 px. `makefile-refresh`, corrected earlier today, keeps 1 px on the left, so that it stays clear of the arrows.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — function-pause, window-mac, rust-refresh — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

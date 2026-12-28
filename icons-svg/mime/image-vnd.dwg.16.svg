@@ -64,10 +64,9 @@
    <clipPath id="blueprint-shadow-clip"><path d="M -39.432 7.5 L -39.432 21.999 A 0.5 0.5 0 0 0 -38.931 22.5 L -27.932 22.5 A 0.5 0.5 0 0 0 -27.866 22.496 A 0.5 0.5 0 0 0 -27.431 21.999 L -27.431 11 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 7.999 A 0.5 0.5 0 0 0 -30.432 7.5 L -39.432 7.5 z " transform="translate(7.5000,7.5000) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
    
   </defs>
-  <path d="M 2 4 L 2 14 L 13 14 L 13 4 L 2 4 z " transform="translate(0.5,0.5) " style="fill:#000000"/>
+  <path d="M3 4 h9 v9 h-9 z" transform="translate(0.5,0.5)" style="fill:#000000" />
  </g>
  <g id="blueprint">
-  <rect x="2.5" y="4.5" width="10" height="9" rx="0" style="fill:url(#v);stroke:#00264d;stroke-width:1" />
-  <path d="M7.5 6 L10.5 7.5 V10.8 L7.5 12.5 L4.5 10.8 V7.5 z M4.5 7.5 L7.5 9 L10.5 7.5 M7.5 9 V12.5" style="fill:none;stroke:#ffffff;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="3.5" y="4.5" width="8" height="8" style="fill:url(#v);stroke:#00264d;stroke-width:1" /><path d="M7.5 5.7 L10 6.9 V10 L7.5 11.3 L5 10 V6.9 z M5 6.9 L7.5 8.2 L10 6.9 M7.5 8.2 V11.3" style="fill:none;stroke:#ffffff;stroke-width:0.8;stroke-linejoin:miter;stroke-linecap:round" />
  </g>
 </svg>

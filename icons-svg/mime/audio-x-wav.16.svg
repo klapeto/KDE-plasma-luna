@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page38-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page38-stop33214" />
@@ -55,6 +56,7 @@
   </g>
  </g>
  <g id="wave">
+  <g transform="translate(0.679,0.364) scale(0.9090)">
   <g transform="translate(7.5000,9.5000) scale(0.59947,0.59947) translate(-7.5067,-7.5067)">
    <g id="wave40-waveform">
     <rect x="0" y="6.0" width="1" height="3" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
@@ -67,5 +69,6 @@
     <rect x="14" y="6.0" width="1" height="3" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
    </g>
   </g>
+ </g>
  </g>
 </svg>

@@ -2,6 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
@@ -71,13 +72,6 @@
   <use xlink:href="#film" transform="translate(0.5,0.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="film">
-  <rect x="2.5" y="5.5" width="10" height="7" rx="0" style="fill:url(#f);stroke:#003380;stroke-width:1" />
-  <rect x="3.0" y="7" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
-  <rect x="3.0" y="9" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
-  <rect x="3.0" y="11" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
-  <rect x="11.0" y="7" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
-  <rect x="11.0" y="9" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
-  <rect x="11.0" y="11" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
-  <path d="M6.0 6.6 V11.4 L9.8 9 z" style="fill:#ffffff;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="3.5" y="5.5" width="8" height="7" style="fill:url(#f);stroke:#003380;stroke-width:1" /><rect x="4" y="7" width="1" height="1" style="fill:#ffffff;stroke:none;stroke-width:0" /><rect x="4" y="9" width="1" height="1" style="fill:#ffffff;stroke:none;stroke-width:0" /><rect x="4" y="11" width="1" height="1" style="fill:#ffffff;stroke:none;stroke-width:0" /><rect x="10" y="7" width="1" height="1" style="fill:#ffffff;stroke:none;stroke-width:0" /><rect x="10" y="9" width="1" height="1" style="fill:#ffffff;stroke:none;stroke-width:0" /><rect x="10" y="11" width="1" height="1" style="fill:#ffffff;stroke:none;stroke-width:0" /><path d="M6.2 6.8 V11.2 L9.6 9 z" style="fill:#ffffff;fill-rule:evenodd" />
  </g>
 </svg>

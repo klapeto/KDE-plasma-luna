@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page26-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page26-stop33214" />
@@ -81,9 +82,7 @@
   </g>
  </g>
  <g id="curve">
-  <path d="M2.5 10.5 C3 5 7.5 11 8.5 5.5" style="fill:none;stroke:#ff8000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
-  <rect x="1.5" y="9.5" width="2" height="2" rx="0" style="fill:#ffffff;stroke:#003399;stroke-width:1" />
-  <rect x="7.5" y="4.5" width="2" height="2" rx="0" style="fill:#ffffff;stroke:#003399;stroke-width:1" />
+  <path d="M3.5 10.5 C4 5.5 7.5 11 8.4 5.6" style="fill:none;stroke:#ff8000;stroke-width:1;stroke-linejoin:miter;stroke-linecap:round" /><rect x="2.5" y="9.5" width="2" height="2" style="fill:#ffffff;stroke:#003399;stroke-width:1" /><rect x="7.5" y="4.5" width="2" height="2" style="fill:#ffffff;stroke:#003399;stroke-width:1" />
  </g>
  <g id="zip-folder">
   <g transform="translate(10.8378,10.8000) scale(0.04434,0.04434) translate(-119.4667,-130.1333)">

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page19-page4-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page19-page4-stop33214" />
@@ -37,7 +38,9 @@
   <linearGradient xlink:href="#page19-page4-linearGradient861" id="page19-page4-linearGradient32816" x1="-28.683321" y1="21.127937" x2="-38.224697" y2="9.0368757" gradientUnits="userSpaceOnUse" />
   <linearGradient xlink:href="#page19-page4-linearGradient33218" id="page19-page4-linearGradient33220" x1="-30.932291" y1="11" x2="-28.932291" y2="11" gradientUnits="userSpaceOnUse" />
   <linearGradient xlink:href="#page19-page4-linearGradient1601" id="page19-page4-linearGradient57243" x1="-31.155609" y1="10.5" x2="-28.432291" y2="10.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(0,-0.25000002)" />
-  <clipPath id="shadow20-clip"><path d="M -39.432 7.501 L -39.432 22.001 A 0.5 0.5 0 0 0 -38.931 22.5 L -27.931 22.5 A 0.5 0.5 0 0 0 -27.867 22.496 A 0.5 0.5 0 0 0 -27.433 22.001 L -27.433 11.001 A 0.5 0.5 0 0 0 -27.931 10.5 L -28.428 10.5 L -28.432 10.494 L -28.432 9.999 L -28.83 9.999 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 7.999 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(5.9947,7.5000) scale(0.99911,0.99911) translate(-6.0000,-7.5067) translate(6.0080,7.5000) scale(0.99911,0.99911) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+  <clipPath id="shadow20-clip">
+   <path d="M0 0 H9.5 L13 3.5 V15 H0 z" />
+  </clipPath>
   <linearGradient id="gear16-linearGradient1068">
    <stop id="gear16-stop1064" offset="0" style="stop-color:#ccccff;stop-opacity:1" />
    <stop id="gear16-stop1066" offset="1" style="stop-color:#6666cc;stop-opacity:1" />
@@ -63,7 +66,7 @@
     </g>
    </g>
    <g id="page19-letters">
-    <path d="M1 4 H6 V5.5 H4.5 V11 H2.5 V5.5 H1 z M8 4 H11 V5.5 H9 V6.7 H10 L11 7.7 V10 L10 11 H7 V9.5 H9 V8.3 H8 L7 7.3 V5 z" style="fill:#0066cc;fill-rule:evenodd" />
+    <path d="M2 4 H5.7 V5.5 H4.6 V11 H3.1 V5.5 H2 z M7 4 H10 V5.5 H8 V6.7 H9 L10 7.7 V10 L9 11 H6 V9.5 H8 V8.3 H7 L6 7.3 V5 z" style="fill:#0066cc;fill-rule:evenodd" />
    </g>
   </g>
  </g>

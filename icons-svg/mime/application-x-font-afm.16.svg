@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page24-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page24-stop33214" />
@@ -55,8 +56,10 @@
   </g>
  </g>
  <g id="letter-with-measures">
+  <g transform="translate(0.681,0.368) scale(0.9082)">
   <path d="M 208.98437,-35.644531 V 0 H 9.765625 V -35.644531 L 58.59375,-48.828125 291.50391,-660.15625 h 141.60156 l 231.93359,611.328125 49.80469,13.183594 V 0 H 423.33984 v -35.644531 l 75.6836,-13.183594 -62.5,-169.433595 H 185.05859 L 125,-48.828125 Z M 312.98828,-561.52344 205.07812,-271.97266 h 212.89063 z" transform="matrix(0.009077,0,0,0.009077,5.511,11.996)" style="fill:#333333;stroke:none" />
   <path d="M3 4.5 H12 M3 13.5 H12" style="fill:none;stroke:#0080ff;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
   <path d="M4.5 6 V12" style="fill:none;stroke:#cc0000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
+ </g>
  </g>
 </svg>

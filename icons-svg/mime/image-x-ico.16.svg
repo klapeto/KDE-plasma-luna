@@ -102,9 +102,10 @@
    <clipPath id="folder-large-shadow-clip"><path d="M -39.432 7.5 L -39.432 21.999 A 0.5 0.5 0 0 0 -38.931 22.5 L -27.932 22.5 A 0.5 0.5 0 0 0 -27.866 22.496 A 0.5 0.5 0 0 0 -27.431 21.999 L -27.431 11 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 7.999 A 0.5 0.5 0 0 0 -30.432 7.5 L -39.432 7.5 z " transform="translate(7.5000,7.5000) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
    
   </defs>
-  <path d="M 14.569 1.998 L 14.569 2.999 L 13.568 2.999 L 13.568 4 L 12.567 4 L 12.567 5.5 L 12.567 12.998 L 13.568 12.998 L 13.568 13.999 L 16.069 13.999 L 25.57 13.999 L 26.567 13.999 L 26.567 13.501 L 26.567 13.003 L 26.567 12.998 L 26.571 12.998 L 27.568 12.998 L 27.568 5.998 L 25.57 5.998 L 25.57 4 L 21.066 4 L 20.007 4 L 19.567 4 L 19.567 2.999 L 18.57 2.999 L 18.57 1.998 L 14.569 1.998 z " transform="translate(0.5,0.5) translate(6.1000,7.4000) scale(0.46625,0.46625) translate(-7.5067,-8.0000) translate(-12.567709)" style="fill:#000000"/>
+  <path d="M 14.569 1.998 L 14.569 2.999 L 13.568 2.999 L 13.568 4 L 12.567 4 L 12.567 5.5 L 12.567 12.998 L 13.568 12.998 L 13.568 13.999 L 16.069 13.999 L 25.57 13.999 L 26.567 13.999 L 26.567 13.501 L 26.567 13.003 L 26.567 12.998 L 26.571 12.998 L 27.568 12.998 L 27.568 5.998 L 25.57 5.998 L 25.57 4 L 21.066 4 L 20.007 4 L 19.567 4 L 19.567 2.999 L 18.57 2.999 L 18.57 1.998 L 14.569 1.998 z " transform="translate(0.5,0.5) translate(1.400,2.062) scale(0.7714) translate(6.1000,7.4000) scale(0.46625,0.46625) translate(-7.5067,-8.0000) translate(-12.567709)" style="fill:#000000"/>
  </g>
  <g id="folder-large">
+  <g transform="translate(1.400,2.062) scale(0.7714)">
   <g transform="translate(6.1000,7.4000) scale(0.46625,0.46625) translate(-7.5067,-8.0000)">
    <g id="folder-large74-layer1" transform="translate(-12.567709)">
     <path id="folder-large74-path50157" style="fill:url(#folder-large74-linearGradient17865);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 15.067709,2.5 h 3 l 1.937779,2 h 5.062221 v 9 h -11 l -1,-1 v -8 z" />
@@ -122,29 +123,32 @@
    </g>
   </g>
  </g>
+ </g>
  <g id="folder-small-shadow" clip-path="url(#folder-small-shadow-clip)" style="mix-blend-mode:soft-light">
   <defs>
    <clipPath id="folder-small-shadow-clip"><path d="M -39.432 7.5 L -39.432 21.999 A 0.5 0.5 0 0 0 -38.931 22.5 L -27.932 22.5 A 0.5 0.5 0 0 0 -27.866 22.496 A 0.5 0.5 0 0 0 -27.431 21.999 L -27.431 11 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 7.999 A 0.5 0.5 0 0 0 -30.432 7.5 L -39.432 7.5 z " transform="translate(7.5000,7.5000) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
    
   </defs>
-  <path d="M 14.568 2 L 14.568 3.001 L 13.567 3.001 L 13.567 4.002 L 12.566 4.002 L 12.566 5.5 L 12.566 13.003 L 13.567 13.003 L 13.567 13.997 L 16.066 13.997 L 25.571 13.997 L 26.565 13.997 L 26.565 13.5 L 26.571 13.5 L 26.571 13.003 L 27.566 13.003 L 27.566 5.997 L 25.571 5.997 L 25.571 4.002 L 21.07 4.002 L 20.006 4.002 L 19.566 4.002 L 19.566 3.001 L 18.565 3.001 L 18.565 2 L 14.568 2 z " transform="translate(-0.5,0.5) translate(10.9000,11.6000) scale(0.30639,0.30639) translate(-7.5067,-8.0000) translate(-12.567709)" style="fill:#000000"/>
+  <path d="M 14.568 2 L 14.568 3.001 L 13.567 3.001 L 13.567 4.002 L 12.566 4.002 L 12.566 5.5 L 12.566 13.003 L 13.567 13.003 L 13.567 13.997 L 16.066 13.997 L 25.571 13.997 L 26.565 13.997 L 26.565 13.5 L 26.571 13.5 L 26.571 13.003 L 27.566 13.003 L 27.566 5.997 L 25.571 5.997 L 25.571 4.002 L 21.07 4.002 L 20.006 4.002 L 19.566 4.002 L 19.566 3.001 L 18.565 3.001 L 18.565 2 L 14.568 2 z " transform="translate(-0.5,0.5) translate(1.400,2.062) scale(0.7714) translate(10.9000,11.6000) scale(0.30639,0.30639) translate(-7.5067,-8.0000) translate(-12.567709)" style="fill:#000000"/>
  </g>
  <g id="folder-small">
+  <g transform="translate(1.400,2.062) scale(0.7714)">
   <g transform="translate(10.9000,11.6000) scale(0.30639,0.30639) translate(-7.5067,-8.0000)">
    <g id="folder-small75-layer1" transform="translate(-12.567709)">
     <path id="folder-small75-path50157" style="fill:url(#folder-small75-linearGradient17865);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 15.067709,2.5 h 3 l 1.937779,2 h 5.062221 v 9 h -11 l -1,-1 v -8 z" />
-    <path style="fill:none;stroke:#ffffff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 19.567709,5.5 h 5.5" id="folder-small75-path50009" />
+    <path style="fill:none;stroke:#ffffff;stroke-width:1.1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 19.567709,5.5 h 5.5" id="folder-small75-path50009" />
     <path id="folder-small75-rect51881" style="fill:url(#folder-small75-linearGradient70029);fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 16.067709,6.5 h 10 c 0.554,0 1,0.446 1,1 v 5 l -1,1 h -10 c -0.554,0 -1,-0.446 -1,-1 v -5 z" />
-    <path style="fill:none;fill-opacity:1;stroke:#ffff99;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 16.067709,7.5 v 6" id="folder-small75-path90149" />
-    <path style="fill:none;fill-opacity:1;stroke:#ffff99;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 26.067709,7.5 v 6" id="folder-small75-path90149-3" />
-    <path style="fill:none;stroke:#ffffff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 15.067709,7.5 h 12" id="folder-small75-path84301" />
-    <path style="fill:none;stroke:url(#folder-small75-linearGradient99494);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 25.067709,6.5 v 7" id="folder-small75-path99486" />
-    <rect style="fill:#ffe680;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="folder-small75-rect109807" width="1" height="1" x="24.567709" y="7" />
+    <path style="fill:none;fill-opacity:1;stroke:#ffff99;stroke-width:1.1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 16.067709,7.5 v 6" id="folder-small75-path90149" />
+    <path style="fill:none;fill-opacity:1;stroke:#ffff99;stroke-width:1.1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 26.067709,7.5 v 6" id="folder-small75-path90149-3" />
+    <path style="fill:none;stroke:#ffffff;stroke-width:1.1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 15.067709,7.5 h 12" id="folder-small75-path84301" />
+    <path style="fill:none;stroke:url(#folder-small75-linearGradient99494);stroke-width:1.1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 25.067709,6.5 v 7" id="folder-small75-path99486" />
+    <rect style="fill:#ffe680;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="folder-small75-rect109807" width="1" height="1" x="24.567709" y="7" />
     <rect style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:miter" id="folder-small75-rect1-3-6" width="1" height="1" x="18.567709" y="4" />
     <rect style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:miter" id="folder-small75-rect1-3-6-6" width="1" height="1" x="13.567709" y="4" />
     <path id="folder-small75-rect1-3-0" style="fill:#ffffff" d="m 14.567709,3 h 4 v 1 h -4 z" />
-    <path id="folder-small75-rect1" style="fill:url(#folder-small75-linearGradient2);stroke:none;stroke-width:0.1;stroke-dasharray:none;stroke-opacity:1" d="m 14.567709,2 v 1 h 4 V 2 Z m 4,1 v 1 h 1 V 3 Z m -3,10 V 7 h -1 v 6 h -1.000004 v 1 h 2.5 9.5 1 v -1 m 0,-6 v 6 h 1 V 6 h -2 V 4 h -4.5 -1.0625 -0.4375 v 1 h 0.4375 1.0625 3.5 v 1 h -9 v 1 m -2,6 V 4.5 4 h -1 V 5.5 13 Z m 0,-9 h 1 V 3 h -1 z" />
+    <path id="folder-small75-rect1" style="fill:url(#folder-small75-linearGradient2);stroke:none;stroke-width:0.11;stroke-dasharray:none;stroke-opacity:1" d="m 14.567709,2 v 1 h 4 V 2 Z m 4,1 v 1 h 1 V 3 Z m -3,10 V 7 h -1 v 6 h -1.000004 v 1 h 2.5 9.5 1 v -1 m 0,-6 v 6 h 1 V 6 h -2 V 4 h -4.5 -1.0625 -0.4375 v 1 h 0.4375 1.0625 3.5 v 1 h -9 v 1 m -2,6 V 4.5 4 h -1 V 5.5 13 Z m 0,-9 h 1 V 3 h -1 z" />
    </g>
   </g>
+ </g>
  </g>
 </svg>

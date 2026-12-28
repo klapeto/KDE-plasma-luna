@@ -60,13 +60,12 @@
    <clipPath id="envelope-half-shadow-clip"><path d="M -39.432 7.5 L -39.432 21.999 A 0.5 0.5 0 0 0 -38.931 22.5 L -27.932 22.5 A 0.5 0.5 0 0 0 -27.866 22.496 A 0.5 0.5 0 0 0 -27.431 21.999 L -27.431 11 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 7.999 A 0.5 0.5 0 0 0 -30.432 7.5 L -39.432 7.5 z " transform="translate(7.5000,7.5000) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
    
   </defs>
-  <path d="M 2.5 5 A 0.5 0.5 0 0 0 2 5.5 L 2 12.5 A 0.5 0.5 0 0 0 2.5 13 L 6.5 13 A 0.5 0.5 0 0 0 6.975 12.658 L 7.975 9.658 A 0.5 0.5 0 0 0 7.947 9.277 L 7.059 7.5 L 7.947 5.723 A 0.5 0.5 0 0 0 7.5 5 L 2.5 5 z " transform="translate(0.5,0.5) " style="fill:#000000"/>
+  <path d="M3 5 H8 L7 7.5 L8 9.5 L7 13 H3 z" transform="translate(0.5,0.5)" style="fill:#000000" />
  </g>
  <g id="envelope-half">
-  <path d="M2.5 5.5 H7.5 L6.5 7.5 L7.5 9.5 L6.5 12.5 H2.5 z" style="fill:#ffe6bf;stroke:#cc7a1a;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
-  <path d="M3 6 L6 9" style="fill:none;stroke:#cc7a1a;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M3.5 5.5 H7.5 L6.5 7.5 L7.5 9.5 L6.5 12.5 H3.5 z" style="fill:#ffe6bf;stroke:#cc7a1a;stroke-width:1;stroke-linejoin:round" /><path d="M4 6 L6.3 8.4" style="fill:none;stroke:#cc7a1a;stroke-width:0.8;stroke-linejoin:miter;stroke-linecap:round" />
  </g>
  <g id="missing-half">
-  <path d="M9 5.5 H12.5 V12.5 H9" style="fill:none;stroke:#cc7a1a;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:1,1" />
+  <path d="M9 5.5 H11.5 V12.5 H9" style="fill:none;stroke:#cc7a1a;stroke-width:1;stroke-dasharray:1,1;stroke-linejoin:miter;stroke-linecap:butt" />
  </g>
 </svg>

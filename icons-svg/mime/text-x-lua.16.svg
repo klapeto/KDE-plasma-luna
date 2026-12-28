@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page16-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page16-stop33214" />
@@ -60,8 +61,10 @@
   </g>
  </g>
  <g id="moons">
+  <g transform="translate(1.313,1.856) scale(0.7897)">
   <circle cx="7" cy="9.6" r="4" style="fill:url(#u);stroke:#00004d;stroke-width:0.7" />
   <circle cx="8.6" cy="8" r="1.2" style="fill:#ffffff;stroke:none;stroke-width:0" />
   <circle cx="11.8" cy="4.9" r="1.2" style="fill:#3355cc;stroke:none;stroke-width:0" />
+ </g>
  </g>
 </svg>

@@ -2,6 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
@@ -66,10 +67,12 @@
   <use xlink:href="#cube" transform="translate(0.5,0.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="cube">
+  <g transform="translate(0.873,0.779) scale(0.8821)">
   <g transform="translate(3.2,4.6) scale(.41)">
    <path d="M0 5.4 L10.5 0 L21 5.4 L10.5 10.8 z" style="fill:#cce6ff;stroke:#00407f;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
    <path d="M0 5.4 L10.5 10.8 V22 L0 16.6 z" style="fill:#4da6ff;stroke:#00407f;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
    <path d="M21 5.4 L10.5 10.8 V22 L21 16.6 z" style="fill:#1a66b3;stroke:#00407f;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
   </g>
+ </g>
  </g>
 </svg>

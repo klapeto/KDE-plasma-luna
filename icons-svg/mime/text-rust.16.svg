@@ -2,6 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
@@ -66,10 +67,10 @@
   <use xlink:href="#gear" transform="translate(0.5,0.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="gear">
-  <path d="M11.60 8.10 L12.65 8.29 L12.65 9.71 L11.60 9.90 L11.04 11.26 L11.65 12.14 L10.64 13.15 L9.76 12.54 L8.40 13.10 L8.21 14.15 L6.79 14.15 L6.60 13.10 L5.24 12.54 L4.36 13.15 L3.35 12.14 L3.96 11.26 L3.40 9.90 L2.35 9.71 L2.35 8.29 L3.40 8.10 L3.96 6.74 L3.35 5.86 L4.36 4.85 L5.24 5.46 L6.60 4.90 L6.79 3.85 L8.21 3.85 L8.40 4.90 L9.76 5.46 L10.64 4.85 L11.65 5.86 L11.04 6.74 z" style="fill:#cc5200;stroke:#4d1f00;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round" />
-  <circle cx="7.5" cy="9" r="3.3" style="fill:#ffffff;stroke:none;stroke-width:0" />
- </g>
+   <g transform="translate(1.050,1.260) scale(0.86)"><path d="M11.60 8.10 L12.65 8.29 L12.65 9.71 L11.60 9.90 L11.04 11.26 L11.65 12.14 L10.64 13.15 L9.76 12.54 L8.40 13.10 L8.21 14.15 L6.79 14.15 L6.60 13.10 L5.24 12.54 L4.36 13.15 L3.35 12.14 L3.96 11.26 L3.40 9.90 L2.35 9.71 L2.35 8.29 L3.40 8.10 L3.96 6.74 L3.35 5.86 L4.36 4.85 L5.24 5.46 L6.60 4.90 L6.79 3.85 L8.21 3.85 L8.40 4.90 L9.76 5.46 L10.64 4.85 L11.65 5.86 L11.04 6.74 z" style="fill:#cc5200;stroke:#4d1f00;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="7.5" cy="9" r="3.3" style="fill:#ffffff;stroke:none;stroke-width:0" /></g>
+  </g>
  <g id="letter">
-  <path d="m 255.37109,-277.34375 v 228.515625 l 83.98438,13.183594 V 0 H 23.4375 v -35.644531 l 77.63672,-13.183594 V -606.44531 l -83.984376,-12.69531 v -35.64454 H 330.07812 q 144.53125,0 215.82032,44.4336 71.28906,44.43359 71.28906,138.67187 0,140.625 -131.83594,180.66407 l 174.80469,242.187495 70.80078,13.183594 V 0 H 519.04297 L 336.42578,-277.34375 Z m 209.47266,-193.35937 q 0,-73.24219 -30.27344,-101.5625 -30.27344,-28.8086 -110.83984,-28.8086 h -68.35938 v 270.01953 h 70.80078 q 75.19532,0 106.9336,-31.25 31.73828,-31.25 31.73828,-108.39843 z" transform="matrix(0.007004,0,0,0.007004,4.880,11.293)" style="fill:#662900;stroke:none" />
- </g>
+   <g transform="translate(0,0)"><path d="M6 7 H8 L9 8 V9 L8.4 9.6 L9 11 H8 L7.4 10 H7 V11 H6 z M7 8 V9 H8 V8 z" style="fill:#662900;fill-rule:evenodd" /></g>
+  </g>
 </svg>

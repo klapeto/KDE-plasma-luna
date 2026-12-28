@@ -495,6 +495,14 @@ A variant has `width`, `height` and viewBox equal to its size. Redraw it
   remain errors.
 - Snap to the pixel grid (whole-pixel edges). With a 1 px stroke, put the
   path on half-pixel coordinates so the line covers exactly one pixel.
+- **Keep the symbol of a file page inside the page's border.** At 16 px a
+  page is 12 px wide, border included. The symbol on it stays **1.5–2 px**
+  away from the page's outer edge on the left, right and bottom, so it is
+  **8–9 px wide**. Don't enlarge it over the border to keep it readable:
+  simplify it (`GO` or `P` drawn on whole pixels, fewer details). This is
+  about the symbol itself: its internal shadow may fall onto the border. Only signs
+  in a corner, letter tiles and the band of a template go over the edge. A
+  page may start at 0 or at 1.5 px, so measure from the page, not the canvas.
 
 ## 7. Rendering the PNGs
 

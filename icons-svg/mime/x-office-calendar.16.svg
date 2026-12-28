@@ -2,6 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
@@ -70,6 +71,7 @@
   <use xlink:href="#calendar" transform="translate(0.5,0.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="calendar">
+  <g transform="translate(0.679,0.727) scale(0.9090)">
   <g transform="translate(7.5000,9.1000) scale(0.59947,0.59947) translate(-7.5067,-7.5067)">
    <g id="calendar92-calendar">
     <rect x="0.5" y="1.5" width="14" height="13" rx="0" style="fill:url(#calendar92-p);stroke:#666699;stroke-width:1" />
@@ -90,5 +92,6 @@
     <rect x="11" y="12" width="2" height="2" rx="0" style="fill:#1a80e6;stroke:none;stroke-width:0" />
    </g>
   </g>
+ </g>
  </g>
 </svg>

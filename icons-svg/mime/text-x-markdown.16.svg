@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page18-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page18-stop33214" />
@@ -55,19 +56,6 @@
   </g>
  </g>
  <g id="mark">
-  <rect x="2.5" y="5.5" width="10" height="7" rx="0" style="fill:#ffffff;stroke:#333333;stroke-width:1" />
-  <rect x="4" y="7" width="1" height="1" rx="0" style="fill:#333333;stroke:none;stroke-width:0" />
-  <rect x="8" y="7" width="1" height="1" rx="0" style="fill:#333333;stroke:none;stroke-width:0" />
-  <rect x="4" y="8" width="1" height="1" rx="0" style="fill:#333333;stroke:none;stroke-width:0" />
-  <rect x="5" y="8" width="1" height="1" rx="0" style="fill:#333333;stroke:none;stroke-width:0" />
-  <rect x="7" y="8" width="1" height="1" rx="0" style="fill:#333333;stroke:none;stroke-width:0" />
-  <rect x="8" y="8" width="1" height="1" rx="0" style="fill:#333333;stroke:none;stroke-width:0" />
-  <rect x="4" y="9" width="1" height="1" rx="0" style="fill:#333333;stroke:none;stroke-width:0" />
-  <rect x="6" y="9" width="1" height="1" rx="0" style="fill:#333333;stroke:none;stroke-width:0" />
-  <rect x="8" y="9" width="1" height="1" rx="0" style="fill:#333333;stroke:none;stroke-width:0" />
-  <rect x="4" y="10" width="1" height="1" rx="0" style="fill:#333333;stroke:none;stroke-width:0" />
-  <rect x="8" y="10" width="1" height="1" rx="0" style="fill:#333333;stroke:none;stroke-width:0" />
-  <rect x="10.4" y="7" width="1" height="2.6" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
-  <path d="M9.4 9.4 H12.2 L10.9 11.2 z" style="fill:#0066cc;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="3.5" y="5.5" width="8" height="6" style="fill:#ffffff;stroke:#333333;stroke-width:1" /><path d="M5 7 H6 V8 H7 V9 H8 V8 H9 V7 H10 V11 H9 V9 H8 V10 H7 V9 H6 V11 H5 z" style="fill:#333333;fill-rule:evenodd" />
  </g>
 </svg>

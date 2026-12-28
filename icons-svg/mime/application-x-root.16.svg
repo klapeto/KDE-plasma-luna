@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page129-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page129-stop33214" />
@@ -55,8 +56,6 @@
   </g>
  </g>
  <g id="root">
-  <path d="M3 13.5 H12" style="fill:none;stroke:#666666;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
-  <path d="M3.5 4 V14" style="fill:none;stroke:#666666;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
-  <path d="M5 9.5 H6.5 V12.5 H8.5 V5.5 H12.5" style="fill:none;stroke:#0055cc;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linejoin:miter;stroke-linecap:butt" />
+  <path d="M4 12.5 H11" style="fill:none;stroke:#666666;stroke-width:1;stroke-linejoin:miter;stroke-linecap:butt" /><path d="M4.5 4 V13" style="fill:none;stroke:#666666;stroke-width:1;stroke-linejoin:miter;stroke-linecap:butt" /><path d="M6 8.5 H7 V11 H8.5 V5.5 H11" style="fill:none;stroke:#0055cc;stroke-width:1;stroke-linejoin:miter;stroke-linecap:butt" />
  </g>
 </svg>

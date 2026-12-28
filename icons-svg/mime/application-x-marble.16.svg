@@ -2,6 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <filter id="object-silhouette" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
   <filter id="surface-white" color-interpolation-filters="sRGB">
@@ -108,6 +109,7 @@
   <use xlink:href="#desk-globe" transform="translate(0.5,0.5)" style="filter:url(#object-silhouette)" />
  </g>
  <g id="desk-globe">
+  <g transform="translate(0.000,-0.910) scale(1.0000)">
   <g transform="translate(7.5000,9.2000) scale(0.04360,0.04360) translate(-78.9333,-110.0800)">
    <g transform="translate(-12.567709)" id="desk-globe109-layer1">
     <g id="desk-globe109-g1362" transform="matrix(4.7061248,0,0,4.7061248,144.93402,1.0324595)">
@@ -128,5 +130,6 @@
     </g>
    </g>
   </g>
+ </g>
  </g>
 </svg>

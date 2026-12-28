@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page24-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page24-stop33214" />
@@ -55,8 +56,6 @@
   </g>
  </g>
  <g id="curve">
-  <path d="M4 12 C4.5 5.5 10 13 11 6" style="fill:none;stroke:#0080ff;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
-  <rect x="3.0" y="11.5" width="2" height="2" rx="0" style="fill:#ffffff;stroke:#003399;stroke-width:1" />
-  <rect x="10.0" y="4.5" width="2" height="2" rx="0" style="fill:#ffffff;stroke:#003399;stroke-width:1" />
+  <path d="M4.6 11.3 C5 6 9.8 12 10.4 6.2" style="fill:none;stroke:#0080ff;stroke-width:1;stroke-linejoin:miter;stroke-linecap:round" /><rect x="3.5" y="10.5" width="2" height="2" style="fill:#ffffff;stroke:#003399;stroke-width:1" /><rect x="9.5" y="4.5" width="2" height="2" style="fill:#ffffff;stroke:#003399;stroke-width:1" />
  </g>
 </svg>

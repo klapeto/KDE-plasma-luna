@@ -64,9 +64,10 @@
    <clipPath id="plan-shadow-clip"><path d="M -39.432 7.5 L -39.432 21.999 A 0.5 0.5 0 0 0 -38.931 22.5 L -27.932 22.5 A 0.5 0.5 0 0 0 -27.866 22.496 A 0.5 0.5 0 0 0 -27.431 21.999 L -27.431 11 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 7.999 A 0.5 0.5 0 0 0 -30.432 7.5 L -39.432 7.5 z " transform="translate(7.5000,7.5000) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
    
   </defs>
-  <path d="M 3.001 -0.001 L 3.001 1 L 6.914e-05 1 L 6.914e-05 15 L 15 15 L 15 1 L 12 1 L 12 -0.001 L 9.999 -0.001 L 9.999 1 L 5.001 1 L 5.001 -0.001 L 3.001 -0.001 z " transform="translate(0.5,0.5) translate(7.5000,9.1000) scale(0.59947,0.59947) translate(-7.5067,-7.5067)" style="fill:#000000"/>
+  <path d="M 3.001 -0.001 L 3.001 1 L 6.914e-05 1 L 6.914e-05 15 L 15 15 L 15 1 L 12 1 L 12 -0.001 L 9.999 -0.001 L 9.999 1 L 5.001 1 L 5.001 -0.001 L 3.001 -0.001 z " transform="translate(0.5,0.5) translate(0.679,0.727) scale(0.9090) translate(7.5000,9.1000) scale(0.59947,0.59947) translate(-7.5067,-7.5067)" style="fill:#000000"/>
  </g>
  <g id="plan">
+  <g transform="translate(0.679,0.727) scale(0.9090)">
   <g transform="translate(7.5000,9.1000) scale(0.59947,0.59947) translate(-7.5067,-7.5067)">
    <g id="plan86-calendar">
     <rect x="0.5" y="1.5" width="14" height="13" rx="0" style="fill:url(#plan86-p);stroke:#666699;stroke-width:1" />
@@ -78,5 +79,6 @@
     <rect x="8" y="11" width="5" height="2" rx="0" style="fill:#ffaa00;stroke:none;stroke-width:0" />
    </g>
   </g>
+ </g>
  </g>
 </svg>

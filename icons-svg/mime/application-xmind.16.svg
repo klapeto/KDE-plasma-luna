@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page34-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page34-stop33214" />
@@ -55,11 +56,13 @@
   </g>
  </g>
  <g id="mind-map">
+  <g transform="translate(1.363,1.639) scale(0.8173)">
   <path d="M4 5.5 L7.5 9 L11 5.5 M4 12.5 L7.5 9 L11 12.5" style="fill:none;stroke:#666666;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
   <rect x="2.5" y="4" width="3" height="2" rx="0" style="fill:#0066cc;stroke:none;stroke-width:0" />
   <rect x="9.5" y="4.6" width="3" height="2" rx="0" style="fill:#009900;stroke:none;stroke-width:0" />
   <rect x="2.5" y="12" width="3" height="2" rx="0" style="fill:#e6ac00;stroke:none;stroke-width:0" />
   <rect x="9.5" y="12" width="3" height="2" rx="0" style="fill:#0080e6;stroke:none;stroke-width:0" />
   <ellipse cx="7.5" cy="9" rx="2.6" ry="1.6" style="fill:#e62e2e;stroke:#990000;stroke-width:0.6" />
+ </g>
  </g>
 </svg>

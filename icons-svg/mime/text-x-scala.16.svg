@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page34-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page34-stop33214" />
@@ -60,8 +61,10 @@
   </g>
  </g>
  <g id="stairs">
+  <g transform="translate(0.000,-0.718) scale(1.0000)">
   <path d="M4 5 L11 4 V6 L4 7 z" style="fill:url(#v);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
   <path d="M4 8.4 L11 7.4 V9.4 L4 10.4 z" style="fill:url(#v);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
   <path d="M4 11.8 L11 10.8 V12.8 L4 13.8 z" style="fill:url(#v);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
  </g>
 </svg>

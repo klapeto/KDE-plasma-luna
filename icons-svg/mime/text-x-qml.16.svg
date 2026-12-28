@@ -65,12 +65,10 @@
    <clipPath id="window-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
    
   </defs>
-  <path d="M 1 4 L 1 13 L 11 13 L 11 4 L 1 4 z " transform="translate(0.5,0.5) " style="fill:#000000"/>
+  <path d="M2 4 h8 v9 h-8 z" transform="translate(0.5,0.5)" style="fill:#000000" />
  </g>
  <g id="window">
-  <rect x="1.5" y="4.5" width="9" height="8" rx="0" style="fill:#ffffff;stroke:#003399;stroke-width:1" />
-  <rect x="2" y="5" width="8" height="2" rx="0" style="fill:#1a8cff;stroke:none;stroke-width:0" />
-  <rect x="2" y="7" width="2" height="5" rx="0" style="fill:#99ccff;stroke:none;stroke-width:0" />
+  <rect x="2.5" y="4.5" width="7" height="8" style="fill:#ffffff;stroke:#003399;stroke-width:1" /><rect x="3" y="5" width="6" height="2" style="fill:#1a8cff" /><rect x="3" y="7" width="2" height="5" style="fill:#99ccff" />
  </g>
  <g id="qt-tile-shadow" clip-path="url(#qt-tile-shadow-clip)" style="mix-blend-mode:soft-light">
   <defs>
