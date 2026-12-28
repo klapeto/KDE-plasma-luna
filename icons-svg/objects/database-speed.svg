@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="database151-linearGradient6">
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" id="database151-stop7" />
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="1" id="database151-stop8" />
+  </linearGradient>
+  <linearGradient id="database151-linearGradient3">
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="0" id="database151-stop3" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="0.25999999" id="database151-stop5" />
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="0.51999998" id="database151-stop6" />
+   <stop style="stop-color:#996600;stop-opacity:1" offset="1" id="database151-stop4" />
+  </linearGradient>
+  <linearGradient xlink:href="#database151-linearGradient3" id="database151-linearGradient4" x1="23.567709" y1="25.3125" x2="48.567709" y2="25.3125" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#database151-linearGradient6" id="database151-linearGradient8" x1="30.198246" y1="15.241911" x2="49.567713" y2="15.241911" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#database151-linearGradient6" id="database151-linearGradient16" gradientUnits="userSpaceOnUse" x1="30.198246" y1="15.241911" x2="49.567713" y2="15.241911" gradientTransform="translate(0,11.896537)" />
+  <linearGradient xlink:href="#database151-linearGradient3" id="database151-linearGradient27" gradientUnits="userSpaceOnUse" x1="23.567709" y1="25.3125" x2="48.567709" y2="25.3125" gradientTransform="translate(0.02119777,-0.515625)" />
+  <clipPath id="shadow152-clip">
+   <path d="M0 4 Q14 -4 28 4 V40 Q14 48 0 40 z" />
+  </clipPath>
+  <filter id="shadow152-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="speedometer150-linearGradient910">
+   <stop style="stop-color:#c7c7f6;stop-opacity:1" offset="0" id="speedometer150-stop904" />
+   <stop id="speedometer150-stop906" offset="0.5" style="stop-color:#adadad;stop-opacity:1" />
+   <stop style="stop-color:#fdfdfd;stop-opacity:1" offset="1" id="speedometer150-stop908" />
+  </linearGradient>
+  <linearGradient id="speedometer150-linearGradient894">
+   <stop style="stop-color:#353535;stop-opacity:1" offset="0" id="speedometer150-stop890" />
+   <stop style="stop-color:#a5a5a5;stop-opacity:1" offset="1" id="speedometer150-stop892" />
+  </linearGradient>
+  <linearGradient id="speedometer150-linearGradient888">
+   <stop style="stop-color:#4e5256;stop-opacity:1" offset="0" id="speedometer150-stop884" />
+   <stop style="stop-color:#9fa5ab;stop-opacity:1" offset="1" id="speedometer150-stop886" />
+  </linearGradient>
+  <linearGradient id="speedometer150-linearGradient934">
+   <stop id="speedometer150-stop930" offset="0" style="stop-color:#e9ffff;stop-opacity:1" />
+   <stop style="stop-color:#c1f4ff;stop-opacity:1" offset="0.64871162" id="speedometer150-stop1358" />
+   <stop id="speedometer150-stop932" offset="1" style="stop-color:#a2d5ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient spreadMethod="reflect" gradientUnits="userSpaceOnUse" y2="0.26458332" x2="-52.916668" y1="4.3656249" x1="-49.741669" id="speedometer150-linearGradient928" xlink:href="#speedometer150-linearGradient888" gradientTransform="matrix(34.205351,0,0,34.205351,1888.4522,43.225934)" />
+  <radialGradient gradientTransform="matrix(24.121149,26.456686,-25.84604,23.56441,1401.4103,1445.3111)" gradientUnits="userSpaceOnUse" r="2.9104166" fy="1.4548606" fx="-52.313507" cy="1.4548606" cx="-52.313507" id="speedometer150-radialGradient936" xlink:href="#speedometer150-linearGradient934" />
+  <linearGradient y2="-0.22511943" x2="-53.541794" y1="4.4842973" x1="-48.914181" gradientUnits="userSpaceOnUse" id="speedometer150-linearGradient1500" xlink:href="#speedometer150-linearGradient910" gradientTransform="matrix(34.205351,0,0,34.205351,1888.4522,43.225934)" />
+  <linearGradient y2="-0.39687502" x2="-53.313541" y1="4.8947916" x1="-49.344791" gradientUnits="userSpaceOnUse" id="speedometer150-linearGradient1502" xlink:href="#speedometer150-linearGradient894" gradientTransform="matrix(34.205351,0,0,34.205351,1888.4522,43.225934)" />
+ </defs>
+ <g id="database">
+  <g transform="translate(13.8787,22.0000) scale(0.95321,0.95321) translate(-23.5200,-23.0800)">
+   <g id="database151-layer1" transform="translate(-12.567709)">
+    <path id="database151-path23" style="fill:url(#database151-linearGradient27);fill-rule:evenodd;stroke:#996600;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" d="M 36.088907,1 A 12.5,3.7419114 0 0 0 23.641641,4.484375 h -0.05273 v 0.2578125 8.1113285 c -0.605321,0.529246 -1,1.161058 -1,1.873047 0,0.158771 0.02357,0.312295 0.06055,0.46289 -0.04861,-0.153221 -0.07422,-0.305308 -0.07422,-0.455078 -0.04808,0.608151 0.17559,1.692255 1.013672,2.677734 V 24.75 c -0.605321,0.529246 -1,1.161059 -1,1.873047 0,0.158771 0.02357,0.312295 0.06055,0.46289 -0.04861,-0.153221 -0.07422,-0.305307 -0.07422,-0.455078 -0.04808,0.608152 0.17559,1.692256 1.013672,2.677735 v 8.675781 c 0,9.49999 25,9.49999 25,0 v -8.646484 c 0.661621,-0.801448 0.936118,-1.717891 1,-2.513672 -0.0117,0.0862 -0.03271,0.174388 -0.06055,0.261718 0.0371,-0.150595 0.06055,-0.304119 0.06055,-0.46289 0,-0.711913 -0.394462,-1.343835 -1,-1.873047 v -7.308594 c 0.661621,-0.801447 0.936118,-1.71789 1,-2.513672 -0.0117,0.0862 -0.03271,0.174388 -0.06055,0.261719 0.0371,-0.150595 0.06055,-0.304119 0.06055,-0.46289 0,-0.711914 -0.394462,-1.343835 -1,-1.873047 V 4.7421875 4.484375 h -0.0332 A 12.5,3.7419114 0 0 0 36.088907,1 Z" />
+    <g id="database151-g23" transform="translate(0.02119777,-0.515625)">
+     <path style="fill:url(#database151-linearGradient4);fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none" d="m 23.567709,5 v 33.5 c 0,9.5 25,9.5 25,0 V 5 h -25" id="database151-path2" />
+     <ellipse style="fill:#ffff99;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none" id="database151-path3" cx="36.067711" cy="5.2580886" rx="12.5" ry="3.7419114" />
+     <path id="database151-path3-6-5" style="color:#000000;fill:#996600;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none" d="m 25.901693,19.503906 c 2.79554,1.04152 6.21657,1.574219 10.166016,1.574219 3.949446,0 7.603585,-0.692163 10.166016,-1.574219 2.562431,-0.882056 3.289845,-2.813921 3.347656,-4.25391 0,0.515251 -0.277421,1.050315 -0.912109,1.609375 -0.63469,0.55906 -1.609884,1.102306 -2.839844,1.560547 -2.45992,0.91648 -5.928658,1.501953 -9.761719,1.501953 -3.83306,0 -7.303751,-0.585473 -9.763672,-1.501953 -1.22996,-0.458241 -2.205155,-1.001487 -2.839844,-1.560547 -0.634689,-0.559056 -0.910156,-1.09412 -0.910156,-1.609371 -0.07774,0.983361 0.552116,3.212386 3.347656,4.253906 z" />
+     <path id="database151-path3-6" style="color:#000000;fill:url(#database151-linearGradient8);fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none" d="m 23.567709,13.369141 c -0.605322,0.529247 -1,1.161058 -1,1.873047 0,0.794163 0.48729,1.489313 1.214844,2.052734 0.727553,0.56342 1.723533,1.036604 2.935547,1.433594 C 29.142126,19.522494 32.433611,20 36.067709,20 c 3.634099,0 6.923629,-0.477506 9.347656,-1.271484 1.212013,-0.39699 2.207994,-0.870174 2.935547,-1.433594 0.727554,-0.563421 1.216797,-1.258571 1.216797,-2.052734 0,-0.711914 -0.394461,-1.343834 -1,-1.873047 v 1.873047 0.142578 h -0.01172 c -0.05334,0.343725 -0.300817,0.719867 -0.816406,1.11914 -0.588115,0.45544 -1.4962,0.899866 -2.636719,1.273438 C 42.821826,18.524487 39.613299,19 36.067709,19 32.52212,19 29.311638,18.524487 27.0306,17.777344 25.89008,17.403772 24.981997,16.959346 24.393881,16.503906 23.878293,16.104633 23.632395,15.728491 23.579428,15.384766 h -0.01172 v -0.142578 z" />
+     <path id="database151-path15" style="color:#000000;fill:#996600;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none" d="m 25.901693,31.400443 c 2.79554,1.04152 6.21657,1.574219 10.166016,1.574219 3.949446,0 7.603585,-0.692163 10.166016,-1.574219 2.562431,-0.882056 3.289845,-2.813921 3.347656,-4.25391 0,0.515251 -0.277421,1.050315 -0.912109,1.609375 -0.63469,0.55906 -1.609884,1.102306 -2.839844,1.560547 -2.45992,0.91648 -5.928658,1.501953 -9.761719,1.501953 -3.83306,0 -7.303751,-0.585473 -9.763672,-1.501953 -1.22996,-0.458241 -2.205155,-1.001487 -2.839844,-1.560547 -0.634689,-0.559056 -0.910156,-1.09412 -0.910156,-1.609371 -0.07774,0.983361 0.552116,3.212386 3.347656,4.253906 z" />
+     <path id="database151-path16" style="color:#000000;fill:url(#database151-linearGradient16);fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none" d="m 23.567709,25.265678 c -0.605322,0.529247 -1,1.161058 -1,1.873047 0,0.794163 0.48729,1.489313 1.214844,2.052734 0.727553,0.56342 1.723533,1.036604 2.935547,1.433594 2.424026,0.793978 5.715511,1.271484 9.349609,1.271484 3.634099,0 6.923629,-0.477506 9.347656,-1.271484 1.212013,-0.39699 2.207994,-0.870174 2.935547,-1.433594 0.727554,-0.563421 1.216797,-1.258571 1.216797,-2.052734 0,-0.711914 -0.394461,-1.343834 -1,-1.873047 v 1.873047 0.142578 h -0.01172 c -0.05334,0.343725 -0.300817,0.719867 -0.816406,1.11914 -0.588115,0.45544 -1.4962,0.899866 -2.636719,1.273438 -2.281039,0.747143 -5.489566,1.222656 -9.035156,1.222656 -3.545589,0 -6.756071,-0.475513 -9.037109,-1.222656 -1.14052,-0.373572 -2.048603,-0.817998 -2.636719,-1.273438 -0.515588,-0.399273 -0.761486,-0.775415 -0.814453,-1.11914 h -0.01172 v -0.142578 z" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="speedometer-shadow" clip-path="url(#shadow152-clip)">
+  <g transform="translate(1,0.75)" style="filter:url(#shadow152-blur);opacity:0.5">
+   <g transform="translate(33.0000,33.0000) scale(0.10805,0.10805) translate(-120.3200,-120.3200)">
+    <g id="shadow152-speedometer150-layer1" transform="translate(-12.567709)">
+     <circle r="117.65216" cy="120.15234" cx="132.72005" id="shadow152-speedometer150-path878" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:4.99999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+     <circle r="95.026741" cy="120.15234" cx="132.72005" id="shadow152-speedometer150-circle1360" style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-linejoin:round" />
+     <path id="shadow152-speedometer150-path1362" d="M 77.084608,126.65525 C 77.034583,77.555547 102.58225,57.339925 153.46531,53.392604 166.5317,25.73067 99.831931,15.279964 70.648504,46.702094 9.524678,112.51483 46.482309,148.59281 77.084608,126.65525 Z" style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.05016px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+     <circle style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:4.99999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" id="shadow152-speedometer150-circle912" cx="132.72005" cy="120.15234" r="95.026741" />
+     <circle r="9.0501652" cy="178.53568" cx="87.924706" id="shadow152-speedometer150-path912-3-6-1" style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" />
+     <circle style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="shadow152-speedometer150-path912-3-6" cx="203.69769" cy="95.614792" r="9.0501652" />
+     <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.05016px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 201.6173,76.3912 c 15.35574,33.11374 9.74443,63.69425 -23.48258,93.42411 -33.22705,29.72985 -82.617589,29.10738 -99.378073,10.36749 22.826983,27.56983 72.256773,35.03977 110.050013,-0.11506 37.79325,-35.15483 30.92943,-72.18497 12.81064,-103.676755 z" id="shadow152-speedometer150-path1362-6" />
+     <circle style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="shadow152-speedometer150-path912" cx="62.01712" cy="97.112328" r="9.0501652" />
+     <circle style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="shadow152-speedometer150-path912-3-67" cx="64.356956" cy="142.99091" r="9.0501652" />
+     <g id="shadow152-speedometer150-g930">
+      <path style="fill:none;stroke:#000000;stroke-width:10.1814;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 137.83432,130.38092 174.45387,55.375022" id="shadow152-speedometer150-path1463" />
+      <circle cy="124.67741" cx="137.24507" id="shadow152-speedometer150-circle1461" style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" r="16.190567" />
+      <path style="fill:none;stroke:#000000;stroke-width:15.3428;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 132.15441,119.58671 166.19002,51.124597" id="shadow152-speedometer150-path1405" />
+      <circle style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:10.1814;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="shadow152-speedometer150-path1385" cx="132.15442" cy="119.5867" r="10.747072" />
+     </g>
+     <circle r="9.0501652" cy="43.225929" cx="132.71997" id="shadow152-speedometer150-path912-3" style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" />
+     <circle style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="shadow152-speedometer150-path912-3-3" cx="86.708763" cy="60.831066" r="9.0501652" />
+     <circle style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="shadow152-speedometer150-path912-3-6-7-5" cx="180.21071" cy="64.538002" r="9.0501652" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="speedometer">
+  <g transform="translate(33.0000,33.0000) scale(0.10805,0.10805) translate(-120.3200,-120.3200)">
+   <g id="speedometer150-layer1" transform="translate(-12.567709)">
+    <circle r="117.65216" cy="120.15234" cx="132.72005" id="speedometer150-path878" style="fill:url(#speedometer150-linearGradient1500);fill-opacity:1;stroke:url(#speedometer150-linearGradient1502);stroke-width:4.99999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <circle r="95.026741" cy="120.15234" cx="132.72005" id="speedometer150-circle1360" style="fill:url(#speedometer150-radialGradient936);fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-linejoin:round" />
+    <path id="speedometer150-path1362" d="M 77.084608,126.65525 C 77.034583,77.555547 102.58225,57.339925 153.46531,53.392604 166.5317,25.73067 99.831931,15.279964 70.648504,46.702094 9.524678,112.51483 46.482309,148.59281 77.084608,126.65525 Z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:9.05016px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <circle style="fill:none;fill-opacity:1;stroke:url(#speedometer150-linearGradient928);stroke-width:4.99999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" id="speedometer150-circle912" cx="132.72005" cy="120.15234" r="95.026741" />
+    <circle r="9.0501652" cy="178.53568" cx="87.924706" id="speedometer150-path912-3-6-1" style="fill:#e63e12;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <circle style="fill:#e63e12;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="speedometer150-path912-3-6" cx="203.69769" cy="95.614792" r="9.0501652" />
+    <path style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:9.05016px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 201.6173,76.3912 c 15.35574,33.11374 9.74443,63.69425 -23.48258,93.42411 -33.22705,29.72985 -82.617589,29.10738 -99.378073,10.36749 22.826983,27.56983 72.256773,35.03977 110.050013,-0.11506 37.79325,-35.15483 30.92943,-72.18497 12.81064,-103.676755 z" id="speedometer150-path1362-6" />
+    <circle style="fill:#fda552;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="speedometer150-path912" cx="62.01712" cy="97.112328" r="9.0501652" />
+    <circle style="fill:#fda552;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="speedometer150-path912-3-67" cx="64.356956" cy="142.99091" r="9.0501652" />
+    <g id="speedometer150-g930">
+     <path style="fill:none;stroke:#9fd2ff;stroke-width:10.1814;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 137.83432,130.38092 174.45387,55.375022" id="speedometer150-path1463" />
+     <circle cy="124.67741" cx="137.24507" id="speedometer150-circle1461" style="fill:#9fd2ff;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" r="16.190567" />
+     <path style="fill:none;stroke:#333333;stroke-width:15.3428;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 132.15441,119.58671 166.19002,51.124597" id="speedometer150-path1405" />
+     <circle style="fill:#b2b2b2;fill-opacity:1;stroke:#333333;stroke-width:10.1814;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="speedometer150-path1385" cx="132.15442" cy="119.5867" r="10.747072" />
+    </g>
+    <circle r="9.0501652" cy="43.225929" cx="132.71997" id="speedometer150-path912-3" style="fill:#fda552;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <circle style="fill:#fda552;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="speedometer150-path912-3-3" cx="86.708763" cy="60.831066" r="9.0501652" />
+    <circle style="fill:#e63e12;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="speedometer150-path912-3-6-7-5" cx="180.21071" cy="64.538002" r="9.0501652" />
+   </g>
+  </g>
+ </g>
+</svg>
