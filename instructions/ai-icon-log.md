@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — shield-red-hourglass, shield-green-hourglass, shield-refresh, filter-tools — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D83", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `status/security/shield-red-hourglass`, `shield-green-hourglass` and `shield-refresh`; `actions/edit/filter-tools`.
+- **Concept:** a check that is still running and fails or passes so far; a check that repeats by itself; the settings of a filter.
+- **Based on:** `status/security/shield` (its four fields in two reds or two greens for the hourglass icons), `objects/hourglass`, `actions/refresh/refresh`, `actions/edit/filter`, `objects/tools`.
+- **SVG:** `icons-svg/status/security/`, `icons-svg/actions/edit/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 3 in `status/`, 1 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 8 SVGs, 0 errors. `check-icon.py --png`: 40 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — shield-cancel, annotation-cancel, filter-new — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
