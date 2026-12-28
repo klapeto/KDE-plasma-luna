@@ -38,6 +38,21 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — projects, assembly-file-link, event-file, fs-script-file, fs-signature-file, fs-source-file, ball-axes, database-publish, folder-assembly — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D37", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `fs-source-file`, `fs-script-file`, `fs-signature-file`: F# source, script and signature. `assembly-file-link`: a reference to an assembly. `event-file`: a file that defines input events.
+  - `database-publish`: put a database project on the server. `projects`: a shared project. `folder-assembly`: a folder with an assembly. `ball-axes`: an object in a 3D scene.
+- **Based on:** the maintainer's `mime/cs-source-file` (its number sign), `mime/file`, `mime/assembly-file`, `actions/code/run`, `actions/symbols/information`, `emblems/shortcut`, `actions/code/event`, `objects/database`, `actions/code/project`, `actions/system/notification-progress-active`. The F, the small number sign and the axes are new.
+- **SVG:** `icons-svg/mime/`, `icons-svg/actions/`, `icons-svg/objects/`, `icons-svg/places/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 5 in `mimetypes/`, 3 in `actions/`, 1 in `places/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 18 SVGs, 0 errors. `check-icon.py --png`: 90 PNGs, 0 errors. All 9 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** the F# files show letters, like the maintainer's C# and C++ files; the name of the language is the subject.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — comment-add, comment-off, graph-line-external, hourglass — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
