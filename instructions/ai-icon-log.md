@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — four coffee beans, software-java, class-bean, function-search, function-star, interface-globe, module-bean, module-java, window-down, xml-bean — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D76", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `objects/coffee-bean-link`, `-mail`, `-table` and `-user`; `objects/software-java`; `actions/code/class-bean`, `function-search`, `function-star`, `interface-globe`, `module-bean` and `module-java`; `actions/window/window-down`; `mime/xml-bean`.
+- **Concept:** enterprise beans that refer to another one, receive messages, are stored in a table or belong to a user's session; a class, a module and an XML file of such beans; a module and a package for Java; functions that find or create; an interface that is called from another computer; a window that is updated.
+- **Based on:** `objects/coffee-bean`, `objects/software`, `objects/database-table`, `actions/code/code-function`, `code-class`, `module`, `interface`, `variable-link`, `variable-star`, `actions/user/user`, `actions/edit/search`, `actions/window/window`, `network/globe`, `mime/message-rfc822`, `mime/xml`, the cup of `mime/xml-java`.
+- **SVG:** `icons-svg/objects/`, `icons-svg/actions/code/`, `icons-svg/actions/window/`, `icons-svg/mime/`; each with a `.16.svg`, which intellij-luna-theme needs. At 16 px the envelope is drawn anew on whole pixels, because the scaled one was blurred.
+- **PNGs:** 12 in `actions/`, 1 in `mimetypes/` (10 sizes each) · shadow navy, none under the lines of `class-bean` (`class="no-shadow"`) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 26 SVGs, 0 errors. `check-icon.py --png`: 130 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — ten coffee beans, software-bean, class-globe, function-before, function-after, function-return, function-exception, xml-java — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
