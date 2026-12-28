@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — slider, slider-ticks, clock-check, window-stack, window-question, table-row, text-fields-framed, draw-brush-check, cancel-tools, eye-off-tools, separator-vertical — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D104", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `objects/slider`, `slider-ticks`, `clock-check`, `actions/window/window-stack`, `window-question`, `actions/table/table-row`, `actions/text/text-fields-framed`, `actions/draw/draw-brush-check`, `actions/symbols/cancel-tools`, `actions/view/eye-off-tools`, `actions/menu/separator-vertical`.
+- **Concept:** more building blocks of a user interface: sliders without and with steps, choosing a time, several windows on top of each other, an unknown window, a row of a table, several texts, a vertical separator; and settings that count only while designing.
+- **Based on:** `actions/window/window`, `actions/symbols/question`, `actions/table/table-row-view`, `actions/text/text-field-framed`, `objects/clock`, `emblems/checkmark`, `actions/draw/draw-brush`, `actions/symbols/cancel`, `actions/view/eye-off`, `objects/tools` and `actions/menu/separator`. The slider is drawn from scratch after Windows XP's track bar.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 11 in `actions/` (10 sizes each) · shadow navy, none under `separator-vertical` and the ticks of `slider-ticks` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 22 SVGs, 0 errors. `check-icon.py --png`: 110 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — barrier-horizontal, barrier-vertical, password-box, image-button, tags, images, window-pane-top, window-pane-bottom, window-navigation-bottom, window-scrollbar-bottom, window-scrollbar-right, calendar-check, progress-bar — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
