@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — class-document, class-key, class-transfer, solution-filter, remote-desktop-off, pencils, pencils-off, pencils-selected, pencils-selected-off, folder-filter — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D40", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `class-transfer`, `class-document`, `class-key`: a class that reads and writes, one with pages, one for identity. `solution-filter`: a filtered solution. `folder-filter`: a filtered folder.
+  - `remote-desktop-off`: the remote connection is off.
+  - `pencils`, `pencils-selected`: three coloured pencils, all short or one tall; `pencils-off`, `pencils-selected-off`: the same in grey, for the switched-off state.
+- **Based on:** the maintainer's `actions/code/code-class`, `actions/code/solution`, `actions/network/transfer`, `mime/file`, `objects/key`, `actions/edit/filter`, `apps/remote-desktop`, `actions/symbols/cancel` and the folder of `places/my-music`. The pencils are new.
+- **SVG:** `icons-svg/actions/`, `apps/`, `objects/`, `places/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 9 in `actions/`, 1 in `places/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 20 SVGs, 0 errors. `check-icon.py --png`: 100 PNGs, 0 errors. All 10 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — breakpoint-multiple-mute, bug-undo-redo, class-return, code-context-hourglass, exception-violet, flag-grey, gear-run, next-statement-both, next-statement-violet, pennant-blue, pennant-grey, stack-frame-breakpoint, stack-frame-chip, stack-frame-exception, stack-frame-external, stack-frames, syringe, variable-violet, window-user — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
