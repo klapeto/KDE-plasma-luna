@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — dram-eye — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D91", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icon:** `devices/dram-eye`.
+- **Concept:** looking at what is in memory.
+- **Based on:** `devices/dram` with `actions/view/view-visible`.
+- **SVG:** `icons-svg/devices/`; with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 1 in `devices/` (10 sizes) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request this name; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 2 SVGs, 0 errors. `check-icon.py --png`: 10 PNGs, 0 errors. Looked at as SVG and as PNG; `preview-icon.py` was not run. The internal shadow is clipped to the outline of the chip.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — camera-photo-gear, camera-photo-run, camera-photo-pause, ball-blue, ball-blue-search — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
