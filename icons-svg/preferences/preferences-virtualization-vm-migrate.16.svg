@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
 <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="p1-gradient3-2-4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,0.00550385,0.02404313,0,36.603919,5.9383667)">
       <stop id="p1-stop68-6-9" stop-color="#9999cc" offset="0.0" />
@@ -59,7 +60,14 @@
     </g>
   </g>
 </g>
-<g id="target" transform="matrix(0.21408,0,0,0.21408,5.3800,4.9587)">
+<g id="target-shadow" clip-path="url(#target-shadow-clip)">
+  <defs>
+   <clipPath id="target-shadow-clip"><path d="M 31.175 -0.002 L 15.166 2.936 L 15.243 24.551 L 15.243 25.707 L 15.166 33.24 L 42.33 46.995 L 57.963 39.029 L 57.963 4.631 L 35.876 0.797 L 34.797 0.653 L 31.175 -0.002 z M 31.098 1.375 L 56.432 6.076 L 55.719 6.298 L 42.349 10.488 L 16.639 3.918 L 18.576 3.62 L 31.098 1.375 z M 53.484 35.908 L 53.494 35.908 C 53.474 35.93 53.454 35.95 53.436 35.976 C 53.454 35.95 53.464 35.93 53.484 35.908 z " transform="matrix(0.20717,0,0,0.20717,-0.6345,0.1938) translate(-12.567709) matrix(0.97872341,0,0,0.97872341,0.77803615,-4.7019448e-8)"/></clipPath>
+   <filter id="target-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 31.169 0.001 L 15.164 2.938 L 15.238 24.555 L 15.238 25.711 L 15.164 33.242 L 42.327 47.001 L 57.969 39.031 L 57.969 4.634 L 35.876 0.794 L 34.795 0.654 L 31.169 0.001 z M 31.104 1.372 L 56.44 6.079 L 55.722 6.303 L 42.355 10.488 L 16.636 3.916 L 18.575 3.618 L 31.104 1.372 z " transform="translate(-0.5,0.4) matrix(0.21408,0,0,0.21408,5.3800,4.9587) translate(-12.567709) matrix(0.97872341,0,0,0.97872341,0.77803615,-4.7019448e-8)" style="opacity:0.5;filter:url(#target-shadow-blur)"/>
+ </g>
+ <g id="target" transform="matrix(0.21408,0,0,0.21408,5.3800,4.9587)">
 <g transform="translate(-12.567709)" id="p2-layer1">
     <path style="fill:#8b8bbc;fill-opacity:1;stroke:none;stroke-width:0.187758px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 30.953443,0 16.424477,2.863685 16.56814,31.112781 42.159652,44.046955 56.710942,37.114128 56.616807,4.7152721 Z" id="p2-path1038" />
     <g id="p2-g876" transform="matrix(0.97872341,0,0,0.97872341,0.77803615,-4.7019448e-8)">
@@ -74,7 +82,14 @@
     </g>
   </g>
 </g>
-<g id="arrow" transform="matrix(0.32270,0,0,0.32270,-0.0605,7.1218)">
+<g id="arrow-shadow" clip-path="url(#arrow-shadow-clip)">
+  <defs>
+   <clipPath id="arrow-shadow-clip"><path d="M 31.175 -0.002 L 15.166 2.936 L 15.243 24.551 L 15.243 25.707 L 15.166 33.24 L 42.33 46.995 L 44.998 45.637 L 45.007 48.874 L 45.007 50.068 L 44.93 57.851 L 73 72.069 L 89.163 63.833 L 89.163 28.289 L 66.334 24.32 L 65.217 24.176 L 61.469 23.501 L 57.963 24.147 L 57.963 4.631 L 35.876 0.797 L 34.797 0.653 L 31.175 -0.002 z M 31.098 1.375 L 56.432 6.076 L 55.719 6.298 L 42.349 10.488 L 16.639 3.918 L 18.576 3.62 L 31.098 1.375 z M 61.402 24.917 L 87.583 29.782 L 86.842 30.013 L 73.029 34.338 L 57.963 30.485 L 57.963 25.534 L 61.402 24.917 z " transform="matrix(0.20717,0,0,0.20717,-0.6345,0.1938) translate(-12.567709) matrix(0.97872341,0,0,0.97872341,0.77803615,-4.7019448e-8)"/></clipPath>
+   <filter id="arrow-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 23.802 11.052 A 0.8 0.8 0 0 0 22.997 10.198 L 17.798 10.198 L 17.798 0.999 A 0.8 0.8 0 0 0 17 0.2 L 7.001 0.2 A 0.8 0.8 0 0 0 6.202 0.999 L 6.202 10.198 L 1.003 10.198 A 0.8 0.8 0 0 0 0.41 11.542 L 11.413 23.544 A 0.8 0.8 0 0 0 12.587 23.544 L 23.591 11.542 A 0.8 0.8 0 0 0 23.802 11.052 z " transform="translate(0.5,0.4) matrix(0.32270,0,0,0.32270,-0.0605,7.1218) rotate(-90 12 12)" style="opacity:0.5;filter:url(#arrow-shadow-blur)"/>
+ </g>
+ <g id="arrow" transform="matrix(0.32270,0,0,0.32270,-0.0605,7.1218)">
 <g transform="rotate(-90 12 12)"><path d="M7,1 H17 V11 H23 L12,23 L1,11 H7 Z" fill="url(#p3-a)" stroke="#006600" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" /></g>
 </g>
 </svg>

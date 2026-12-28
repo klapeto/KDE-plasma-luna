@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page96-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page96-stop33214" />
@@ -87,9 +88,23 @@
    </g>
   </g>
  </g>
+ <g id="card-shadow" clip-path="url(#card-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="card-shadow-clip"><path d="M -39.432 7.5 L -39.432 21.999 A 0.5 0.5 0 0 0 -38.931 22.5 L -27.932 22.5 A 0.5 0.5 0 0 0 -27.866 22.496 A 0.5 0.5 0 0 0 -27.431 21.999 L -27.431 11 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 7.999 A 0.5 0.5 0 0 0 -30.432 7.5 L -39.432 7.5 z " transform="translate(7.5000,7.5000) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 2 4 L 2 13 L 13 13 L 13 4 L 2 4 z " transform="translate(0.5,0.5) " style="fill:#000000"/>
+ </g>
  <g id="card">
   <rect x="2.5" y="4.5" width="10" height="8" rx="0" style="fill:#ffffff;stroke:#806640;stroke-width:1" />
   <path d="M9 6.5 H12 M9 8.5 H12 M9 10.5 H11" style="fill:none;stroke:#4d88cc;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
+ </g>
+ <g id="person-shadow" clip-path="url(#person-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="person-shadow-clip"><path d="M -39.432 7.5 L -39.432 21.999 A 0.5 0.5 0 0 0 -38.931 22.5 L -27.932 22.5 A 0.5 0.5 0 0 0 -27.866 22.496 A 0.5 0.5 0 0 0 -27.431 21.999 L -27.431 11 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 7.999 A 0.5 0.5 0 0 0 -30.432 7.5 L -39.432 7.5 z " transform="translate(7.5000,7.5000) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 13.544 -0.241 C 11.998 -0.229 10.576 0.164 9.344 0.946 C 8.539 1.458 7.822 2.127 7.182 2.945 C 5.569 4.841 4.657 7.32 4.43 10.301 C 4.188 13.417 4.71 16.234 6.013 18.701 C 6.292 19.231 6.596 19.723 6.931 20.168 C 6.776 20.208 6.623 20.25 6.467 20.294 C 3.975 20.986 2.147 22.009 1.07 23.47 C -0.042 24.968 -0.409 27.023 -0.165 29.533 A 0.742 0.742 0 0 0 -0.165 29.542 C -0.074 30.366 0.399 31.092 1.109 31.676 C 1.819 32.26 2.775 32.745 3.976 33.163 C 6.063 33.893 8.685 34.355 11.854 34.592 C 14.76 34.862 17.415 34.879 19.838 34.64 L 19.838 34.65 C 21.098 34.53 22.096 34.369 22.87 34.148 C 23.642 33.927 24.249 33.691 24.608 33.086 C 25.586 31.475 25.504 29.442 24.55 27.216 A 0.742 0.742 0 0 0 24.55 27.206 C 23.67 25.2 22.36 23.554 20.659 22.311 C 20.009 21.826 19.332 21.407 18.632 21.047 C 18.81 20.878 18.989 20.701 19.163 20.516 C 20.994 18.544 22.218 16.053 22.841 13.111 C 23.021 12.276 23.138 11.466 23.188 10.678 A 0.742 0.742 0 0 0 23.256 10.35 L 23.256 10.34 L 23.256 10.33 L 23.256 10.321 C 23.252 9.785 23.225 9.266 23.179 8.766 C 23.135 8.205 23.057 7.657 22.937 7.125 C 22.614 5.596 22.045 4.282 21.209 3.196 C 19.833 1.406 17.756 0.297 15.137 -0.125 A 0.742 0.742 0 0 0 15.127 -0.125 C 14.585 -0.205 14.059 -0.245 13.544 -0.241 z " transform="translate(0.5,0.5) translate(5.7000,8.5000) scale(0.15542,0.15542) translate(-23.6400,-22.5200) matrix(1.3016752,0,0,1.3016752,7.3248882,0)" style="fill:#000000"/>
  </g>
  <g id="person">
   <g transform="translate(5.7000,8.5000) scale(0.15542,0.15542) translate(-23.6400,-22.5200)">

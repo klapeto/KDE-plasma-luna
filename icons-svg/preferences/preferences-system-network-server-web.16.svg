@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
 <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="p1-gradient3-2-4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,0.00550385,0.02404313,0,36.603919,5.9383667)">
       <stop id="p1-stop68-6-9" stop-color="#9999cc" offset="0.0" />
@@ -63,7 +64,14 @@
     </g>
   </g>
 </g>
-<g id="globe" transform="matrix(0.20841,0,0,0.20841,5.4000,5.4130)">
+<g id="globe-shadow" clip-path="url(#globe-shadow-clip)">
+  <defs>
+   <clipPath id="globe-shadow-clip"><path d="M 31.174 4.804e-08 L 15.168 2.936 L 15.241 24.552 L 15.241 25.711 L 15.168 33.244 L 42.328 46.999 L 57.971 39.036 L 57.971 4.634 L 35.881 0.794 L 34.795 0.648 L 31.174 4.804e-08 z M 31.101 1.377 L 56.448 6.076 L 55.719 6.302 L 42.35 10.491 L 16.64 3.92 L 18.57 3.621 L 31.101 1.377 z " transform="matrix(0.27391,0,0,0.27391,-0.8389,0.0000) translate(-12.567709) matrix(0.97872341,0,0,0.97872341,0.77803615,-4.7019448e-8)"/></clipPath>
+   <filter id="globe-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -139.498 -60.092 C -161.031 -60.092 -179.431 -52.526 -194.708 -37.395 C -209.839 -22.263 -217.406 -3.908 -217.406 17.625 C -217.406 39.012 -209.839 57.336 -194.708 72.613 C -179.431 87.744 -161.031 95.311 -139.498 95.311 C -118.111 95.311 -99.787 87.744 -84.51 72.613 C -69.379 57.336 -61.813 39.012 -61.813 17.625 C -61.813 -3.908 -69.379 -22.263 -84.51 -37.395 C -99.787 -52.526 -118.111 -60.092 -139.498 -60.092 z " transform="translate(-0.5,0.4) matrix(0.20841,0,0,0.20841,5.4000,5.4130) matrix(0.1865033,0,0,0.1865033,-2.343919,5.9630943e-8) matrix(1.5527891,0,0,1.5527891,350.16286,93.28853) matrix(1.0222222,0,0,1.0222222,4.8313802,1.3350676)" style="opacity:0.5;filter:url(#globe-shadow-blur)"/>
+ </g>
+ <g id="globe" transform="matrix(0.20841,0,0,0.20841,5.4000,5.4130)">
 <g transform="matrix(0.1865033,0,0,0.1865033,-2.343919,5.9630943e-8)" id="p2-g1127">
     <g transform="matrix(1.5527891,0,0,1.5527891,350.16286,93.28853)" id="p2-g1296">
       <g id="p2-g1529" transform="matrix(1.0222222,0,0,1.0222222,4.8313802,1.3350676)">

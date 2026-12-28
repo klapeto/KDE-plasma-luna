@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="j" x1="0" y1="0" x2="0" y2="1">
    <stop offset="0" style="stop-color:#ffe680;stop-opacity:1" />
@@ -32,6 +33,13 @@
    <rect x="33" y="28" width="12" height="8" rx="0" style="fill:url(#y);stroke:#806000;stroke-width:1.6500000000000001" />
    <rect x="4" y="19" width="13" height="8" rx="0" style="fill:url(#y);stroke:#806000;stroke-width:1.6500000000000001" />
   </g>
+ </g>
+ <g id="flame-shadow" clip-path="url(#flame-shadow-clip)">
+  <defs>
+   <clipPath id="flame-shadow-clip"><path d="M 3.174 18.178 L 3.174 27.174 L 0.174 27.174 L 0.174 36.824 L 0.174 45.826 L 45.826 45.826 L 45.826 36.177 L 45.826 27.174 L 32.176 27.174 L 32.176 36.177 L 31.822 36.177 L 31.822 27.174 L 17.825 27.174 L 17.825 18.178 L 3.174 18.178 z " transform="scale(0.32609)"/></clipPath>
+   <filter id="flame-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 24.978 -0.318 A 0.92 0.92 0 0 0 24.849 -0.302 A 0.92 0.92 0 0 0 24.092 0.722 C 24.951 7.084 22.565 13.837 18.691 17.882 C 18.489 16.59 18.15 15.356 17.466 14.263 C 16.417 12.583 14.744 11.214 12.372 10.16 A 0.92 0.92 0 0 0 11.091 10.869 C 10.622 14.154 9.09 16.519 7.569 19.308 C 6.047 22.098 4.579 25.316 4.579 30.004 A 0.92 0.92 0 0 0 4.579 30.012 C 4.739 39.392 13.166 46.816 23.286 46.672 C 33.402 46.527 41.576 38.873 41.42 29.496 C 41.418 21.965 37.853 17.056 34.191 12.901 C 30.527 8.744 26.837 5.268 25.905 0.424 A 0.92 0.92 0 0 0 24.978 -0.318 z " transform="translate(-0.5,0.4) translate(10.3338,5.7000) scale(0.76476,0.76476) translate(-7.4933,-7.5067) matrix(0.97171,0,0,0.97171,0.2122,0.1515) matrix(0.32609,0,0,0.32609,0,0)" style="opacity:0.5;filter:url(#flame-shadow-blur)"/>
  </g>
  <g id="flame">
   <g transform="translate(10.3338,5.7000) scale(0.76476,0.76476) translate(-7.4933,-7.5067)">

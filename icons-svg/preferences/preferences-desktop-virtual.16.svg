@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
 <linearGradient id="p1-gradient5-6" x1="-819.2" x2="819.2" gradientTransform="matrix(0 .01009 .017745 0 -65.603 159.54)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#99c" offset="0" id="p1-stop2" />
@@ -58,11 +59,25 @@
     <path d="m-72.561 153.1q0 0.5654 0.5654 0.34794l20.833-8.5245-0.65238-0.17397-20.746 8.3505" fill="url(#p1-gradient12-2)" id="p1-path73" />
   </g>
 </g>
-<g id="desktop-1" transform="matrix(0.23578,0,0,0.23578,4.5609,1.9683)">
+<g id="desktop-1-shadow" clip-path="url(#desktop-1-shadow-clip)">
+  <defs>
+   <clipPath id="desktop-1-shadow-clip"><path d="M -54.06 120.799 C -54.198 120.798 -54.346 120.823 -54.509 120.872 L -78.911 125.175 C -80.331 125.465 -80.837 126.235 -80.431 127.481 C -80.18 128.179 -78.337 136.741 -74.892 153.165 C -75.211 153.322 -75.52 153.485 -75.824 153.661 C -78.666 155.256 -80.087 157.2 -80.087 159.49 C -80.087 161.781 -78.666 163.736 -75.824 165.359 C -73.012 166.983 -69.59 167.798 -65.56 167.798 C -61.559 167.798 -58.137 166.983 -55.296 165.359 C -52.483 163.736 -51.079 161.781 -51.079 159.49 C -51.079 157.2 -52.483 155.256 -55.296 153.661 C -55.715 153.421 -56.147 153.197 -56.591 152.993 C -56.718 151.456 -56.885 149.998 -57.093 148.611 L -51.251 146.093 C -50.613 145.803 -50.338 145.242 -50.425 144.401 L -52.949 122.22 C -53.091 121.278 -53.459 120.804 -54.06 120.799 z " transform="matrix(0.05646,0,0,0.05646,-2.7665,0.5556) matrix(5.234 0 0 5.234 470.77 -632.28)"/></clipPath>
+   <filter id="desktop-1-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 3.196 0.168 C 2.357 0.168 1.617 0.38 1.1 0.897 C 0.584 1.413 0.363 2.161 0.363 3.001 L 0.363 17.762 L 0.164 17.762 L 0.164 26.038 L 31.833 26.038 L 31.833 17.762 L 23.64 17.762 L 23.64 3.001 C 23.64 2.161 23.419 1.413 22.903 0.897 C 22.386 0.38 21.638 0.168 20.799 0.168 L 3.196 0.168 z " transform="translate(-0.5,0.4) matrix(0.23578,0,0,0.23578,4.5609,1.9683)" style="opacity:0.5;filter:url(#desktop-1-shadow-blur)"/>
+ </g>
+ <g id="desktop-1" transform="matrix(0.23578,0,0,0.23578,4.5609,1.9683)">
 <path d="M1,19 V3 Q1,.8 3.2,.8 H20.8 Q23,.8 23,3 V19 Z" fill="url(#p2-m)" stroke="#0066cc" style="stroke-width:1.2724" /><rect x="2" y="3.4" width="10.6" height="15" fill="#ffffff" /><rect x="3" y="4.20" width="3.63" height="3.63" fill="#009900" /><path d="M7.83,6.05 H11.0" stroke="#9999cc" stroke-width="1.80" /><path d="M14.5,6.05 H20" stroke="#ffffff" stroke-width="1.80" /><rect x="3" y="10.80" width="3.63" height="3.63" fill="#ff9933" /><path d="M7.83,12.65 H9.5" stroke="#9999cc" stroke-width="1.80" /><path d="M14.5,12.65 H18" stroke="#ffffff" stroke-width="1.80" />
 <rect x=".8" y="18.4" width="30.4" height="7" fill="url(#p2-b)" stroke="#0066cc" style="stroke-width:1.2724" /><path d="M1.2,18.8 H10.5 Q13,18.8 13,21.9 Q13,25 10.5,25 H1.2 Z" fill="url(#p2-g)" stroke="#009900" style="stroke-width:1.2724" /><path d="M2.2,20.2 H10.6" stroke="#ffffff" stroke-opacity=".5" style="stroke-width:1.2724" />
 </g>
-<g id="desktop-2" transform="matrix(0.28294,0,0,0.28294,6.0286,6.2138)">
+<g id="desktop-2-shadow" clip-path="url(#desktop-2-shadow-clip)">
+  <defs>
+   <clipPath id="desktop-2-shadow-clip"><path d="M -54.06 120.799 C -54.198 120.798 -54.346 120.823 -54.509 120.872 L -78.911 125.175 C -80.331 125.465 -80.837 126.235 -80.431 127.481 C -80.18 128.179 -78.337 136.741 -74.892 153.165 C -75.211 153.322 -75.52 153.485 -75.824 153.661 C -78.666 155.256 -80.087 157.2 -80.087 159.49 C -80.087 161.781 -78.666 163.736 -75.824 165.359 C -73.012 166.983 -69.59 167.798 -65.56 167.798 C -61.559 167.798 -58.137 166.983 -55.296 165.359 C -52.483 163.736 -51.079 161.781 -51.079 159.49 C -51.079 157.2 -52.483 155.256 -55.296 153.661 C -55.715 153.421 -56.147 153.197 -56.591 152.993 C -56.718 151.456 -56.885 149.998 -57.093 148.611 L -51.865 146.358 L -39.751 146.358 L -39.751 139.755 L -46.287 139.755 L -46.287 127.977 C -46.287 127.307 -46.463 126.71 -46.875 126.298 C -47.288 125.886 -47.884 125.717 -48.554 125.717 L -52.553 125.717 L -52.949 122.22 C -53.091 121.278 -53.459 120.804 -54.06 120.799 z " transform="matrix(0.05646,0,0,0.05646,-2.7665,0.5556) matrix(5.234 0 0 5.234 470.77 -632.28)"/></clipPath>
+   <filter id="desktop-2-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 3.199 0.273 C 2.377 0.273 1.668 0.485 1.176 0.977 C 0.684 1.469 0.472 2.178 0.472 3 L 0.472 17.869 L 0.272 17.869 L 0.272 25.931 L 31.728 25.931 L 31.728 17.869 L 23.528 17.869 L 23.528 3 C 23.528 2.178 23.315 1.469 22.824 0.977 C 22.332 0.485 21.623 0.273 20.801 0.273 L 3.199 0.273 z " transform="translate(-0.5,0.4) matrix(0.28294,0,0,0.28294,6.0286,6.2138)" style="opacity:0.5;filter:url(#desktop-2-shadow-blur)"/>
+ </g>
+ <g id="desktop-2" transform="matrix(0.28294,0,0,0.28294,6.0286,6.2138)">
 <path d="M1,19 V3 Q1,.8 3.2,.8 H20.8 Q23,.8 23,3 V19 Z" fill="url(#p3-m)" stroke="#003399" style="stroke-width:1.0603" /><rect x="2" y="3.4" width="10.6" height="15" fill="#ffffff" /><rect x="3" y="4.20" width="3.63" height="3.63" fill="#009900" /><path d="M7.83,6.05 H11.0" stroke="#9999cc" stroke-width="1.80" /><path d="M14.5,6.05 H20" stroke="#ffffff" stroke-width="1.80" /><rect x="3" y="10.80" width="3.63" height="3.63" fill="#ff9933" /><path d="M7.83,12.65 H9.5" stroke="#9999cc" stroke-width="1.80" /><path d="M14.5,12.65 H18" stroke="#ffffff" stroke-width="1.80" />
 <rect x=".8" y="18.4" width="30.4" height="7" fill="url(#p3-b)" stroke="#003399" style="stroke-width:1.0603" /><path d="M1.2,18.8 H10.5 Q13,18.8 13,21.9 Q13,25 10.5,25 H1.2 Z" fill="url(#p3-g)" stroke="#006600" style="stroke-width:1.0603" /><path d="M2.2,20.2 H10.6" stroke="#ffffff" stroke-opacity=".5" style="stroke-width:1.0603" />
 </g>

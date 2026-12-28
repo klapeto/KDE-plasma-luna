@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="r" x1="0" y1="0" x2="0.8" y2="1">
    <stop offset="0" style="stop-color:#ffcccc;stop-opacity:1" />
@@ -26,6 +27,13 @@
    <path d="M24 20.6 H27 L28 21.8 H32 V27.0 H24 z" style="fill:#ffcc33;stroke:#997300;stroke-width:0.797;stroke-linejoin:round;stroke-linecap:round" />
    <path d="M24 28.6 H27 L28 29.8 H32 V35.0 H24 z" style="fill:#ffcc33;stroke:#997300;stroke-width:0.797;stroke-linejoin:round;stroke-linecap:round" />
   </g>
+ </g>
+ <g id="crown-shadow" clip-path="url(#crown-shadow-clip)">
+  <defs>
+   <clipPath id="crown-shadow-clip"><path d="M 2.501 0.484 C 0.855 0.484 -0.518 1.851 -0.518 3.497 L -0.518 36.5 C -0.518 38.146 0.855 39.52 2.501 39.52 L 39.501 39.52 C 41.147 39.52 42.521 38.146 42.521 36.5 L 42.521 3.497 C 42.521 1.851 41.147 0.484 39.501 0.484 L 2.501 0.484 z " transform="translate(0.15,0.15) scale(0.31957)"/></clipPath>
+   <filter id="crown-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 37.405 21.667 A 1.33 1.33 0 0 0 36.225 22.382 L 33.432 27.687 L 30.792 22.407 A 1.33 1.33 0 0 0 29.533 21.673 A 1.33 1.33 0 0 0 28.36 22.529 L 25.891 29.007 L 21.942 25.059 A 1.33 1.33 0 0 0 19.681 26.178 L 22.285 45.179 A 1.33 1.33 0 0 0 23.599 46.328 L 42.802 46.328 A 1.33 1.33 0 0 0 44.116 45.179 L 46.719 26.178 A 1.33 1.33 0 0 0 44.421 25.096 L 40.913 28.885 L 38.652 22.553 A 1.33 1.33 0 0 0 37.405 21.667 z " transform="translate(-0.5,0.4) translate(0.15,0.15) scale(0.31957)" style="opacity:0.5;filter:url(#crown-shadow-blur)"/>
  </g>
  <g id="crown">
   <g transform="translate(0.15,0.15) scale(0.31957)">

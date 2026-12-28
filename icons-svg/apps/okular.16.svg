@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page34-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page34-stop33214" />
@@ -69,6 +70,13 @@
     <path id="page34-path908-36-2-7-7-9" d="m 17.067709,11.5 h 7" style="fill:none;stroke:url(#page34-linearGradient1218);stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
    </g>
   </g>
+ </g>
+ <g id="glasses-shadow" clip-path="url(#glasses-shadow-clip)">
+  <defs>
+   <clipPath id="glasses-shadow-clip"><path d="M -39.432 7.5 L -39.432 21.999 A 0.5 0.5 0 0 0 -38.931 22.5 L -27.932 22.5 A 0.5 0.5 0 0 0 -27.867 22.496 A 0.5 0.5 0 0 0 -27.431 21.999 L -27.431 11 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.826 10 L -30.116 8.389 A 0.5 0.5 0 0 0 -29.932 7.999 A 0.5 0.5 0 0 0 -30.431 7.5 L -39.432 7.5 z " transform="translate(7.4000,7.5000) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   <filter id="glasses-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 39 19.785 A 1.212 1.212 0 0 0 38.145 20.145 A 1.212 1.212 0 0 0 38.145 21.857 C 40.073 23.785 41.064 25.293 41.378 26.526 C 41.549 27.203 41.554 27.831 41.378 28.519 C 39.832 27.596 37.972 27.064 35.999 27.064 C 32.313 27.064 29.017 28.927 27.443 31.715 C 27.2 31.633 26.94 31.587 26.673 31.587 C 26.296 31.587 25.944 31.671 25.615 31.819 C 24.066 28.974 20.729 27.064 16.998 27.064 C 15.301 27.064 13.688 27.461 12.286 28.158 C 11.432 26.761 10.571 25.63 9.584 24.693 C 7.918 23.109 5.93 22.158 3.326 21.429 A 1.212 1.212 0 0 0 1.835 22.272 A 1.212 1.212 0 0 0 2.672 23.77 C 5.068 24.441 6.583 25.186 7.916 26.453 C 8.719 27.215 9.469 28.197 10.263 29.503 C 8.547 30.995 7.47 33.064 7.47 35.4 C 7.47 40.111 11.854 43.737 16.998 43.737 C 21.882 43.737 26.089 40.471 26.502 36.109 C 26.914 40.471 31.115 43.737 35.999 43.737 C 41.143 43.737 45.534 40.111 45.534 35.4 C 45.534 33.371 44.721 31.543 43.382 30.12 C 43.925 28.736 44.082 27.334 43.725 25.927 C 43.238 24.011 41.927 22.217 39.856 20.145 A 1.212 1.212 0 0 0 39 19.785 z M 26.593 34.044 C 26.553 34.258 26.523 34.477 26.502 34.698 C 26.484 34.515 26.459 34.332 26.428 34.154 C 26.495 34.097 26.552 34.064 26.593 34.044 z " transform="translate(-0.5,0.4) translate(0.15,0.15) scale(0.31957)" style="opacity:0.5;filter:url(#glasses-shadow-blur)"/>
  </g>
  <g id="glasses">
   <g transform="translate(0.15,0.15) scale(0.31957)">

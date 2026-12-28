@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
 <linearGradient id="p1-linearGradient861">
       <stop style="stop-color:#99ccff;stop-opacity:1;" offset="0" id="p1-stop857" />
@@ -79,7 +80,14 @@
     </g>
     </g>
 </g>
-<g id="click" transform="matrix(0.06250,0,0,0.06250,-0.3333,0.0000)">
+<g id="click-shadow" clip-path="url(#click-shadow-clip)">
+  <defs>
+   <clipPath id="click-shadow-clip"><path d="M 14.286 -4.15e-05 A 0.132 0.132 0 0 0 14.155 0.133 L 14.155 11.774 A 0.132 0.132 0 0 0 14.286 11.906 L 23.284 11.906 A 0.132 0.132 0 0 0 23.416 11.774 L 23.416 2.381 L 23.416 2.117 A 0.132 0.132 0 0 0 23.377 2.023 L 21.393 0.039 A 0.132 0.132 0 0 0 21.298 -4.15e-05 L 14.286 -4.15e-05 z " transform="matrix(0.06250,0,0,0.06250,-0.3333,0.0000) translate(-12.567709) matrix(20.144742,0,0,20.144742,-240.5845,8.3591683e-4)"/></clipPath>
+   <filter id="click-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 26.068 -0.001 A 1.5 1.5 0 0 0 24.573 1.503 L 24.573 4.502 A 1.5 1.5 0 0 0 26.068 5.997 A 1.5 1.5 0 0 0 27.572 4.502 L 27.572 1.503 A 1.5 1.5 0 0 0 26.068 -0.001 z M 16.572 8.996 A 1.5 1.5 0 0 0 15.068 10.5 A 1.5 1.5 0 0 0 16.572 12.004 L 19.571 12.004 A 1.5 1.5 0 0 0 21.066 10.5 A 1.5 1.5 0 0 0 19.571 8.996 L 16.572 8.996 z M 32.066 8.996 A 1.5 1.5 0 0 0 30.571 10.5 A 1.5 1.5 0 0 0 32.066 12.004 L 35.066 12.004 A 1.5 1.5 0 0 0 36.569 10.5 A 1.5 1.5 0 0 0 35.066 8.996 L 32.066 8.996 z M 26.068 15.003 A 1.5 1.5 0 0 0 24.573 16.499 L 24.573 19.498 A 1.5 1.5 0 0 0 26.068 21.002 A 1.5 1.5 0 0 0 27.572 19.498 L 27.572 16.499 A 1.5 1.5 0 0 0 26.068 15.003 z " transform="translate(0.5,0.4) matrix(0.06250,0,0,0.06250,-0.3333,0.0000) translate(-12.567709) matrix(3.6363765,0,0,3.6363765,10.170307,38.348336)" style="opacity:0.5;filter:url(#click-shadow-blur)"/>
+ </g>
+ <g id="click" transform="matrix(0.06250,0,0,0.06250,-0.3333,0.0000)">
 <g id="p2-layer1" transform="translate(-12.567709)">
     <g transform="matrix(3.6363765,0,0,3.6363765,10.170307,38.348336)" id="p2-g1462">
       <path style="fill:none;fill-opacity:1;stroke:#ff3f20;stroke-width:3;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 26.067709,4.5 v -3" id="p2-path1326" />
@@ -93,7 +101,14 @@
     </g>
   </g>
 </g>
-<g id="cursor" transform="matrix(0.26108,0,0,0.26108,4.9056,4.5000)">
+<g id="cursor-shadow" clip-path="url(#cursor-shadow-clip)">
+  <defs>
+   <clipPath id="cursor-shadow-clip"><path d="M 14.286 -4.15e-05 A 0.132 0.132 0 0 0 14.155 0.133 L 14.155 11.774 A 0.132 0.132 0 0 0 14.286 11.906 L 23.284 11.906 A 0.132 0.132 0 0 0 23.416 11.774 L 23.416 2.381 L 23.416 2.117 A 0.132 0.132 0 0 0 23.377 2.023 L 21.393 0.039 A 0.132 0.132 0 0 0 21.298 -4.15e-05 L 14.286 -4.15e-05 z " transform="matrix(0.06250,0,0,0.06250,-0.3333,0.0000) translate(-12.567709) matrix(20.144742,0,0,20.144742,-240.5845,8.3591683e-4)"/></clipPath>
+   <filter id="cursor-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 1.97 0 A 1 1 0 0 0 1.596 0.082 A 1 1 0 0 0 0.997 1.002 L 0.997 32.998 A 1 1 0 0 0 2.658 33.754 L 9.593 27.679 L 14.074 38.871 A 1 1 0 0 0 15.383 39.425 L 21.884 36.724 A 1 1 0 0 0 22.423 35.407 L 17.912 24.799 L 27.001 24.799 A 1 1 0 0 0 27.675 23.064 L 2.673 0.262 A 1 1 0 0 0 1.97 0 z " transform="translate(-0.5,0.4) matrix(0.26108,0,0,0.26108,4.9056,4.5000)" style="opacity:0.5;filter:url(#cursor-shadow-blur)"/>
+ </g>
+ <g id="cursor" transform="matrix(0.26108,0,0,0.26108,4.9056,4.5000)">
 <path d="M2,1 V33 L10,26 L15,38.5 L21.5,35.8 L16.4,23.8 H27 Z" fill="url(#p3-a)" stroke="#333366" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
 </g>
 </svg>

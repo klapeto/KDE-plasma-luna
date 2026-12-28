@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page46-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page46-stop33214" />
@@ -84,6 +85,13 @@
    </g>
   </g>
  </g>
+ <g id="film-shadow" clip-path="url(#film-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="film-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 1 5 L 1 13 L 12 13 L 12 5 L 1 5 z " transform="translate(-0.5,0.5) " style="fill:#000000"/>
+ </g>
  <g id="film">
   <rect x="1.5" y="5.5" width="10" height="7" rx="0" style="fill:url(#f);stroke:#4d0073;stroke-width:1" />
   <rect x="2.0" y="7" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
@@ -93,6 +101,13 @@
   <rect x="10.0" y="9" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
   <rect x="10.0" y="11" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
   <path d="M5.0 6.6 V11.4 L8.8 9 z" style="fill:#ffffff;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="globe-shadow" clip-path="url(#globe-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="globe-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 20.524 L -27.412 20.524 L -27.412 12.506 L -27.431 12.506 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M -139.485 -60.069 C -161.018 -60.069 -179.425 -52.522 -194.701 -37.39 C -209.833 -22.259 -217.42 -3.913 -217.42 17.62 C -217.42 39.008 -209.833 57.354 -194.701 72.631 C -179.425 87.762 -161.018 95.309 -139.485 95.309 C -118.098 95.309 -99.792 87.762 -84.515 72.631 C -69.384 57.354 -61.796 39.008 -61.796 17.62 C -61.796 -3.913 -69.384 -22.259 -84.515 -37.39 C -99.792 -52.522 -118.098 -60.069 -139.485 -60.069 z " transform="translate(-0.5,0.5) translate(11.3000,11.3064) scale(0.16059,0.16059) translate(-23.0400,-23.0000) matrix(0.1865033,0,0,0.1865033,-2.343919,5.9630943e-8) matrix(1.5527891,0,0,1.5527891,350.16286,93.28853) matrix(1.0222222,0,0,1.0222222,4.8313802,1.3350676)" style="fill:#000000"/>
  </g>
  <g id="globe">
   <g transform="translate(11.3000,11.3064) scale(0.16059,0.16059) translate(-23.0400,-23.0000)">

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page117-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page117-stop33214" />
@@ -81,6 +82,13 @@
    </g>
   </g>
  </g>
+ <g id="clock-shadow" clip-path="url(#clock-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="clock-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 15.758 0.014 C 14.006 0.014 12.582 1.436 12.582 3.189 C 12.582 4.942 14.006 6.366 15.758 6.366 C 17.511 6.366 18.934 4.942 18.934 3.189 C 18.934 1.436 17.511 0.014 15.758 0.014 z " transform="translate(0.5,0.5) translate(5.6000,8.6000) scale(0.53286,0.53286) translate(-7.5067,-7.5067) translate(-12.567709) matrix(2.372191,0,0,2.372191,-17.311873,-0.06657568)" style="fill:#000000"/>
+ </g>
  <g id="clock">
   <g transform="translate(5.6000,8.6000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">
    <g transform="translate(-12.567709)" id="clock119-layer1">
@@ -102,6 +110,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="arrow-shadow" clip-path="url(#arrow-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="arrow-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 9.5 7.051 A 0.45 0.45 0 0 0 9.051 7.5 L 9.051 10.051 L 7 10.051 A 0.45 0.45 0 0 0 6.664 10.799 L 10.664 15.299 A 0.45 0.45 0 0 0 11.336 15.299 L 15.336 10.799 A 0.45 0.45 0 0 0 15 10.051 L 12.949 10.051 L 12.949 7.5 A 0.45 0.45 0 0 0 12.5 7.051 L 9.5 7.051 z " transform="translate(-0.5,0.5) " style="fill:#000000"/>
  </g>
  <g id="arrow">
   <path d="M9.5 7.5 H12.5 V10.5 H15 L11 15 L7 10.5 H9.5 z" style="fill:url(#g);stroke:#006600;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />

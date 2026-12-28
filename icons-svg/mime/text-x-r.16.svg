@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page30-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page30-stop33214" />
@@ -65,6 +66,13 @@
     <path id="page30-path908-36-2-7-7-9" d="m 17.067709,11.5 h 7" style="fill:none;stroke:url(#page30-linearGradient1218);stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
    </g>
   </g>
+ </g>
+ <g id="ring-shadow" clip-path="url(#ring-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="ring-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 9.6 6.5 C 8.292 6.5 7.101 6.855 6.207 7.465 C 5.313 8.074 4.699 8.973 4.699 10 C 4.699 11.027 5.313 11.926 6.207 12.535 C 7.101 13.145 8.292 13.5 9.6 13.5 C 10.907 13.5 12.098 13.145 12.992 12.535 C 13.886 11.926 14.5 11.027 14.5 10 C 14.5 8.973 13.886 8.074 12.992 7.465 C 12.098 6.855 10.907 6.5 9.6 6.5 z M 9.6 7.5 C 10.723 7.5 11.731 7.815 12.43 8.291 C 13.128 8.767 13.5 9.37 13.5 10 C 13.5 10.63 13.128 11.233 12.43 11.709 C 11.731 12.185 10.723 12.5 9.6 12.5 C 8.477 12.5 7.468 12.185 6.77 11.709 C 6.071 11.233 5.699 10.63 5.699 10 C 5.699 9.37 6.071 8.767 6.77 8.291 C 7.468 7.815 8.477 7.5 9.6 7.5 z " transform="translate(0.5,0.5) " style="fill:#000000"/>
  </g>
  <g id="ring">
   <ellipse cx="9.6" cy="10" rx="4.4" ry="3" style="fill:none;stroke:#8c8c8c;stroke-width:1" />

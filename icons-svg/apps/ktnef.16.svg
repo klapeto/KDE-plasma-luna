@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="envelope16-e1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="27.599999999999998" y2="46">
    <stop offset="0" stop-color="#ffffff" />
@@ -24,6 +25,13 @@
     <path d="M1.5,7.5 H44.5 L25,26.5 Q23,28 21,26.5 Z" fill="url(#envelope16-e2)" stroke="#cc8020" stroke-width="1.84" stroke-linejoin="round" />
    </g>
   </g>
+ </g>
+ <g id="clip-shadow" clip-path="url(#clip-shadow-clip)">
+  <defs>
+   <clipPath id="clip-shadow-clip"><path d="M 2.418 6.083 C 1.093 6.083 2.838e-05 7.175 2.838e-05 8.5 L 2.838e-05 37.497 C 2.838e-05 38.822 1.093 39.921 2.418 39.921 L 43.58 39.921 C 44.905 39.921 45.998 38.822 45.998 37.497 L 45.998 8.5 C 45.998 7.175 44.905 6.083 43.58 6.083 L 2.418 6.083 z " transform="translate(6.9000,5.6739) scale(0.91918,0.91918) translate(-7.5067,-7.4933) matrix(0.32609,0,0,0.32609,0,0)"/></clipPath>
+   <filter id="clip-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 26.2 0.949 C 20.594 0.949 15.946 5.443 15.946 11.001 L 15.946 30.999 C 15.946 32.952 16.856 34.704 18.157 35.756 C 19.459 36.808 21.042 37.254 22.597 37.254 C 24.153 37.254 25.745 36.808 27.046 35.756 C 28.347 34.704 29.257 32.952 29.257 30.999 L 29.257 15.001 A 2.255 2.255 0 0 0 27.002 12.745 A 2.255 2.255 0 0 0 24.747 15.001 L 24.747 30.999 C 24.747 31.712 24.558 31.968 24.209 32.25 C 23.861 32.531 23.242 32.743 22.597 32.743 C 21.953 32.743 21.342 32.531 20.994 32.25 C 20.645 31.968 20.456 31.712 20.456 30.999 L 20.456 11.001 C 20.456 7.943 22.97 5.451 26.2 5.451 C 29.43 5.451 31.944 7.943 31.944 11.001 L 31.944 33.501 C 31.944 37.117 28.026 40.548 22.597 40.548 C 17.168 40.548 13.259 37.117 13.259 33.501 L 13.259 17 A 2.255 2.255 0 0 0 11.004 14.745 A 2.255 2.255 0 0 0 8.749 17 L 8.749 33.501 C 8.749 40.157 15.213 45.059 22.597 45.059 C 29.981 45.059 36.455 40.157 36.455 33.501 L 36.455 11.001 C 36.455 5.443 31.807 0.949 26.2 0.949 z " transform="translate(-0.5,0.4) translate(11.8000,9.9870) scale(0.67989,0.67989) translate(-7.3733,-7.5067) matrix(0.32609,0,0,0.32609,0,0)" style="opacity:0.5;filter:url(#clip-shadow-blur)"/>
  </g>
  <g id="clip">
   <g transform="translate(11.8000,9.9870) scale(0.67989,0.67989) translate(-7.3733,-7.5067)">

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="font-page26-linearGradient1922" x1="-38.932" x2="-38.932" y1="21.5" y2="8" gradientUnits="userSpaceOnUse">
    <stop stop-color="#6e7bae" offset="0" id="font-page26-stop1" />
@@ -89,6 +90,13 @@
    <path style="font-weight:bold;font-size:26.7059px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Bold';text-align:center;letter-spacing:0px;text-anchor:middle;fill:url(#font-page26-radialGradient24-3);fill-rule:evenodd;stroke-width:0.333199;stroke-linecap:round" d="M 9.3145014,4.0637876 V 5.5922388 H 9.1645724 Q 9.0313014,5.0633197 8.8688764,4.8342603 8.7064534,4.6010362 8.4232524,4.4636004 8.2649934,4.3886355 7.8693444,4.3886355 h -0.420636 v 4.356295 q 0,0.4331305 0.04581,0.5414137 0.04998,0.1082821 0.187413,0.1915768 0.141601,0.07913 0.383154,0.07913 h 0.187412 V 9.7111466 H 5.2955454 V 9.557051 h 0.187412 q 0.245718,0 0.395648,-0.087454 0.108283,-0.058312 0.170753,-0.1999069 0.04582,-0.099958 0.04582,-0.5247544 V 4.3886355 h -0.408145 q -0.570566,0 -0.828779,0.2415535 -0.362332,0.3373424 -0.45812,0.9620498 H 4.2418754 V 4.0637876 Z" id="font-page26-text31-5" aria-label="T" />
    <path style="font-weight:bold;font-size:26.7059px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Bold';text-align:center;letter-spacing:0px;text-anchor:middle;fill:url(#font-page26-radialGradient24);fill-rule:evenodd;stroke-width:0.333199;stroke-linecap:round" d="M 12.558673,6.1867048 V 7.7151561 H 12.408744 Q 12.275472,7.186237 12.113048,6.9571775 11.950624,6.7239532 11.667424,6.5865177 11.509163,6.5115527 11.113516,6.5115527 h -0.420637 v 4.3562953 q 0,0.433131 0.04581,0.541414 0.04998,0.108282 0.187412,0.191576 0.141601,0.07913 0.383155,0.07913 h 0.187409 v 0.154095 H 8.5397194 v -0.154095 h 0.187413 q 0.245718,0 0.395648,-0.08746 0.108283,-0.05831 0.170754,-0.199905 0.04581,-0.09996 0.04581,-0.524756 V 6.5115527 h -0.408139 q -0.570566,0 -0.828778,0.2415534 -0.362331,0.3373425 -0.45812,0.96205 H 7.4860464 V 6.1867048 Z" id="font-page26-text31" aria-label="T" />
   </g>
+ </g>
+ <g id="magnifier-shadow" clip-path="url(#magnifier-shadow-clip)">
+  <defs>
+   <clipPath id="magnifier-shadow-clip"><path d="M -39.432 7.501 L -39.432 21.999 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.865 22.497 A 0.5 0.5 0 0 0 -27.681 22.432 A 0.5 0.5 0 0 0 -27.627 22.397 A 0.5 0.5 0 0 0 -27.449 22.129 A 0.5 0.5 0 0 0 -27.437 22.066 A 0.5 0.5 0 0 0 -27.431 21.999 L -27.431 11 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.429 10.499 L -28.431 10.497 L -28.431 10 L -28.829 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.933 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(41.438,-7.4946)"/></clipPath>
+   <filter id="magnifier-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -32.076 0.746 C -40.214 0.746 -46.826 7.358 -46.826 15.496 C -46.826 17.688 -46.348 19.778 -45.488 21.649 C -45.549 23.018 -45.554 25.011 -45.43 26.001 C -46.431 25.91 -47.657 25.875 -48.434 26.501 L -42.937 31.999 C -42.437 31.499 -42.436 30.004 -42.436 29.004 C -40.93 29.306 -39.15 29.266 -37.583 29.187 C -35.882 29.874 -34.021 30.256 -32.076 30.256 C -23.938 30.256 -17.326 23.635 -17.326 15.496 C -17.326 7.358 -23.938 0.746 -32.076 0.746 z M -61.432 38.998 C -61.67 39.307 -62.396 42.52 -60.931 43.995 C -59.407 45.531 -56.934 44.996 -55.934 44.496 L -61.432 38.998 z " transform="translate(-0.5,0.4) translate(10.5000,10.5313) scale(0.19565,0.19565) translate(-23.0000,-22.8400) translate(-12.567709) matrix(1.0368475,0,0,1.0368475,-0.95987133,-1.024208) translate(74.979128)" style="opacity:0.5;filter:url(#magnifier-shadow-blur)"/>
  </g>
  <g id="magnifier">
   <g transform="translate(10.5000,10.5313) scale(0.19565,0.19565) translate(-23.0000,-22.8400)">

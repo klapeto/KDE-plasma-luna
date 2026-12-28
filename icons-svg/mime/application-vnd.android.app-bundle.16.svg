@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="modules6-linearGradient1166">
    <stop id="modules6-stop1162" offset="0" style="stop-color:#003399;stop-opacity:1" />
@@ -52,6 +53,13 @@
     <rect style="fill:url(#modules6-linearGradient1226-7-2);fill-opacity:1;fill-rule:evenodd;stroke:url(#modules6-linearGradient1218-3-8);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="modules6-rect1134-6-2" width="6" height="6" x="-27.067709" y="8.5" rx="0.5" ry="0.5" transform="scale(-1,1)" />
    </g>
   </g>
+ </g>
+ <g id="android-shadow" clip-path="url(#android-shadow-clip)">
+  <defs>
+   <clipPath id="android-shadow-clip"><path d="M 21.568 1 C 21.022 1 20.569 1.455 20.569 2.001 L 20.569 7 C 20.569 7.546 21.022 7.999 21.568 7.999 C 21.022 7.999 20.569 8.455 20.569 9 C 20.569 8.455 20.114 7.999 19.568 7.999 L 14.568 7.999 C 14.023 7.999 13.568 8.455 13.568 9 L 13.568 14 C 13.568 14.545 14.023 15.001 14.568 15.001 L 19.568 15.001 C 20.114 15.001 20.569 14.545 20.569 14 C 20.569 14.545 21.022 15.001 21.568 15.001 L 26.567 15.001 C 27.113 15.001 27.568 14.545 27.568 14 L 27.568 9 C 27.568 8.455 27.113 7.999 26.567 7.999 C 27.113 7.999 27.568 7.546 27.568 7 L 27.568 2.001 C 27.568 1.455 27.113 1 26.567 1 L 21.568 1 z " transform="translate(6.2000,6.2000) scale(0.88403,0.88403) translate(-8.0000,-8.0000) translate(-12.567709)"/></clipPath>
+   <filter id="android-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 24.918 1.006 A 3 3 0 0 0 23.433 1.437 A 3 3 0 0 0 22.443 5.569 L 27.931 14.48 C 22.082 19.275 18.353 26.585 18.353 36.002 A 1.653 1.653 0 0 0 20.01 37.659 L 79.994 37.659 A 1.653 1.653 0 0 0 81.651 36.002 C 81.651 26.585 77.922 19.275 72.074 14.48 L 77.562 5.569 A 3 3 0 0 0 76.572 1.437 A 3 3 0 0 0 74.312 1.093 A 3 3 0 0 0 72.439 2.427 L 67.037 11.208 C 62.015 8.619 56.121 7.356 49.991 7.356 C 43.869 7.356 37.986 8.625 32.967 11.208 L 27.565 2.427 A 3 3 0 0 0 24.918 1.006 z M 10.497 33.85 C 6.014 33.85 2.34 37.524 2.34 42.007 L 2.34 68.006 C 2.34 72.489 6.014 76.142 10.497 76.142 C 14.218 76.142 17.386 73.623 18.353 70.201 L 18.353 75.001 C 18.353 79.76 22.246 83.653 27.005 83.653 L 28.34 83.653 L 28.34 90.992 C 28.34 96.028 32.473 100.161 37.508 100.161 C 42.544 100.161 46.655 96.028 46.655 90.992 L 46.655 83.653 L 53.349 83.653 L 53.349 90.992 C 53.349 96.028 57.461 100.161 62.496 100.161 C 67.531 100.161 71.643 96.028 71.643 90.992 L 71.643 83.653 L 72.999 83.653 C 77.758 83.653 81.651 79.76 81.651 75.001 L 81.651 70.201 C 82.619 73.623 85.787 76.142 89.507 76.142 C 93.99 76.142 97.642 72.489 97.642 68.006 L 97.642 42.007 C 97.642 37.524 93.99 33.85 89.507 33.85 C 85.775 33.85 82.608 36.395 81.651 39.833 A 1.653 1.653 0 0 0 79.994 38.348 L 20.01 38.348 A 1.653 1.653 0 0 0 18.353 39.833 C 17.396 36.395 14.229 33.85 10.497 33.85 z " transform="translate(-0.5,0.4) translate(10.7000,10.5010) scale(0.82905,0.82905) translate(-9.8000,-9.6133) translate(9.8000,9.6000) scale(0.10946) translate(-50.0000,-50.3333)" style="opacity:0.5;filter:url(#android-shadow-blur)"/>
  </g>
  <g id="android">
   <g transform="translate(10.7000,10.5010) scale(0.82905,0.82905) translate(-9.8000,-9.6133)">

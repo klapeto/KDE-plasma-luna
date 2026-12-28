@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient gradientTransform="matrix(-0.014,-0.014,-0.0162,0.0162,32.75,6.3)" gradientUnits="userSpaceOnUse" id="camera42-gradient15-6" spreadMethod="pad" x1="-819.20001" x2="819.20001">
    <stop offset="0.0" stop-color="#dddddd" id="camera42-stop156-9" />
@@ -53,6 +54,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="arrows-shadow" clip-path="url(#arrows-shadow-clip)">
+  <defs>
+   <clipPath id="arrows-shadow-clip"><path d="M 43.696 -0.002 L 5.647 6.552 C 1.881 7.218 0 9.732 0 14.099 L 0.401 43.947 C 0.534 46.58 1.369 48.249 2.902 48.949 L 12.349 54.396 C 14.499 55.636 16.962 55.357 19.103 54.649 L 57.204 42.047 C 58.996 41.455 60.275 39.814 60.298 37.001 L 60.551 6.552 C 60.567 4.473 58.832 3.083 56.952 2.7 L 43.696 -0.002 z " transform="translate(6.7911,6.2000) scale(0.30156,0.30156) translate(-22.5200,-24.0000) translate(-12.567709) matrix(0.74318614,0,0,0.74318614,12.567709,3.4674401)"/></clipPath>
+   <filter id="arrows-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 180.821 52.085 C 177.319 61.345 173.08 68.115 169.077 69.367 C 138.983 35.744 83.876 78.437 84.035 133.157 C 99.485 93.288 133.102 79.649 147.825 95.957 C 144.835 107.159 138.557 111.352 126.539 117.209 C 145.694 123.109 165.17 123.88 185.025 122.514 C 186.781 93.994 189.507 71.31 180.821 52.085 z M 190.964 132.323 C 175.885 169.48 141.832 169.938 129.475 158.213 C 134.679 152.668 142.479 150.003 155.732 146.269 C 137.204 140.562 112.249 139.61 93.043 140.931 C 89.53 164.562 88.3 190.6 97.18 205.822 C 100.568 196.864 104.612 189.891 108.323 187.572 C 137.434 220.096 192.497 184.95 190.964 132.323 z " transform="translate(0.5,0.4) translate(11.8696,10.5000) scale(0.19565,0.19565) translate(-24.0000,-23.0000) translate(-12.567709) matrix(0.2992156,0,0,0.2992156,-4.5815403,-15.584833)" style="opacity:0.5;filter:url(#arrows-shadow-blur)"/>
  </g>
  <g id="arrows">
   <g transform="translate(11.8696,10.5000) scale(0.19565,0.19565) translate(-24.0000,-23.0000)">

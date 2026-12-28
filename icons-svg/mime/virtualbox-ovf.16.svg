@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page74-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page74-stop33214" />
@@ -65,6 +66,13 @@
     <path id="page74-path908-36-2-7-7-9" d="m 17.067709,11.5 h 7" style="fill:none;stroke:url(#page74-linearGradient1218);stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
    </g>
   </g>
+ </g>
+ <g id="cube-shadow" clip-path="url(#cube-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="cube-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 10.439 -0.897 A 0.9 0.9 0 0 0 10.09 -0.8 L -0.415 4.602 A 0.9 0.9 0 0 0 -0.499 4.65 A 0.9 0.9 0 0 0 -0.679 4.806 A 0.9 0.9 0 0 0 -0.709 4.843 A 0.9 0.9 0 0 0 -0.751 4.897 A 0.9 0.9 0 0 0 -0.763 4.921 A 0.9 0.9 0 0 0 -0.811 5.017 A 0.9 0.9 0 0 0 -0.829 5.047 A 0.9 0.9 0 0 0 -0.895 5.359 A 0.9 0.9 0 0 0 -0.901 5.401 A 0.9 0.9 0 0 0 -0.901 5.438 L -0.901 16.597 A 0.9 0.9 0 0 0 -0.415 17.403 L 10.018 22.763 A 0.9 0.9 0 0 0 10.09 22.799 A 0.9 0.9 0 0 0 10.18 22.841 A 0.9 0.9 0 0 0 10.204 22.847 A 0.9 0.9 0 0 0 10.3 22.877 A 0.9 0.9 0 0 0 10.325 22.883 A 0.9 0.9 0 0 0 10.427 22.895 A 0.9 0.9 0 0 0 10.499 22.901 A 0.9 0.9 0 0 0 10.571 22.895 A 0.9 0.9 0 0 0 10.697 22.877 A 0.9 0.9 0 0 0 10.757 22.859 A 0.9 0.9 0 0 0 10.799 22.847 A 0.9 0.9 0 0 0 10.913 22.799 L 10.931 22.793 A 0.9 0.9 0 0 0 10.956 22.775 L 21.412 17.403 A 0.9 0.9 0 0 0 21.899 16.597 L 21.899 5.438 A 0.9 0.9 0 0 0 21.899 5.401 A 0.9 0.9 0 0 0 21.893 5.293 A 0.9 0.9 0 0 0 21.893 5.275 A 0.9 0.9 0 0 0 21.881 5.215 A 0.9 0.9 0 0 0 21.863 5.149 A 0.9 0.9 0 0 0 21.821 5.035 A 0.9 0.9 0 0 0 21.761 4.921 A 0.9 0.9 0 0 0 21.749 4.897 A 0.9 0.9 0 0 0 21.689 4.819 A 0.9 0.9 0 0 0 21.677 4.806 A 0.9 0.9 0 0 0 21.502 4.65 A 0.9 0.9 0 0 0 21.412 4.602 L 21.394 4.59 A 0.9 0.9 0 0 0 21.364 4.578 L 10.913 -0.8 A 0.9 0.9 0 0 0 10.439 -0.897 z " transform="translate(-0.5,0.5) translate(8,7.6) scale(.325)" style="fill:#000000"/>
  </g>
  <g id="cube">
   <g transform="translate(8,7.6) scale(.325)">

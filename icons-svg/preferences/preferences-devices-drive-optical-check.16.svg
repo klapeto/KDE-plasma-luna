@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
 <linearGradient id="p1-linearGradient3025">
       <stop style="stop-color:#f4f4ff;stop-opacity:1" offset="0" id="p1-stop3021" />
@@ -27,7 +28,14 @@
     </g>
     </g>
 </g>
-<g id="check" transform="matrix(0.05844,0,0,0.05844,0.0000,0.0292)">
+<g id="check-shadow" clip-path="url(#check-shadow-clip)">
+  <defs>
+   <clipPath id="check-shadow-clip"><path d="M -128.347 76.25 C -140.709 76.25 -150.75 86.291 -150.75 98.653 C -150.75 111.016 -140.709 121.051 -128.347 121.05 C -115.984 121.051 -105.95 111.016 -105.95 98.653 C -105.95 86.291 -115.984 76.25 -128.347 76.25 z M -128.341 96.033 C -127.055 96.034 -125.782 97.364 -125.783 98.672 C -125.783 99.969 -127.07 101.23 -128.378 101.23 C -129.681 101.23 -130.904 99.971 -130.905 98.653 C -130.905 97.346 -129.632 96.033 -128.341 96.033 z " transform="matrix(0.05844,0,0,0.05844,0.0000,0.0292) translate(-12.567709) matrix(5.3570496,0,0,5.3570496,752.81709,-408.47503) translate(12.567709)"/></clipPath>
+   <filter id="check-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 76.307 76.367 A 58.886 58.886 0 0 0 17.424 135.251 A 58.886 58.886 0 0 0 76.307 194.134 A 58.886 58.886 0 0 0 135.191 135.251 A 58.886 58.886 0 0 0 76.307 76.367 z " transform="translate(-0.5,0.4) matrix(0.05844,0,0,0.05844,0.0000,0.0292) translate(-12.567709) matrix(0.84909823,0,0,0.84909823,154.28398,90.666485)" style="opacity:0.5;filter:url(#check-shadow-blur)"/>
+ </g>
+ <g id="check" transform="matrix(0.05844,0,0,0.05844,0.0000,0.0292)">
 <g transform="translate(-12.567709)" id="p2-layer1">
     <g id="p2-g5848" transform="matrix(0.84909823,0,0,0.84909823,154.28398,90.666485)">
       <circle style="fill:#10af04;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:8.067;stroke-linecap:round;stroke-linejoin:round" id="p2-path927" cx="76.320641" cy="135.26527" r="58.886002" />

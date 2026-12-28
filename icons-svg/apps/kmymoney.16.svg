@@ -2,6 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
   <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="chart52-linearGradient1065">
    <stop style="stop-color:#333399;stop-opacity:1;" offset="0" id="chart52-stop1061" />
@@ -57,6 +58,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="coin-shadow" clip-path="url(#coin-shadow-clip)">
+  <defs>
+   <clipPath id="coin-shadow-clip"><path d="M 33.075 32.446 A 2.5 2.5 0 0 0 30.577 34.944 L 30.577 222.509 A 2.5 2.5 0 0 0 33.075 225.007 L 248.054 225.007 A 2.5 2.5 0 0 0 250.584 222.509 L 250.584 34.944 A 2.5 2.5 0 0 0 248.054 32.446 L 33.075 32.446 z " transform="translate(6.8000,5.9566) scale(0.06177,0.06177) translate(-128.0000,-128.0000) translate(-12.567709) translate(0,-0.71960449)"/></clipPath>
+   <filter id="coin-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 7.501 -0.001 C 3.364 -0.001 -0.001 3.364 -0.001 7.501 C -0.001 11.638 3.364 14.999 7.501 14.999 C 11.638 14.999 14.999 11.638 14.999 7.501 C 14.999 3.364 11.638 -0.001 7.501 -0.001 z " transform="translate(-0.5,0.4) translate(10.8000,10.8000) scale(0.55950,0.55950) translate(-7.5067,-7.5067)" style="opacity:0.5;filter:url(#coin-shadow-blur)"/>
  </g>
  <g id="coin">
   <g transform="translate(10.8000,10.8000) scale(0.55950,0.55950) translate(-7.5067,-7.5067)">

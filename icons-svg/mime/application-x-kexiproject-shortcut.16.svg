@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="database-page76-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="database-page76-stop33214" />
@@ -80,6 +81,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="shortcut-shadow" clip-path="url(#shortcut-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="shortcut-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 15.942 -7.524e-05 A 0.375 0.375 0 0 0 15.569 0.376 L 15.569 11.561 A 0.375 0.375 0 0 0 16.212 11.818 L 19.747 8.213 C 20.686 8.451 21.487 9.021 21.945 9.965 C 22.433 10.968 22.55 12.381 21.994 14.184 A 0.375 0.375 0 0 0 22.579 14.593 C 24.007 13.522 25.339 11.668 25.812 9.596 C 26.26 7.636 25.838 5.47 23.995 3.74 L 27.093 0.642 A 0.375 0.375 0 0 0 26.827 -7.524e-05 L 15.942 -7.524e-05 z " transform="translate(-0.5,0.5) translate(12.2191,11.5000) scale(0.47727,0.47727) translate(-8.8133,-7.3333) translate(-12.567709)" style="fill:#000000"/>
  </g>
  <g id="shortcut">
   <g transform="translate(12.2191,11.5000) scale(0.47727,0.47727) translate(-8.8133,-7.3333)">

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
 <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="p1-gradient0-1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.06721779,-0.06721779,-0.06721779,0.06721779,-139.50058,17.615253)">
       <stop id="p1-stop4093" stop-color="#003399" offset="0.0" />
@@ -62,7 +63,14 @@
     </g>
   </g>
 </g>
-<g id="clock" transform="matrix(0.21274,0,0,0.21274,5.4133,5.4133)">
+<g id="clock-shadow" clip-path="url(#clock-shadow-clip)">
+  <defs>
+   <clipPath id="clock-shadow-clip"><path d="M -139.488 -60.078 C -161.021 -60.078 -179.444 -52.518 -194.721 -37.387 C -209.852 -22.256 -217.412 -3.915 -217.412 17.618 C -217.412 39.006 -209.852 57.347 -194.721 72.623 C -179.444 87.755 -161.021 95.314 -139.488 95.314 C -118.1 95.314 -99.785 87.755 -84.508 72.623 C -69.377 57.347 -61.817 39.006 -61.817 17.618 C -61.817 -3.915 -69.377 -22.256 -84.508 -37.387 C -99.785 -52.518 -118.1 -60.078 -139.488 -60.078 z " transform="matrix(0.26052,0,0,0.26052,0.0000,0.0000) matrix(0.1865033,0,0,0.1865033,-2.343919,5.9630943e-8) matrix(1.5527891,0,0,1.5527891,350.16286,93.28853) matrix(1.0222222,0,0,1.0222222,4.8313802,1.3350676)"/></clipPath>
+   <filter id="clock-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 15.758 0.035 C 14.017 0.035 12.601 1.448 12.601 3.189 C 12.601 4.931 14.017 6.346 15.758 6.346 C 17.5 6.346 18.913 4.931 18.913 3.189 C 18.913 1.448 17.5 0.035 15.758 0.035 z " transform="translate(-0.5,0.4) matrix(0.21274,0,0,0.21274,5.4133,5.4133) translate(-12.567709) matrix(7.206054,0,0,7.206054,-78.480841,-0.48495452)" style="opacity:0.5;filter:url(#clock-shadow-blur)"/>
+ </g>
+ <g id="clock" transform="matrix(0.21274,0,0,0.21274,5.4133,5.4133)">
 <g transform="translate(-12.567709)" id="p2-layer1">
     <g id="p2-g951" transform="matrix(7.206054,0,0,7.206054,-78.480841,-0.48495452)">
       <circle r="3.0574076" cy="3.1896992" cx="15.757408" id="p2-path878" style="fill:url(#p2-linearGradient1500);fill-opacity:1;stroke:url(#p2-linearGradient1502);stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-width:0.19569" />

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient xlink:href="#console32-linearGradient3813-6" id="console32-linearGradient1119-0" gradientUnits="userSpaceOnUse" x1="-94.14949" y1="7.382513" x2="-94.14949" y2="1.2452079" gradientTransform="matrix(0.32587593,0,0,0.32587593,50.248761,1.5942167)" />
   <linearGradient id="console32-linearGradient3813-6">
@@ -34,6 +35,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="roller-shadow" clip-path="url(#roller-shadow-clip)">
+  <defs>
+   <clipPath id="roller-shadow-clip"><path d="M 14.567 1 C 13.984 1 13.457 1.153 13.089 1.521 C 12.721 1.889 12.568 2.416 12.568 2.999 L 12.568 14 L 27.568 14 L 27.568 2.999 C 27.568 2.416 27.414 1.889 27.046 1.521 C 26.678 1.153 26.151 1 25.568 1 L 14.567 1 z " transform="translate(7.5000,7.3000) scale(0.87602,0.87602) translate(-7.5067,-7.4933) translate(-12.567709)"/></clipPath>
+   <filter id="roller-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 3.002 0.068 C 1.18 0.068 -0.329 1.578 -0.329 3.399 L -0.329 5.398 C -0.329 7.22 1.18 8.729 3.002 8.729 L 42.997 8.729 C 44.819 8.729 46.328 7.22 46.328 5.398 L 46.328 3.399 C 46.328 1.578 44.819 0.068 42.997 0.068 L 3.002 0.068 z M 29.001 22.67 A 1.33 1.33 0 0 0 27.669 24.002 L 27.669 32.668 L 24.002 32.668 A 1.33 1.33 0 0 0 23.012 34.893 L 32.014 44.892 A 1.33 1.33 0 0 0 32.998 45.332 A 1.33 1.33 0 0 0 33.989 44.892 L 42.991 34.893 A 1.33 1.33 0 0 0 42.001 32.668 L 38.328 32.668 L 38.328 24.002 A 1.33 1.33 0 0 0 37.002 22.67 L 29.001 22.67 z " transform="translate(0.5,0.4) translate(0.150,0.150) scale(0.31957)" style="opacity:0.5;filter:url(#roller-shadow-blur)"/>
  </g>
  <g id="roller">
   <g transform="translate(0.150,0.150) scale(0.31957)">

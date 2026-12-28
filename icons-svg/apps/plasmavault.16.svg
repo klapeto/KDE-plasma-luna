@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="folder8-linearGradient1">
    <stop style="stop-color:#cc9900;stop-opacity:1" offset="0" id="folder8-stop1" />
@@ -89,6 +90,13 @@
     <path id="folder8-rect1" style="fill:url(#folder8-linearGradient2);stroke:none;stroke-width:0.1;stroke-dasharray:none;stroke-opacity:1" d="m 14.567709,2 v 1 h 4 V 2 Z m 4,1 v 1 h 1 V 3 Z m -3,10 V 7 h -1 v 6 h -1.000004 v 1 h 2.5 9.5 1 v -1 m 0,-6 v 6 h 1 V 6 h -2 V 4 h -4.5 -1.0625 -0.4375 v 1 h 0.4375 1.0625 3.5 v 1 h -9 v 1 m -2,6 V 4.5 4 h -1 V 5.5 13 Z m 0,-9 h 1 V 3 h -1 z" />
    </g>
   </g>
+ </g>
+ <g id="padlock-shadow" clip-path="url(#padlock-shadow-clip)">
+  <defs>
+   <clipPath id="padlock-shadow-clip"><path d="M 14.569 2 L 14.569 3 L 13.568 3 L 13.568 4.001 L 12.568 4.001 L 12.568 5.499 L 12.568 13 L 13.568 13 L 13.568 14.001 L 16.067 14.001 L 25.567 14.001 L 26.567 14.001 L 26.567 13.501 L 26.567 13 L 27.568 13 L 27.568 6 L 25.567 6 L 25.567 4.001 L 21.067 4.001 L 20.006 4.001 L 19.569 4.001 L 19.569 3 L 18.568 3 L 18.568 2 L 14.569 2 z " transform="translate(6.8000,5.4352) scale(0.90586,0.90586) translate(-7.5067,-8.0000) translate(-12.567709)"/></clipPath>
+   <filter id="padlock-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 19.784 -0.052 C 19.352 -0.023 18.938 0.043 18.569 0.155 C 18.201 0.266 17.875 0.428 17.63 0.671 C 17.385 0.913 17.238 1.245 17.238 1.628 C 17.238 1.835 17.377 1.996 17.519 2.08 C 17.66 2.163 17.821 2.203 17.976 2.219 C 18.132 2.235 18.282 2.227 18.424 2.185 C 18.495 2.164 18.567 2.135 18.634 2.077 C 18.702 2.018 18.764 1.914 18.764 1.802 C 18.764 1.674 18.789 1.64 18.872 1.588 C 18.955 1.537 19.119 1.497 19.329 1.489 C 19.75 1.474 20.338 1.581 20.85 1.709 C 21.398 1.845 21.771 2.074 22.012 2.373 C 22.253 2.672 22.373 3.05 22.373 3.52 L 22.373 3.995 C 21.348 4.092 20.221 4.308 19.175 4.601 C 18.35 4.832 17.577 5.11 16.947 5.42 C 16.318 5.73 15.828 6.062 15.566 6.467 A 0.25 0.25 0 0 0 15.526 6.6 L 15.523 6.6 L 15.523 13.108 C 15.523 13.503 15.772 13.92 16.07 14.31 C 16.219 14.505 16.382 14.681 16.558 14.819 C 16.733 14.958 16.919 15.07 17.145 15.07 C 18.434 15.241 20.385 14.843 22.104 14.263 C 22.972 13.97 23.774 13.632 24.394 13.281 C 25.014 12.929 25.473 12.602 25.602 12.15 A 0.25 0.25 0 0 0 25.611 12.079 L 25.611 5.574 A 0.25 0.25 0 0 0 25.608 5.534 C 25.599 5.379 25.539 5.249 25.457 5.102 C 25.368 4.941 25.248 4.771 25.105 4.61 C 24.819 4.289 24.45 3.985 24.008 3.955 C 23.972 3.953 23.936 3.951 23.9 3.949 L 23.9 2.837 C 23.9 1.315 22.558 0.027 21.1 -0.052 C 20.663 -0.076 20.215 -0.082 19.784 -0.052 z " transform="translate(-0.5,0.4) translate(11.8028,10.2000) scale(0.63943,0.63943) translate(-7.9867,-7.5067) translate(-12.567709) matrix(0.98852102,0,0,0.98852102,0.22184839,0.06163095)" style="opacity:0.5;filter:url(#padlock-shadow-blur)"/>
  </g>
  <g id="padlock">
   <g transform="translate(11.8028,10.2000) scale(0.63943,0.63943) translate(-7.9867,-7.5067)">

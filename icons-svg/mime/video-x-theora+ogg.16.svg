@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page52-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page52-stop33214" />
@@ -64,6 +65,13 @@
    </g>
   </g>
  </g>
+ <g id="film-shadow" clip-path="url(#film-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="film-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 1 5 L 1 13 L 12 13 L 12 5 L 1 5 z " transform="translate(-0.5,0.5) " style="fill:#000000"/>
+ </g>
  <g id="film">
   <rect x="1.5" y="5.5" width="10" height="7" rx="0" style="fill:url(#f);stroke:#995c00;stroke-width:1" />
   <rect x="2.0" y="7" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
@@ -73,6 +81,13 @@
   <rect x="10.0" y="9" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
   <rect x="10.0" y="11" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
   <path d="M5.0 6.6 V11.4 L8.8 9 z" style="fill:#ffffff;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="notes-shadow" clip-path="url(#notes-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="notes-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 20.524 L -27.412 20.524 L -27.412 12.506 L -27.431 12.506 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 91.87 3.212 A 1.796 1.796 0 0 0 91.613 3.236 L 31.626 16.257 A 1.796 1.796 0 0 0 30.2 18.01 L 30.2 69.301 C 26.73 68.797 22.903 69.186 19.119 70.563 C 14.373 72.291 10.538 75.275 8.179 78.815 C 5.82 82.356 4.926 86.57 6.332 90.434 C 7.738 94.297 11.133 96.952 15.215 98.148 C 19.298 99.344 24.145 99.151 28.891 97.424 C 33.638 95.696 37.45 92.735 39.809 89.195 C 42.088 85.773 43.007 81.706 41.796 77.95 L 41.796 39.424 L 82.215 30.237 L 82.215 57.308 C 78.745 56.804 74.894 57.193 71.111 58.57 C 66.364 60.298 62.553 63.259 60.194 66.799 C 57.835 70.34 56.941 74.554 58.347 78.418 C 59.753 82.281 63.148 84.936 67.23 86.132 C 71.313 87.328 76.136 87.159 80.883 85.431 C 85.629 83.703 89.465 80.719 91.823 77.179 C 94.103 73.757 94.998 69.713 93.787 65.958 L 93.787 4.989 A 1.796 1.796 0 0 0 91.87 3.212 z " transform="translate(0.5,0.5) translate(11.2984,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067) translate(7.5000,7.5000) scale(0.15679,0.15679) translate(-50.0000,-51.0000)" style="fill:#000000"/>
  </g>
  <g id="notes">
   <g transform="translate(11.2984,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">

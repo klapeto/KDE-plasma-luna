@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page18-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page18-stop33214" />
@@ -70,6 +71,13 @@
    </g>
   </g>
  </g>
+ <g id="film-shadow" clip-path="url(#film-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="film-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 3.565 0.024 C 1.632 0.024 0.029 1.639 0.029 3.572 L 0.029 42.432 C 0.029 44.366 1.632 45.968 3.565 45.968 L 42.437 45.968 C 44.371 45.968 45.973 44.366 45.973 42.432 L 45.973 3.572 C 45.973 1.639 44.371 0.024 42.437 0.024 L 3.565 0.024 z " transform="translate(0.5,0.5) translate(5.6000,7.8000) scale(0.50802,0.50802) translate(-7.5067,-7.5067) translate(7.5000,7.5000) scale(1.69940,1.69940) translate(-10.6000,-10.6000) matrix(0.19130,0,0,0.19130,6.2,6.2)" style="fill:#000000"/>
+ </g>
  <g id="film">
   <g transform="translate(5.6000,7.8000) scale(0.50802,0.50802) translate(-7.5067,-7.5067)">
    <g id="film20-film">
@@ -87,6 +95,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="balloon-shadow" clip-path="url(#balloon-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="balloon-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 80.796 0.832 C 77.445 1.421 74.255 3.09 72.87 6.205 C 70.876 10.692 72.049 13.977 73.878 16.065 C 74.792 17.109 75.853 17.87 76.748 18.406 C 77.405 18.799 77.773 18.953 78.117 19.114 C 76.926 21.356 75.484 23.364 75.484 23.364 L 74.439 24.705 L 76.053 24.158 C 76.053 24.158 77.74 23.586 79.746 22.605 C 81.698 21.652 83.937 20.316 85.3 18.65 C 89.297 17.117 91.566 14.607 92.488 13.291 C 94.073 11.028 94.353 8.64 93.783 6.606 C 93.213 4.572 91.82 2.89 90.08 1.96 C 88.891 1.324 87.408 0.895 85.804 0.698 C 84.199 0.5 82.472 0.537 80.796 0.832 z " transform="translate(-0.5,0.5) translate(11.1582,11.2000) scale(0.17431,0.17431) translate(-22.4400,-22.6800) translate(-12.567709) matrix(1.9210174,0.37362342,-0.37362342,1.9210174,-120.68783,-30.835497)" style="fill:#000000"/>
  </g>
  <g id="balloon">
   <g transform="translate(11.1582,11.2000) scale(0.17431,0.17431) translate(-22.4400,-22.6800)">

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="h" x1="0" y1="0" x2="0" y2="1">
    <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
@@ -22,6 +23,13 @@
   <rect x="1" y="9" width="4" height="2" rx="0" style="fill:#33b31a;stroke:none;stroke-width:0" />
   <rect x="2" y="2" width="5" height="5" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
   <rect x="2" y="2" width="5" height="1" rx="0" style="fill:#ff9933;stroke:none;stroke-width:0" />
+ </g>
+ <g id="sliders-shadow" clip-path="url(#sliders-shadow-clip)">
+  <defs>
+   <clipPath id="sliders-shadow-clip"><path d="M 0 0 L 0 12 L 13 12 L 13 0 L 0 0 z " transform=""/></clipPath>
+   <filter id="sliders-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 1.4 3.784e-05 C 0.632 3.784e-05 3.784e-05 0.632 3.784e-05 1.4 L 3.784e-05 13.599 C 3.784e-05 14.367 0.632 14.999 1.4 14.999 L 13.599 14.999 C 14.367 14.999 14.999 14.367 14.999 13.599 L 14.999 1.4 C 14.999 0.632 14.367 3.784e-05 13.599 3.784e-05 L 1.4 3.784e-05 z " transform="translate(-0.5,0.4) translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)" style="opacity:0.5;filter:url(#sliders-shadow-blur)"/>
  </g>
  <g id="sliders">
   <g transform="translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">

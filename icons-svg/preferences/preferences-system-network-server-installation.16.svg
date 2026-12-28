@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
 <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="p1-gradient3-2-4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,0.00550385,0.02404313,0,36.603919,5.9383667)">
       <stop id="p1-stop68-6-9" stop-color="#9999cc" offset="0.0" />
@@ -50,7 +51,14 @@
     </g>
   </g>
 </g>
-<g id="disc" transform="matrix(0.21333,0,0,0.21333,5.4000,5.4000)">
+<g id="disc-shadow" clip-path="url(#disc-shadow-clip)">
+  <defs>
+   <clipPath id="disc-shadow-clip"><path d="M 31.174 4.804e-08 L 15.168 2.936 L 15.241 24.552 L 15.241 25.711 L 15.168 33.244 L 42.328 46.999 L 57.971 39.036 L 57.971 4.634 L 35.881 0.794 L 34.795 0.648 L 31.174 4.804e-08 z M 31.101 1.377 L 56.448 6.076 L 55.719 6.302 L 42.35 10.491 L 16.64 3.92 L 18.57 3.621 L 31.101 1.377 z " transform="matrix(0.27391,0,0,0.27391,-0.8389,0.0000) translate(-12.567709) matrix(0.97872341,0,0,0.97872341,0.77803615,-4.7019448e-8)"/></clipPath>
+   <filter id="disc-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -128.353 76.252 C -140.716 76.252 -150.748 86.284 -150.748 98.647 C -150.748 111.01 -140.716 121.052 -128.353 121.051 C -115.99 121.052 -105.948 111.01 -105.949 98.647 C -105.948 86.284 -115.99 76.252 -128.353 76.252 z M -128.344 96.031 C -127.058 96.032 -125.782 97.367 -125.782 98.674 C -125.783 99.971 -127.073 101.226 -128.38 101.227 C -129.683 101.227 -130.905 99.964 -130.905 98.647 C -130.905 97.34 -129.636 96.031 -128.344 96.031 z " transform="translate(-0.5,0.4) matrix(0.21333,0,0,0.21333,5.4000,5.4000) translate(-12.567709) matrix(1.0044468,0,0,1.0044468,151.36446,-76.589066) translate(12.567709)" style="opacity:0.5;filter:url(#disc-shadow-blur)"/>
+ </g>
+ <g id="disc" transform="matrix(0.21333,0,0,0.21333,5.4000,5.4000)">
 <g transform="translate(-12.567709)" id="p2-layer1">
     <g id="p2-g84489" transform="matrix(1.0044468,0,0,1.0044468,151.36446,-76.589066)">
       <path id="p2-circle2983" style="opacity:1;fill:url(#p2-linearGradient3027);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" d="M -128.34961,77 A 21.650003,21.650003 0 0 0 -150,98.650391 21.650003,21.650003 0 0 0 -128.34961,120.30078 21.650003,21.650003 0 0 0 -106.69922,98.650391 21.650003,21.650003 0 0 0 -128.34961,77 Z m 0,18.476562 a 3.173094,3.173094 0 0 1 3.17188,3.173829 3.173094,3.173094 0 0 1 -3.17188,3.171879 3.173094,3.173094 0 0 1 -3.17383,-3.171879 3.173094,3.173094 0 0 1 3.17383,-3.173829 z" transform="translate(12.567709)" />

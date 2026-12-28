@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="form22-window38-linearGradient853">
    <stop id="form22-window38-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
@@ -61,6 +62,13 @@
     <rect x="6.6" y="9.6" width="6.2" height="2.2" rx="0" style="fill:#ffffff;stroke:#6699cc;stroke-width:0.6" />
    </g>
   </g>
+ </g>
+ <g id="magnifier-shadow" clip-path="url(#magnifier-shadow-clip)">
+  <defs>
+   <clipPath id="magnifier-shadow-clip"><path d="M 14.866 27.355 C 13.71 27.355 12.759 28.31 12.759 29.465 L 12.759 30.231 A 0.575 0.575 0 0 0 12.759 30.234 L 12.759 30.498 A 0.575 0.575 0 0 0 12.759 30.501 L 12.759 46.91 L 35.377 46.91 L 35.377 29.964 L 35.377 29.465 C 35.377 28.31 34.422 27.355 33.267 27.355 L 14.866 27.355 z " transform="translate(6.8000,5.8700) scale(0.90586,0.90586) translate(-7.5067,-7.4933) translate(7.5000,7.5000) scale(1.01534,1.01534) translate(-7.4933,-7.5067) translate(-12.567709) matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)"/></clipPath>
+   <filter id="magnifier-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -32.076 0.746 C -40.214 0.746 -46.826 7.358 -46.826 15.496 C -46.826 17.688 -46.348 19.778 -45.488 21.649 C -45.549 23.018 -45.554 25.011 -45.43 26.001 C -46.431 25.91 -47.657 25.875 -48.434 26.501 L -42.937 31.999 C -42.437 31.499 -42.436 30.004 -42.436 29.004 C -40.93 29.306 -39.15 29.266 -37.583 29.187 C -35.882 29.874 -34.021 30.256 -32.076 30.256 C -23.938 30.256 -17.326 23.635 -17.326 15.496 C -17.326 7.358 -23.938 0.746 -32.076 0.746 z M -61.432 38.998 C -61.67 39.307 -62.396 42.52 -60.931 43.995 C -59.407 45.531 -56.934 44.996 -55.934 44.496 L -61.432 38.998 z " transform="translate(-0.5,0.4) translate(10.5000,10.5313) scale(0.19565,0.19565) translate(-23.0000,-22.8400) translate(-12.567709) matrix(1.0368475,0,0,1.0368475,-0.95987133,-1.024208) translate(74.979128)" style="opacity:0.5;filter:url(#magnifier-shadow-blur)"/>
  </g>
  <g id="magnifier">
   <g transform="translate(10.5000,10.5313) scale(0.19565,0.19565) translate(-23.0000,-22.8400)">

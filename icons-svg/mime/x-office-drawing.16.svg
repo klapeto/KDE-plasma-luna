@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page100-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page100-stop33214" />
@@ -53,6 +54,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="shapes-shadow" clip-path="url(#shapes-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="shapes-shadow-clip"><path d="M -39.432 7.5 L -39.432 21.999 A 0.5 0.5 0 0 0 -38.931 22.5 L -27.932 22.5 A 0.5 0.5 0 0 0 -27.866 22.496 A 0.5 0.5 0 0 0 -27.431 21.999 L -27.431 11 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 7.999 A 0.5 0.5 0 0 0 -30.432 7.5 L -39.432 7.5 z " transform="translate(7.5000,7.5000) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 2.699 4.699 L 2.699 10.301 L 5.75 10.301 L 3.752 13.23 A 0.3 0.3 0 0 0 4 13.699 L 10 13.699 A 0.3 0.3 0 0 0 10.248 13.23 L 8.928 11.295 C 9.26 11.428 9.622 11.5 10 11.5 C 11.598 11.5 12.9 10.198 12.9 8.6 C 12.9 7.002 11.598 5.699 10 5.699 C 9.366 5.699 8.779 5.905 8.301 6.252 L 8.301 4.699 L 2.699 4.699 z " transform="translate(0.5,0.5) " style="fill:#000000"/>
  </g>
  <g id="shapes">
   <rect x="3" y="5" width="5" height="5" rx="0" style="fill:#ff4d4d;stroke:#990000;stroke-width:0.6" />

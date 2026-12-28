@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="globe30-linearGradient112945">
    <stop style="stop-color:#c1fabb;stop-opacity:1" offset="0" id="globe30-stop112941" />
@@ -111,6 +112,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="compass-shadow" clip-path="url(#compass-shadow-clip)">
+  <defs>
+   <clipPath id="compass-shadow-clip"><path d="M -139.502 -60.078 C -161.035 -60.078 -179.43 -52.505 -194.707 -37.373 C -209.838 -22.242 -217.411 -3.918 -217.411 17.615 C -217.411 39.002 -209.838 57.326 -194.707 72.603 C -179.43 87.734 -161.035 95.307 -139.502 95.307 C -118.114 95.307 -99.79 87.734 -84.514 72.603 C -69.382 57.326 -61.809 39.002 -61.809 17.615 C -61.809 -3.918 -69.382 -22.242 -84.514 -37.373 C -99.79 -52.505 -118.114 -60.078 -139.502 -60.078 z " transform="translate(6.3000,6.2891) scale(0.27344,0.27344) translate(-23.0400,-23.0000) matrix(0.1865033,0,0,0.1865033,-2.343919,5.9630943e-8) matrix(1.5527891,0,0,1.5527891,350.16286,93.28853) matrix(1.0222222,0,0,1.0222222,4.8313802,1.3350676)"/></clipPath>
+   <filter id="compass-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 20.067 -0.037 C 15.909 -0.037 12.535 3.341 12.535 7.499 C 12.535 11.657 15.909 15.035 20.067 15.035 C 24.225 15.035 27.603 11.657 27.603 7.499 C 27.603 3.341 24.225 -0.037 20.067 -0.037 z " transform="translate(-0.5,0.4) translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067) translate(-12.567709)" style="opacity:0.5;filter:url(#compass-shadow-blur)"/>
  </g>
  <g id="compass">
   <g transform="translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">

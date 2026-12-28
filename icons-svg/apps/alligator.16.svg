@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="feed6-f" x1="0" y1="0" x2="0.6" y2="1">
    <stop offset="0" style="stop-color:#ffb366;stop-opacity:1" />
@@ -21,6 +22,13 @@
     <path d="M3 6.5 A5.5 5.5 0 0 1 8.5 12 M3 3.5 A8.5 8.5 0 0 1 11.5 12" style="fill:none;stroke:#ffffff;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
    </g>
   </g>
+ </g>
+ <g id="alligator-shadow" clip-path="url(#alligator-shadow-clip)">
+  <defs>
+   <clipPath id="alligator-shadow-clip"><path d="M 2.5 1.222e-05 C 1.124 1.222e-05 1.222e-05 1.124 1.222e-05 2.5 L 1.222e-05 12.5 C 1.222e-05 13.876 1.124 15 2.5 15 L 12.5 15 C 13.876 15 15 13.876 15 12.5 L 15 2.5 C 15 1.124 13.876 1.222e-05 12.5 1.222e-05 L 2.5 1.222e-05 z " transform="translate(5.5000,5.5000) scale(0.73268,0.73268) translate(-7.5067,-7.5067)"/></clipPath>
+   <filter id="alligator-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 35.404 16.477 C 35.001 16.459 34.596 16.475 34.194 16.519 C 31.203 16.848 28.361 19.143 27.965 22.814 C 24.327 25.204 19.655 25.852 13.806 26.827 A 1.19 1.19 0 0 0 13.71 26.845 C 11.64 27.362 10.374 29.093 10.338 30.852 C 10.302 32.611 11.622 34.386 13.794 34.769 A 1.19 1.19 0 0 0 13.884 34.781 L 17.567 35.153 L 17.268 36.65 L 16.244 36.818 C 14.306 37.076 12.945 38.564 12.985 40.178 C 13.026 41.791 14.325 43.257 16.309 43.753 A 1.19 1.19 0 0 0 16.435 43.777 L 33.841 46.179 A 1.19 1.19 0 0 0 34.003 46.191 L 44.999 46.191 A 1.19 1.19 0 0 0 46.191 44.999 L 46.191 29.001 C 46.191 25.638 44.074 22.84 41.352 21.221 C 40.935 19.623 40.051 18.314 38.836 17.537 C 37.803 16.878 36.613 16.532 35.404 16.477 z " transform="translate(-0.5,0.4) scale(0.32609)" style="opacity:0.5;filter:url(#alligator-shadow-blur)"/>
  </g>
  <g id="alligator">
   <g transform="scale(0.32609)">

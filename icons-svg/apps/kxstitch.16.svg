@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
    <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
@@ -32,6 +33,13 @@
    <rect x="27.0" y="27.6" width="6.6" height="6.6" rx="0" style="fill:#e62e2e;stroke:none;stroke-width:0" />
    <rect x="19.6" y="35.0" width="6.6" height="6.6" rx="0" style="fill:#e62e2e;stroke:none;stroke-width:0" />
   </g>
+ </g>
+ <g id="needle-shadow" clip-path="url(#needle-shadow-clip)">
+  <defs>
+   <clipPath id="needle-shadow-clip"><path d="M 2.501 -0.427 C 0.905 -0.427 -0.427 0.905 -0.427 2.501 L -0.427 43.498 C -0.427 45.094 0.905 46.426 2.501 46.426 L 43.498 46.426 C 45.094 46.426 46.426 45.094 46.426 43.498 L 46.426 2.501 C 46.426 0.905 45.094 -0.427 43.498 -0.427 L 2.501 -0.427 z " transform="translate(0.15,0.15) scale(0.31957)"/></clipPath>
+   <filter id="needle-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 40.944 18.954 A 1.045 1.045 0 0 0 40.229 19.296 L 20.225 41.298 A 1.045 1.045 0 0 0 20.054 41.561 L 18.654 44.556 A 1.045 1.045 0 0 0 19.895 46.004 L 23.293 45.002 A 1.045 1.045 0 0 0 23.739 44.739 L 45.735 22.737 A 1.045 1.045 0 0 0 45.466 21.062 L 41.469 19.064 A 1.045 1.045 0 0 0 40.944 18.954 z " transform="translate(0.5,0.4) translate(0.15,0.15) scale(0.31957)" style="opacity:0.5;filter:url(#needle-shadow-blur)"/>
  </g>
  <g id="needle">
   <g transform="translate(0.15,0.15) scale(0.31957)">

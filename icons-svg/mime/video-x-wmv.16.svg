@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page56-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page56-stop33214" />
@@ -93,6 +94,13 @@
    </g>
   </g>
  </g>
+ <g id="film-shadow" clip-path="url(#film-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="film-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 1 5 L 1 13 L 12 13 L 12 5 L 1 5 z " transform="translate(-0.5,0.5) " style="fill:#000000"/>
+ </g>
  <g id="film">
   <rect x="1.5" y="5.5" width="10" height="7" rx="0" style="fill:url(#f);stroke:#004d66;stroke-width:1" />
   <rect x="2.0" y="7" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
@@ -102,6 +110,13 @@
   <rect x="10.0" y="9" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
   <rect x="10.0" y="11" width="1" height="1" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
   <path d="M5.0 6.6 V11.4 L8.8 9 z" style="fill:#ffffff;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="player-disc-shadow" clip-path="url(#player-disc-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="player-disc-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 20.524 L -27.412 20.524 L -27.412 12.506 L -27.431 12.506 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 133.594 -2.035 C 65.705 -2.035 10.576 53.094 10.576 120.983 C 10.576 188.871 65.705 244 133.594 244 C 201.482 244 256.611 188.871 256.611 120.983 C 256.611 53.094 201.482 -2.035 133.594 -2.035 z " transform="translate(-0.5,0.5) translate(11.0000,11.0195) scale(0.73171,0.73171) translate(-5.5200,-8.1867) translate(-12.567709) matrix(0.04517561,0,0,0.04517561,12.033855,2.681239)" style="fill:#000000"/>
  </g>
  <g id="player-disc">
   <g transform="translate(11.0000,11.0195) scale(0.73171,0.73171) translate(-5.5200,-8.1867)">

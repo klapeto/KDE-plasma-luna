@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page48-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page48-stop33214" />
@@ -65,8 +66,22 @@
    </g>
   </g>
  </g>
+ <g id="shaded-ball-shadow" clip-path="url(#shaded-ball-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="shaded-ball-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 5.5 3.1 C 3.351 3.1 1.6 4.851 1.6 7 C 1.6 9.149 3.351 10.9 5.5 10.9 C 7.649 10.9 9.4 9.149 9.4 7 C 9.4 4.851 7.649 3.1 5.5 3.1 z " transform="translate(0.5,0.5) " style="fill:#000000"/>
+ </g>
  <g id="shaded-ball">
   <circle cx="5.5" cy="7" r="3.5" style="fill:url(#u);stroke:#00401a;stroke-width:0.8" />
+ </g>
+ <g id="godot-shadow" clip-path="url(#godot-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="godot-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 42.881 1.332 A 1.679 1.679 0 0 0 42.641 1.354 L 28.651 4.349 A 1.679 1.679 0 0 0 27.339 6.294 L 29.132 16.066 L 25.044 18.098 L 14.814 12.524 A 1.679 1.679 0 0 0 12.759 12.874 L 1.764 24.875 A 1.679 1.679 0 0 0 1.633 26.973 L 8.321 36.526 L 8.321 63.041 A 4 4 0 0 0 7.032 65.511 A 4 4 0 0 0 8.321 68.965 L 8.321 73.993 C 8.321 82.692 13.935 88.865 21.787 92.53 C 29.638 96.194 39.839 97.688 50.007 97.688 C 60.175 97.688 70.354 96.194 78.206 92.53 C 86.057 88.865 91.671 82.692 91.671 73.993 L 91.671 68.965 A 4 4 0 0 0 92.961 65.511 A 4 4 0 0 0 91.671 63.041 L 91.671 36.526 L 98.382 26.973 A 1.679 1.679 0 0 0 98.229 24.875 L 87.234 12.874 A 1.679 1.679 0 0 0 85.201 12.524 L 74.971 18.098 L 70.883 16.066 L 72.654 6.294 A 1.679 1.679 0 0 0 71.342 4.349 L 57.352 1.354 A 1.679 1.679 0 0 0 55.385 2.513 L 52.74 11.322 L 47.253 11.322 L 44.608 2.513 A 1.679 1.679 0 0 0 42.881 1.332 z " transform="translate(-0.5,0.5) translate(10.6556,10.7000) scale(0.83333,0.83333) translate(-9.8000,-9.8533) translate(9.8000,9.8536) scale(0.10722) translate(-50.0000,-49.5000)" style="fill:#000000"/>
  </g>
  <g id="godot">
   <g transform="translate(10.6556,10.7000) scale(0.83333,0.83333) translate(-9.8000,-9.8533)">

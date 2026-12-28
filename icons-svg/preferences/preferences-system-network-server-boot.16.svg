@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
 <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="p1-gradient3-2-4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,0.00550385,0.02404313,0,36.603919,5.9383667)">
       <stop id="p1-stop68-6-9" stop-color="#9999cc" offset="0.0" />
@@ -39,7 +40,14 @@
     </g>
   </g>
 </g>
-<g id="power" transform="matrix(0.40960,0,0,0.40960,5.2848,5.2848)">
+<g id="power-shadow" clip-path="url(#power-shadow-clip)">
+  <defs>
+   <clipPath id="power-shadow-clip"><path d="M 31.174 4.804e-08 L 15.168 2.936 L 15.241 24.552 L 15.241 25.711 L 15.168 33.244 L 42.328 46.999 L 57.971 39.036 L 57.971 4.634 L 35.881 0.794 L 34.795 0.648 L 31.174 4.804e-08 z M 31.101 1.377 L 56.448 6.076 L 55.719 6.302 L 42.35 10.491 L 16.64 3.92 L 18.57 3.621 L 31.101 1.377 z " transform="matrix(0.27391,0,0,0.27391,-0.8389,0.0000) translate(-12.567709) matrix(0.97872341,0,0,0.97872341,0.77803615,-4.7019448e-8)"/></clipPath>
+   <filter id="power-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 11.998 0.301 C 5.545 0.301 0.301 5.545 0.301 11.998 C 0.301 18.452 5.545 23.7 11.998 23.7 C 18.452 23.7 23.7 18.452 23.7 11.998 C 23.7 5.545 18.452 0.301 11.998 0.301 z " transform="translate(-0.5,0.4) matrix(0.40960,0,0,0.40960,5.2848,5.2848)" style="opacity:0.5;filter:url(#power-shadow-blur)"/>
+ </g>
+ <g id="power" transform="matrix(0.40960,0,0,0.40960,5.2848,5.2848)">
 <circle cx="12" cy="12" r="11" fill="url(#p2-a)" stroke="#006600" stroke-width="1.4" /><path d="M3.2,9.5 A9.2,9.2 0 0 1 20.8,9.5 Q12,13.5 3.2,9.5Z" fill="#ffffff" fill-opacity=".28" /><path d="M8,7.6 A6,6 0 1 0 16,7.6" fill="none" stroke="#ffffff" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:2.3193" /><path d="M12,4.6 V11.6" stroke="#ffffff" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:2.3193" />
 </g>
 </svg>

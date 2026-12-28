@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page127-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page127-stop33214" />
@@ -53,6 +54,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="ring-shadow" clip-path="url(#ring-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="ring-shadow-clip"><path d="M -39.432 7.5 L -39.432 21.999 A 0.5 0.5 0 0 0 -38.931 22.5 L -27.932 22.5 A 0.5 0.5 0 0 0 -27.866 22.496 A 0.5 0.5 0 0 0 -27.431 21.999 L -27.431 11 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 7.999 A 0.5 0.5 0 0 0 -30.432 7.5 L -39.432 7.5 z " transform="translate(7.5000,7.5000) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 7 4.5 C 5.693 4.5 4.501 4.855 3.607 5.465 C 2.713 6.074 2.1 6.973 2.1 8 C 2.1 9.027 2.713 9.926 3.607 10.535 C 4.501 11.145 5.693 11.5 7 11.5 C 8.307 11.5 9.499 11.145 10.393 10.535 C 11.287 9.926 11.9 9.027 11.9 8 C 11.9 6.973 11.287 6.074 10.393 5.465 C 9.499 4.855 8.307 4.5 7 4.5 z M 7 5.5 C 8.123 5.5 9.132 5.815 9.83 6.291 C 10.529 6.767 10.9 7.37 10.9 8 C 10.9 8.63 10.529 9.233 9.83 9.709 C 9.132 10.185 8.123 10.5 7 10.5 C 5.877 10.5 4.868 10.185 4.17 9.709 C 3.471 9.233 3.1 8.63 3.1 8 C 3.1 7.37 3.471 6.767 4.17 6.291 C 4.868 5.815 5.877 5.5 7 5.5 z " transform="translate(0.5,0.5) " style="fill:#000000"/>
  </g>
  <g id="ring">
   <ellipse cx="7" cy="8" rx="4.4" ry="3" style="fill:none;stroke:#8c8c8c;stroke-width:1" />

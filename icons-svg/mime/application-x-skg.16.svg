@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page4-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page4-stop33214" />
@@ -58,6 +59,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="wallet-shadow" clip-path="url(#wallet-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="wallet-shadow-clip"><path d="M -39.432 7.5 L -39.432 21.999 A 0.5 0.5 0 0 0 -38.931 22.5 L -27.932 22.5 A 0.5 0.5 0 0 0 -27.866 22.496 A 0.5 0.5 0 0 0 -27.431 21.999 L -27.431 11 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 7.999 A 0.5 0.5 0 0 0 -30.432 7.5 L -39.432 7.5 z " transform="translate(7.5000,7.5000) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   
+  </defs>
+  <path d="M 2.1 0.099 L 2.1 2.949 L 1.849 2.949 C 0.832 2.949 -0.001 3.785 -0.001 4.802 L -0.001 13.098 C -0.001 14.115 0.832 14.951 1.849 14.951 L 12.45 14.951 C 13.467 14.951 14.299 14.115 14.299 13.098 L 14.299 11.097 C 14.661 10.842 14.901 10.423 14.901 9.951 L 14.901 7.949 C 14.901 7.478 14.661 7.057 14.299 6.803 L 14.299 4.802 C 14.299 3.785 13.467 2.949 12.45 2.949 L 11.902 2.949 L 11.902 0.099 L 2.1 0.099 z " transform="translate(0.5,0.5) translate(7.5000,9.0000) scale(0.59140,0.59140) translate(-7.4533,-7.5200)" style="fill:#000000"/>
  </g>
  <g id="wallet">
   <g transform="translate(7.5000,9.0000) scale(0.59140,0.59140) translate(-7.4533,-7.5200)">
