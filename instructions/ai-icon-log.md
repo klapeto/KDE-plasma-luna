@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — annotation-warning, destructor, function-home, property-array, variables, xml-node-class, checkbox-important, document-compass, document-placeholder, document-wand, project-software, syringe-cancel — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D47", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `project-software`: a setup project. `document-placeholder`: a page with a place for content. `document-wand`: generate code. `document-compass`: go to the source.
+  - `xml-node-class`: a user control, a tag with a class behind it. `annotation-warning`: a required attribute. `variables`: all parameters. `destructor`: the cube of `constructor` with a cross. `property-array`: an indexer. `function-home`: a local function.
+  - `syringe-cancel`: language injection off. `checkbox-important`: an option that is overridden.
+- **Based on:** `actions/code/project`, `xml-node`, `code-class`, `annotation` (only a 16 px drawing exists, enlarged for the master), `code-variable`, `constructor`, `property`, `array`, `code-function`, `actions/edit/delete`, `actions/gnumeric/gnumeric-object-checkbox`, `actions/symbols/warning`, `cancel`, `emblems/important`, `mime/document`, `objects/software`, `wand`, `compass`, `syringe`, `places/home`.
+- **SVG:** `icons-svg/actions/code/`, `actions/layout/`, `mime/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 8 in `actions/`, 4 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 24 SVGs, 0 errors. `check-icon.py --png`: 120 PNGs, 0 errors. All 12 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** `annotation-warning` shows the @ sign of `annotation`, which is the subject.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — project-gear, project-off, project-off-hourglass, project-scope, projects-off, dotnet-clock, monitor-cellphone, cs-project-file-clock, document-scope, fs-project-file, fs-project-file-clock, library-lock, library-warning, vb-project-file, vb-project-file-clock, database-variable, folder-tools, folder-variable, folder-wand — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

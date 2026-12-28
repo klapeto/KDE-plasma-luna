@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <clipPath id="shadow42-clip"><path d="M 140.777 87.889 A 5 5 0 0 0 138.903 88.306 A 5 5 0 0 0 135.898 92.888 L 135.898 163.307 A 5 5 0 0 0 137.445 166.937 L 208.995 235.185 A 5 5 0 0 0 209.025 235.214 A 5 5 0 0 0 209.53 235.601 A 5 5 0 0 0 209.56 235.631 A 5 5 0 0 0 210.096 235.958 A 5 5 0 0 0 210.453 236.137 A 5 5 0 0 0 210.72 236.256 A 5 5 0 0 0 210.75 236.256 A 5 5 0 0 0 211.375 236.434 A 5 5 0 0 0 211.405 236.434 A 5 5 0 0 0 212.059 236.523 A 5 5 0 0 0 212.773 236.553 A 5 5 0 0 0 212.862 236.523 A 5 5 0 0 0 214.112 236.256 A 5 5 0 0 0 214.439 236.107 A 5 5 0 0 0 214.707 235.988 A 5 5 0 0 0 214.737 235.988 A 5 5 0 0 0 214.945 235.869 A 5 5 0 0 0 215.838 235.214 L 269.21 185.709 A 5 5 0 0 0 270.817 182.02 L 270.817 110.5 A 5 5 0 0 0 267.812 105.918 A 5 5 0 0 0 262.427 106.811 L 212.446 152.656 L 144.317 89.228 A 5 5 0 0 0 140.777 87.889 z " transform="scale(3) scale(0.33333333) translate(13.3193,20.0000) scale(0.19695,0.19695) translate(-174.2933,-142.5067) translate(-29.143,7.21465)"/></clipPath>
+  <filter id="shadow42-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+ </defs>
+ <g id="cube">
+  <g transform="translate(13.3193,20.0000) scale(0.19695,0.19695) translate(-174.2933,-142.5067)">
+   <g transform="translate(-29.143,7.21465)" stroke-linejoin="round" stroke-width="10" id="cube41-g23">
+    <path d="m 140.91,92.892 53.924,-53.924 70.982,71.532 -53.374,48.972 z" fill="#ccccff" stroke="#9999cc" stroke-linecap="round" id="cube41-path17" />
+    <path d="M 212.44,159.47 140.908,92.89 v 70.431 l 71.532,68.23 z" fill="#9999ff" stroke="#9999cc" stroke-linecap="round" id="cube41-path19" />
+    <path d="m 212.44,159.47 53.374,-48.972 v 71.532 l -53.374,49.522 z" fill="#6666cc" stroke="#333399" id="cube41-path21" />
+   </g>
+   <clipPath id="cube41-shadow-clip1">
+    <use xlink:href="#cube41-path17" transform="matrix(1 0 0 1 -29.143 7.21465)" />
+    <use xlink:href="#cube41-path19" transform="matrix(1 0 0 1 -29.143 7.21465)" />
+    <use xlink:href="#cube41-path21" transform="matrix(1 0 0 1 -29.143 7.21465)" />
+   </clipPath>
+   <g clip-path="url(#cube41-shadow-clip1)" />
+  </g>
+ </g>
+ <g id="cross-shadow" clip-path="url(#shadow42-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow42-blur);opacity:0.5">
+   <g transform="translate(34.5000,34.4161) scale(0.09837,0.09837) translate(-122.8800,-125.0133)">
+    <g id="shadow42-cross39-layer1" transform="translate(-91.93755,-88.636871)">
+     <g transform="matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478)" id="shadow42-cross39-g903">
+      <g transform="matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)" id="shadow42-cross39-g887">
+       <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 116.89755,98.905633 c 1.15707,0.97636 0.20884,1.235957 -0.36722,0.838765 -2.73123,-1.883167 -8.31026,-7.667944 -8.89799,-8.329206 -1.11491,-1.254407 0.49862,-2.006363 1.10785,-1.204199 1.71819,2.262336 4.57011,5.66767 8.15736,8.69464 z" id="shadow42-cross39-path883" />
+       <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 109.13547,100.01395 c 1.21708,-3.042704 5.42396,-6.349996 7.33047,-7.783505 0.65518,-0.492626 -0.0685,-1.055612 -0.62653,-0.607046 -2.86749,2.305139 -5.97055,4.467639 -8.09533,7.33124 -0.91818,1.237451 1.25909,1.390041 1.39139,1.059311 z" id="shadow42-cross39-path885" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="cross">
+  <g transform="translate(34.5000,34.4161) scale(0.09837,0.09837) translate(-122.8800,-125.0133)">
+   <g id="cross39-layer1" transform="translate(-91.93755,-88.636871)">
+    <g transform="matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478)" id="cross39-g903">
+     <g transform="matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)" id="cross39-g887">
+      <path style="fill:#d82000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 116.89755,98.905633 c 1.15707,0.97636 0.20884,1.235957 -0.36722,0.838765 -2.73123,-1.883167 -8.31026,-7.667944 -8.89799,-8.329206 -1.11491,-1.254407 0.49862,-2.006363 1.10785,-1.204199 1.71819,2.262336 4.57011,5.66767 8.15736,8.69464 z" id="cross39-path883" />
+      <path style="fill:#d82000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 109.13547,100.01395 c 1.21708,-3.042704 5.42396,-6.349996 7.33047,-7.783505 0.65518,-0.492626 -0.0685,-1.055612 -0.62653,-0.607046 -2.86749,2.305139 -5.97055,4.467639 -8.09533,7.33124 -0.91818,1.237451 1.25909,1.390041 1.39139,1.059311 z" id="cross39-path885" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
