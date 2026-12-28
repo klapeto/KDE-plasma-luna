@@ -38,6 +38,15 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — refresh-arrows-warning, refresh-arrows-error: no shadow on the arrows — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "the refresh arrows need the same shadow treatment as with localization letters", about the same icons in intellij-luna-theme.
+- **SVG:** in both sizes the green arrows are marked `class="no-shadow"` (section 7.3), and the internal shadow of the sign on them is gone. Nothing else changed.
+- **PNGs:** the same 2 in `actions/` again (10 sizes each) · shadow navy, only under the signs · Krita found as a local AppImage.
+- **Verification:** `check-icon.py --ai`: 4 SVGs, 0 errors. `check-icon.py --png`: 20 PNGs, 0 errors. Looked at as PNG at 128, 48, 32 and 16 px.
+- **Open issues:** the maintainer's own icons with these arrows alone, such as `actions/modified`, were not changed.
+
 ### 2026-12-28 — filter-error, refresh-arrows-error, errors, database-lock — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
