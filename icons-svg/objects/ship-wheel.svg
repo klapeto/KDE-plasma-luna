@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="wheel1-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffcc99;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#cc8033;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#804000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="wheel">
+  <g transform="translate(23.0000,23.0000) scale(0.46465,0.46465) translate(-50.0000,-50.0000)">
+   <path d="M82.00 46.00 L98.00 44.50 L98.00 55.50 L82.00 54.00 z M75.46 69.80 L87.83 80.05 L80.05 87.83 L69.80 75.46 z M54.00 82.00 L55.50 98.00 L44.50 98.00 L46.00 82.00 z M30.20 75.46 L19.95 87.83 L12.17 80.05 L24.54 69.80 z M18.00 54.00 L2.00 55.50 L2.00 44.50 L18.00 46.00 z M24.54 30.20 L12.17 19.95 L19.95 12.17 L30.20 24.54 z M46.00 18.00 L44.50 2.00 L55.50 2.00 L54.00 18.00 z M69.80 24.54 L80.05 12.17 L87.83 19.95 L75.46 30.20 z" style="fill:url(#wheel1-a);stroke:#4d2600;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M50.00 47.40 L74.00 47.40 L74.00 52.60 L50.00 52.60 z M51.84 48.16 L68.81 65.13 L65.13 68.81 L48.16 51.84 z M52.60 50.00 L52.60 74.00 L47.40 74.00 L47.40 50.00 z M51.84 51.84 L34.87 68.81 L31.19 65.13 L48.16 48.16 z M50.00 52.60 L26.00 52.60 L26.00 47.40 L50.00 47.40 z M48.16 51.84 L31.19 34.87 L34.87 31.19 L51.84 48.16 z M47.40 50.00 L47.40 26.00 L52.60 26.00 L52.60 50.00 z M48.16 48.16 L65.13 31.19 L68.81 34.87 L51.84 51.84 z" style="fill:url(#wheel1-a);stroke:#4d2600;stroke-width:2.0999999999999996;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M16 50 a34 34 0 1 0 68 0 a34 34 0 1 0 -68 0 z M28 50 a22 22 0 1 0 44 0 a22 22 0 1 0 -44 0 z" style="fill:url(#wheel1-a);fill-rule:evenodd;stroke:#4d2600;stroke-width:3" />
+   <path d="M41 50 a9 9 0 1 0 18 0 a9 9 0 1 0 -18 0 z" style="fill:#ffcc00;stroke:#4d2600;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

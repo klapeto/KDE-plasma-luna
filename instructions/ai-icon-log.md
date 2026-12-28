@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — ship-wheel, archive-wheel, document-wheel, folder-wheel, table-wheel, table-lock, link-lock, shield-link, plugin-pair, document-plugin, server-disc, server-go, virtual-machines-stopped, database-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D62", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** container and cluster tools. `ship-wheel`: steering a cluster (Helm); on a file cabinet, page, folder and table for its files. `table-lock`, `link-lock`: fixed versions. `shield-link`: rights bound to an account. `plugin-pair`, `document-plugin`: own resources and their definition. `server-disc`: a store of images. `server-go`: passing a port on. `virtual-machines-stopped`, `database-off`: stopped and inactive.
+- **Based on:** the wheel is new (wood brown, brass hub). `mime/archive`, `mime/document`, `places/my-music` (folder), `actions/table/table`, `actions/security/lock`, `actions/network/remove-link` (chain), `status/security/shield`, `objects/plugin`, `devices/server`, `devices/media-optical-dvd`, `apps/virtual-machine-manager`, `actions/system/system-shutdown`, `objects/database`.
+- **SVG:** `icons-svg/actions/network/`, `actions/table/`, `devices/`, `mime/`, `objects/`, `places/`, `status/security/`, `status/virtual-machine/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 6 in `actions/`, 2 in `devices/`, 3 in `mimetypes/`, 1 in `places/`, 2 in `status/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 28 SVGs, 0 errors. `check-icon.py --png`: 140 PNGs, 0 errors. All 14 were looked at on one sheet as SVG and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** `plugin-pair` was first rendered as `plugins`, which replaced the maintainer's `actions/plugins` PNGs (10 sizes). They were restored from git unchanged and the design renamed.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — run-cross, run-question, run-cancel, unit-test-run, unit-test-hourglass, unit-test-link — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
