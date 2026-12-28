@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="bean21-bean1-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffcc99;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#cc6600;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#663300;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="bean">
+  <g transform="translate(29.4130,28.5000) scale(0.76087,0.76087) translate(-23.0000,-23.0000)">
+   <g id="bean21-bean">
+    <g transform="translate(23.0000,23.0000) scale(0.53906,0.53906) translate(-50.0000,-50.0000)">
+     <g transform="rotate(40 50 50)">
+      <ellipse cx="50" cy="50" rx="32" ry="45" style="fill:url(#bean21-bean1-a);stroke:#663300;stroke-width:5" />
+      <path d="M50 7 C34 28 66 42 50 58 C40 70 46 82 50 93" style="fill:none;stroke:#663300;stroke-width:7;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="letter" class="no-shadow">
+  <g transform="translate(11.9585,11.5000) scale(0.95515,0.95515) translate(-12.5200,-12.0400)">
+   <g id="letter19-letter" class="no-shadow">
+    <g transform="translate(12.5000,12.0447) scale(0.19402,0.19402) translate(-64.4267,-62.0800)">
+     <path id="letter19-letter27-path16285" style="font-weight:bold;font-size:174.253px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Bold';text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#379dff;fill-opacity:1;stroke:#0072f9;stroke-width:4.939;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 64.464572,2.4695001 22.762133,95.504552 c -3.955316,8.885118 -7.279409,14.761828 -9.973609,17.627998 -2.694201,2.80884 -6.1344144,4.52895 -10.3190239,5.1595 v 3.1798 H 41.248741 v -3.1798 c -6.076282,-0.45857 -9.888463,-1.14741 -11.436196,-2.06458 -2.636877,-1.54774 -3.955494,-3.95471 -3.955494,-7.22214 0,-2.46491 0.802979,-5.59022 2.408036,-9.373567 l 4.900944,-11.349351 h 41.187277 l 6.189836,14.531108 c 1.605054,3.78334 2.465109,5.93249 2.579755,6.4484 0.343941,1.08915 0.517135,2.14995 0.517135,3.18176 0,1.71971 -0.631758,3.03833 -1.892873,3.95551 -1.834349,1.2611 -5.014772,1.89286 -9.543321,1.89286 h -2.321188 v 3.1798 h 56.405268 v -3.1798 c -3.55405,-0.28661 -6.30543,-1.31986 -8.25443,-3.09689 -2.57956,-2.35025 -5.87609,-8.05377 -9.88874,-17.110858 L 66.098878,2.4695001 Z M 54.060674,41.763902 71.43011,81.918882 H 36.176076 Z" />
+     <g transform="matrix(0.50130796,0,0,0.50130796,64.877807,55.042396)" id="letter19-letter27-g885" style="fill:none;stroke:#f7f7f7" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
