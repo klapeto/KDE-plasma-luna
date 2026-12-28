@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — project-gear, project-off, project-off-hourglass, project-scope, projects-off, dotnet-clock, monitor-cellphone, cs-project-file-clock, document-scope, fs-project-file, fs-project-file-clock, library-lock, library-warning, vb-project-file, vb-project-file-clock, database-variable, folder-tools, folder-variable, folder-wand — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D46", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `fs-project-file`, `vb-project-file`: projects in F# and Visual Basic, like the maintainer's `cs-project-file`. `…-project-file-clock`, `dotnet-clock`: a project for an older .NET.
+  - `project-gear`, `project-scope`: the properties and the build target of a project. `project-off`, `projects-off`: not loaded. `project-off-hourglass`: loading.
+  - `library-warning`, `library-lock`, `document-scope`: a framework with a problem or locked, a file with build targets. `database-variable`, `folder-variable`: variables of a database project. `folder-tools`: SDKs. `folder-wand`: source generators. `monitor-cellphone`: an app for desktop and phone.
+- **Based on:** `mime/cs-project-file`, `actions/code/project`, `projects`, `code-variable`, `apps/dotnet`, `mime/library`, `document`, `fs-source-file`, `vb-source-file`, `objects/clock`, `hourglass`, `scope`, `database`, `tools`, `wand`, `devices/monitor`, `cellphone`, `actions/tools/configure`, `actions/symbols/warning`, `actions/security/lock`.
+- **SVG:** `icons-svg/actions/code/`, `apps/`, `devices/`, `mime/`, `objects/`, `places/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 7 in `actions/`, 1 in `devices/`, 8 in `mimetypes/`, 3 in `places/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 38 SVGs, 0 errors. `check-icon.py --png`: 190 PNGs, 0 errors. All 19 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** the F# and Visual Basic projects show letters, which are the subject, as in `cs-project-file`.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — fs-source-file, fs-script-file, fs-signature-file — modified
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

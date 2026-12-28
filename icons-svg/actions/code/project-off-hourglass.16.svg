@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="project49-linearGradient1069">
+   <stop stop-color="#2d2d3b" offset="0" id="project49-stop1065" style="stop-color:#2c2c3a;stop-opacity:1" />
+   <stop stop-color="#cdcddb" offset="1" id="project49-stop1067" />
+  </linearGradient>
+  <linearGradient id="project49-linearGradient1643">
+   <stop stop-color="#dadae8" offset="0" id="project49-stop2" />
+   <stop stop-color="#dcdcea" offset="1" id="project49-stop4" />
+  </linearGradient>
+  <linearGradient id="project49-linearGradient1633">
+   <stop stop-color="#bebecc" offset="0" id="project49-stop7" />
+   <stop stop-color="#dbdbe9" offset="1" id="project49-stop9" />
+  </linearGradient>
+  <linearGradient id="project49-linearGradient861">
+   <stop stop-color="#cecedc" offset="0" id="project49-stop17" />
+   <stop stop-color="#ffffff" offset="1" id="project49-stop19" />
+  </linearGradient>
+  <linearGradient id="project49-linearGradient2219" x1="7.1350493" x2="-18.714693" y1="-3.594207" y2="-3.594207" gradientTransform="matrix(0.54159149,0,0,0.54159149,10.635718,3.946592)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#2c2c3a" offset="0" id="project49-stop36" />
+   <stop stop-color="#232331" offset="1" id="project49-stop38" />
+  </linearGradient>
+  <linearGradient id="project49-linearGradient2227" x1="-14.492869" x2="9.5104618" y1="-2.3897865" y2="-2.3897865" gradientTransform="matrix(0.54159149,0,0,0.54159149,9.3492148,3.794288)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#727280" offset="0" id="project49-stop41" />
+   <stop stop-color="#242432" offset="1" id="project49-stop43" />
+  </linearGradient>
+  <linearGradient id="project49-linearGradient2235" x1="7.578917" x2="-17.347172" y1="23.684523" y2="4.2975645" gradientTransform="matrix(0.54160123,0,0,0.54160123,9.8952491,1.6724339)" gradientUnits="userSpaceOnUse" xlink:href="#project49-linearGradient1069" />
+  <linearGradient id="project49-linearGradient2243" x1="7.6646309" x2="-14.491892" y1="17.954004" gradientTransform="matrix(0.54160123,0,0,0.54160123,9.3488265,3.7760896)" gradientUnits="userSpaceOnUse" xlink:href="#project49-linearGradient861" y2="1.3366114" />
+  <linearGradient id="project49-linearGradient1848-0-9-5" x1="8.6536722" x2="8.6536722" y1="1.1441739" y2="13.073792" gradientTransform="matrix(0.67059983,0,0,0.67059983,7.696849,3.7327172)" gradientUnits="userSpaceOnUse" xlink:href="#project49-linearGradient1633" />
+  <linearGradient id="project49-linearGradient1850-2-8-9" x1="0.13229001" x2="16.961781" y1="11.316" y2="11.315971" gradientTransform="matrix(0.67059983,0,0,0.67059983,1.1254325,5.9115117)" gradientUnits="userSpaceOnUse" xlink:href="#project49-linearGradient1643" />
+  <clipPath id="shadow50-clip"><path d="M 0.501 0.999 A 0.5 0.5 0 0 0 -2.413e-06 1.5 L -2.413e-06 3.5 L -2.413e-06 14.5 A 0.5 0.5 0 0 0 0.501 15.001 L 14.5 15.001 A 0.5 0.5 0 0 0 15.001 14.5 L 15.001 3.5 L 15.001 1.5 A 0.5 0.5 0 0 0 14.5 0.999 L 0.501 0.999 z " transform="translate(7.0000,6.5400) scale(0.93250,0.93250) translate(-7.5067,-8.0000)"/></clipPath>
+  <filter id="shadow50-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="hourglass46-wood" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc66;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cc6600;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#803300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="hourglass46-glass" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cce6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="project">
+  <g transform="translate(7.0000,6.5400) scale(0.93250,0.93250) translate(-7.5067,-8.0000)">
+   <path d="m 14.5,3.5 v 11 h -14 v -11 z" fill="url(#project49-linearGradient2243)" stroke="url(#project49-linearGradient2235)" stroke-linecap="round" stroke-linejoin="round" id="project49-path77" style="fill:url(#project49-linearGradient2243);stroke:url(#project49-linearGradient2235);stroke-width:1;stroke-dasharray:none" />
+   <path d="m 13.5,4 v 9" fill="none" stroke="url(#project49-linearGradient1848-0-9-5)" id="project49-path79" style="stroke:url(#project49-linearGradient1848-0-9-5);stroke-width:1;stroke-dasharray:none" />
+   <path d="M 13,13.5 H 1" fill="none" stroke="url(#project49-linearGradient1850-2-8-9)" id="project49-path81" style="stroke:url(#project49-linearGradient1850-2-8-9);stroke-width:1;stroke-dasharray:none" />
+   <path d="m 0.5,1.5 h 14 v 2 h -14 z" fill="url(#project49-linearGradient2227)" stroke="url(#project49-linearGradient2219)" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.357139" id="project49-path85" style="fill:url(#project49-linearGradient2227);stroke:url(#project49-linearGradient2219);stroke-width:1;stroke-dasharray:none" />
+  </g>
+ </g>
+ <g id="hourglass-shadow" clip-path="url(#shadow50-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow50-blur);opacity:0.5">
+   <g transform="translate(11.0000,10.3852) scale(0.61475,0.61475) translate(-7.4933,-7.5067)">
+    <g id="shadow50-hourglass46-hourglass">
+     <path d="M3.5 2.5 H11.5 V4 C11.5 6 8.5 6.5 8.5 7.5 C8.5 8.5 11.5 9 11.5 11 V12.5 H3.5 V11 C3.5 9 6.5 8.5 6.5 7.5 C6.5 6.5 3.5 6 3.5 4 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M5 4 H10 V5 H9 V6 H8 V10 H9 V11 H11 V12 H4 V11 H6 V10 H7 V6 H6 V5 H5 z" style="fill:#000000" />
+     <rect x="1.5" y="0.5" width="12" height="2" rx="0.6" style="fill:#000000;stroke:#000000;stroke-width:1" />
+     <rect x="1.5" y="12.5" width="12" height="2" rx="0.6" style="fill:#000000;stroke:#000000;stroke-width:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="hourglass">
+  <g transform="translate(11.0000,10.3852) scale(0.61475,0.61475) translate(-7.4933,-7.5067)">
+   <g id="hourglass46-hourglass">
+    <path d="M3.5 2.5 H11.5 V4 C11.5 6 8.5 6.5 8.5 7.5 C8.5 8.5 11.5 9 11.5 11 V12.5 H3.5 V11 C3.5 9 6.5 8.5 6.5 7.5 C6.5 6.5 3.5 6 3.5 4 z" style="fill:url(#hourglass46-glass);stroke:#336699;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M5 4 H10 V5 H9 V6 H8 V10 H9 V11 H11 V12 H4 V11 H6 V10 H7 V6 H6 V5 H5 z" style="fill:#ffcc00" />
+    <rect x="1.5" y="0.5" width="12" height="2" rx="0.6" style="fill:url(#hourglass46-wood);stroke:#662200;stroke-width:1" />
+    <rect x="1.5" y="12.5" width="12" height="2" rx="0.6" style="fill:url(#hourglass46-wood);stroke:#662200;stroke-width:1" />
+   </g>
+  </g>
+ </g>
+</svg>
