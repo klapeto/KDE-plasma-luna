@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="server26-gradient3-2-4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,0.00550385,0.02404313,0,36.603919,5.9383667)">
    <stop id="server26-stop68-6-9" stop-color="#9999cc" offset="0.0" />
@@ -64,6 +65,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="globe-shadow" clip-path="url(#globe-shadow-clip)">
+  <defs>
+   <clipPath id="globe-shadow-clip"><path d="M 30.954 0 L 26.416 0.892 L 15.621 2.875 L 15.694 24.025 L 15.694 25.163 L 15.621 32.53 L 42.201 46 L 57.515 38.2 L 57.515 4.539 L 35.892 0.779 L 34.834 0.639 L 31.287 0 L 31.121 0.033 L 30.954 0 z " transform="translate(6.1513,6.7500) scale(0.29348,0.29348) translate(-24.0000,-23.0000) translate(-12.567709)" /></clipPath>
+   <filter id="globe-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -139.516 -60.079 C -161.049 -60.079 -179.436 -52.51 -194.713 -37.379 C -209.844 -22.247 -217.413 -3.918 -217.413 17.615 C -217.413 39.003 -209.844 57.333 -194.713 72.61 C -179.436 87.741 -161.049 95.31 -139.516 95.31 C -118.129 95.31 -99.765 87.741 -84.488 72.61 C -69.357 57.333 -61.822 39.003 -61.822 17.615 C -61.822 -3.918 -69.357 -22.247 -84.488 -37.379 C -99.765 -52.51 -118.129 -60.079 -139.516 -60.079 z " transform="translate(-0.5,0.4) translate(10.5000,10.5078) scale(0.19531,0.19531) translate(-23.0400,-23.0000) matrix(0.1865033,0,0,0.1865033,-2.343919,5.9630943e-8) matrix(1.5527891,0,0,1.5527891,350.16286,93.28853) matrix(1.0222222,0,0,1.0222222,4.8313802,1.3350676)" style="opacity:0.5;filter:url(#globe-shadow-blur)" />
  </g>
  <g id="globe">
   <g transform="translate(10.5000,10.5078) scale(0.19531,0.19531) translate(-23.0400,-23.0000)">

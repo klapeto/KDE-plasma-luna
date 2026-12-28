@@ -70,6 +70,13 @@
    </g>
   </g>
  </g>
+ <g id="camera-shadow" clip-path="url(#camera-shadow-clip)">
+  <defs>
+   <clipPath id="camera-shadow-clip"><path d="M 19.527 5.022 L 19.527 8.315 L 19.527 16.221 L 32.484 16.221 L 32.484 6.777 L 32.484 5.022 L 19.527 5.022 z " transform="translate(6.5000,5.6200) scale(0.87996,0.87996) translate(-7.4933,-7.5067) translate(-12.567709) matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" /></clipPath>
+   <filter id="camera-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 43.695 0.001 L 5.656 6.548 C 1.889 7.215 -0.002 9.734 -0.002 14.1 L 0.405 43.952 C 0.539 46.585 1.364 48.249 2.897 48.949 L 12.356 54.403 C 14.506 55.643 16.953 55.352 19.094 54.644 L 57.197 42.045 C 58.989 41.453 60.276 39.81 60.299 36.998 L 60.554 6.548 C 60.569 4.47 58.836 3.079 56.956 2.696 L 43.695 0.001 z " transform="translate(-0.5,0.4) translate(10.3448,10.7500) scale(0.20671,0.20671) translate(-22.5200,-24.0000) translate(-12.567709) matrix(0.74318614,0,0,0.74318614,12.567709,3.4674401)" style="opacity:0.5;filter:url(#camera-shadow-blur)" />
+ </g>
  <g id="camera">
   <g transform="translate(10.3448,10.7500) scale(0.20671,0.20671) translate(-22.5200,-24.0000)">
    <g transform="translate(-12.567709)" id="camera25-layer1">

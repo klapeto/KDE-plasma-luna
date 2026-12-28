@@ -2,9 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <clipPath id="shadow26-clip">
-   <path d="M2 2 H36 V42 H2 z" />
-  </clipPath>
+  <clipPath id="shadow26-clip"><path d="M 194.831 36.496 A 2.47 2.47 0 0 1 196.595 37.24 L 267.574 108.771 A 2.47 2.47 0 0 1 267.795 108.991 A 2.47 2.47 0 0 1 267.795 109.019 A 2.47 2.47 0 0 1 267.96 109.267 A 2.47 2.47 0 0 1 267.96 109.295 A 2.47 2.47 0 0 1 268.208 109.873 A 2.47 2.47 0 0 1 268.264 110.177 A 2.47 2.47 0 0 1 268.291 110.507 L 268.291 182.038 A 2.47 2.47 0 0 1 267.492 183.83 L 214.126 233.364 A 2.47 2.47 0 0 1 212.941 233.971 A 2.47 2.47 0 0 1 212.913 233.971 A 2.47 2.47 0 0 1 210.956 233.53 A 2.47 2.47 0 0 1 210.736 233.337 L 210.708 233.309 L 139.205 165.114 A 2.47 2.47 0 0 1 138.433 163.322 L 138.433 92.949 A 2.47 2.47 0 0 1 138.433 92.893 A 2.47 2.47 0 0 1 138.46 92.618 A 2.47 2.47 0 0 1 138.46 92.563 A 2.47 2.47 0 0 1 138.515 92.287 A 2.47 2.47 0 0 0 138.515 92.259 A 2.47 2.47 0 0 1 138.626 91.956 A 2.47 2.47 0 0 1 138.763 91.681 A 2.47 2.47 0 0 1 139.177 91.157 L 193.094 37.212 A 2.47 2.47 0 0 1 194.831 36.496 z " transform="scale(3) scale(0.33333333) translate(13.8600,21.0000) scale(1.05000,1.05000) translate(-24.0000,-24.0000) translate(-12.567709) matrix(-0.20244395,0,0,0.20244395,77.737439,-3.3827167)"/></clipPath>
   <filter id="shadow26-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -21,7 +19,7 @@
   </g>
  </g>
  <g id="cancel-shadow" clip-path="url(#shadow26-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow26-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow26-blur);opacity:0.5">
    <g transform="translate(34.1705,34.0000) scale(0.53286,0.53286) translate(-22.2000,-22.5200)">
     <g id="shadow26-cancel24-layer1" transform="translate(-12.567709)">
      <g transform="matrix(1.0053781,0,0,1.0053781,102.38082,-1.0053781)" id="shadow26-cancel24-g940">

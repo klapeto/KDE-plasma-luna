@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="shield44-linearGradient3">
    <stop style="stop-color:#848ace;stop-opacity:1" offset="0" id="shield44-stop2" />
@@ -22,9 +23,7 @@
   <radialGradient xlink:href="#shield44-linearGradient43875" id="shield44-radialGradient43879" cx="-27.432291" cy="47.161766" fx="-27.432291" fy="47.161766" r="15" gradientTransform="matrix(0.58155276,2.0240512,-1.6752601,0.48133772,123.21943,43.494249)" gradientUnits="userSpaceOnUse" />
   <linearGradient xlink:href="#shield44-linearGradient3" id="shield44-linearGradient15454" x1="-65.111061" y1="46.475666" x2="-65.111061" y2="38.752747" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.0182075,0,0,1.0182075,99.118528,-35.474191)" />
   <linearGradient xlink:href="#shield44-linearGradient3" id="shield44-linearGradient48845" gradientUnits="userSpaceOnUse" x1="-65.111061" y1="46.475666" x2="-65.111061" y2="38.752747" gradientTransform="matrix(-1.0182075,0,0,1.0182075,-25.991092,-35.446217)" />
-  <clipPath id="shadow45-clip">
-   <path d="M0 0 H40 V40 H0 z" />
-  </clipPath>
+  <clipPath id="shadow45-clip"><path d="M 35.042 0.012 A 0.75 0.75 0 0 0 34.627 0.138 C 33.093 1.144 30.446 3.44 27.452 5.517 C 24.458 7.593 21.136 9.365 18.749 9.375 A 0.75 0.75 0 0 0 18.001 10.129 C 18.001 24.527 22.129 33.254 26.515 38.361 C 28.709 40.914 30.96 42.559 32.774 43.57 C 33.681 44.075 34.476 44.42 35.111 44.644 C 35.746 44.868 36.149 44.984 36.569 44.984 C 36.968 44.984 37.373 44.886 38.008 44.676 C 38.643 44.465 39.443 44.137 40.352 43.651 C 42.168 42.681 44.421 41.079 46.616 38.556 C 51.008 33.509 55.137 24.779 55.137 10.129 A 0.75 0.75 0 0 0 54.389 9.375 C 51.921 9.375 48.586 7.569 45.605 5.473 C 42.623 3.376 40.029 1.078 38.486 0.126 A 0.75 0.75 0 0 0 38.096 0.012 L 35.042 0.012 z " transform="scale(3) scale(0.33333333) translate(17.3073,21.0000) scale(0.93250,0.93250) translate(-24.0000,-22.5200) translate(-12.567709)"/></clipPath>
   <filter id="shadow45-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -50,7 +49,7 @@
   </g>
  </g>
  <g id="triangle-shadow" clip-path="url(#shadow45-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow45-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow45-blur);opacity:0.5">
    <g transform="translate(34.8763,33.0000) scale(0.26804,0.26804) translate(-52.0000,-50.0000)">
     <path d="M14 5 L90 50 L14 95 z" style="fill:#000000;stroke:#000000;stroke-width:7;stroke-linejoin:round;stroke-linecap:round" />
    </g>

@@ -24,9 +24,7 @@
   <linearGradient xlink:href="#folder37-linearGradient32327" id="folder37-linearGradient32329" x1="22.279356" y1="53.837315" x2="22.279356" y2="12.827158" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.7824515,0,0,3.7824515,-32.49608,0.87381454)" />
   <linearGradient xlink:href="#folder37-linearGradient70671" id="folder37-linearGradient70673" x1="41.303173" y1="212.16748" x2="130.65569" y2="69.473785" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.9214848,0,0,0.9214848,19.191319,17.229662)" />
   <linearGradient xlink:href="#folder37-linearGradient97537" id="folder37-linearGradient94957" x1="101.35731" y1="206.50294" x2="101.35731" y2="76.408615" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.9214848,0,0,0.9214848,18.592057,17.33999)" />
-  <clipPath id="shadow38-clip">
-   <path d="M0 0 H42 V38 H0 z" />
-  </clipPath>
+  <clipPath id="shadow38-clip"><path d="M 101.709 36.962 C 101.203 36.952 100.674 36.983 100.15 37.041 L 56.585 41.823 A 2.665 2.665 0 0 0 54.524 43.249 L 40.813 70.012 A 2.665 2.665 0 0 0 40.522 71.359 L 48.316 221.42 L 48.316 221.447 A 2.665 2.665 0 0 0 48.316 221.473 A 2.665 2.665 0 0 0 48.421 222.054 A 2.665 2.665 0 0 0 48.448 222.134 A 2.665 2.665 0 0 0 48.448 222.16 A 2.665 2.665 0 0 0 48.58 222.477 A 2.665 2.665 0 0 0 48.659 222.662 A 2.665 2.665 0 0 0 48.738 222.794 A 2.665 2.665 0 0 0 48.765 222.821 A 2.665 2.665 0 0 0 48.976 223.058 A 2.665 2.665 0 0 0 48.976 223.085 A 2.665 2.665 0 0 0 49.214 223.323 A 2.665 2.665 0 0 0 49.24 223.349 A 2.665 2.665 0 0 0 49.504 223.534 A 2.665 2.665 0 0 0 49.531 223.56 A 2.665 2.665 0 0 0 49.822 223.719 A 2.665 2.665 0 0 0 49.848 223.745 A 2.665 2.665 0 0 0 50.165 223.851 A 2.665 2.665 0 0 0 50.429 223.93 A 2.665 2.665 0 0 0 50.508 223.957 A 2.665 2.665 0 0 0 50.535 223.957 A 2.665 2.665 0 0 0 50.878 223.983 A 2.665 2.665 0 0 0 50.905 223.983 A 2.665 2.665 0 0 0 51.592 223.904 L 51.988 223.824 L 212.669 186.389 A 2.665 2.665 0 0 0 214.73 184.143 L 229.366 70.831 C 229.773 67.688 229.471 64.631 227.279 62.641 C 226.183 61.646 224.857 61.104 223.369 60.871 C 221.881 60.638 220.229 60.718 218.429 60.977 L 211.692 61.954 L 211.56 55.085 C 211.528 53.156 210.861 51.058 209.235 49.405 C 207.609 47.752 204.969 46.811 201.996 47.212 L 123.161 57.859 L 110.136 41.057 C 108.305 38.694 105.253 37.032 101.709 36.962 z " transform="scale(3) scale(0.33333333) translate(21.0000,20.7630) scale(1.18510,1.18510) translate(-22.6800,-24.4800) translate(-12.567709) matrix(0.18714452,0,0,0.18714452,9.9837741,0.08233828)"/></clipPath>
   <filter id="shadow38-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -53,7 +51,7 @@
   </g>
  </g>
  <g id="run-shadow" clip-path="url(#shadow38-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow38-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow38-blur);opacity:0.5">
    <g transform="translate(34.8763,33.0000) scale(0.26804,0.26804) translate(-52.0000,-50.0000)">
     <path d="M14 5 L90 50 L14 95 z" style="fill:#000000;stroke:#000000;stroke-width:7;stroke-linejoin:round;stroke-linecap:round" />
    </g>

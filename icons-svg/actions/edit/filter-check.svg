@@ -27,9 +27,7 @@
   <linearGradient gradientTransform="translate(34.344482,1.1290436)" y2="5.5558562" x2="25.149754" y1="6.350626" x1="24.270781" gradientUnits="userSpaceOnUse" id="filter26-linearGradient1173" xlink:href="#filter26-linearGradient1279" />
   <linearGradient gradientTransform="translate(34.344482,1.1290436)" y2="1.7193983" x2="31.940958" y1="1.7193983" x1="20.754347" gradientUnits="userSpaceOnUse" id="filter26-linearGradient1183" xlink:href="#filter26-linearGradient1199" />
   <linearGradient gradientTransform="translate(34.344482,1.1290436)" y2="9.3629217" x2="26.467699" y1="9.3629217" x1="25.075581" gradientUnits="userSpaceOnUse" id="filter26-linearGradient1193" xlink:href="#filter26-linearGradient1235" />
-  <clipPath id="shadow27-clip">
-   <path d="M0 0 H40 L25 18 V38 H15 V18 z" />
-  </clipPath>
+  <clipPath id="shadow27-clip"><path d="M 53.758 1.989 A 0.149 0.149 0 0 0 53.628 2.138 L 53.628 3.17 A 0.149 0.149 0 0 0 53.672 3.273 L 58.783 8.386 L 58.783 13.479 A 0.149 0.149 0 0 0 58.932 13.629 L 62.025 13.629 A 0.149 0.149 0 0 0 62.173 13.479 L 62.173 8.386 L 67.284 3.273 A 0.149 0.149 0 0 0 67.329 3.17 L 67.329 2.138 A 0.149 0.149 0 0 0 67.18 1.989 L 53.776 1.989 A 0.149 0.149 0 0 0 53.758 1.989 z " transform="scale(3) scale(0.33333333) translate(20.0000,17.0139) scale(0.86806,0.86806) translate(-23.0400,-24.0000) translate(-12.567709) matrix(3.3609911,0,0,3.3609911,-167.67477,-2.2451297)"/></clipPath>
   <filter id="shadow27-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -59,7 +57,7 @@
   </g>
  </g>
  <g id="check-shadow" clip-path="url(#shadow27-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow27-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow27-blur);opacity:0.5">
    <g transform="translate(34.0000,34.0000) scale(0.52083,0.52083) translate(-23.0400,-23.0400)">
     <g id="shadow27-check25-layer1" transform="translate(-12.567709)">
      <g id="shadow27-check25-g3" transform="matrix(1.0219279,0,0,1.0219279,-0.23750519,0.03807831)">

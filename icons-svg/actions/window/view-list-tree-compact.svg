@@ -7,9 +7,7 @@
    <stop id="tree44-stop851" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
   </linearGradient>
   <linearGradient gradientTransform="matrix(3.7798866,0,0,3.7798866,-84.443646,17.997292)" gradientUnits="userSpaceOnUse" y2="5.0270834" x2="28.442709" y1="7.4083333" x1="31.485418" id="tree44-linearGradient855" xlink:href="#tree44-linearGradient853" />
-  <clipPath id="shadow45-clip">
-   <path d="M0 0 H40 V36 H0 z" />
-  </clipPath>
+  <clipPath id="shadow45-clip"><path d="M 14.567 27.998 C 13.468 27.998 12.566 28.9 12.566 30 L 12.566 30.997 L 12.566 47 L 35.567 47 L 35.567 30.498 L 35.567 30 C 35.567 28.899 34.665 27.998 33.566 27.998 L 14.567 27.998 z " transform="scale(3) scale(0.33333333) translate(20.0000,16.5217) scale(1.73913,1.73913) translate(-11.5000,-12.5000) translate(-12.567709) translate(0.001947,-24.99829)"/></clipPath>
   <filter id="shadow45-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -39,7 +37,7 @@
   </g>
  </g>
  <g id="arrow-shadow" clip-path="url(#shadow45-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow45-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow45-blur);opacity:0.5">
    <g transform="translate(34.1818,33.0000) scale(0.26263,0.26263) translate(-50.0000,-49.5000)">
     <path d="M32 96 V52 H8 L50 3 L92 52 H68 V96 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
    </g>

@@ -38,6 +38,52 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — internal shadows of 258 generated icons — modified, re-rendered
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "some of icons we generated may need inner shadows"
+- **Concept:** unchanged. Only the internal shadows (section 5, rule 8) were corrected. Three faults, all in icons generated for intellij-luna-theme:
+  - **Wrong side:** objects that stick out on the right of the object below had their shadow on the lower right, where it lies outside that object and can't be seen. It is on the lower left now, as the rule says.
+  - **Missing at 16 px:** 221 `.16.svg` had none. It is left out where less than a trace of it would show.
+  - **Beside the object:** in 143 drawings the clip was larger than the object below, so that part of the shadow lay outside it, such as the black slivers of `file-ignored` and `file-locked`. The clip is the exact outline now.
+- **Also new in the 48 px master, 12:** `drop-frame`, `git-add`, `rebuild`, `refactor-code`, `restart-frame`, `threads-check`, `run-all`, `merge-undo`, `window-popup-bottom-left`, `window-popup-bottom-right`, `window-popup-top-left`, `window-popup-top-right`.
+- **Based on:** the existing drawings; nothing else in them changed.
+- **SVG:** 223 masters and 237 `.16.svg`:
+  - `actions/code/`: `bulb-error`, `bulb-error-off`, `bulb-wand`, `class-add`, `class-table`, `completion-error`, `drop-frame`, `find-dynamic-usages`, `function-info`, `function-plug`, `function-run`, `git-add`, `interface-home`, `java-add`, `method-implementing`, `method-implementing-anonymous`, `method-implementing-sibling`, `method-overridden`, `method-overriding`, `method-recursive`, `method-reference`, `module-web`, `operator-class`, `operator-family`, `package-abbreviate`, `procedure`, `project-add`, `projects`, `property`, `property-overriding`, `rebuild`, `refactor-code`, `regex-add`, `restart-frame`, `threads-check`, `type-cast`, `unit-test-ignored`, `variable-key`, `variable-read`, `variable-read-write`, `variable-reference`, `variable-star`, `variable-write`
+  - `actions/comment/`: `comment-add`, `comment-important`, `comment-lock`, `comment-unread`, `comments`, `comments-unread`
+  - `actions/database/`: `database-add`, `database-index-function`, `database-index-function-unique`, `database-index-unique`
+  - `actions/debug/`: `breakpoint-dependent`, `breakpoint-field-dependent`, `breakpoint-field-grey-dependent`, `breakpoint-field-valid`, `breakpoint-field-yellow-valid`, `breakpoint-grey-dependent`, `breakpoint-method-dependent`, `breakpoint-method-grey-dependent`, `breakpoint-method-valid`, `breakpoint-method-yellow-valid`, `breakpoint-multiple`, `breakpoint-multiple-all-disabled`, `breakpoint-multiple-disabled`, `breakpoint-multiple-grey`, `breakpoint-mute`, `breakpoint-star`, `breakpoint-valid`, `breakpoint-yellow-star`, `breakpoint-yellow-valid`, `bug-attach`, `bug-disabled`, `bug-restart`, `remote-debug`
+  - `actions/edit/`: `clipboard-diff`, `edit-table-insert-column-left`, `edit-table-insert-column-right`, `edit-table-insert-row-above`, `edit-table-insert-row-below`, `filter-check`, `find-shortcut`, `insert-link`
+  - `actions/file/`: `diff-applied`
+  - `actions/graphs/`: `graph-line-external`
+  - `actions/network/`: `globe-user`, `server-deploy`, `server-undeploy`
+  - `actions/player/`: `media-seek-forward-key`
+  - `actions/refresh/`: `refresh-auto`
+  - `actions/run/`: `memory-profile`, `profile`, `profile-android`, `profile-blue`, `profile-red`, `profile-stop`, `profile-yellow`, `rerun-auto`, `rerun-error`, `run-all`, `run-error`, `run-scheduled`, `run-success`, `run-warning`, `run-with-coverage`, `stop-and-restart`
+  - `actions/sort/`: `sort-by-usage`, `sort-by-visibility`
+  - `actions/symbols/`: `checkmark-outdated`, `error-outdated`, `error-warning`
+  - `actions/system/`: `todo-important`, `todo-question`
+  - `actions/tab/`: `tab-list`
+  - `actions/table/`: `column-dot`, `column-dot-index`, `column-filter`, `column-key-blue`, `column-key-blue-dot`, `column-key-blue-dot-index`, `column-key-blue-index`, `column-key-gold`, `column-key-gold-blue`, `column-key-gold-blue-dot`, `column-key-gold-blue-dot-index`, `column-key-gold-blue-index`, `column-key-gold-dot`, `column-key-gold-dot-index`, `column-key-gold-index`, `column-key-grey`, `table-camera`, `table-camera-refresh`, `table-download`, `table-go`, `table-link`, `table-number`, `table-partition`, `table-plug`, `table-projection`, `table-search`, `table-search-violet`, `table-trigger`, `table-view`, `tables`, `tables-hash`, `tables-index`
+  - `actions/text/`: `hash-sign-key`
+  - `actions/user/`: `user-follow`, `user-follow-force`, `user-follow-me`, `user-key`, `users-blocked`, `users-online`, `users-sync`
+  - `actions/vcs/`: `conflict-content`, `conflict-property`, `conflict-tree`, `merge-undo`
+  - `actions/window/`: `select-in`, `view-list-tree-compact`, `view-list-tree-module`, `view-list-tree-package`, `window-globe`, `window-popup-bottom-left`, `window-popup-bottom-right`, `window-popup-top-left`, `window-popup-top-right`
+  - `apps/`: `console-database`, `console-recent`
+  - `devices/`: `cellphone-off`, `monitor-share`, `monitor-share-off`
+  - `emblems/`: `checkmark-cancel`
+  - `mime/`: `application-x-gdscript`, `assembly-file`, `assembly-file-link`, `document-camera`, `document-table`, `event-file`, `file-ignored`, `file-locked`, `file-user`, `fs-script-file`, `fs-signature-file`, `http-file`, `interface-file`, `java-web-file`, `json-key`, `json-schema`, `profile-file`, `regex-file`, `schema-add`, `schema-link`, `script-function`, `script-plug`, `script-test`, `text-refresh`, `xpath-file`, `xslt-file`
+  - `network/`: `cloud-error`, `cloud-folder`, `globe-check`, `globe-new`, `globe-transfer`, `globe-warning`, `server-key`, `server-lock`, `web-server`
+  - `objects/`: `database-blue-chip`, `database-blue-gear`, `database-blue-plugin`, `database-blue-star`, `database-green-chip`, `database-green-gear`, `database-green-plugin`, `database-green-star`, `database-link`, `database-plug`, `database-publish`, `database-red-chip`, `database-red-gear`, `database-red-plugin`, `database-red-star`, `database-script`, `database-share`, `database-speed`, `database-table`, `database-tools`, `database-violet-chip`, `database-violet-gear`, `database-violet-plugin`, `database-violet-star`, `factory-user`, `key-denied`, `plugin-download`, `plugin-plug`, `plugin-restart`
+  - `places/`: `folder-annotation`, `folder-assembly`, `folder-blue-build`, `folder-edit`, `folder-extracted`, `folder-function`, `folder-globe-remove`, `folder-green-build`, `folder-module`, `folder-orange-add`, `folder-orange-build`, `folder-orange-module`, `folder-project`, `folder-run`, `folder-scroll`, `folder-server`, `folder-test`
+  - `status/camera/`: `camera-video-off`
+  - `status/security/`: `security-info`, `security-unknown`
+- **PNGs:** 258 icons rendered again (10 sizes each) · shadow navy · Krita found as a local AppImage. 258 icons in ten sizes; `merge-undo` and `refactor-code` without a shadow at 16, 22, 24 and 32 px (7.3), as before. Rendering several icons at once locked Krita's cache database and damaged 4 PNGs; they were rendered again, one at a time. 2234 PNGs differ from before.
+- **Aliases:** none.
+- **Verification:** `check-icon.py --ai`: 460 SVGs, 0 errors. For each shadow it was measured how much of it shows on either side and whether any of it falls outside the object below. All were looked at before and after, at 16 and 48 px; `preview-icon.py` was not run for each.
+- **Deviations:** no shadow under signs on lines, brackets and small nodes, on charts, in the panes of a window and where it only made the icon muddy (`globe-headphones`).
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — projects, assembly-file-link, event-file, fs-script-file, fs-signature-file, fs-source-file, ball-axes, database-publish, folder-assembly — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

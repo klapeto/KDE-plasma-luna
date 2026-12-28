@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="class35-linearGradient1217">
    <stop style="stop-color:#996600;stop-opacity:1" offset="0" id="class35-stop1213" />
@@ -32,9 +33,7 @@
   <linearGradient xlink:href="#class35-linearGradient1117" id="class35-linearGradient2" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33664353,0,0,0.33664353,21.347897,0.55788673)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
   <linearGradient xlink:href="#class35-linearGradient1172" id="class35-linearGradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33664353,0,0,0.33664353,7.4651588,14.440621)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
   <linearGradient xlink:href="#class35-linearGradient1166" id="class35-linearGradient4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33664353,0,0,0.33664353,7.4651588,14.440621)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
-  <clipPath id="shadow36-clip">
-   <path d="M0 0 H40 V40 H0 z" />
-  </clipPath>
+  <clipPath id="shadow36-clip"><path d="M 27.647 1.306 C 26.958 1.306 26.269 1.566 25.749 2.087 L 14.654 13.181 C 13.614 14.222 13.614 15.936 14.654 16.976 L 20.354 22.683 C 21.394 23.723 23.108 23.723 24.149 22.683 L 24.817 22.015 L 24.817 37.751 L 38.272 37.751 C 37.946 38.564 38.114 39.537 38.768 40.191 L 43.548 44.971 C 44.42 45.843 45.856 45.843 46.728 44.971 L 56.038 35.662 C 56.91 34.789 56.91 33.354 56.038 32.481 L 51.251 27.701 C 50.379 26.829 48.943 26.829 48.071 27.701 L 39.522 36.25 L 26.318 36.25 L 26.318 20.514 L 27.085 19.747 L 38.252 19.747 C 38.36 20.041 38.533 20.319 38.768 20.554 L 43.548 25.334 C 44.42 26.206 45.856 26.206 46.728 25.334 L 56.038 16.031 C 56.91 15.159 56.91 13.723 56.038 12.851 L 51.251 8.064 C 50.379 7.191 48.943 7.191 48.071 8.064 L 38.768 17.373 C 38.514 17.627 38.332 17.931 38.226 18.253 L 28.579 18.253 L 35.25 11.581 C 36.291 10.541 36.291 8.826 35.25 7.786 L 29.544 2.087 C 29.024 1.566 28.335 1.306 27.647 1.306 z " transform="scale(3) scale(0.33333333) translate(19.0000,19.6735) scale(0.88619,0.88619) translate(-22.7200,-23.4800) translate(-12.567709)"/></clipPath>
   <filter id="shadow36-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -71,7 +70,7 @@
   </g>
  </g>
  <g id="table-shadow" clip-path="url(#shadow36-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow36-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow36-blur);opacity:0.5">
    <g transform="translate(32.1053,34.0000) scale(0.63158,0.63158) translate(-22.0000,-23.0000)">
     <g transform="translate(-12.567709)" id="shadow36-table34-layer1">
      <g id="shadow36-table34-g34295" transform="matrix(3.3395178,0,0,3.3395178,-52.279003,-13.867348)" style="stroke-width:0.299444;stroke-miterlimit:4;stroke-dasharray:none">

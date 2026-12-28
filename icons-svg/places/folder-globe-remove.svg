@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="folder23-linearGradient33378">
    <stop style="stop-color:#f6cd6d;stop-opacity:1;" offset="0" id="folder23-stop33374" />
@@ -64,9 +65,7 @@
    <stop style="stop-color:#fbf2be;stop-opacity:1" offset="0" id="folder23-stop70667" />
    <stop style="stop-color:#fffffa;stop-opacity:1" offset="1" id="folder23-stop70669" />
   </linearGradient>
-  <clipPath id="shadow24-clip">
-   <path d="M0 0 H42 V38 H0 z" />
-  </clipPath>
+  <clipPath id="shadow24-clip"><path d="M 154.831 18.195 C 135.792 18.195 119.506 24.865 105.998 38.244 C 101.659 42.583 98.017 47.227 95.085 52.161 C 93.272 51.26 91.113 50.835 88.801 51.088 L 45.24 55.87 A 2.5 2.5 0 0 0 43.278 57.188 L 29.606 83.95 A 2.5 2.5 0 0 0 29.33 85.238 L 37.116 235.171 L 37.116 235.324 A 2.5 2.5 0 0 0 37.147 235.508 A 2.5 2.5 0 0 0 37.208 235.845 A 2.5 2.5 0 0 0 37.27 236.09 A 2.5 2.5 0 0 0 37.331 236.244 A 2.5 2.5 0 0 0 37.362 236.305 A 2.5 2.5 0 0 0 37.484 236.489 A 2.5 2.5 0 0 0 37.638 236.704 A 2.5 2.5 0 0 0 37.668 236.765 A 2.5 2.5 0 0 0 37.76 236.857 A 2.5 2.5 0 0 0 37.913 237.041 A 2.5 2.5 0 0 0 38.005 237.102 A 2.5 2.5 0 0 0 38.189 237.255 A 2.5 2.5 0 0 0 38.251 237.317 A 2.5 2.5 0 0 0 38.496 237.439 A 2.5 2.5 0 0 0 38.557 237.47 A 2.5 2.5 0 0 0 38.802 237.562 A 2.5 2.5 0 0 0 39.017 237.623 A 2.5 2.5 0 0 0 39.14 237.654 A 2.5 2.5 0 0 0 39.201 237.654 A 2.5 2.5 0 0 0 39.262 237.654 A 2.5 2.5 0 0 0 39.845 237.684 A 2.5 2.5 0 0 0 40.182 237.623 L 40.642 237.531 L 201.273 200.102 A 2.5 2.5 0 0 0 203.021 198.661 L 245.294 101.086 C 245.98 99.505 246.299 97.934 246.091 96.396 C 245.882 94.858 245.075 93.435 243.914 92.472 C 243.01 91.722 241.969 91.215 240.818 90.909 L 239.561 88.395 L 223.406 90.878 C 223.474 89.56 223.529 88.238 223.529 86.893 C 223.529 67.853 216.829 51.623 203.45 38.244 C 189.942 24.865 173.742 18.195 154.831 18.195 z " transform="scale(3) scale(0.33333333) translate(20.7553,21.0000) scale(0.19114,0.19114) translate(-125.2267,-127.7867) translate(-12.567709)"/></clipPath>
   <filter id="shadow24-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>

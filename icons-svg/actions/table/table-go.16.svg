@@ -49,6 +49,13 @@
    </g>
   </g>
  </g>
+ <g id="jump-shadow" clip-path="url(#jump-shadow-clip)">
+  <defs>
+   <clipPath id="jump-shadow-clip"><path d="M 19.527 5.022 L 19.527 8.315 L 19.527 16.221 L 32.484 16.221 L 32.484 6.777 L 32.484 5.022 L 19.527 5.022 z " transform="translate(6.5000,5.6200) scale(0.87996,0.87996) translate(-7.4933,-7.5067) translate(-12.567709) matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" /></clipPath>
+   <filter id="jump-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 20.567 -1.268e-05 C 16.155 -1.268e-05 12.568 3.587 12.568 8 C 12.568 12.412 16.155 16 20.567 16 C 24.98 16 28.567 12.412 28.567 8 C 28.567 3.587 24.98 -1.268e-05 20.567 -1.268e-05 z " transform="translate(-0.5,0.4) translate(10.7500,10.7500) scale(0.56616,0.56616) translate(-7.5067,-7.5067) translate(7.5000,7.5000) scale(0.93750,0.93750) translate(-8.0000,-8.0000) translate(-12.567709)" style="opacity:0.5;filter:url(#jump-shadow-blur)" />
+ </g>
  <g id="jump">
   <g transform="translate(10.7500,10.7500) scale(0.56616,0.56616) translate(-7.5067,-7.5067)">
    <g id="jump95-disc">

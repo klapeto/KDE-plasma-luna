@@ -24,6 +24,13 @@
    <path d="M4 50 A46 46 0 1 1 96 50 A46 46 0 1 1 4 50 z" style="fill:url(#breakpoint4-a);stroke:#996600;stroke-width:6.6;stroke-linejoin:round;stroke-linecap:round" />
   </g>
  </g>
+ <g id="check-shadow" clip-path="url(#check-shadow-clip)">
+  <defs>
+   <clipPath id="check-shadow-clip"><path d="M 50 0.698 C 22.811 0.698 0.698 22.811 0.698 50 C 0.698 77.189 22.811 99.302 50 99.302 C 77.189 99.302 99.302 77.189 99.302 50 C 99.302 22.811 77.189 0.698 50 0.698 z " transform="translate(6.5000,6.5000) scale(0.13176,0.13176) translate(-50.0000,-50.0000)" /></clipPath>
+   <filter id="check-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 35.071 -0.852 C 22.192 -0.852 11.716 9.625 11.716 22.503 C 11.716 35.382 22.192 45.847 35.071 45.847 C 47.95 45.847 58.415 35.382 58.415 22.503 C 58.415 9.625 47.95 -0.852 35.071 -0.852 z " transform="translate(-0.5,0.4) translate(11.0000,11.0000) scale(0.53004,0.53004) translate(-7.5467,-7.5467) translate(-12.567709) matrix(0.32280694,0,0,0.32280693,8.7858844,0.27511793)" style="opacity:0.5;filter:url(#check-shadow-blur)" />
+ </g>
  <g id="check">
   <g transform="translate(11.0000,11.0000) scale(0.53004,0.53004) translate(-7.5467,-7.5467)">
    <g id="check5-layer1" transform="translate(-12.567709)">

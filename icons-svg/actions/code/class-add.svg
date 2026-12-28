@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="class19-linearGradient1217">
    <stop style="stop-color:#996600;stop-opacity:1" offset="0" id="class19-stop1213" />
@@ -32,9 +33,7 @@
   <linearGradient xlink:href="#class19-linearGradient1117" id="class19-linearGradient2" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33664353,0,0,0.33664353,21.347897,0.55788673)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
   <linearGradient xlink:href="#class19-linearGradient1172" id="class19-linearGradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33664353,0,0,0.33664353,7.4651588,14.440621)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
   <linearGradient xlink:href="#class19-linearGradient1166" id="class19-linearGradient4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33664353,0,0,0.33664353,7.4651588,14.440621)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
-  <clipPath id="shadow20-clip">
-   <path d="M0 0 H46 V42 H0 z" />
-  </clipPath>
+  <clipPath id="shadow20-clip"><path d="M 27.648 1.305 C 26.959 1.305 26.273 1.565 25.753 2.085 L 14.653 13.185 C 13.612 14.226 13.612 15.936 14.653 16.976 L 20.358 22.681 C 21.398 23.721 23.108 23.721 24.148 22.681 L 24.817 22.012 L 24.817 37.751 L 38.271 37.751 C 37.945 38.564 38.113 39.532 38.767 40.186 L 43.549 44.968 C 44.421 45.84 45.86 45.84 46.732 44.968 L 56.036 35.664 C 56.908 34.792 56.908 33.352 56.036 32.48 L 51.254 27.698 C 50.382 26.826 48.942 26.826 48.07 27.698 L 39.522 36.252 L 26.316 36.252 L 26.316 20.513 L 27.078 19.751 L 38.252 19.751 C 38.361 20.045 38.532 20.322 38.767 20.556 L 43.549 25.338 C 44.421 26.21 45.86 26.21 46.732 25.338 L 56.036 16.028 C 56.908 15.156 56.908 13.723 56.036 12.851 L 51.254 8.069 C 50.382 7.197 48.942 7.197 48.07 8.069 L 38.767 17.373 C 38.513 17.626 38.334 17.93 38.228 18.252 L 28.577 18.252 L 35.248 11.581 C 36.289 10.541 36.289 8.831 35.248 7.79 L 29.543 2.085 C 29.023 1.565 28.337 1.305 27.648 1.305 z " transform="scale(3) scale(0.33333333) translate(25.7189,21.0000) scale(0.94595,0.94595) translate(-22.7200,-23.4800) translate(-12.567709)"/></clipPath>
   <filter id="shadow20-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>

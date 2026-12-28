@@ -7,9 +7,7 @@
    <stop offset="0.5" style="stop-color:#b3b3b3;stop-opacity:1" />
    <stop offset="1" style="stop-color:#808080;stop-opacity:1" />
   </radialGradient>
-  <clipPath id="shadow68-clip">
-   <path d="M6 26 Q26 2 46 26 Q26 50 6 26 z" />
-  </clipPath>
+  <clipPath id="shadow68-clip"><path d="M 49.995 18.699 C 33.323 18.699 17.123 28.825 1.448 47.908 A 3.3 3.3 0 0 0 1.448 52.099 C 17.123 71.183 33.323 81.294 49.995 81.294 C 66.668 81.294 82.881 71.183 98.557 52.099 A 3.3 3.3 0 0 0 98.557 47.908 C 82.881 28.825 66.668 18.699 49.995 18.699 z " transform="scale(3) scale(0.33333333) translate(26.0000,33.2973) scale(0.40541,0.40541) translate(-50.0000,-50.0000)"/></clipPath>
   <filter id="shadow68-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="server41-gradient3-2-4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,0.00550385,0.02404313,0,36.603919,5.9383667)">
    <stop id="server41-stop68-6-9" stop-color="#9999cc" offset="0.0" />
@@ -44,6 +45,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="arrow-shadow" clip-path="url(#arrow-shadow-clip)">
+  <defs>
+   <clipPath id="arrow-shadow-clip"><path d="M 30.954 0.003 L 26.559 0.868 L 15.621 2.872 L 15.693 24.028 L 15.693 25.161 L 15.621 32.53 L 42.201 45.997 L 57.514 38.202 L 57.514 4.536 L 35.893 0.783 L 34.832 0.639 L 31.288 0.003 L 31.118 0.036 L 30.954 0.003 z " transform="translate(6.2500,7.5000) scale(0.29819,0.29819) translate(-24.0000,-23.0000) translate(-12.567709)" /></clipPath>
+   <filter id="arrow-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 32.005 0.992 A 3 3 0 0 0 28.994 4.002 L 28.994 45.003 L 8.011 45.003 A 3 3 0 0 0 5.726 49.946 L 47.715 98.945 A 3 3 0 0 0 52.285 98.945 L 94.274 49.946 A 3 3 0 0 0 91.989 45.003 L 71.006 45.003 L 71.006 4.002 A 3 3 0 0 0 67.995 0.992 L 32.005 0.992 z " transform="translate(-0.5,0.4) translate(11.0000,10.6000) scale(0.08889,0.08889) translate(-50.0000,-50.5000)" style="opacity:0.5;filter:url(#arrow-shadow-blur)" />
  </g>
  <g id="arrow">
   <g transform="translate(11.0000,10.6000) scale(0.08889,0.08889) translate(-50.0000,-50.5000)">

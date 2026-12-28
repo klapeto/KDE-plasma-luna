@@ -83,9 +83,7 @@
   <filter style="color-interpolation-filters:sRGB" id="completion4-filter30930" x="-0.047999999" y="-0.047999999" width="1.096" height="1.096">
    <feGaussianBlur stdDeviation="2.3" id="completion4-feGaussianBlur30932" />
   </filter>
-  <clipPath id="shadow5-clip">
-   <path d="M8 0 H31 L40 9 V46 H8 z" />
-  </clipPath>
+  <clipPath id="shadow5-clip"><path d="M 14.27 0.001 A 0.132 0.132 0 0 0 14.154 0.133 L 14.154 2.346 L 12.287 2.346 A 0.124 0.124 0 0 0 12.163 2.47 L 12.163 7.93 A 0.124 0.124 0 0 0 12.287 8.054 L 12.411 8.054 L 12.411 8.13 A 0.124 0.124 0 0 0 12.535 8.254 L 14.154 8.254 L 14.154 11.774 A 0.132 0.132 0 0 0 14.288 11.906 L 23.283 11.906 A 0.132 0.132 0 0 0 23.415 11.774 L 23.415 2.381 L 23.415 2.117 A 0.132 0.132 0 0 0 23.377 2.023 L 21.392 0.039 A 0.132 0.132 0 0 0 21.299 0.001 L 14.288 0.001 A 0.132 0.132 0 0 0 14.27 0.001 z " transform="scale(3) scale(0.33333333) translate(20.0000,23.0000) scale(0.17622,0.17622) translate(-126.2933,-119.8933) translate(-12.567709) translate(11.063437) translate(32.604102) matrix(20.144742,0,0,20.144742,-263.26436,8.3591683e-4)"/></clipPath>
   <linearGradient id="error3-linearGradient1053">
    <stop style="stop-color:#fc4c4c;stop-opacity:1" offset="0" id="error3-stop1047" />
    <stop id="error3-stop1049" offset="0.53080672" style="stop-color:#ce0000;stop-opacity:1" />
@@ -150,7 +148,7 @@
   </g>
  </g>
  <g id="error-shadow" clip-path="url(#shadow5-clip)" style="mix-blend-mode:soft-light">
-  <g transform="translate(1.5,1.5)">
+  <g transform="translate(-1.5,1.5)">
    <g transform="translate(33.5000,33.5000) scale(0.55506,0.55506) translate(-22.5200,-22.5200)">
     <g id="shadow5-error3-layer1" transform="translate(-12.567709)">
      <g id="shadow5-error3-g1131" transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">

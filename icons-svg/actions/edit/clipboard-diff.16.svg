@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="clipboard34-linearGradient4379">
    <stop id="clipboard34-stop4375" offset="0" style="stop-color:#d2d6dd;stop-opacity:1" />
@@ -24,9 +25,7 @@
   <linearGradient xlink:href="#clipboard34-linearGradient4325" id="clipboard34-linearGradient1585" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.4450499,0,0,2.4450499,22.588147,0.0065162)" x1="-3.0757806" y1="5.3798609" x2="-3.0757806" y2="0.80477428" />
   <linearGradient xlink:href="#clipboard34-linearGradient4363" id="clipboard34-linearGradient1591" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.4450499,0,0,2.4450499,21.837303,0.7652511)" x1="0.79375035" y1="1.0583334" x2="-2.3812497" y2="1.0583333" />
   <linearGradient xlink:href="#clipboard34-linearGradient4379" id="clipboard34-linearGradient1593" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.4450499,0,0,2.4450499,22.098237,0.33071784)" x1="-1.0349597" y1="1.0917087" x2="-1.0349597" y2="0.27372944" />
-  <clipPath id="shadow35-clip">
-   <path d="M0.5 1 H11.5 V14.5 H.5 z" />
-  </clipPath>
+  <clipPath id="shadow35-clip"><path d="M 17.569 -4.009e-05 A 0.5 0.5 0 0 0 17.072 0.56 C 17.072 0.56 17.093 0.767 17.088 1 L 16.068 1 C 14.688 1 13.568 2.139 13.568 3.527 L 13.568 11.473 C 13.568 12.861 14.688 14 16.068 14 L 23.068 14 C 24.448 14 25.569 12.861 25.569 11.473 L 25.569 3.527 C 25.569 2.139 24.448 1 23.068 1 L 22.046 1 C 22.041 0.767 22.065 0.56 22.065 0.56 A 0.5 0.5 0 0 0 21.568 -4.009e-05 L 17.569 -4.009e-05 z " transform="translate(6.0000,6.9845) scale(0.99778,0.99778) translate(-7.0000,-7.0000) translate(-12.567709)"/></clipPath>
   <filter id="shadow35-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.25" />
   </filter>

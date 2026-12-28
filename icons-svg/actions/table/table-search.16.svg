@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="table22-linearGradient34105">
    <stop style="stop-color:#fcfdfd;stop-opacity:1" offset="0" id="table22-stop34101" />
@@ -67,6 +68,13 @@
     <path style="fill:none;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 13.567709,10.5 h 13" id="table22-path34456-3-5-3" />
    </g>
   </g>
+ </g>
+ <g id="magnifier-shadow" clip-path="url(#magnifier-shadow-clip)">
+  <defs>
+   <clipPath id="magnifier-shadow-clip"><path d="M 19.527 5.022 L 19.527 8.315 L 19.527 16.221 L 32.484 16.221 L 32.484 6.778 L 32.484 5.022 L 19.527 5.022 z " transform="translate(6.7500,5.8362) scale(0.91381,0.91381) translate(-7.4933,-7.5067) translate(-12.567709) matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" /></clipPath>
+   <filter id="magnifier-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -32.079 0.789 C -40.196 0.789 -46.791 7.384 -46.791 15.501 C -46.791 17.661 -46.325 19.709 -45.487 21.558 C -45.552 22.929 -45.558 24.99 -45.432 26 C -46.199 25.931 -47.095 25.896 -47.822 26.164 L -48.433 25.498 L -61.932 38.997 L -61.577 39.353 C -61.85 40.298 -62.157 42.759 -60.929 43.996 C -59.56 45.375 -57.423 45.089 -56.277 44.653 L -55.931 44.999 L -42.431 32.001 L -42.723 31.682 C -42.43 31.024 -42.431 29.838 -42.431 29.001 C -40.897 29.308 -39.085 29.265 -37.497 29.183 C -35.821 29.848 -33.99 30.214 -32.079 30.214 C -23.961 30.214 -17.366 23.618 -17.366 15.501 C -17.366 7.384 -23.961 0.789 -32.079 0.789 z " transform="translate(-0.5,0.4) translate(10.2500,10.2830) scale(0.20652,0.20652) translate(-23.0000,-22.8400) translate(-12.567709) matrix(1.0368475,0,0,1.0368475,-0.95987133,-1.024208) translate(74.979128)" style="opacity:0.5;filter:url(#magnifier-shadow-blur)" />
  </g>
  <g id="magnifier">
   <g transform="translate(10.2500,10.2830) scale(0.20652,0.20652) translate(-23.0000,-22.8400)">

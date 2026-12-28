@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient xlink:href="#console29-linearGradient3813" id="console29-linearGradient1119" gradientUnits="userSpaceOnUse" x1="-94.346573" y1="5.1000004" x2="-94.346573" y2="1.814286" gradientTransform="matrix(0.76086958,0,0,0.76086958,-28.12511,70.119565)" />
   <linearGradient id="console29-linearGradient3813">
@@ -69,7 +70,7 @@
   </g>
  </g>
  <g id="clock-shadow" clip-path="url(#shadow30-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow30-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow30-blur);opacity:0.5">
    <g transform="translate(34.0000,34.0000) scale(0.53286,0.53286) translate(-22.5200,-22.5200)">
     <g transform="translate(-12.567709)" id="shadow30-clock28-layer1">
      <g id="shadow30-clock28-g951" transform="matrix(7.206054,0,0,7.206054,-78.480841,-0.48495452)">

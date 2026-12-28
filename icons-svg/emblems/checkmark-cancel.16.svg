@@ -25,6 +25,13 @@
    </g>
   </g>
  </g>
+ <g id="cancel-shadow" clip-path="url(#cancel-shadow-clip)">
+  <defs>
+   <clipPath id="cancel-shadow-clip"><path d="M 35.066 -0.852 C 22.187 -0.852 11.716 9.619 11.716 22.498 C 11.716 35.377 22.187 45.848 35.066 45.848 C 47.944 45.848 58.423 35.377 58.423 22.498 C 58.423 9.619 47.944 -0.852 35.066 -0.852 z " transform="translate(6.5000,6.5000) scale(0.86131,0.86131) translate(-7.5467,-7.5467) translate(-12.567709) matrix(0.32280694,0,0,0.32280693,8.7858844,0.27511793)" /></clipPath>
+   <filter id="cancel-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -67.832 1 A 21.5 21.5 0 0 0 -89.335 22.503 A 21.5 21.5 0 0 0 -85.397 34.829 A 21.5 21.5 0 0 0 -66.695 45.755 A 21.5 21.5 0 0 0 -45.192 24.264 A 21.5 21.5 0 0 0 -49.14 11.915 A 21.5 21.5 0 0 0 -67.832 1 z " transform="translate(-0.5,0.4) translate(11.0568,11.0000) scale(0.17762,0.17762) translate(-22.2000,-22.5200) translate(-12.567709) matrix(1.0053781,0,0,1.0053781,102.38082,-1.0053781)" style="opacity:0.5;filter:url(#cancel-shadow-blur)" />
+ </g>
  <g id="cancel">
   <g transform="translate(11.0568,11.0000) scale(0.17762,0.17762) translate(-22.2000,-22.5200)">
    <g id="cancel24-layer1" transform="translate(-12.567709)">

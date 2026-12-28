@@ -99,9 +99,7 @@
   <linearGradient xlink:href="#page16-chip1-linearGradient64920" id="page16-chip1-linearGradient20161" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-4.2007271,0,0,4.2007271,29.269947,13.137327)" x1="-43.02607" y1="19.326998" x2="-43.02607" y2="13.23259" />
   <linearGradient xlink:href="#page16-chip1-linearGradient64920" id="page16-chip1-linearGradient20163" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-4.2007271,0,0,4.2007271,31.993213,28.078997)" x1="-30.208214" y1="9.8950634" x2="-30.208214" y2="4.7558985" />
   <linearGradient xlink:href="#page16-chip1-linearGradient64920" id="page16-chip1-linearGradient20165" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-4.2007271,0,0,4.2007271,30.443934,19.166731)" x1="-36.831749" y1="14.130409" x2="-36.831749" y2="9.2873802" />
-  <clipPath id="shadow17-clip">
-   <path d="M0 0 H27 L35.7 9 V46 H0 z" />
-  </clipPath>
+  <clipPath id="shadow17-clip"><path d="M 6 2.716e-05 L 6 45.003 L 30.537 45.003 L 30.537 45.128 A 0.251 0.251 0 0 0 30.649 45.339 L 32.206 46.342 C 32.21 46.345 32.215 46.345 32.219 46.349 L 32.226 46.355 C 32.485 46.55 32.807 46.534 33.064 46.454 C 33.195 46.413 33.319 46.353 33.42 46.269 C 33.521 46.186 33.618 46.068 33.618 45.893 L 33.618 45.003 L 33.915 45.003 C 34.103 45.064 34.3 45.049 34.476 45.003 L 34.647 45.003 L 35.406 45.445 A 0.373 0.373 0 0 0 35.854 45.392 L 36.244 45.003 L 37.497 45.003 L 37.497 45.649 C 37.497 45.824 37.594 45.942 37.695 46.025 C 37.796 46.109 37.92 46.169 38.051 46.21 C 38.315 46.292 38.647 46.303 38.909 46.091 A 0.251 0.251 0 0 0 38.929 46.078 L 39.998 45.003 L 41.001 45.003 L 41.001 44.006 L 41.898 43.102 L 41.904 43.102 L 41.904 43.096 C 42 43.064 42.095 43.021 42.182 42.951 A 0.251 0.251 0 0 0 42.208 42.924 L 43.448 41.605 C 43.519 41.574 43.588 41.531 43.653 41.479 A 0.251 0.251 0 0 0 43.679 41.46 L 44.939 40.114 A 0.251 0.251 0 0 0 45.005 39.942 L 45.005 39.883 C 45.125 39.854 45.247 39.798 45.355 39.711 A 0.251 0.251 0 0 0 45.395 39.672 L 46.351 38.438 C 46.512 38.422 46.676 38.356 46.82 38.24 A 0.251 0.251 0 0 0 46.859 38.2 L 47.875 36.894 C 48.041 36.88 48.214 36.817 48.364 36.696 A 0.251 0.251 0 0 0 48.403 36.657 L 49.366 35.423 C 49.527 35.406 49.691 35.348 49.835 35.231 A 0.251 0.251 0 0 0 49.874 35.192 L 50.963 33.787 A 0.251 0.251 0 0 0 51.016 33.635 L 51.016 32.131 C 51.016 31.587 50.867 31.168 50.541 30.923 C 50.487 30.883 50.429 30.848 50.369 30.818 L 50.369 27.803 A 0.373 0.373 0 0 0 50.138 27.459 L 49.109 27.017 C 49.052 26.93 48.983 26.849 48.911 26.773 C 48.636 26.481 48.276 26.274 47.889 26.127 C 47.383 25.934 46.838 25.838 46.358 25.836 C 46.31 25.767 46.256 25.7 46.2 25.638 C 45.93 25.349 45.576 25.149 45.197 25.005 C 44.725 24.827 44.214 24.734 43.758 24.728 L 43.534 24.636 L 43.534 24.629 C 43.472 24.53 43.397 24.436 43.316 24.352 C 43.041 24.064 42.68 23.86 42.294 23.719 C 41.87 23.564 41.417 23.483 41.001 23.461 L 41.001 9.059 L 32.721 2.716e-05 L 6 2.716e-05 z " transform="scale(3) scale(0.33333333) translate(20.0000,23.0000) scale(0.86957,0.86957) translate(-23.0000,-23.0000) translate(17.8934,23.0000) scale(1.02131,1.02131) translate(-23.5200,-22.5200)"/></clipPath>
   <linearGradient gradientTransform="matrix(0,10.928117,-8.8609447,0,99.786025,34.656819)" gradientUnits="userSpaceOnUse" y2="5.9578447" x2="-0.60962754" y1="8.574192" x1="-2.6915843" id="arrow15-linearGradient1618" xlink:href="#arrow15-linearGradient1616" />
   <linearGradient id="arrow15-linearGradient1616">
    <stop id="arrow15-stop1612" offset="0" style="stop-color:#66cc33;stop-opacity:1" />
@@ -131,7 +129,7 @@
     </g>
    </g>
    <g id="page16-chip-shadow" clip-path="url(#page16-shadow3-clip)" style="mix-blend-mode:soft-light">
-    <g transform="translate(1.5,1.5)">
+    <g transform="translate(-1.5,1.5)">
      <g transform="translate(31.2166,34.0000) scale(0.65646,0.65646) translate(-22.5200,-23.2400)">
       <g id="page16-shadow3-chip1-layer1" transform="translate(-12.567709)">
        <g id="page16-shadow3-chip1-g1182" transform="matrix(0.18595041,0,0,0.18595041,10.230734,-1.0823796)">
@@ -257,7 +255,7 @@
   </g>
  </g>
  <g id="arrow-shadow" clip-path="url(#shadow17-clip)" style="mix-blend-mode:soft-light">
-  <g transform="translate(1.5,1.5)">
+  <g transform="translate(-1.5,1.5)">
    <g transform="translate(36.9189,11.5000) scale(0.51248,0.51248) translate(-23.7200,-22.4400)">
     <g id="shadow17-arrow15-layer1" transform="translate(-12.567709)">
      <path style="opacity:1;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1" d="M 39.288861,44.105291 C 42.879877,32.453688 37.887937,25.192916 30.883352,23.792003 L 19.317709,35.586147 V 0.75 H 53.224895 L 42.791149,11.183752 c 12.608245,10.506876 4.903208,26.617413 -3.502288,32.921539 z" id="shadow17-arrow15-path1610" />

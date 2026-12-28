@@ -54,6 +54,12 @@
    </g>
   </g>
  </g>
+ <g id="sign-shadow" clip-path="url(#sign-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="sign-shadow-clip"><path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z"/></clipPath>
+  </defs>
+  <path style="fill:#000000" d="M -67.832 1 A 21.5 21.5 0 0 0 -89.335 22.503 A 21.5 21.5 0 0 0 -85.397 34.829 A 21.5 21.5 0 0 0 -66.695 45.755 A 21.5 21.5 0 0 0 -45.192 24.264 A 21.5 21.5 0 0 0 -49.14 11.915 A 21.5 21.5 0 0 0 -67.832 1 z " transform="translate(-0.5,0.5) translate(11.0568,11.0000) scale(0.17762,0.17762) translate(-22.2000,-22.5200) translate(-12.567709) matrix(1.0053781,0,0,1.0053781,102.38082,-1.0053781)" />
+ </g>
  <g id="sign">
   <g transform="translate(11.0568,11.0000) scale(0.17762,0.17762) translate(-22.2000,-22.5200)">
    <g id="sign29-layer1" transform="translate(-12.567709)">

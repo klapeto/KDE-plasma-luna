@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="folder13-folder135-linearGradient1">
    <stop style="stop-color:#006600;stop-opacity:1" offset="0" id="folder13-folder135-stop1" />
@@ -23,9 +24,7 @@
   <linearGradient xlink:href="#folder13-folder135-linearGradient70027" id="folder13-folder135-linearGradient70029" x1="-1.432291" y1="15.5" x2="-1.432291" y2="11.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(22,-3)" />
   <linearGradient xlink:href="#folder13-folder135-linearGradient99492" id="folder13-folder135-linearGradient99494" x1="7.067709" y1="12.5" x2="7.067709" y2="8.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(18)" />
   <linearGradient xlink:href="#folder13-folder135-linearGradient1" id="folder13-folder135-linearGradient2" x1="18.067709" y1="2.5" x2="26.067709" y2="13.5" gradientUnits="userSpaceOnUse" />
-  <clipPath id="shadow14-clip">
-   <path d="M0 0 H6 L7.6 1.4 H12.2 L13 2.6 V10.8 H.4 L0 10 z" />
-  </clipPath>
+  <clipPath id="shadow14-clip"><path d="M 14.567 2.001 L 14.567 2.999 L 13.568 2.999 L 13.568 4 L 12.567 4 L 12.567 5.501 L 12.567 13 L 13.568 13 L 13.568 13.999 L 16.067 13.999 L 25.569 13.999 L 26.568 13.999 L 26.568 13.5 L 26.568 13 L 27.569 13 L 27.569 6 L 25.569 6 L 25.569 4 L 21.068 4 L 20.005 4 L 19.567 4 L 19.567 2.999 L 18.569 2.999 L 18.569 2.001 L 14.567 2.001 z " transform="translate(6.6200,5.3047) scale(0.88078,0.88078) translate(-7.4933,-7.4933) translate(7.5000,7.5000) scale(0.99911) translate(-7.5067,-8.0000) translate(-12.567709)"/></clipPath>
   <filter id="shadow14-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.25" />
   </filter>

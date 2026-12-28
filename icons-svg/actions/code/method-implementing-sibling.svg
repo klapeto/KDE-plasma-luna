@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="interface13-linearGradient6">
    <stop id="interface13-stop5" offset="0" style="stop-color:#0083d7;stop-opacity:1" />
@@ -40,9 +41,7 @@
   <linearGradient gradientUnits="userSpaceOnUse" y2="156.5" x2="182.5677" y1="156.5" x1="161.5677" id="interface13-linearGradient1180" xlink:href="#interface13-linearGradient4" />
   <linearGradient gradientUnits="userSpaceOnUse" y2="156" x2="180.0677" y1="156" x1="181.5677" id="interface13-linearGradient1216" xlink:href="#interface13-linearGradient2" />
   <linearGradient gradientTransform="rotate(90,172.31771,152.25)" xlink:href="#interface13-linearGradient1214" id="interface13-linearGradient1216-6" x1="181.85866" y1="156" x2="180.0677" y2="156" gradientUnits="userSpaceOnUse" />
-  <clipPath id="shadow14-clip">
-   <path d="M0 12 H46 V34 H0 z" />
-  </clipPath>
+  <clipPath id="shadow14-clip"><path d="M 163.567 150.143 C 162.269 150.143 161.211 151.201 161.211 152.499 L 161.211 154.935 L 157.775 154.935 C 157.311 153.326 155.823 152.145 154.067 152.145 C 151.942 152.145 150.214 153.873 150.214 155.998 C 150.214 158.123 151.942 159.856 154.067 159.856 C 155.823 159.856 157.311 158.674 157.775 157.066 L 161.211 157.066 L 161.211 160.502 C 161.211 161.801 162.269 162.854 163.567 162.854 L 180.569 162.854 C 181.868 162.854 182.925 161.801 182.925 160.502 L 182.925 152.499 C 182.925 151.201 181.868 150.143 180.569 150.143 L 163.567 150.143 z " transform="scale(3) scale(0.33333333) translate(23.0000,23.0000) scale(0.99826,0.99826) translate(-23.0400,-24.0000) translate(-12.567709) matrix(1.4075105,0,0,1.4075105,-198.87808,-196.27539)"/></clipPath>
   <filter id="shadow14-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -51,9 +50,7 @@
    <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
    <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
   </linearGradient>
-  <clipPath id="shadow15-clip">
-   <path d="M0 12 H46 V34 H0 z" />
-  </clipPath>
+  <clipPath id="shadow15-clip"><path d="M 163.567 150.143 C 162.269 150.143 161.211 151.201 161.211 152.499 L 161.211 154.935 L 157.775 154.935 C 157.311 153.326 155.823 152.145 154.067 152.145 C 151.942 152.145 150.214 153.873 150.214 155.998 C 150.214 157.979 151.716 159.618 153.642 159.831 L 153.642 162.124 L 150.652 162.124 A 0.427 0.427 0 0 0 150.331 162.829 L 156.307 169.802 A 0.427 0.427 0 0 0 156.957 169.802 L 162.933 162.829 A 0.427 0.427 0 0 0 162.971 162.779 C 163.162 162.829 163.361 162.854 163.567 162.854 L 180.569 162.854 C 181.868 162.854 182.925 161.801 182.925 160.502 L 182.925 152.499 C 182.925 151.201 181.868 150.143 180.569 150.143 L 163.567 150.143 z M 159.622 157.066 L 161.211 157.066 L 161.211 160.502 C 161.211 161.13 161.459 161.701 161.862 162.124 L 159.622 162.124 L 159.622 157.066 z " transform="scale(3) scale(0.33333333) translate(23.0000,23.0000) scale(0.99826,0.99826) translate(-23.0400,-24.0000) translate(-12.567709) matrix(1.4075105,0,0,1.4075105,-198.87808,-196.27539)"/></clipPath>
   <filter id="shadow15-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>

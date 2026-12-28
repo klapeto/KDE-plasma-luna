@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="magnifier16-linearGradient1122">
    <stop style="stop-color:#666699;stop-opacity:1" offset="0" id="magnifier16-stop1118" />
@@ -73,6 +74,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="lightning-shadow" clip-path="url(#lightning-shadow-clip)">
+  <defs>
+   <clipPath id="lightning-shadow-clip"><path d="M -32.081 0.93 C -40.12 0.93 -46.646 7.463 -46.646 15.502 C -46.646 17.539 -46.225 19.481 -45.469 21.242 C -45.549 22.591 -45.569 24.909 -45.433 26.001 C -46.199 25.932 -47.096 25.892 -47.823 26.16 L -48.429 25.503 L -61.932 38.998 L -61.571 39.36 C -61.845 40.304 -62.164 42.765 -60.936 44.003 C -59.567 45.382 -57.424 45.089 -56.278 44.652 L -55.932 44.999 L -42.436 32.001 L -42.725 31.684 C -42.431 31.026 -42.436 29.835 -42.436 28.998 C -40.785 29.328 -38.804 29.256 -37.136 29.164 C -35.56 29.748 -33.858 30.066 -32.081 30.066 C -24.043 30.066 -17.509 23.54 -17.509 15.502 C -17.509 7.463 -24.043 0.93 -32.081 0.93 z " transform="translate(6.0000,5.9583) scale(0.26087,0.26087) translate(-23.0000,-22.8400) translate(-12.567709) matrix(1.0368475,0,0,1.0368475,-0.95987133,-1.024208) translate(74.979128)" /></clipPath>
+   <filter id="lightning-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 83.262 3.52 A 3.973 3.973 0 0 0 79.582 5.973 L 21.888 144.194 A 3.973 3.973 0 0 0 26.086 149.666 L 111.566 138.533 L 58.542 239.015 A 3.973 3.973 0 0 0 64.864 243.685 L 212.142 95.888 A 3.973 3.973 0 0 0 208.84 89.142 L 137.654 97.539 L 234.456 10.454 A 3.973 3.973 0 0 0 231.767 3.52 L 83.262 3.52 z " transform="translate(-0.5,0.4) translate(10.5595,10.0000) scale(0.66607,0.66607) translate(-7.9200,-7.5067) matrix(0.06215879,0,0,0.06215879,-0.08061571,-0.21880396)" style="opacity:0.5;filter:url(#lightning-shadow-blur)" />
  </g>
  <g id="lightning">
   <g transform="translate(10.5595,10.0000) scale(0.66607,0.66607) translate(-7.9200,-7.5067)">

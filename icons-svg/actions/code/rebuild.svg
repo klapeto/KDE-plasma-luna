@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="build86-linearGradient2">
    <stop style="stop-color:#0099ff;stop-opacity:1" offset="0" id="build86-stop1" />
@@ -35,6 +36,13 @@
     <path id="build86-path1407-9-7" style="fill:url(#build86-linearGradient5);fill-opacity:1;stroke:none;stroke-width:1.90083;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 48.567709,3.0000005 v 3 h 3 v -3 z m 0,6 V 15 h -6 L 50.234373,24.291453 57.867603,15 H 51.567709 V 9.0000005 Z" />
    </g>
   </g>
+ </g>
+ <g id="refresh-shadow" clip-path="url(#refresh-shadow-clip)">
+  <defs>
+   <clipPath id="refresh-shadow-clip"><path d="M 18.567 2.997 L 18.567 6.004 L 21.566 6.004 L 21.566 2.997 L 18.567 2.997 z M 33.564 2.997 L 33.564 6.004 L 36.571 6.004 L 36.571 2.997 L 33.564 2.997 z M 48.569 2.997 L 48.569 6.004 L 51.569 6.004 L 51.569 2.997 L 48.569 2.997 z M 18.567 9.003 L 18.567 15.002 L 12.568 15.002 L 20.232 24.288 L 27.72 15.186 L 35.237 24.288 L 42.718 15.179 L 50.235 24.288 L 57.87 15.002 L 51.569 15.002 L 51.569 9.003 L 48.569 9.003 L 48.569 15.002 L 42.865 15.002 L 42.57 15.002 L 36.571 15.002 L 36.571 9.003 L 33.564 9.003 L 33.564 15.002 L 27.867 15.002 L 21.566 15.002 L 21.566 9.003 L 18.567 9.003 z M 13.57 25.998 L 13.57 44.902 L 57.568 45.005 L 57.568 25.998 L 13.57 25.998 z " transform="scale(3) scale(0.33333333) translate(18.0000,16.7279) scale(0.79505,0.79505) translate(-22.6400,-24.0000) translate(-12.567709)"/></clipPath>
+   <filter id="refresh-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.7"/></filter>
+  </defs>
+  <path d="M 180.816 52.076 C 177.314 61.337 173.08 68.108 169.078 69.36 C 138.983 35.737 83.878 78.428 84.037 133.148 C 99.487 93.279 133.101 79.625 147.824 95.933 C 144.835 107.136 138.561 111.357 126.543 117.215 C 145.698 123.115 165.156 123.873 185.01 122.507 C 186.766 93.987 189.502 71.301 180.816 52.076 z M 190.978 132.303 C 175.9 169.46 141.827 169.955 129.471 158.229 C 134.674 152.684 142.481 150 155.734 146.265 C 137.206 140.558 112.279 139.624 93.073 140.945 C 89.56 164.577 88.303 190.609 97.183 205.831 C 100.571 196.873 104.591 189.881 108.302 187.561 C 137.413 220.085 192.512 184.931 190.978 132.303 z " transform="translate(1,0.75) scale(3) scale(0.33333333) translate(34.8696,30.0000) scale(0.69565,0.69565) translate(-24.0000,-23.0000) translate(-12.567709) matrix(0.2992156,0,0,0.2992156,-4.5815403,-15.584833)" style="opacity:0.5;filter:url(#refresh-shadow-blur)"/>
  </g>
  <g id="refresh">
   <g transform="translate(34.8696,30.0000) scale(0.69565,0.69565) translate(-24.0000,-23.0000)">

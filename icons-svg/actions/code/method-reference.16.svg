@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="method32-linearGradient2">
    <stop id="method32-stop1" offset="0" style="stop-color:#ffff99;stop-opacity:1" />
@@ -26,6 +27,13 @@
     <path id="method32-path1783-7-9" d="m 13.567709,9.5 h 4" style="fill:none;stroke:url(#method32-linearGradient1846);stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
    </g>
   </g>
+ </g>
+ <g id="arrow-shadow" clip-path="url(#arrow-shadow-clip)">
+  <defs>
+   <clipPath id="arrow-shadow-clip"><path d="M 22.142 1.928 A 0.25 0.25 0 0 0 21.966 2.002 L 18.794 5.174 A 0.25 0.25 0 0 0 18.777 5.193 A 0.25 0.25 0 0 0 18.745 5.243 A 0.25 0.25 0 0 0 18.741 5.25 A 0.25 0.25 0 0 0 18.741 5.252 A 0.25 0.25 0 0 0 18.735 5.266 A 0.25 0.25 0 0 0 18.731 5.281 A 0.25 0.25 0 0 0 18.731 5.283 A 0.25 0.25 0 0 0 18.72 5.342 A 0.25 0.25 0 0 0 18.72 5.351 A 0.25 0.25 0 0 0 18.72 5.374 L 18.72 9.494 A 0.25 0.25 0 0 0 18.798 9.673 L 22.992 13.676 A 0.25 0.25 0 0 0 23 13.684 L 23.007 13.688 A 0.25 0.25 0 0 0 23.028 13.705 A 0.25 0.25 0 0 0 23.053 13.722 A 0.25 0.25 0 0 0 23.059 13.726 A 0.25 0.25 0 0 0 23.061 13.726 A 0.25 0.25 0 0 0 23.089 13.739 A 0.25 0.25 0 0 0 23.093 13.741 A 0.25 0.25 0 0 0 23.122 13.749 A 0.25 0.25 0 0 0 23.148 13.754 A 0.25 0.25 0 0 0 23.156 13.756 A 0.25 0.25 0 0 0 23.16 13.756 A 0.25 0.25 0 0 0 23.228 13.751 A 0.25 0.25 0 0 0 23.261 13.741 A 0.25 0.25 0 0 0 23.293 13.728 A 0.25 0.25 0 0 0 23.322 13.712 A 0.25 0.25 0 0 0 23.347 13.69 L 26.488 10.777 A 0.25 0.25 0 0 0 26.568 10.594 L 26.568 6.396 A 0.25 0.25 0 0 0 26.566 6.352 A 0.25 0.25 0 0 0 26.561 6.327 A 0.25 0.25 0 0 0 26.559 6.318 A 0.25 0.25 0 0 0 26.536 6.263 A 0.25 0.25 0 0 0 26.534 6.257 A 0.25 0.25 0 0 0 26.519 6.234 A 0.25 0.25 0 0 0 26.513 6.228 A 0.25 0.25 0 0 0 26.496 6.209 L 22.321 2.002 A 0.25 0.25 0 0 0 22.142 1.928 z M 14.568 4.999 L 14.568 6.001 L 17.567 6.001 L 17.567 4.999 L 14.568 4.999 z M 12.568 7 L 12.568 8.001 L 17.567 8.001 L 17.567 7 L 12.568 7 z M 13.569 9 L 13.569 9.999 L 17.567 9.999 L 17.567 9 L 13.569 9 z " transform="translate(6.5000,5.4971) scale(0.92857,0.92857) translate(-7.0000,-7.8400) translate(-12.567709)" /></clipPath>
+   <filter id="arrow-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 15.944 -8.548e-05 A 0.375 0.375 0 0 0 15.57 0.374 L 15.57 11.558 A 0.375 0.375 0 0 0 16.211 11.821 L 19.748 8.216 C 20.686 8.454 21.486 9.018 21.944 9.961 C 22.432 10.965 22.553 12.383 21.998 14.185 A 0.375 0.375 0 0 0 22.578 14.594 C 24.006 13.523 25.34 11.67 25.814 9.598 C 26.262 7.638 25.838 5.469 23.995 3.739 L 27.093 0.642 A 0.375 0.375 0 0 0 26.83 -8.548e-05 L 15.944 -8.548e-05 z " transform="translate(-0.5,0.4) translate(12.0205,11.2500) scale(0.51136,0.51136) translate(-8.8133,-7.3333) translate(-12.567709)" style="opacity:0.5;filter:url(#arrow-shadow-blur)" />
  </g>
  <g id="arrow">
   <g transform="translate(12.0205,11.2500) scale(0.51136,0.51136) translate(-8.8133,-7.3333)">

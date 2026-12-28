@@ -64,6 +64,12 @@
    </g>
   </g>
  </g>
+ <g id="arrows-shadow" clip-path="url(#arrows-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="arrows-shadow-clip"><path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z"/></clipPath>
+  </defs>
+  <path style="fill:#000000" d="M 49.998 0 A 3 3 0 0 0 47.588 1.219 L 21.595 36.198 A 3 3 0 0 0 24.005 40.988 L 35.003 40.988 L 35.003 96.999 A 3 3 0 0 0 38.008 100.003 L 61.988 100.003 A 3 3 0 0 0 64.993 96.999 L 64.993 40.988 L 75.991 40.988 A 3 3 0 0 0 78.4 36.198 L 52.407 1.219 A 3 3 0 0 0 49.998 0 z M 96.003 15.987 A 3 3 0 0 0 92.998 18.992 L 92.998 75.003 L 82 75.003 A 3 3 0 0 0 79.59 79.793 L 105.583 114.8 A 3 3 0 0 0 110.402 114.8 L 136.395 79.793 A 3 3 0 0 0 134.014 75.003 L 122.987 75.003 L 122.987 18.992 A 3 3 0 0 0 120.011 15.987 L 96.003 15.987 z " transform="translate(0.5,0.5) translate(7.5000,9.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067) translate(3.7500,6.4655) scale(0.12931,0.12931) translate(-50.0000,-50.0000)" />
+ </g>
  <g id="arrows">
   <g transform="translate(7.5000,9.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">
    <g id="arrows10-up">

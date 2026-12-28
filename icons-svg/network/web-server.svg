@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="server24-gradient3-2-4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,0.00550385,0.02404313,0,36.603919,5.9383667)">
    <stop id="server24-stop68-6-9" stop-color="#9999cc" offset="0.0" />
@@ -22,9 +23,7 @@
    <stop style="stop-color:#7777ab;stop-opacity:1" id="server24-stop78-2-6" stop-color="#333366" offset="0.0" />
    <stop style="stop-color:#9898c8;stop-opacity:1" id="server24-stop80-9-1" stop-color="#666699" offset="1.0" />
   </linearGradient>
-  <clipPath id="shadow25-clip">
-   <path d="M0 0 H34 V42 H0 z" />
-  </clipPath>
+  <clipPath id="shadow25-clip"><path d="M 30.953 7.722e-05 L 26.376 0.905 L 15.621 2.876 L 15.692 24.026 L 15.692 25.164 L 15.621 32.532 L 42.2 46.003 L 57.513 38.201 L 57.513 4.538 L 35.891 0.782 L 34.831 0.64 L 31.289 7.722e-05 L 31.121 0.032 L 30.953 7.722e-05 z " transform="scale(3) scale(0.33333333) translate(19.0000,20.8492) scale(0.90649,0.90649) translate(-24.0000,-23.0000) translate(-12.567709)"/></clipPath>
   <filter id="shadow25-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -72,7 +71,7 @@
   </g>
  </g>
  <g id="globe-shadow" clip-path="url(#shadow25-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow25-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow25-blur);opacity:0.5">
    <g transform="translate(33.0000,33.0226) scale(0.56424,0.56424) translate(-23.0400,-23.0000)">
     <g transform="matrix(0.1865033,0,0,0.1865033,-2.343919,5.9630943e-8)" id="shadow25-globe23-g1127">
      <g transform="matrix(1.5527891,0,0,1.5527891,350.16286,93.28853)" id="shadow25-globe23-g1296">

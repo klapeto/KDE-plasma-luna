@@ -63,6 +63,13 @@
    </g>
   </g>
  </g>
+ <g id="table-front-shadow" clip-path="url(#table-front-shadow-clip)">
+  <defs>
+   <clipPath id="table-front-shadow-clip"><path d="M 19.528 5.021 L 19.528 8.314 L 19.528 16.221 L 32.484 16.221 L 32.484 6.777 L 32.484 5.021 L 19.528 5.021 z " transform="translate(5.5000,4.7554) scale(0.74458,0.74458) translate(-7.4933,-7.5067) translate(-12.567709) matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" /></clipPath>
+   <filter id="table-front-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 23.837 5.004 L 23.837 5.021 L 19.528 5.021 L 19.528 8.315 L 19.528 16.222 L 23.837 16.222 L 23.837 16.249 L 28.163 16.249 L 28.163 16.222 L 32.484 16.222 L 32.484 6.778 L 32.484 5.021 L 28.163 5.021 L 28.163 5.004 L 23.837 5.004 z " transform="translate(-0.5,0.4) translate(8.9415,9.7500) scale(0.80852,0.80852) translate(-7.4933,-7.5067) translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.4933) translate(7.5000,7.5000) scale(1.01534,1.01534) translate(-7.4933,-7.5067) translate(-12.567709) matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" style="opacity:0.5;filter:url(#table-front-shadow-blur)" />
+ </g>
  <g id="table-front">
   <g transform="translate(8.9415,9.7500) scale(0.80852,0.80852) translate(-7.4933,-7.5067)">
    <g id="table-front122-table">

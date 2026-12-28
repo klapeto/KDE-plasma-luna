@@ -8,9 +8,7 @@
    <stop id="back6-stop970" offset="1" style="stop-color:#ffff99;stop-opacity:1" />
   </linearGradient>
   <linearGradient gradientTransform="translate(0.067496,-2.7521824)" gradientUnits="userSpaceOnUse" y2="7.3165359" x2="74.4655" y1="19.125887" x1="86.274849" id="back6-linearGradient974" xlink:href="#back6-linearGradient972" />
-  <clipPath id="shadow8-clip">
-   <path d="M17 14 a14 14 0 1 0 28 0 a14 14 0 1 0 -28 0 z" />
-  </clipPath>
+  <clipPath id="shadow8-clip"><path d="M 80.794 0.829 C 77.443 1.419 74.253 3.087 72.869 6.203 C 70.874 10.69 72.05 13.977 73.879 16.065 C 74.793 17.109 75.856 17.87 76.75 18.405 C 77.407 18.799 77.77 18.95 78.114 19.111 C 76.923 21.353 75.483 23.362 75.483 23.362 L 74.442 24.707 L 76.05 24.159 C 76.05 24.159 77.742 23.588 79.748 22.608 C 81.7 21.654 83.935 20.316 85.298 18.651 C 89.295 17.118 91.565 14.61 92.487 13.294 C 94.072 11.032 94.356 8.639 93.787 6.605 C 93.217 4.571 91.817 2.892 90.077 1.961 C 88.888 1.325 87.406 0.893 85.801 0.696 C 84.197 0.499 82.469 0.535 80.794 0.829 z " transform="scale(3) scale(0.33333333) translate(30.0000,15.8258) scale(0.72595,0.72595) translate(-22.4400,-22.6800) translate(-12.567709) matrix(1.9210174,0.37362342,-0.37362342,1.9210174,-120.68783,-30.835497)"/></clipPath>
   <filter id="shadow8-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>

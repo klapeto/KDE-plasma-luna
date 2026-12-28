@@ -7,9 +7,7 @@
    <stop offset="0.5" style="stop-color:#ff3300;stop-opacity:1" />
    <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
   </radialGradient>
-  <clipPath id="shadow77-clip">
-   <path d="M0 20 Q20 -4 40 20 Q20 44 0 20 z" />
-  </clipPath>
+  <clipPath id="shadow77-clip"><path d="M 49.995 18.696 C 33.323 18.696 17.123 28.822 1.448 47.905 A 3.3 3.3 0 0 0 1.448 52.097 C 17.123 71.18 33.323 81.306 49.995 81.306 C 66.668 81.306 82.881 71.18 98.557 52.097 A 3.3 3.3 0 0 0 98.557 47.905 C 82.881 28.822 66.668 18.696 49.995 18.696 z " transform="scale(3) scale(0.33333333) translate(20.0000,12.7027) scale(0.40541,0.40541) translate(-50.0000,-50.0000)"/></clipPath>
   <filter id="shadow77-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -33,7 +31,7 @@
   </g>
  </g>
  <g id="check-shadow" clip-path="url(#shadow77-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow77-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow77-blur);opacity:0.5">
    <g transform="translate(34.5000,34.5000) scale(0.49913,0.49913) translate(-23.0400,-23.0400)">
     <g id="shadow77-check75-layer1" transform="translate(-12.567709)">
      <g id="shadow77-check75-g3" transform="matrix(1.0219279,0,0,1.0219279,-0.23750519,0.03807831)">

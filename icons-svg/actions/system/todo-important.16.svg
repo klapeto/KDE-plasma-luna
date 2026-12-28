@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="list9-linearGradient1354">
    <stop style="stop-color:#0072f9;stop-opacity:0" offset="0" id="list9-stop1350" />
@@ -72,6 +73,13 @@
     <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:4.4;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="list9-rect1827-4-6" width="4.4000001" height="4.4000001" x="61.61871" y="31.363739" />
    </g>
   </g>
+ </g>
+ <g id="sign-shadow" clip-path="url(#sign-shadow-clip)">
+  <defs>
+   <clipPath id="sign-shadow-clip"><path d="M 5.498 -0.007 C 2.455 -0.007 -0.007 2.455 -0.007 5.498 L -0.007 38.501 C -0.007 41.544 2.455 44.006 5.498 44.006 L 38.501 44.006 C 41.544 44.006 44.006 41.544 44.006 38.501 L 44.006 5.498 C 44.006 2.455 41.544 -0.007 38.501 -0.007 L 5.498 -0.007 z " transform="translate(6.5000,6.5000) scale(0.28863,0.28863) translate(-22.5200,-22.5200) matrix(1.0227273,0,0,1.0227273,-56.250003,0) translate(55)" /></clipPath>
+   <filter id="sign-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 34.068 8.003 A 14.5 14.5 0 0 0 19.57 22.5 A 14.5 14.5 0 0 0 34.068 36.998 A 14.5 14.5 0 0 0 48.566 22.5 A 14.5 14.5 0 0 0 34.068 8.003 z " transform="translate(-0.5,0.4) translate(10.9000,10.9000) scale(0.18206,0.18206) translate(-22.5200,-22.5200) translate(-12.567709) matrix(1.5517241,0,0,1.5517241,-58.151923,-12.413793) translate(26.007162)" style="opacity:0.5;filter:url(#sign-shadow-blur)" />
  </g>
  <g id="sign">
   <g transform="translate(10.9000,10.9000) scale(0.18206,0.18206) translate(-22.5200,-22.5200)">

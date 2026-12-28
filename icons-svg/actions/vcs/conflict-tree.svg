@@ -17,9 +17,7 @@
   <linearGradient xlink:href="#tree19-boxes42-linearGradient3813" id="tree19-boxes42-linearGradient21" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.32587593,0,0,0.32587593,65.248761,15.094217)" x1="-94.14949" y1="7.382513" x2="-94.14949" y2="1.2452079" />
   <linearGradient xlink:href="#tree19-boxes42-linearGradient1" id="tree19-boxes42-linearGradient22" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.32607833,0,0,0.32607833,23.470048,13.869608)" x1="48.117046" y1="31.886101" x2="17.833401" y2="14.143988" />
   <linearGradient xlink:href="#tree19-boxes42-linearGradient3813" id="tree19-boxes42-linearGradient23" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.32587593,0,0,0.32587593,65.248761,15.094217)" x1="-94.14949" y1="7.382513" x2="-94.14949" y2="1.2452079" />
-  <clipPath id="shadow20-clip">
-   <path d="M0 0 H40 V38 H0 z" />
-  </clipPath>
+  <clipPath id="shadow20-clip"><path d="M 31.569 11.124 C 31.007 11.124 30.517 11.27 30.178 11.608 C 29.84 11.946 29.694 12.436 29.694 12.999 L 29.694 21.876 L 35.566 21.876 L 35.566 23.998 L 30.569 23.998 L 30.569 28.126 L 23.566 28.126 C 23.004 28.126 22.514 28.271 22.176 28.61 C 21.837 28.948 21.692 29.438 21.692 30 L 21.692 38.873 L 34.444 38.873 L 34.444 30 C 34.444 29.438 34.294 28.948 33.956 28.61 C 33.618 28.271 33.132 28.126 32.569 28.126 L 31.569 28.126 L 31.569 24.999 L 40.568 24.999 L 40.568 28.126 L 38.567 28.126 C 38.005 28.126 37.515 28.271 37.177 28.61 C 36.838 28.948 36.693 29.438 36.693 30 L 36.693 38.873 L 49.445 38.873 L 49.445 30 C 49.445 29.438 49.295 28.948 48.957 28.61 C 48.619 28.271 48.133 28.126 47.57 28.126 L 41.568 28.126 L 41.568 23.998 L 36.567 23.998 L 36.567 21.876 L 42.443 21.876 L 42.443 12.999 C 42.443 12.436 42.297 11.946 41.959 11.608 C 41.62 11.27 41.131 11.124 40.568 11.124 L 31.569 11.124 z " transform="scale(3) scale(0.33333333) translate(20.0000,20.0000) scale(0.86957,0.86957) translate(-23.0000,-23.0000) translate(23.0000,23.0000) scale(1.65706,1.65706) translate(-23.0000,-25.0000) translate(-12.567709)"/></clipPath>
   <filter id="shadow20-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -81,7 +79,7 @@
   </g>
  </g>
  <g id="warning-shadow" clip-path="url(#shadow20-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow20-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow20-blur);opacity:0.5">
    <g transform="translate(34.4043,34.0000) scale(0.53191,0.53191) translate(-23.8000,-22.5600)">
     <g transform="translate(-12.567709)" id="shadow20-warning17-layer1">
      <g transform="matrix(1.0128633,0,0,1.0128633,96.321902,-0.24691986)" id="shadow20-warning17-g1018">

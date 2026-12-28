@@ -22,9 +22,7 @@
   </linearGradient>
   <linearGradient xlink:href="#arrows16-second56-linearGradient1698" id="arrows16-second56-linearGradient1700" x1="317.28595" y1="273.63574" x2="260.22446" y2="181.2579" gradientUnits="userSpaceOnUse" gradientTransform="translate(-162.49525,-122)" />
   <linearGradient xlink:href="#arrows16-second56-linearGradient13090" id="arrows16-second56-linearGradient13092" x1="147.63657" y1="169.41605" x2="106.65976" y2="38.476788" gradientUnits="userSpaceOnUse" gradientTransform="translate(-10.520651,6.0706721)" />
-  <clipPath id="shadow17-clip">
-   <path d="M0 0 L22 17 V0 L44 17 L22 34 V17 L0 34 z" />
-  </clipPath>
+  <clipPath id="shadow17-clip"><path d="M 90.079 24.348 L 90.079 231.664 L 191.08 127.988 L 90.079 24.348 z M 227.422 24.348 L 227.422 231.664 L 328.423 127.988 L 227.422 24.348 z " transform="scale(3) scale(0.33333333) translate(19.5892,17.0000) scale(0.85170,0.85170) translate(-23.0000,-23.0000) translate(9.7531,23.0000) scale(0.19290,0.19290) translate(-127.7867,-128.0000) translate(-12.567709)"/></clipPath>
   <filter id="shadow17-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -55,7 +53,7 @@
   </g>
  </g>
  <g id="error-shadow" clip-path="url(#shadow17-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow17-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow17-blur);opacity:0.5">
    <g transform="translate(34.0000,34.0000) scale(0.53286,0.53286) translate(-22.5200,-22.5200)">
     <g id="shadow17-error15-layer1" transform="translate(-12.567709)">
      <g id="shadow17-error15-g1131" transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">

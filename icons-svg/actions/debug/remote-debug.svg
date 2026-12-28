@@ -69,9 +69,7 @@
   <linearGradient xlink:href="#remote31-linearGradient91885" id="remote31-linearGradient91887" x1="-46.686794" y1="67.081688" x2="-34.895927" y2="67.083458" gradientUnits="userSpaceOnUse" gradientTransform="translate(-0.02508649,0.6775278)" />
   <linearGradient xlink:href="#remote31-linearGradient103908" id="remote31-linearGradient103910" x1="-75.900154" y1="21.782459" x2="-71.209061" y2="26.677387" gradientUnits="userSpaceOnUse" gradientTransform="translate(-0.457901,0.49999992)" />
   <radialGradient xlink:href="#remote31-linearGradient127327" id="remote31-radialGradient127329" cx="-37.83511" cy="67.04734" fx="-37.83511" fy="67.04734" r="8.2374983" gradientTransform="matrix(0.67090248,0.67090248,-1.1620986,1.1620987,32.454695,-23.698022)" gradientUnits="userSpaceOnUse" />
-  <clipPath id="shadow32-clip">
-   <path d="M18 6 H40 V34 H18 z" />
-  </clipPath>
+  <clipPath id="shadow32-clip"><path d="M -69.1 15.144 C -70.1 15.146 -71.143 15.307 -72.192 15.611 C -74.99 16.423 -77.862 18.251 -80.119 20.907 C -82.377 23.563 -83.675 26.634 -83.98 29.475 C -84.284 32.316 -83.586 34.959 -81.769 36.635 C -79.93 38.331 -76.617 40.171 -72.893 40.628 C -72.495 40.677 -72.091 40.708 -71.685 40.722 L -76.406 47.808 L -76.426 47.908 C -76.72 49.522 -75.742 50.951 -74.249 51.935 C -72.756 52.919 -70.703 53.551 -68.539 53.745 C -67.448 53.843 -66.331 53.83 -65.24 53.678 C -65.176 55.602 -63.909 57.239 -61.447 58.593 C -58.887 60.015 -55.821 60.73 -52.25 60.73 C -48.68 60.73 -45.636 60.015 -43.108 58.593 C -40.58 57.203 -39.314 55.515 -39.314 53.524 C -39.314 51.565 -40.58 49.877 -43.108 48.456 L -43.248 48.369 L -43.248 48.355 L -43.962 43.814 C -42.297 43.115 -40.74 42.459 -39.455 41.911 C -38.886 41.689 -38.652 41.2 -38.747 40.441 L -40.971 21.248 C -41.129 20.236 -41.588 19.838 -42.346 20.059 L -59.85 23.198 C -61.025 20.221 -63.005 17.824 -64.672 16.526 C -65.652 15.763 -66.832 15.33 -68.118 15.19 C -68.44 15.155 -68.767 15.143 -69.1 15.144 z " transform="scale(3) scale(0.33333333) translate(19.8957,20.0000) scale(0.86957,0.86957) translate(-22.8800,-23.0000) translate(-12.567709) matrix(0.18929632,0,0,0.18929632,10.188691,6.2017887e-8) matrix(5.3300462,0,0,5.3300462,460.57436,-80.679742)"/></clipPath>
   <filter id="shadow32-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -113,7 +111,7 @@
   </g>
  </g>
  <g id="bug-shadow" clip-path="url(#shadow32-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow32-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow32-blur);opacity:0.5">
    <g transform="translate(34.0000,34.3339) scale(0.52174,0.52174) translate(-23.0000,-23.0000)">
     <g id="shadow32-bug30-bug">
      <g transform="translate(23.0000,23.0000) scale(0.46465,0.46465) translate(-50.0000,-48.5000)">

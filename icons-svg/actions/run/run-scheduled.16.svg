@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="triangle37-a" x1="0" y1="0" x2="0.4" y2="1">
    <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
@@ -34,6 +35,13 @@
   <g transform="translate(5.7500,6.7199) scale(0.13855,0.13855) translate(-52.0000,-50.0000)">
    <path d="M14 5 L90 50 L14 95 z" style="fill:url(#triangle37-a);stroke:#006600;stroke-width:7;stroke-linejoin:round;stroke-linecap:round" />
   </g>
+ </g>
+ <g id="clock-shadow" clip-path="url(#clock-shadow-clip)">
+  <defs>
+   <clipPath id="clock-shadow-clip"><path d="M 14.023 1.498 A 3.5 3.5 0 0 0 12.261 1.964 A 3.5 3.5 0 0 0 10.499 4.994 L 10.499 95.003 A 3.5 3.5 0 0 0 15.785 98.006 L 91.781 53.008 A 3.5 3.5 0 0 0 91.781 46.989 L 15.785 1.992 A 3.5 3.5 0 0 0 14.023 1.498 z " transform="translate(5.7500,6.7199) scale(0.13855,0.13855) translate(-52.0000,-50.0000)" /></clipPath>
+   <filter id="clock-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 15.757 0.014 C 14.004 0.014 12.582 1.437 12.582 3.189 C 12.582 4.942 14.004 6.365 15.757 6.365 C 17.51 6.365 18.934 4.942 18.934 3.189 C 18.934 1.437 17.51 0.014 15.757 0.014 z " transform="translate(-0.5,0.4) translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067) translate(-12.567709) matrix(2.372191,0,0,2.372191,-17.311873,-0.06657568)" style="opacity:0.5;filter:url(#clock-shadow-blur)" />
  </g>
  <g id="clock">
   <g transform="translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">

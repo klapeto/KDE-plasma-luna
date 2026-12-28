@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="folder17-folder140-linearGradient97537">
    <stop id="folder17-folder140-stop97533" offset="0" style="stop-color:#ff7300;stop-opacity:1" />
@@ -24,9 +25,7 @@
   <linearGradient xlink:href="#folder17-folder140-linearGradient32327" id="folder17-folder140-linearGradient32329" x1="22.279356" y1="53.837315" x2="22.279356" y2="12.827158" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.7824515,0,0,3.7824515,-32.49608,0.87381454)" />
   <linearGradient xlink:href="#folder17-folder140-linearGradient70671" id="folder17-folder140-linearGradient70673" x1="41.303173" y1="212.16748" x2="130.65569" y2="69.473785" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.9214848,0,0,0.9214848,19.191319,17.229662)" />
   <linearGradient xlink:href="#folder17-folder140-linearGradient97537" id="folder17-folder140-linearGradient94957" x1="101.35731" y1="206.50294" x2="101.35731" y2="76.408615" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.9214848,0,0,0.9214848,18.592057,17.33999)" />
-  <clipPath id="shadow18-clip">
-   <path d="M0 0 H42 V38 H0 z" />
-  </clipPath>
+  <clipPath id="shadow18-clip"><path d="M 101.709 36.966 C 101.202 36.956 100.674 36.988 100.15 37.046 L 56.585 41.801 A 2.665 2.665 0 0 0 54.524 43.254 L 40.812 69.99 A 2.665 2.665 0 0 0 40.522 71.364 L 48.316 221.425 L 48.316 221.452 A 2.665 2.665 0 0 0 48.316 221.478 A 2.665 2.665 0 0 0 48.421 222.059 A 2.665 2.665 0 0 0 48.448 222.138 A 2.665 2.665 0 0 0 48.448 222.165 A 2.665 2.665 0 0 0 48.712 222.693 A 2.665 2.665 0 0 0 48.738 222.773 A 2.665 2.665 0 0 0 48.765 222.799 A 2.665 2.665 0 0 0 48.976 223.063 A 2.665 2.665 0 0 0 48.976 223.09 A 2.665 2.665 0 0 0 49.214 223.327 A 2.665 2.665 0 0 0 49.24 223.354 A 2.665 2.665 0 0 0 49.504 223.539 A 2.665 2.665 0 0 0 49.663 223.618 A 2.665 2.665 0 0 0 49.821 223.724 A 2.665 2.665 0 0 0 49.848 223.724 A 2.665 2.665 0 0 0 50.165 223.856 A 2.665 2.665 0 0 0 50.191 223.856 A 2.665 2.665 0 0 0 50.271 223.882 A 2.665 2.665 0 0 0 50.852 223.988 A 2.665 2.665 0 0 0 50.905 223.988 A 2.665 2.665 0 0 0 51.592 223.909 L 51.988 223.829 L 212.669 186.393 A 2.665 2.665 0 0 0 214.73 184.121 L 229.366 70.809 C 229.773 67.667 229.471 64.635 227.279 62.646 C 226.183 61.651 224.857 61.109 223.369 60.876 C 221.881 60.643 220.229 60.723 218.429 60.981 L 211.692 61.959 L 211.56 55.09 C 211.528 53.16 210.861 51.063 209.235 49.41 C 207.609 47.757 204.969 46.815 201.996 47.217 L 123.161 57.864 L 110.136 41.061 C 108.305 38.699 105.253 37.036 101.709 36.966 z " transform="scale(3) scale(0.33333333) translate(21.0000,20.7809) scale(0.91304,0.91304) translate(-23.0000,-23.2400) translate(23.0000,23.2000) scale(1.29797) translate(-22.6800,-24.4800) translate(-12.567709) matrix(0.18714452,0,0,0.18714452,9.9837741,0.08233828)"/></clipPath>
   <filter id="shadow18-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>

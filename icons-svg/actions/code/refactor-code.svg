@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="class77-linearGradient1217">
    <stop style="stop-color:#996600;stop-opacity:1" offset="0" id="class77-stop1213" />
@@ -60,6 +61,13 @@
     <rect y="54.328934" x="-0.25511903" height="9.7626629" width="16.15889" id="class77-rect1134-6-1" style="fill:url(#class77-linearGradient3);fill-opacity:1;fill-rule:evenodd;stroke:url(#class77-linearGradient4);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" rx="1.5" ry="1.5" transform="rotate(-45)" />
    </g>
   </g>
+ </g>
+ <g id="pencil-shadow" clip-path="url(#pencil-shadow-clip)">
+  <defs>
+   <clipPath id="pencil-shadow-clip"><path d="M 27.646 1.307 C 26.957 1.307 26.272 1.561 25.751 2.081 L 14.649 13.184 C 13.608 14.224 13.608 15.939 14.649 16.98 L 20.353 22.684 C 21.393 23.724 23.108 23.724 24.149 22.684 L 24.821 22.011 L 24.821 37.752 L 38.273 37.752 C 37.947 38.565 38.109 39.536 38.762 40.19 L 43.55 44.97 C 44.422 45.843 45.855 45.843 46.728 44.97 L 56.037 35.667 C 56.91 34.795 56.91 33.355 56.037 32.483 L 51.25 27.702 C 50.378 26.83 48.944 26.83 48.072 27.702 L 39.516 36.251 L 26.315 36.251 L 26.315 20.518 L 27.082 19.75 L 38.253 19.75 C 38.361 20.045 38.528 20.317 38.762 20.552 L 43.55 25.339 C 44.422 26.211 45.855 26.211 46.728 25.339 L 56.037 16.029 C 56.91 15.157 56.91 13.723 56.037 12.851 L 51.25 8.064 C 50.378 7.191 48.944 7.191 48.072 8.064 L 38.762 17.374 C 38.508 17.627 38.332 17.928 38.226 18.25 L 28.583 18.25 L 35.251 11.581 C 36.292 10.541 36.292 8.826 35.251 7.785 L 29.547 2.081 C 29.027 1.561 28.335 1.307 27.646 1.307 z " transform="scale(3) scale(0.33333333) translate(18.5000,19.1558) scale(0.86287,0.86287) translate(-22.7200,-23.4800) translate(-12.567709)"/></clipPath>
+   <filter id="pencil-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.7"/></filter>
+  </defs>
+  <path d="M -2.07 -9.114 C -2.979 -9.21 -3.884 -8.998 -4.632 -8.435 A 0.794 0.794 45 0 0 -4.747 -8.364 L -8.221 -5.724 L -8.236 -5.71 C -8.293 -5.663 -8.348 -5.613 -8.4 -5.563 L -26.718 8.803 A 0.794 0.794 0 0 0 -26.742 8.823 C -27.047 9.079 -27.299 9.373 -27.492 9.697 L -31.059 14.331 L -31.06 14.338 A 0.794 0.794 0 0 0 -31.067 14.345 A 0.794 0.794 0 0 0 -31.076 14.366 L -32.654 16.459 C -32.878 16.759 -32.86 17.177 -32.613 17.459 L -31.598 18.656 C -31.39 18.893 -31.057 18.989 -30.757 18.894 L -28.357 18.137 A 0.794 0.794 0 0 0 -28.238 18.11 L -27.718 17.968 C -27.432 17.899 -27.296 17.869 -27.296 17.869 C -27.305 17.865 -27.308 17.864 -27.317 17.86 L -22.412 16.507 A 0.794 0.794 0 0 0 -22.39 16.501 C -21.864 16.386 -21.364 16.154 -20.925 15.79 L -20.909 15.777 L -2.498 1.338 A 0.794 0.794 0 0 0 -2.435 1.27 L -2.404 1.244 L 0.753 -1.151 C 0.857 -1.22 0.963 -1.286 1.061 -1.368 C 2.77 -2.802 2.687 -5.494 1.129 -7.351 C 0.276 -8.367 -0.902 -8.991 -2.07 -9.114 z " transform="translate(-1,0.75) scale(3) scale(0.33333333) translate(32.5000,33.8235) scale(0.20680,0.20680) translate(-173.6533,-158.2933) translate(-12.567709) matrix(3.8940513,-0.29496687,0.29496687,3.8940513,243.73134,134.25258)" style="opacity:0.5;filter:url(#pencil-shadow-blur)"/>
  </g>
  <g id="pencil">
   <g transform="translate(32.5000,33.8235) scale(0.20680,0.20680) translate(-173.6533,-158.2933)">

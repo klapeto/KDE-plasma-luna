@@ -63,6 +63,13 @@
    </g>
   </g>
  </g>
+ <g id="table-front-shadow" clip-path="url(#table-front-shadow-clip)">
+  <defs>
+   <clipPath id="table-front-shadow-clip"><path d="M 19.528 5.021 L 19.528 8.314 L 19.528 16.221 L 32.484 16.221 L 32.484 6.777 L 32.484 5.021 L 19.528 5.021 z " transform="translate(5.5000,4.7554) scale(0.74458,0.74458) translate(-7.4933,-7.5067) translate(-12.567709) matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" /></clipPath>
+   <filter id="table-front-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 19.528 5.021 L 19.528 8.314 L 19.528 16.221 L 32.484 16.221 L 32.484 6.777 L 32.484 5.021 L 19.528 5.021 z " transform="translate(-0.5,0.4) translate(8.0000,8.2554) scale(0.74458,0.74458) translate(-7.4933,-7.5067) translate(-12.567709) matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" style="opacity:0.5;filter:url(#table-front-shadow-blur)" />
+ </g>
  <g id="table-front">
   <g transform="translate(8.0000,8.2554) scale(0.74458,0.74458) translate(-7.4933,-7.5067)">
    <g transform="translate(-12.567709)" id="table-front129-layer1">
@@ -77,6 +84,13 @@
     <path style="fill:none;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 13.567709,10.5 h 13" id="table-front129-path34456-3-5-3" />
    </g>
   </g>
+ </g>
+ <g id="hash-shadow" clip-path="url(#hash-shadow-clip)">
+  <defs>
+   <clipPath id="hash-shadow-clip"><path d="M 19.528 5.021 L 19.528 8.314 L 19.528 16.221 L 22.477 16.221 L 22.477 20.35 L 35.433 20.35 L 35.433 10.906 L 35.433 9.15 L 32.484 9.15 L 32.484 6.777 L 32.484 5.021 L 19.528 5.021 z " transform="translate(5.5000,4.7554) scale(0.74458,0.74458) translate(-7.4933,-7.5067) translate(-12.567709) matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" /></clipPath>
+   <filter id="hash-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 2.061 9.419e-05 C 0.928 9.419e-05 9.419e-05 0.928 9.419e-05 2.061 L 9.419e-05 12.941 C 9.419e-05 14.074 0.928 15.002 2.061 15.002 L 12.941 15.002 C 14.074 15.002 15.002 14.074 15.002 12.941 L 15.002 2.061 C 15.002 0.928 14.074 9.419e-05 12.941 9.419e-05 L 2.061 9.419e-05 z " transform="translate(-0.5,0.4) translate(11.2500,11.2500) scale(0.49956,0.49956) translate(-7.5067,-7.5067)" style="opacity:0.5;filter:url(#hash-shadow-blur)" />
  </g>
  <g id="hash">
   <g transform="translate(11.2500,11.2500) scale(0.49956,0.49956) translate(-7.5067,-7.5067)">

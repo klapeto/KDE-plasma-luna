@@ -146,6 +146,12 @@
    </g>
   </g>
  </g>
+ <g id="error-shadow" clip-path="url(#error-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="error-shadow-clip"><path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z"/></clipPath>
+  </defs>
+  <path style="fill:#000000" d="M 133.564 -0.001 A 121 121 0 0 0 12.567 120.996 A 121 121 0 0 0 133.564 241.993 A 121 121 0 0 0 254.561 120.996 A 121 121 0 0 0 133.564 -0.001 z " transform="translate(-0.5,0.5) translate(10.7500,10.7500) scale(0.18872,0.18872) translate(-22.5200,-22.5200) translate(-12.567709) matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)" />
+ </g>
  <g id="error">
   <g transform="translate(10.7500,10.7500) scale(0.18872,0.18872) translate(-22.5200,-22.5200)">
    <g id="error7-layer1" transform="translate(-12.567709)">

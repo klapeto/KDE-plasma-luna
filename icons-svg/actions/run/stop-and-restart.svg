@@ -1,15 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="arrows7-arrows66-g" x1="0" y1="0" x2="0.8" y2="1">
    <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
    <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
    <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
   </linearGradient>
-  <clipPath id="shadow8-clip">
-   <path d="M0 0 H40 V42 H0 z" />
-  </clipPath>
+  <clipPath id="shadow8-clip"><path d="M 57.856 -0.501 A 2.5 2.5 0 0 0 56.869 -0.236 A 2.5 2.5 0 0 0 55.5 2.002 L 55.5 11.5 L 39.995 11.5 C 30.532 11.5 21.877 14.146 15.566 19.908 C 9.255 25.67 5.494 34.47 5.494 46 A 2.5 2.5 0 0 0 7.997 48.504 L 27.994 48.504 A 2.5 2.5 0 0 0 30.497 46 C 30.497 42.625 31.631 40.49 33.56 38.947 C 35.488 37.404 38.414 36.503 41.997 36.503 L 55.5 36.503 L 55.5 46 A 2.5 2.5 0 0 0 59.476 48.018 L 89.485 26.019 A 2.5 2.5 0 0 0 89.485 21.984 L 59.476 -0.015 A 2.5 2.5 0 0 0 57.856 -0.501 z M 72.007 51.493 A 2.5 2.5 0 0 0 69.503 53.996 C 69.503 57.371 68.369 59.506 66.441 61.049 C 64.512 62.592 61.587 63.494 58.003 63.494 L 44.5 63.494 L 44.5 53.996 A 2.5 2.5 0 0 0 40.525 51.979 L 10.515 73.978 A 2.5 2.5 0 0 0 10.515 78.012 L 40.525 100.011 A 2.5 2.5 0 0 0 44.5 97.994 L 44.5 88.497 L 60.006 88.497 C 69.469 88.497 78.124 85.851 84.434 80.089 C 90.745 74.327 94.506 65.526 94.506 53.996 A 2.5 2.5 0 0 0 92.003 51.493 L 72.007 51.493 z " transform="scale(3) scale(0.33333333) translate(17.7509,20.0000) scale(0.86505,0.86505) translate(-23.0000,-23.1200) translate(23.0000,23.0000) scale(0.46000,0.46000) translate(-50.0000,-50.0000)"/></clipPath>
   <filter id="shadow8-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -36,7 +35,7 @@
   </g>
  </g>
  <g id="stop-shadow" clip-path="url(#shadow8-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow8-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow8-blur);opacity:0.5">
    <g transform="translate(34.0000,34.0000) scale(0.53763,0.53763) translate(-22.3200,-22.3200)">
     <g id="shadow8-stop6-layer1" transform="translate(-12.567709)">
      <path id="shadow8-stop6-path905" d="M 30.324992,32.476543 V 11.796896 L 42.724291,22.82604 Z" style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.86253;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />

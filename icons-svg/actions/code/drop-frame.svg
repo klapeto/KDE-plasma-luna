@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="top-f" x1="0" y1="0" x2="0" y2="1">
    <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
@@ -31,6 +32,13 @@
  </g>
  <g id="bottom">
   <rect x="0.9" y="34.9" width="36.2" height="9.2" style="fill:url(#bottom-f);stroke:#003399;stroke-width:1.8" />
+ </g>
+ <g id="cross-shadow" clip-path="url(#cross-shadow-clip)">
+  <defs>
+   <clipPath id="cross-shadow-clip"><path d="M 0 6 L 0 16.998 L 31.998 16.998 L 31.998 6 L 0 6 z M 0 19.998 L 0 31.002 L 37.998 31.002 L 37.998 19.998 L 0 19.998 z M 0 34.002 L 0 45 L 37.998 45 L 37.998 34.002 L 0 34.002 z " transform="scale(3) scale(0.33333333)"/></clipPath>
+   <filter id="cross-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.7"/></filter>
+  </defs>
+  <path d="M 20.009 2.009 A 3 3 0 0 0 17.866 2.866 L 2.866 17.866 A 3 3 0 0 0 2.866 22.125 L 30.75 50.009 L 2.866 77.866 A 3 3 0 0 0 2.866 82.125 L 17.866 97.125 A 3 3 0 0 0 22.125 97.125 L 50.009 69.241 L 77.866 97.125 A 3 3 0 0 0 82.125 97.125 L 97.125 82.125 A 3 3 0 0 0 97.125 77.866 L 69.241 50.009 L 97.125 22.125 A 3 3 0 0 0 97.125 17.866 L 82.125 2.866 A 3 3 0 0 0 77.866 2.866 L 50.009 30.75 L 22.125 2.866 A 3 3 0 0 0 20.009 2.009 z " transform="translate(-1,0.75) scale(3) scale(0.33333333) translate(35.5000,11.5000) scale(0.21875,0.21875) translate(-50.0000,-50.0000)" style="opacity:0.5;filter:url(#cross-shadow-blur)"/>
  </g>
  <g id="cross">
   <g transform="translate(35.5000,11.5000) scale(0.21875,0.21875) translate(-50.0000,-50.0000)">

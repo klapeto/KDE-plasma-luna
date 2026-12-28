@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
-  <clipPath id="shadow40-clip">
-   <path d="M0 0 H40 V40 H0 z" />
-  </clipPath>
+  <clipPath id="shadow40-clip"><path d="M 180.822 52.085 C 177.319 61.346 173.071 68.12 169.068 69.372 C 138.974 35.749 83.87 78.416 84.029 133.136 C 99.479 93.267 133.091 79.637 147.814 95.946 C 144.824 107.148 138.577 111.342 126.559 117.2 C 145.714 123.1 165.171 123.885 185.025 122.519 C 186.781 93.999 189.508 71.31 180.822 52.085 z M 190.988 132.299 C 175.91 169.456 141.833 169.955 129.476 158.229 C 134.68 152.684 142.496 149.996 155.749 146.261 C 137.221 140.554 112.264 139.622 93.058 140.942 C 89.545 164.574 88.318 190.599 97.198 205.821 C 100.586 196.863 104.597 189.867 108.308 187.548 C 137.418 220.072 192.522 184.927 190.988 132.299 z " transform="scale(3) scale(0.33333333) translate(14.6087,21.0000) scale(0.91304,0.91304) translate(-24.0000,-23.0000) translate(-12.567709) matrix(0.2992156,0,0,0.2992156,-4.5815403,-15.584833)"/></clipPath>
   <filter id="shadow40-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -42,7 +41,7 @@
   </g>
  </g>
  <g id="clock-shadow" clip-path="url(#shadow40-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow40-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow40-blur);opacity:0.5">
    <g transform="translate(33.5000,33.5000) scale(0.55506,0.55506) translate(-22.5200,-22.5200)">
     <g transform="translate(-12.567709)" id="shadow40-clock38-layer1">
      <g id="shadow40-clock38-g951" transform="matrix(7.206054,0,0,7.206054,-78.480841,-0.48495452)">

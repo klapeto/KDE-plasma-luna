@@ -59,9 +59,7 @@
    <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
    <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
   </linearGradient>
-  <clipPath id="shadow145-clip">
-   <path d="M0 4 Q14 -4 28 4 V40 Q14 48 0 40 z" />
-  </clipPath>
+  <clipPath id="shadow145-clip"><path d="M -0.952 3.736 C -5.269 3.736 -9.175 4.287 -12.045 5.185 C -13.48 5.633 -14.661 6.165 -15.514 6.792 C -16.367 7.419 -16.93 8.182 -16.93 9.06 L -16.93 41.925 C -16.93 42.8 -16.366 43.557 -15.514 44.18 C -14.661 44.804 -13.48 45.334 -12.045 45.781 C -9.175 46.676 -5.269 47.223 -0.952 47.223 C 3.365 47.223 7.27 46.674 10.14 45.769 C 11.576 45.316 12.756 44.778 13.609 44.142 C 14.284 43.639 14.69 43.028 14.867 42.363 A 0.5 0.5 0 0 0 15.02 42.001 L 15.02 41.874 L 15.02 41.868 C 15.021 41.865 15.025 41.851 15.026 41.849 L 15.026 41.842 A 0.5 0.5 0 0 0 15.02 41.747 L 15.02 36.677 L 18.323 36.677 C 19.657 36.677 20.757 35.614 20.757 34.301 L 20.757 26.214 C 20.757 25.913 20.696 25.626 20.591 25.362 C 26.217 24.99 30.68 20.3 30.68 14.581 C 30.68 8.62 25.835 3.768 19.873 3.768 C 17.214 3.768 14.776 4.737 12.891 6.334 C 12.137 5.902 11.209 5.519 10.14 5.185 C 7.271 4.286 3.365 3.736 -0.952 3.736 z " transform="scale(3) scale(0.33333333) translate(17.0000,20.0522) scale(0.16636,0.16636) translate(-138.0267,-120.5333) translate(-12.567709) matrix(5.543858,0,0,5.543858,142.6184,-20.713672)"/></clipPath>
   <filter id="shadow145-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -101,7 +99,7 @@
   </g>
  </g>
  <g id="number-shadow" clip-path="url(#shadow143-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow143-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow143-blur);opacity:0.5">
    <g transform="translate(34.0000,10.0000) scale(0.79114,0.79114) translate(-33.6000,-33.6000)">
     <g id="shadow143-number142-number-one">
      <circle cx="33.6" cy="33.6" r="11.8" style="fill:#000000;stroke:#000000;stroke-width:1.6" />

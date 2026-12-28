@@ -30,6 +30,13 @@
    </g>
   </g>
  </g>
+ <g id="arrow-shadow" clip-path="url(#arrow-shadow-clip)">
+  <defs>
+   <clipPath id="arrow-shadow-clip"><path d="M 14.867 27.356 C 13.712 27.356 12.757 28.311 12.757 29.466 L 12.757 30.497 A 0.575 0.575 0 0 0 12.757 30.5 L 12.757 46.909 L 35.377 46.909 L 35.377 29.966 L 35.377 29.466 C 35.377 28.311 34.422 27.356 33.267 27.356 L 14.867 27.356 z " transform="translate(6.5000,5.6200) scale(0.87996,0.87996) translate(-7.4933,-7.5067) translate(-12.567709) matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" /></clipPath>
+   <filter id="arrow-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 50.004 0.001 A 3 3 0 0 0 47.729 1.047 L 5.714 50.046 A 3 3 0 0 0 8.011 55.005 L 29.008 55.005 L 29.008 95.996 A 3 3 0 0 0 32.01 98.999 L 67.997 98.999 A 3 3 0 0 0 71 95.996 L 71 55.005 L 91.996 55.005 A 3 3 0 0 0 94.271 50.046 L 52.278 1.047 A 3 3 0 0 0 50.004 0.001 z " transform="translate(-0.5,0.4) translate(11.1364,10.7500) scale(0.08586,0.08586) translate(-50.0000,-49.5000)" style="opacity:0.5;filter:url(#arrow-shadow-blur)" />
+ </g>
  <g id="arrow">
   <g transform="translate(11.1364,10.7500) scale(0.08586,0.08586) translate(-50.0000,-49.5000)">
    <path d="M32 96 V52 H8 L50 3 L92 52 H68 V96 z" style="fill:url(#arrow47-a);stroke:#006600;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />

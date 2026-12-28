@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="warning4-linearGradient993">
    <stop id="warning4-stop989" offset="0" style="stop-color:#ffd202;stop-opacity:1" />
@@ -50,6 +51,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="error-shadow" clip-path="url(#error-shadow-clip)">
+  <defs>
+   <clipPath id="error-shadow-clip"><path d="M -59.517 0.252 C -60.951 0.269 -62.244 1.096 -62.858 2.393 L -80.363 39.396 C -81.54 41.885 -79.722 44.747 -76.97 44.747 L -41.472 44.747 C -38.702 44.746 -36.885 41.852 -38.096 39.362 L -56.097 2.358 C -56.732 1.054 -58.066 0.236 -59.517 0.252 z " transform="translate(10.1684,5.0000) scale(0.22163,0.22163) translate(-23.8000,-22.5600) translate(-12.567709) matrix(1.0128633,0,0,1.0128633,96.321902,-0.24691986)" /></clipPath>
+   <filter id="error-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 133.564 -0.001 A 121 121 0 0 0 12.567 120.996 A 121 121 0 0 0 133.564 241.993 A 121 121 0 0 0 254.561 120.996 A 121 121 0 0 0 133.564 -0.001 z " transform="translate(0.5,0.4) translate(4.2500,10.7500) scale(0.18872,0.18872) translate(-22.5200,-22.5200) translate(-12.567709) matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)" style="opacity:0.5;filter:url(#error-shadow-blur)" />
  </g>
  <g id="error">
   <g transform="translate(4.2500,10.7500) scale(0.18872,0.18872) translate(-22.5200,-22.5200)">

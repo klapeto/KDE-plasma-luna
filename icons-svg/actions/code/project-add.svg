@@ -57,9 +57,7 @@
   <linearGradient id="project6-linearGradient3296" x1="111.33" x2="102.63" y1="95.189" y2="83.838" gradientTransform="matrix(1.8777,0,0,1.8777,-212.21,-138.62)" gradientUnits="userSpaceOnUse" xlink:href="#project6-linearGradient869" />
   <linearGradient id="project6-linearGradient1848-0-9-5" x1="8.6532" x2="8.6532" y1=".93112" y2="15.576" gradientTransform="matrix(1.8777,0,0,1.8777,41.319,9.2516)" gradientUnits="userSpaceOnUse" xlink:href="#project6-linearGradient1633" />
   <linearGradient id="project6-linearGradient1850-2-8-9" x1=".13229" x2="20.636" y1="11.316" y2="11.316" gradientTransform="matrix(1.8777,0,0,1.8777,18.319,17.752)" gradientUnits="userSpaceOnUse" xlink:href="#project6-linearGradient1643" />
-  <clipPath id="shadow8-clip">
-   <path d="M0 0 H42 V37 H0 z" />
-  </clipPath>
+  <clipPath id="shadow8-clip"><path d="M 17.566 3 A 0.5 0.5 0 0 0 17.07 3.502 L 17.07 9.433 A 0.5 0.5 0 0 0 17.07 9.502 A 0.5 0.5 0 0 0 17.07 9.527 L 17.07 18 L 14.579 18 A 0.5 0.5 0 0 0 14.077 18.502 L 14.077 40.362 A 0.5 0.5 0 0 0 14.573 40.858 L 17.07 40.876 L 17.07 43.362 A 0.5 0.5 0 0 0 17.566 43.858 L 34.568 44.002 A 0.5 0.5 0 0 0 35.07 43.5 L 35.07 40.5 L 58.568 40.5 A 0.5 0.5 0 0 0 59.07 39.998 L 59.07 9.502 A 0.5 0.5 0 0 0 59.07 9.471 L 59.07 3.502 A 0.5 0.5 0 0 0 58.568 3 L 17.566 3 z " transform="scale(3) scale(0.33333333) translate(21.0000,19.1690) scale(0.17516,0.17516) translate(-119.8933,-131.6267) matrix(5.33,0,0,5.33,-75.026,6.5326)"/></clipPath>
   <filter id="shadow8-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -105,7 +103,7 @@
   </g>
  </g>
  <g id="add-shadow" clip-path="url(#shadow8-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow8-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow8-blur);opacity:0.5">
    <g transform="translate(34.0000,32.0000) scale(0.60000,0.60000) translate(-24.0000,-24.0000)">
     <g transform="translate(-91.93755,-88.636871)" id="shadow8-add5-layer1">
      <path d="m 110.93755,93.636871 v 13.999999 h -14 v 10 h 14 v 14.00496 l 10,-0.005 v -14 l 14,4e-5 v -10 l -14,-4e-5 V 93.636871 Z" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="shadow8-add5-rect849" />

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <radialGradient id="bulb70-light-bulb-bu" cx="0.35" cy="0.3" r="0.8">
    <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
@@ -33,6 +34,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="error-shadow" clip-path="url(#error-shadow-clip)">
+  <defs>
+   <clipPath id="error-shadow-clip"><path d="M 23.002 -0.617 C 11.911 -0.617 4.884 7.272 4.884 16.601 C 4.884 21.12 7.27 24.157 9.452 26.668 C 11.634 29.18 13.555 31.233 13.89 34.171 A 1.518 1.518 0 0 0 13.94 34.399 C 13.895 34.592 13.872 34.792 13.872 34.997 L 13.872 40.2 C 13.872 41.69 15.107 42.931 16.597 42.931 L 19.124 42.931 L 20.401 45.2 L 25.598 45.2 L 26.874 42.931 L 29.401 42.931 C 30.891 42.931 32.132 41.69 32.132 40.2 L 32.132 34.997 C 32.132 34.792 32.109 34.592 32.064 34.399 A 1.518 1.518 0 0 0 32.108 34.171 C 32.443 31.233 34.364 29.18 36.546 26.668 C 38.728 24.157 41.115 21.12 41.115 16.601 C 41.115 7.272 34.093 -0.617 23.002 -0.617 z " transform="translate(5.7500,7.2437) scale(0.99138,0.99138) translate(-7.5067,-7.3067) translate(0.150,0.150) scale(0.31957)" /></clipPath>
+   <filter id="error-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 133.564 -0.001 A 121 121 0 0 0 12.567 120.996 A 121 121 0 0 0 133.564 241.993 A 121 121 0 0 0 254.561 120.996 A 121 121 0 0 0 133.564 -0.001 z " transform="translate(-0.5,0.4) translate(10.7500,10.7500) scale(0.18872,0.18872) translate(-22.5200,-22.5200) translate(-12.567709) matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)" style="opacity:0.5;filter:url(#error-shadow-blur)" />
  </g>
  <g id="error">
   <g transform="translate(10.7500,10.7500) scale(0.18872,0.18872) translate(-22.5200,-22.5200)">

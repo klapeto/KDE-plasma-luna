@@ -78,9 +78,7 @@
   <linearGradient gradientTransform="matrix(19.578472,0,0,20.188662,-229.88027,31.814367)" y2="5.1593752" x2="22.225" y1="5.1593752" x1="15.345834" gradientUnits="userSpaceOnUse" id="page31-linearGradient1293" xlink:href="#page31-linearGradient1343" />
   <linearGradient gradientTransform="matrix(19.578472,0,0,20.188662,-229.88027,15.814367)" y2="3.5718751" x2="22.225" y1="3.5718751" x1="15.345834" gradientUnits="userSpaceOnUse" id="page31-linearGradient1369" xlink:href="#page31-linearGradient1343" />
   <linearGradient gradientTransform="matrix(19.578472,0,0,20.188662,-229.88027,15.814367)" y2="4.3656249" x2="22.225" y1="4.3656249" x1="15.345834" gradientUnits="userSpaceOnUse" id="page31-linearGradient1371" xlink:href="#page31-linearGradient1343" />
-  <clipPath id="shadow32-clip">
-   <path d="M4 0 H29 L38 9 V46 H4 z" />
-  </clipPath>
+  <clipPath id="shadow32-clip"><path d="M 14.286 -0.001 A 0.132 0.132 0 0 0 14.155 0.132 L 14.155 3.862 L 13.816 3.471 A 0.149 0.149 0 0 0 13.652 3.428 A 0.149 0.149 0 0 0 13.555 3.568 L 13.555 4.866 L 11.774 4.866 A 0.149 0.149 0 0 0 11.625 5.016 L 11.625 6.623 A 0.149 0.149 0 0 0 11.774 6.772 L 13.555 6.772 L 13.555 8.087 A 0.149 0.149 0 0 0 13.818 8.182 L 14.155 7.778 L 14.155 8.723 L 14.155 11.773 A 0.132 0.132 0 0 0 14.286 11.906 L 23.283 11.906 A 0.132 0.132 0 0 0 23.416 11.773 L 23.416 2.381 L 23.416 2.118 A 0.132 0.132 0 0 0 23.376 2.023 L 21.392 0.039 A 0.132 0.132 0 0 0 21.299 -0.001 L 14.286 -0.001 z " transform="scale(3) scale(0.33333333) translate(20.0000,23.0000) scale(0.16831,0.16831) translate(-118.8267,-119.8933) translate(-12.567709) matrix(20.144742,0,0,20.144742,-221.61713,8.3591683e-4)"/></clipPath>
   <filter id="shadow32-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -136,7 +134,7 @@
   </g>
  </g>
  <g id="sign-shadow" clip-path="url(#shadow32-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow32-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow32-blur);opacity:0.5">
    <g transform="translate(34.5000,34.5000) scale(0.49913,0.49913) translate(-23.0400,-23.0400)">
     <g id="shadow32-sign30-layer1" transform="translate(-12.567709)">
      <g id="shadow32-sign30-g3" transform="matrix(1.0219279,0,0,1.0219279,-0.23750519,0.03807831)">

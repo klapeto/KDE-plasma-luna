@@ -19,6 +19,13 @@
    <path d="M23 50 A27 27 0 1 1 77 50 A27 27 0 1 1 23 50 z" style="fill:#ffffff;stroke:#990000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
   </g>
  </g>
+ <g id="ball-shadow" clip-path="url(#ball-shadow-clip)">
+  <defs>
+   <clipPath id="ball-shadow-clip"><path d="M 50 0.698 C 22.811 0.698 0.698 22.811 0.698 50 C 0.698 77.189 22.811 99.302 50 99.302 C 77.189 99.302 99.302 77.189 99.302 50 C 99.302 22.811 77.189 0.698 50 0.698 z " transform="translate(8.5000,8.5000) scale(0.13176,0.13176) translate(-50.0000,-50.0000)" /></clipPath>
+   <filter id="ball-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 7.502 5.951e-05 C 3.365 5.951e-05 5.951e-05 3.365 5.951e-05 7.502 C 5.951e-05 11.639 3.365 15 7.502 15 C 11.639 15 15 11.639 15 7.502 C 15 3.365 11.639 5.951e-05 7.502 5.951e-05 z " transform="translate(0.5,0.4) translate(3.2500,3.2500) scale(0.43295,0.43295) translate(-7.5067,-7.5067)" style="opacity:0.5;filter:url(#ball-shadow-blur)" />
+ </g>
  <g id="ball">
   <g transform="translate(3.2500,3.2500) scale(0.43295,0.43295) translate(-7.5067,-7.5067)">
    <g id="ball9-disc">

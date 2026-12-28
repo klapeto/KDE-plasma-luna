@@ -22,9 +22,7 @@
    <stop style="stop-color:#7777ab;stop-opacity:1" id="server7-stop78-2-6" stop-color="#333366" offset="0.0" />
    <stop style="stop-color:#9898c8;stop-opacity:1" id="server7-stop80-9-1" stop-color="#666699" offset="1.0" />
   </linearGradient>
-  <clipPath id="shadow8-clip">
-   <path d="M0 6 L18 0 L36 7 V34 L20 42 L0 34 z" />
-  </clipPath>
+  <clipPath id="shadow8-clip"><path d="M 30.953 7.722e-05 L 26.376 0.905 L 15.621 2.876 L 15.692 24.026 L 15.692 25.164 L 15.621 32.532 L 42.2 46.003 L 57.513 38.201 L 57.513 4.538 L 35.891 0.782 L 34.831 0.64 L 31.289 7.722e-05 L 31.121 0.032 L 30.953 7.722e-05 z " transform="scale(3) scale(0.33333333) translate(19.0000,20.8492) scale(0.90649,0.90649) translate(-24.0000,-23.0000) translate(-12.567709)"/></clipPath>
   <filter id="shadow8-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -88,7 +86,7 @@
   </g>
  </g>
  <g id="key-shadow" clip-path="url(#shadow8-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow8-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow8-blur);opacity:0.5">
    <g transform="translate(32.0000,32.4383) scale(0.60870,0.60870) translate(-23.0000,-22.2800)">
     <g id="shadow8-key6-layer1" transform="translate(-12.567709)">
      <path id="shadow8-key6-path269305" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 46.036459,1.9999996 c -6.6446,1.833e-4 -12.031067,5.3866501 -12.03125,12.0312504 0.0046,1.211995 0.147307,2.355794 0.511721,3.511716 v 0 L 13.067709,39 v 3.590412 l 1.252914,1.411978 4.747086,-0.0024 1,-1 h 1 v -5 h 4 v -1 h 2 v -4 h 1 v -1 h 5 v -3.5 h 1.5 V 27 h 2.5 l 2.735346,-2.700054 c 1.873986,1.144158 4.029433,1.755933 6.233404,1.762555 6.6446,-1.84e-4 12.031067,-5.386651 12.03125,-12.031251 C 58.067526,7.3866497 52.681059,2.0001829 46.036459,1.9999996 Z m 0.03125,7 c 1.656854,0 3,1.3431454 3,3.0000004 0,1.656854 -1.343146,3 -3,3 -1.656854,0 -3,-1.343146 -3,-3 0,-1.656855 1.343146,-3.0000004 3,-3.0000004 z" />

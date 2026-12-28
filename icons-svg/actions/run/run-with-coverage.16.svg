@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="shield46-linearGradient3">
    <stop style="stop-color:#848ace;stop-opacity:1" offset="0" id="shield46-stop2" />
@@ -44,6 +45,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="triangle-shadow" clip-path="url(#triangle-shadow-clip)">
+  <defs>
+   <clipPath id="triangle-shadow-clip"><path d="M 35.041 -0.361 A 1.124 1.124 0 0 0 34.425 -0.175 C 32.833 0.868 30.209 3.152 27.235 5.214 C 24.262 7.276 20.958 8.992 18.741 9.001 A 1.124 1.124 0 0 0 17.622 10.127 C 17.622 24.596 21.788 33.431 26.236 38.609 C 28.46 41.198 30.741 42.868 32.591 43.899 C 33.517 44.414 34.331 44.766 34.988 44.998 C 35.645 45.229 36.036 45.362 36.571 45.362 C 37.074 45.362 37.47 45.241 38.126 45.024 C 38.783 44.807 39.596 44.473 40.523 43.978 C 42.377 42.988 44.671 41.361 46.899 38.801 C 51.354 33.681 55.512 24.846 55.512 10.127 A 1.124 1.124 0 0 0 54.387 9.001 C 52.089 9.001 48.787 7.25 45.826 5.168 C 42.866 3.086 40.302 0.805 38.682 -0.195 A 1.124 1.124 0 0 0 38.093 -0.361 L 35.041 -0.361 z " transform="translate(5.5990,6.7500) scale(0.89920,0.89920) translate(-7.6400,-7.5067) translate(-12.567709) matrix(0.32807451,0,0,0.32807451,8.2083656,0.11832333)" /></clipPath>
+   <filter id="triangle-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 14.04 1.505 A 3.5 3.5 0 0 0 12.278 1.967 A 3.5 3.5 0 0 0 10.493 5.007 L 10.493 94.997 A 3.5 3.5 0 0 0 15.78 98.015 L 91.782 53.009 A 3.5 3.5 0 0 0 91.782 46.995 L 15.78 1.989 A 3.5 3.5 0 0 0 14.04 1.505 z " transform="translate(-0.5,0.4) translate(11.3206,10.7000) scale(0.08866,0.08866) translate(-52.0000,-50.0000)" style="opacity:0.5;filter:url(#triangle-shadow-blur)" />
  </g>
  <g id="triangle">
   <g transform="translate(11.3206,10.7000) scale(0.08866,0.08866) translate(-52.0000,-50.0000)">

@@ -41,6 +41,13 @@
    <path id="sort61-path880" d="M 4.2478377,1.6976061 5.9688103,10.548328 H 8.4273439 L 4.2478377,14.481981 0.06833049,10.548328 H 2.5268642 Z" style="fill:#019901;fill-opacity:1;stroke:none;stroke-width:1.02617px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
   </g>
  </g>
+ <g id="chart-shadow" clip-path="url(#chart-shadow-clip)">
+  <defs>
+   <clipPath id="chart-shadow-clip"><path d="M 6.915 1.124 C 6.485 1.124 6.125 1.484 6.125 1.914 L 6.125 4.086 C 6.125 4.516 6.485 4.876 6.915 4.876 L 14.086 4.876 C 14.516 4.876 14.876 4.516 14.876 4.086 L 14.876 1.914 C 14.876 1.484 14.516 1.124 14.086 1.124 L 6.915 1.124 z M 4.247 1.698 L 2.527 10.548 L 0.069 10.548 L 4.247 14.481 L 6.125 12.715 L 6.125 14.085 C 6.125 14.515 6.485 14.875 6.915 14.875 L 14.086 14.875 C 14.516 14.875 14.876 14.515 14.876 14.085 L 14.876 11.914 C 14.876 11.484 14.516 11.126 14.086 11.126 L 7.812 11.126 L 8.426 10.548 L 5.968 10.548 L 4.247 1.698 z M 6.915 6.124 C 6.485 6.124 6.125 6.484 6.125 6.914 L 6.125 9.085 C 6.125 9.515 6.485 9.875 6.915 9.875 L 14.086 9.875 C 14.516 9.875 14.876 9.515 14.876 9.085 L 14.876 6.914 C 14.876 6.484 14.516 6.124 14.086 6.124 L 6.915 6.124 z " transform="translate(6.7500,6.2757) scale(0.91216,0.91216) translate(-7.4800,-8.0000)" /></clipPath>
+   <filter id="chart-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -1.188e-05 -1.188e-05 L -1.188e-05 15 L 15 15 L 15 -1.188e-05 L -1.188e-05 -1.188e-05 z " transform="translate(-0.5,0.4) translate(10.7500,10.7500) scale(0.56616,0.56616) translate(-7.5067,-7.5067)" style="opacity:0.5;filter:url(#chart-shadow-blur)" />
+ </g>
  <g id="chart">
   <g transform="translate(10.7500,10.7500) scale(0.56616,0.56616) translate(-7.5067,-7.5067)">
    <g id="chart62-graph-paper">

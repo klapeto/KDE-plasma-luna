@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="list12-linearGradient1354">
    <stop style="stop-color:#0072f9;stop-opacity:0" offset="0" id="list12-stop1350" />
@@ -62,7 +63,7 @@
   </g>
  </g>
  <g id="sign-shadow" clip-path="url(#shadow13-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow13-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow13-blur);opacity:0.5">
    <g transform="translate(34.5000,34.5000) scale(0.23469,0.23469) translate(-50.0000,-50.0000)">
     <circle cx="50" cy="50" r="46" style="fill:#000000;stroke:#000000;stroke-width:6" />
     <path d="M34 38 C34 18 66 18 66 38 C66 50 50 49 50 62" style="fill:none;stroke:#000000;stroke-width:11;stroke-linecap:round;stroke-linejoin:round" />

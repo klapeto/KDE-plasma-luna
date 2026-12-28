@@ -22,9 +22,7 @@
   <linearGradient xlink:href="#table-back118-linearGradient13415" id="table-back118-linearGradient13417" x1="20.567709" y1="6.5" x2="32.342709" y2="6.5" gradientUnits="userSpaceOnUse" />
   <linearGradient xlink:href="#table-back118-linearGradient20111" id="table-back118-linearGradient20113" x1="19.624538" y1="9.36971" x2="32.443821" y2="16.130278" gradientUnits="userSpaceOnUse" />
   <linearGradient xlink:href="#table-back118-linearGradient34105" id="table-back118-linearGradient34107" x1="20.615765" y1="8.6441669" x2="31.994652" y2="16.130278" gradientUnits="userSpaceOnUse" />
-  <clipPath id="shadow120-clip">
-   <path d="M0 0 H34 V30 H0 z" />
-  </clipPath>
+  <clipPath id="shadow120-clip"><path d="M 19.55 5.35 A 0.15 0.15 0 0 0 19.418 5.5 L 19.418 7.596 L 19.418 16.581 A 0.15 0.15 0 0 0 19.568 16.728 L 32.444 16.728 A 0.15 0.15 0 0 0 32.594 16.581 L 32.594 7.296 L 32.594 5.5 A 0.15 0.15 0 0 0 32.444 5.35 L 19.568 5.35 A 0.15 0.15 0 0 0 19.55 5.35 z " transform="scale(3) scale(0.33333333) translate(17.0000,14.6818) scale(0.77273,0.77273) translate(-22.0000,-23.0000) translate(-12.567709) matrix(3.3395178,0,0,3.3395178,-52.279003,-13.867348)"/></clipPath>
   <filter id="shadow120-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -73,7 +71,7 @@
   </g>
  </g>
  <g id="table-front-shadow" clip-path="url(#shadow120-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow120-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow120-blur);opacity:0.5">
    <g transform="translate(27.4889,30.0000) scale(0.80483,0.80483) translate(-23.0000,-23.0000)">
     <g id="shadow120-table-front119-table">
      <g transform="translate(23.0000,23.0000) scale(1.00000,1.00000) translate(-23.0000,-23.0000)">

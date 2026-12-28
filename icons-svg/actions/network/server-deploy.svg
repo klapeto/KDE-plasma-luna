@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="server34-gradient3-2-4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,0.00550385,0.02404313,0,36.603919,5.9383667)">
    <stop id="server34-stop68-6-9" stop-color="#9999cc" offset="0.0" />
@@ -52,7 +53,7 @@
   </g>
  </g>
  <g id="arrow-shadow" clip-path="url(#shadow35-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow35-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow35-blur);opacity:0.5">
    <g transform="translate(34.0000,32.8000) scale(0.26667,0.26667) translate(-50.0000,-49.5000)">
     <path d="M32 96 V52 H8 L50 3 L92 52 H68 V96 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
    </g>

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="tab21-linearGradient3">
    <stop style="stop-color:#f4f3ee;stop-opacity:1;" offset="0" id="tab21-stop3" />
@@ -32,6 +33,13 @@
     <path id="tab21-rect895-7" style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#576b8c;stroke-width:0.75;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 25.567709,1.5 c 1,0 1.5,1 1.5,1.9166666 l 0,11.0833334 h -14 v -8 h 5 v -3 c 0,-1 0.5,-2 1.5,-2 z" />
    </g>
   </g>
+ </g>
+ <g id="arrow-shadow" clip-path="url(#arrow-shadow-clip)">
+  <defs>
+   <clipPath id="arrow-shadow-clip"><path d="M 19.569 1.124 C 18.944 1.124 18.433 1.461 18.13 1.916 C 17.894 2.27 17.762 2.691 17.714 3.125 L 14.068 3.125 C 13.694 3.125 13.362 3.301 13.115 3.547 C 12.868 3.793 12.691 4.125 12.693 4.502 L 12.699 6.125 L 12.693 6.125 L 12.693 14.876 L 27.443 14.876 L 27.443 3.417 C 27.443 2.89 27.307 2.344 27.003 1.901 C 26.699 1.459 26.193 1.124 25.568 1.124 L 19.569 1.124 z " transform="translate(6.9787,6.5000) scale(0.94477,0.94477) translate(-7.4933,-8.0000) translate(-12.567709)" /></clipPath>
+   <filter id="arrow-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 0.599 3.6 A 0.4 0.4 0 0 0 0.307 4.272 L 7.208 11.671 A 0.4 0.4 0 0 0 7.791 11.671 L 14.692 4.272 A 0.4 0.4 0 0 0 14.4 3.6 L 0.599 3.6 z " transform="translate(-0.5,0.4) translate(10.5000,12.4708) scale(0.61588,0.61588) translate(-7.4933,-7.7067)" style="opacity:0.5;filter:url(#arrow-shadow-blur)" />
  </g>
  <g id="arrow">
   <g transform="translate(10.5000,12.4708) scale(0.61588,0.61588) translate(-7.4933,-7.7067)">

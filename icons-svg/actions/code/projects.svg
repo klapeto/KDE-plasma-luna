@@ -57,9 +57,7 @@
   <linearGradient id="back31-linearGradient3296" x1="111.33" x2="102.63" y1="95.189" y2="83.838" gradientTransform="matrix(1.8777,0,0,1.8777,-212.21,-138.62)" gradientUnits="userSpaceOnUse" xlink:href="#back31-linearGradient869" />
   <linearGradient id="back31-linearGradient1848-0-9-5" x1="8.6532" x2="8.6532" y1=".93112" y2="15.576" gradientTransform="matrix(1.8777,0,0,1.8777,41.319,9.2516)" gradientUnits="userSpaceOnUse" xlink:href="#back31-linearGradient1633" />
   <linearGradient id="back31-linearGradient1850-2-8-9" x1=".13229" x2="20.636" y1="11.316" y2="11.316" gradientTransform="matrix(1.8777,0,0,1.8777,18.319,17.752)" gradientUnits="userSpaceOnUse" xlink:href="#back31-linearGradient1643" />
-  <clipPath id="shadow32-clip">
-   <path d="M0 0 H32 V30 H0 z" />
-  </clipPath>
+  <clipPath id="shadow32-clip"><path d="M 17.503 3.003 A 0.5 0.5 0 0 0 17.066 3.497 L 17.066 9.502 A 0.5 0.5 0 0 0 17.066 9.527 L 17.066 18.003 L 14.578 18.003 A 0.5 0.5 0 0 0 14.076 18.498 L 14.076 40.36 A 0.5 0.5 0 0 0 14.57 40.863 L 17.066 40.879 L 17.066 43.359 A 0.5 0.5 0 0 0 17.569 43.862 L 34.563 44.002 A 0.5 0.5 0 0 0 35.065 43.499 L 35.065 40.501 L 58.568 40.501 A 0.5 0.5 0 0 0 59.07 39.998 L 59.07 9.502 A 0.5 0.5 0 0 0 59.07 9.477 L 59.07 3.497 A 0.5 0.5 0 0 0 58.568 3.003 L 17.569 3.003 A 0.5 0.5 0 0 0 17.503 3.003 z " transform="scale(3) scale(0.33333333) translate(16.0000,14.6050) scale(0.13345,0.13345) translate(-119.8933,-131.6267) matrix(5.33,0,0,5.33,-75.026,6.5326)"/></clipPath>
   <filter id="shadow32-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -154,7 +152,7 @@
   </g>
  </g>
  <g id="front-shadow" clip-path="url(#shadow32-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow32-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow32-blur);opacity:0.5">
    <g transform="translate(30.0000,31.3950) scale(0.13345,0.13345) translate(-119.8933,-131.6267)">
     <g transform="matrix(5.33,0,0,5.33,-75.026,6.5326)" id="shadow32-front30-g83">
      <path d="M 58.568,9.5 V 40 h -41 V 9.5 Z" stroke-linecap="round" stroke-linejoin="round" id="shadow32-front30-path77" style="fill:#000000;stroke:#000000" />

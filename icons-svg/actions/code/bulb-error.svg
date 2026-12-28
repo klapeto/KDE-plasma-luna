@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <radialGradient id="bulb68-light-bulb-bu" cx="0.35" cy="0.3" r="0.8">
    <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
@@ -39,7 +40,7 @@
   </g>
  </g>
  <g id="error-shadow" clip-path="url(#shadow69-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow69-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow69-blur);opacity:0.5">
    <g transform="translate(33.0000,33.0000) scale(0.57726,0.57726) translate(-22.5200,-22.5200)">
     <g id="shadow69-error67-layer1" transform="translate(-12.567709)">
      <g id="shadow69-error67-g1131" transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">

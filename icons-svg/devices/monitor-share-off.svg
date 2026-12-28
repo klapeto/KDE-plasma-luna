@@ -42,9 +42,7 @@
    <stop stop-color="#99c" offset=".078431" id="monitor52-stop50" />
    <stop stop-color="#fff" offset="1" id="monitor52-stop52" />
   </linearGradient>
-  <clipPath id="shadow53-clip">
-   <path d="M4 2 H30 V30 H4 z" />
-  </clipPath>
+  <clipPath id="shadow53-clip"><path d="M -54.058 120.796 C -54.197 120.795 -54.351 120.819 -54.514 120.868 L -78.91 125.176 C -80.331 125.466 -80.838 126.236 -80.432 127.483 C -80.181 128.18 -78.335 136.737 -74.89 153.162 C -75.208 153.318 -75.521 153.489 -75.825 153.665 C -78.666 155.26 -80.085 157.198 -80.085 159.489 C -80.085 161.779 -78.666 163.736 -75.825 165.36 C -73.012 166.984 -69.592 167.799 -65.562 167.799 C -61.56 167.799 -58.134 166.984 -55.293 165.36 C -52.48 163.736 -51.075 161.779 -51.075 159.489 C -51.075 157.198 -52.48 155.26 -55.293 153.665 C -55.712 153.425 -56.148 153.198 -56.593 152.994 C -56.719 151.458 -56.882 149.993 -57.09 148.608 L -51.248 146.098 C -50.61 145.808 -50.335 145.243 -50.422 144.402 L -52.944 122.216 C -53.085 121.274 -53.458 120.801 -54.058 120.796 z " transform="scale(3) scale(0.33333333) translate(14.7487,23.0000) scale(0.18685,0.18685) translate(-128.0000,-123.0933) matrix(5.234 0 0 5.234 470.77 -632.28)"/></clipPath>
   <filter id="shadow53-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
@@ -70,7 +68,7 @@
   </g>
  </g>
  <g id="arrow-shadow" clip-path="url(#shadow53-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow53-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow53-blur);opacity:0.5">
    <g transform="translate(35.0000,33.9000) scale(0.24444,0.24444) translate(-50.0000,-49.5000)">
     <path d="M32 96 V48 H8 L50 3 L92 48 H68 V96 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
    </g>

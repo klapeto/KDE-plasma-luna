@@ -87,6 +87,12 @@
    </g>
   </g>
  </g>
+ <g id="interface-shadow" clip-path="url(#interface-shadow-clip)" style="mix-blend-mode:soft-light">
+  <defs>
+   <clipPath id="interface-shadow-clip"><path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z"/></clipPath>
+  </defs>
+  <path style="fill:#000000" d="M 18.985 5.249 C 18.343 5.249 17.818 5.776 17.818 6.419 L 17.818 7.225 L 16.197 7.225 C 15.963 6.468 15.255 5.915 14.423 5.915 C 13.401 5.915 12.568 6.751 12.568 7.772 C 12.568 8.794 13.401 9.624 14.423 9.624 C 15.287 9.624 16.016 9.03 16.22 8.228 L 17.818 8.228 L 17.818 9.581 C 17.818 10.224 18.343 10.751 18.985 10.751 L 26.151 10.751 C 26.793 10.751 27.317 10.224 27.317 9.581 L 27.317 6.419 C 27.317 5.776 26.793 5.249 26.151 5.249 L 18.985 5.249 z " transform="translate(0.5,0.5) translate(7.5000,9.0000) scale(0.67812,0.67812) translate(-7.3733,-8.0000) translate(-12.567709)" />
+ </g>
  <g id="interface">
   <g transform="translate(7.5000,9.0000) scale(0.67812,0.67812) translate(-7.3733,-8.0000)">
    <g transform="translate(-12.567709)" id="interface15-layer1">
