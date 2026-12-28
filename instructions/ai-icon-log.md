@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — function-intercepted, method-hiding, property-anonymous, unit-tests, variable-globe, shader-file, shader, shader-pass, shader-pipeline — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D49", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** `variable-globe`: a global variable, as `function-globe`. `method-hiding`: a method that hides the one of its base class, so the arrow up to it is crossed out. `function-intercepted`: a call that is caught, the called method is only an outline and another one takes its place. `property-anonymous`: a property of a type without a name, grey as `anonymous-method`. `unit-tests`: a set of tests. `shader`, `shader-file`, `shader-pass`, `shader-pipeline`: a shader is a green shaded ball; its file, two of them for the passes, and one between brackets for the pipeline.
+- **Based on:** `actions/code/code-variable`, `code-function`, `anonymous-method`, `property`, `unit-test`, `array`, `network/globe`, `actions/edit/delete`, and the page and the ball of `mime/application-x-godot-shader`. The dashed outline is new.
+- **SVG:** `icons-svg/actions/code/`, `mime/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 8 in `actions/`, 1 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 18 SVGs, 0 errors. `check-icon.py --png`: 90 PNGs, 0 errors. All 9 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — 57 icons in status, applets, devices and places: internal shadow at 16 px — edited
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <clipPath id="shadow20-clip"><path d="M 0.599 3.560 L 3.564 0.595 L 7.469 4.527 L 7.469 8.460 L 4.532 11.182 L 0.599 7.432 z"/></clipPath>
+  <filter id="shadow20-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+ </defs>
+ <g id="outline">
+  <path d="M140.9 92.9 L194.8 39 L265.8 110.5 V182 L212.4 231.5 L140.9 163.3 z" transform="translate(-7.15,-1.55) scale(0.055)" style="fill:#ffffff;stroke:#990000;stroke-width:14.55;stroke-linejoin:round;stroke-dasharray:21.8 18.2" />
+ </g>
+ <g id="method-shadow" clip-path="url(#shadow20-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow20-blur);opacity:0.5">
+   <g transform="translate(11.5118,9.7500) scale(0.88682,0.88682) translate(-10.0667,-7.8400)">
+    <g id="shadow20-method18-layer1" transform="translate(-12.567709)">
+     <path id="shadow20-method18-path1781" d="M 18.970115,5.3500219 22.142209,2.177928 26.31772,6.3858079 23.177994,9.2665869 Z" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path id="shadow20-method18-path1779" d="m 23.177994,9.2665869 -4.207879,-3.916565 v 4.1431432 l 4.207879,4.0136699 z" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path id="shadow20-method18-path1777" d="m 23.177994,9.2665869 3.139726,-2.880779 v 4.2078791 l -3.139726,2.913148 z" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="method">
+  <g transform="translate(11.5118,9.7500) scale(0.88682,0.88682) translate(-10.0667,-7.8400)">
+   <g id="method18-layer1" transform="translate(-12.567709)">
+    <path id="method18-path1781" d="M 18.970115,5.3500219 22.142209,2.177928 26.31772,6.3858079 23.177994,9.2665869 Z" style="fill:#ff794b;fill-opacity:1;stroke:#ff3300;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path id="method18-path1779" d="m 23.177994,9.2665869 -4.207879,-3.916565 v 4.1431432 l 4.207879,4.0136699 z" style="fill:#ff3300;fill-opacity:1;stroke:#990000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path id="method18-path1777" d="m 23.177994,9.2665869 3.139726,-2.880779 v 4.2078791 l -3.139726,2.913148 z" style="fill:#990000;fill-opacity:1;stroke:#700000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+   </g>
+  </g>
+ </g>
+</svg>

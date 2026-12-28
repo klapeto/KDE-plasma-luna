@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="shaded-ball33-u" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.25" style="stop-color:#66ffb3;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#00b36b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#00401a;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="shaded-ball">
+  <g transform="translate(23.0000,23.0000) scale(2.16165,2.16165) translate(-16.4800,-20.4800)">
+   <g id="shaded-ball33-shaded-ball">
+    <circle cx="16.5" cy="20.5" r="10" style="fill:url(#shaded-ball33-u);stroke:#00401a;stroke-width:1.2" />
+   </g>
+  </g>
+ </g>
+</svg>
