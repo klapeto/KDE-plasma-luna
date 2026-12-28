@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="bean51-bean1-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffcc99;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#cc6600;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#663300;stop-opacity:1" />
+  </radialGradient>
+  <clipPath id="shadow52-clip"><path d="M 33.26 8.431 C 30.309 10.679 27.641 13.488 25.339 16.725 C 19.2 25.358 15.498 37.091 15.498 49.997 C 15.498 62.904 19.199 74.637 25.337 83.27 C 31.476 91.903 40.214 97.494 50.001 97.494 C 59.787 97.494 68.53 91.906 74.669 83.274 C 80.808 74.641 84.501 62.899 84.501 49.992 C 84.501 37.085 80.809 25.362 74.67 16.729 C 68.531 8.096 59.785 2.495 49.999 2.495 C 43.882 2.495 38.179 4.683 33.26 8.431 z " transform="scale(3) scale(0.33333333) translate(18.9565,20.0000) scale(0.86957,0.86957) translate(-23.0000,-23.0000) translate(23.0000,23.0000) scale(0.53906,0.53906) translate(-50.0000,-50.0000) rotate(40 50 50)"/></clipPath>
+  <filter id="shadow52-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="arrow49-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="bean">
+  <g transform="translate(18.9565,20.0000) scale(0.86957,0.86957) translate(-23.0000,-23.0000)">
+   <g id="bean51-bean">
+    <g transform="translate(23.0000,23.0000) scale(0.53906,0.53906) translate(-50.0000,-50.0000)">
+     <g transform="rotate(40 50 50)">
+      <ellipse cx="50" cy="50" rx="32" ry="45" style="fill:url(#bean51-bean1-a);stroke:#663300;stroke-width:5" />
+      <path d="M50 7 C34 28 66 42 50 58 C40 70 46 82 50 93" style="fill:none;stroke:#663300;stroke-width:7;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="arrow-shadow" clip-path="url(#shadow52-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow52-blur);opacity:0.5">
+   <g transform="translate(33.0000,33.1818) scale(0.26263,0.26263) translate(-50.5000,-50.0000)">
+    <path d="M4 32 H52 V8 L97 50 L52 92 V68 H4 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="arrow">
+  <g transform="translate(33.0000,33.1818) scale(0.26263,0.26263) translate(-50.5000,-50.0000)">
+   <path d="M4 32 H52 V8 L97 50 L52 92 V68 H4 z" style="fill:url(#arrow49-a);stroke:#006600;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

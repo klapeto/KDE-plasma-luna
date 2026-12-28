@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — ten coffee beans, software-bean, class-globe, function-before, function-after, function-return, function-exception, xml-java — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D75", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `objects/coffee-bean-…` with `factory`, `function`, `gear`, `globe`, `headphones`, `left`, `right`, `search`, `transfer` and `variable`; `objects/software-bean`; `actions/code/class-globe`, `actions/code/function-before`, `-after`, `-return` and `-exception`; `mime/xml-java`.
+- **Concept:** a Java bean is a coffee bean; the object in front says what it is or does. The functions run before or after another one, return, or throw an exception. `class-globe`: a class for the web. `xml-java`: an XML file of a Java application.
+- **Based on:** `objects/coffee-bean`, `objects/factory`, `actions/code/code-function`, `code-variable`, `code-class`, `actions/tools/configure`, `network/globe`, `actions/network/transfer`, `actions/edit/search`, `devices/audio-headphones`, `objects/software`, `actions/uml/exception`, `mime/xml`, the cup of `mime/application-x-java`.
+- **SVG:** `icons-svg/objects/`, `icons-svg/actions/code/`, `icons-svg/mime/`; each with a `.16.svg`, which intellij-luna-theme needs. At 16 px the cup of `xml-java` is drawn anew without steam, because the scaled one couldn't be read.
+- **PNGs:** 16 in `actions/`, 1 in `mimetypes/` (10 sizes each) · shadow navy, none under the lines of `class-globe` (`class="no-shadow"`) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 34 SVGs, 0 errors. `check-icon.py --png`: 170 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — symbols of 94 pages kept inside the border at 16 px — edited
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

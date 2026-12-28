@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="bean11-bean2-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffcc99;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#cc6600;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#663300;stop-opacity:1" />
+  </radialGradient>
+  <clipPath id="shadow12-clip"><path d="M 33.263 8.433 C 30.312 10.682 27.631 13.491 25.329 16.729 C 19.19 25.362 15.493 37.091 15.493 49.998 C 15.493 62.905 19.193 74.641 25.332 83.274 C 31.471 91.907 40.218 97.501 50.005 97.501 C 59.791 97.501 68.527 91.904 74.666 83.271 C 80.805 74.638 84.501 62.908 84.501 50.001 C 84.501 37.095 80.801 25.358 74.662 16.725 C 68.523 8.093 59.795 2.5 50.009 2.5 C 43.892 2.5 38.182 4.686 33.263 8.433 z " transform="translate(5.9170,6.2500) scale(0.83259,0.83259) translate(-7.5067,-7.5067) translate(7.5000,7.5000) scale(0.17578,0.17578) translate(-50.0000,-50.0000) rotate(40 50 50)"/></clipPath>
+  <filter id="shadow12-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="factory8-fwall" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc99;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff6633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc3300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="factory8-fch" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffcc99;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cc6633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#993300;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="bean">
+  <g transform="translate(5.9170,6.2500) scale(0.83259,0.83259) translate(-7.5067,-7.5067)">
+   <g id="bean11-bean">
+    <g transform="translate(7.5000,7.5000) scale(0.17578,0.17578) translate(-50.0000,-50.0000)">
+     <g transform="rotate(40 50 50)">
+      <ellipse cx="50" cy="50" rx="32" ry="45" style="fill:url(#bean11-bean2-a);stroke:#663300;stroke-width:5" />
+      <path d="M50 7 C34 28 66 42 50 58 C40 70 46 82 50 93" style="fill:none;stroke:#663300;stroke-width:5.6889;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="factory-shadow" clip-path="url(#shadow12-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow12-blur);opacity:0.5">
+   <g transform="translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">
+    <g id="shadow12-factory8-factory">
+     <path d="M11.5 6 V.5 H13.5 V6 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round" />
+     <path d="M.5 14.5 V6.5 L4.5 3.5 V6.5 L8.5 3.5 V6.5 H14.5 V14.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round" />
+     <rect x="2" y="8" width="2" height="2" style="fill:#000000;stroke:none" />
+     <rect x="5" y="8" width="2" height="2" style="fill:#000000;stroke:none" />
+     <rect x="8" y="8" width="2" height="2" style="fill:#000000;stroke:none" />
+     <rect x="11" y="10" width="2" height="4" style="fill:#000000;stroke:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="factory">
+  <g transform="translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">
+   <g id="factory8-factory">
+    <path d="M11.5 6 V.5 H13.5 V6 z" style="fill:url(#factory8-fch);stroke:#663300;stroke-width:1;stroke-linejoin:round" />
+    <path d="M.5 14.5 V6.5 L4.5 3.5 V6.5 L8.5 3.5 V6.5 H14.5 V14.5 z" style="fill:url(#factory8-fwall);stroke:#990000;stroke-width:1;stroke-linejoin:round" />
+    <rect x="2" y="8" width="2" height="2" style="fill:#99ccff;stroke:none" />
+    <rect x="5" y="8" width="2" height="2" style="fill:#99ccff;stroke:none" />
+    <rect x="8" y="8" width="2" height="2" style="fill:#99ccff;stroke:none" />
+    <rect x="11" y="10" width="2" height="4" style="fill:#663300;stroke:none" />
+   </g>
+  </g>
+ </g>
+</svg>
