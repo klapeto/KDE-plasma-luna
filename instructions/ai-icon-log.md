@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — constrain-* (8), align-vertical-baseline-off, curve-connector-remove, object-width-remove, chain-add, chain-vertical-add, character-set-add, view-visible-tools, snap-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D105", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/alignment/constrain-bottom-to-bottom`, `-bottom-to-top`, `-top-to-top`, `-top-to-bottom`, `-end-to-end`, `-end-to-start`, `-start-to-start`, `-start-to-end`, `align-vertical-baseline-off`, `actions/draw/curve-connector-remove`, `actions/object/object-width-remove`, `actions/network/chain-add`, `chain-vertical-add`, `actions/localization/character-set-add`, `actions/view/view-visible-tools`, `actions/snap/snap-off`.
+- **Concept:** tying an edge of the blue object to an edge of the yellow one, along a blue line; switched off, removed and added versions of existing icons; and a visible object that counts only while designing.
+- **Based on:** the boxes and line of `actions/alignment/distribute-*`, `align-vertical-baseline`, `actions/draw/curve-connector`, `actions/object/object-width`, `actions/network/chain`, `actions/localization/character-set`, `actions/view/view-visible`, `objects/tools`, `actions/snap/snap`, the red cross of `actions/edit/delete` and the plus of the other `-add` icons.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 16 in `actions/` (10 sizes each) · shadow navy; lines and letters without shadow (7.3 A); `constrain-*` and `object-width-remove` with none at 16, 22 and 24, like `distribute-*` and `object-width` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 32 SVGs, 0 errors. `check-icon.py --png`: 160 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — slider, slider-ticks, clock-check, window-stack, window-question, table-row, text-fields-framed, draw-brush-check, cancel-tools, eye-off-tools, separator-vertical — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
