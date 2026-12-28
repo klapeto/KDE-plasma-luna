@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient xlink:href="#event17-linearGradient996" id="event17-linearGradient988" gradientUnits="userSpaceOnUse" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" x1="90.466614" y1="89.24865" x2="91.577782" y2="89.817749" />
+  <linearGradient id="event17-linearGradient996">
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" id="event17-stop990" />
+   <stop id="event17-stop992" offset="0.54039264" style="stop-color:#ffff00;stop-opacity:1" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="event17-stop994" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="90.923935" x2="91.340279" y1="90.819946" x1="91.198753" id="event17-linearGradient909-3" xlink:href="#event17-linearGradient978" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" />
+  <linearGradient id="event17-linearGradient978">
+   <stop id="event17-stop966" offset="0" style="stop-color:#ffff00;stop-opacity:1" />
+   <stop id="event17-stop976" offset="1" style="stop-color:#ff3300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="90.204994" x2="92.123573" y1="89.430618" x1="90.614632" id="event17-linearGradient901-2" xlink:href="#event17-linearGradient964" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" />
+  <linearGradient id="event17-linearGradient964">
+   <stop id="event17-stop960" offset="0" style="stop-color:#cc9900;stop-opacity:1" />
+   <stop id="event17-stop962" offset="1" style="stop-color:#996600;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="brackets" class="no-shadow">
+  <path d="M12 9 L0 23 L12 37 H18 L6 23 L18 9 z" style="fill:#0066cc" />
+  <path d="M34 9 L46 23 L34 37 H28 L40 23 L28 9 z" style="fill:#0066cc" />
+ </g>
+ <g id="event">
+  <g transform="translate(23.0000,23.0000) scale(0.61475,0.61475) translate(-24.0000,-22.0000)">
+   <g id="event17-layer1">
+    <g id="event17-g1" transform="matrix(0.18458681,0,0,0.18458681,0.24794986,-0.92183035)">
+     <path id="event17-path986" d="M 83.272201,7.4929607 H 231.78229 L 129.23736,103.4968 l -13.9377,30.67809 -89.727987,11.53059 z" style="fill:url(#event17-linearGradient988);fill-opacity:1;stroke:none;stroke-width:4.99788;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path style="fill:url(#event17-linearGradient909-3);fill-opacity:1;stroke:none;stroke-width:4.99788;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 77.67636,111.50305 207.13441,94.892343 62.055912,240.86666 117.19807,133.90956 63.568526,139.19159 Z" id="event17-path893-2" />
+     <path id="event17-path982" d="M 83.272201,7.4929607 H 231.78229 L 125.70317,102.96388 209.32331,93.070204 62.055912,240.86641 118.64461,133.59093 25.571673,145.70548 Z" style="fill:none;fill-opacity:1;stroke:url(#event17-linearGradient901-2);stroke-width:5.00035728;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

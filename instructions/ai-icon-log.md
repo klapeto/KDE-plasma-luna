@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — window-dock-* (6), code-event, code-event-run, console-run, console-stop — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D92", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/window/window-dock-left`, `window-dock-bottom`, `window-dock-left-half`, `window-dock-right-half`, `window-dock-bottom-half`, `window-dock-full`; `actions/code/code-event`, `actions/code/code-event-run`; `apps/console-run`, `apps/console-stop`.
+- **Concept:** where a window will dock; code that runs on an event; a console program that runs or is stopped.
+- **Based on:** `actions/window/window` with the pane of `window-pane-left` in new sizes and green arrows; `actions/code/event` between newly drawn brackets, also with `actions/code/run`; `apps/console` with `actions/code/run` and `actions/player/stop`.
+- **SVG:** `icons-svg/actions/`, `icons-svg/apps/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 10 in `actions/` (10 sizes each), the consoles too, as the other `console-*` · shadow navy, none under the flat brackets · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 20 SVGs, 0 errors. `check-icon.py --png`: 100 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — dram-eye — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
