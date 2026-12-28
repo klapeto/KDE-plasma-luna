@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — js-source-file, ts-source-file — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Make JS/TS", for intellij-luna-theme, whose new designs are made here first.
+- **Concept:** source files in JavaScript and TypeScript, in the style of `mime/cs-source-file` and the F# and Visual Basic pages.
+- **Based on:** `mime/file`; the letters are drawn for each size, at 16 px on whole pixels.
+- **SVG:** `icons-svg/mime/`, each with a `.16.svg`.
+- **PNGs:** 2 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. The names that applications request for JavaScript, such as `text-javascript`, still show `text-x-script`, as the maintainer set them.
+- **Verification:** `check-icon.py --ai`: 4 SVGs, 0 errors. `check-icon.py --png`: 20 PNGs, 0 errors. Looked at as SVG and PNG; `preview-icon.py` was not run.
+- **Deviations:** the letters are the subject, as in `cs-source-file`.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — xml-node-variable, function-annotation, document-shortcut — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
