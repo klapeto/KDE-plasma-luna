@@ -38,6 +38,23 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — breakpoint-multiple-mute, bug-undo-redo, class-return, code-context-hourglass, exception-violet, flag-grey, gear-run, next-statement-both, next-statement-violet, pennant-blue, pennant-grey, stack-frame-breakpoint, stack-frame-chip, stack-frame-exception, stack-frame-external, stack-frames, syringe, variable-violet, window-user — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D39", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `stack-frame-breakpoint`, `-exception`, `-external`, `-chip`: a stack frame at a breakpoint, with an exception, in external code, in native code. `stack-frames`: parallel stacks. `code-context-hourglass`: an async iterator.
+  - `next-statement-violet`, `exception-violet`, `variable-violet`: what a debugger predicts or makes up. `next-statement-both`: the next statement and the one after it. `breakpoint-multiple-mute`: mute the other breakpoints. `bug-undo-redo`: debug backwards and forwards.
+  - `flag-grey`, `pennant-blue`, `pennant-grey`: marks, set and not set. `gear-run`: running tasks. `window-user`: a control made by the user. `class-return`: a returned type. `syringe`: dependency injection.
+- **Based on:** the maintainer's `actions/code/code-context`, `code-class`, `code-variable`, `run`, `actions/tools/configure`, `actions/edit/edit-undo`, `edit-redo`, `actions/window/window`, `actions/user/user`, `actions/symbols/cancel`, `emblems/shortcut`, and the existing `actions/code/stack-frame`, `actions/debug/breakpoint`, `breakpoint-multiple`, `bug`, `next-statement`, `next-statement-hollow`, `actions/uml/exception`, `actions/flag/flag-blue`, `devices/cpu`, `objects/hourglass`. The syringe and the pennant's cloth are new.
+- **SVG:** `icons-svg/actions/`, `icons-svg/objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 19 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 38 SVGs, 0 errors. `check-icon.py --png`: 190 PNGs, 0 errors. All 19 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Also corrected:** the internal shadows of seven icons of D38 showed slightly outside the object below; they are clipped to its exact outline now, and the icons rendered again: `build-cancel`, `build-check`, `build-leaf`, `build-start`, `stack-frame-hourglass`, `calculator-breakpoint`, `console-add`.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — breakpoint-add, build-cancel, build-check, build-leaf, build-start, calculator-breakpoint, console-add, flask, flask-cancel, flask-check, key-0, key-1, key-2, key-3, key-4, key-5, key-6, key-7, key-8, key-9, next-statement-hollow, stack-frame-hourglass, text-field-framed-add — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

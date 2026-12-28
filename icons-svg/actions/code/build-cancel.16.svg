@@ -24,9 +24,7 @@
   <linearGradient xlink:href="#build5-linearGradient31250" id="build5-linearGradient31252" x1="-30.932291" y1="58.5" x2="-20.932291" y2="60.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.0154549,0,0,1.0154549,46.489093,-48.907422)" />
   <linearGradient xlink:href="#build5-linearGradient2" id="build5-linearGradient4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.0154549,0,0,1.0154549,51.529932,-66.05156)" x1="-33.432289" y1="70.5" x2="-28.432291" y2="70.5" />
   <linearGradient xlink:href="#build5-linearGradient2" id="build5-linearGradient5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.0154549,0,0,1.0154549,56.529931,-66.05156)" x1="-33.432289" y1="70.5" x2="-28.432291" y2="70.5" />
-  <clipPath id="shadow6-clip">
-   <path d="M.5 7.7 H14.6 V14 H.5 z" />
-  </clipPath>
+  <clipPath id="shadow6-clip"><path d="M 14.574 1.027 L 14.574 2.02 L 15.567 2.02 L 15.567 1.027 L 14.574 1.027 z M 19.568 1.027 L 19.568 2.02 L 20.561 2.02 L 20.561 1.027 L 19.568 1.027 z M 24.568 1.027 L 24.568 2.02 L 25.561 2.02 L 25.561 1.027 L 24.568 1.027 z M 14.574 3.013 L 14.574 5.001 L 12.589 5.001 L 15.127 8.077 L 17.618 5.046 L 20.12 8.077 L 22.615 5.04 L 25.12 8.077 L 27.648 5.001 L 25.561 5.001 L 25.561 3.013 L 24.568 3.013 L 24.568 5.001 L 22.647 5.001 L 22.582 5.001 L 20.561 5.001 L 20.561 3.013 L 19.568 3.013 L 19.568 5.001 L 17.655 5.001 L 15.567 5.001 L 15.567 3.013 L 14.574 3.013 z M 12.694 8.124 L 12.694 14.874 L 27.442 14.874 L 27.442 8.124 L 12.694 8.124 z " transform="translate(7.5000,6.9149) scale(0.99734,0.99734) translate(-7.5467,-7.9467) translate(-12.567709)"/></clipPath>
   <filter id="shadow6-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.25" />
   </filter>

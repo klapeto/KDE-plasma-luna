@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="frames5-top-f" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="frames5-middle-f" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="frames5-bottom-f" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow6-clip">
+   <path d="M0 0 H15 V4 H0 z M0 5 H15 V9 H0 z M0 10 H15 V14 H0 z" />
+  </clipPath>
+  <filter id="shadow6-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <radialGradient id="breakpoint2-breakpoint2-a" cx="0.36" cy="0.3" r="0.75">
+   <stop offset="0" style="stop-color:#ff9999;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="frames">
+  <g transform="translate(7.5000,6.9938) scale(0.99911,0.99911) translate(-7.5067,-7.0000)">
+   <g id="frames5-top">
+    <rect x="0.5" y="0.5" width="14" height="3" style="fill:url(#frames5-top-f);stroke:#003399;stroke-width:1" />
+   </g>
+   <g id="frames5-middle">
+    <rect x="0.5" y="5.5" width="14" height="3" style="fill:url(#frames5-middle-f);stroke:#003399;stroke-width:1" />
+   </g>
+   <g id="frames5-bottom">
+    <rect x="0.5" y="10.5" width="14" height="3" style="fill:url(#frames5-bottom-f);stroke:#003399;stroke-width:1" />
+   </g>
+  </g>
+ </g>
+ <g id="breakpoint-shadow" clip-path="url(#shadow6-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow6-blur);opacity:0.5">
+   <g transform="translate(10.5000,10.5000) scale(0.59947,0.59947) translate(-7.5067,-7.5067)">
+    <g id="shadow6-breakpoint2-breakpoint">
+     <g transform="translate(7.5000,7.5000) scale(0.15203,0.15203) translate(-50.0000,-50.0000)">
+      <path d="M4 50 A46 46 0 1 1 96 50 A46 46 0 1 1 4 50 z" style="fill:#000000;stroke:#000000;stroke-width:6.5776;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="breakpoint">
+  <g transform="translate(10.5000,10.5000) scale(0.59947,0.59947) translate(-7.5067,-7.5067)">
+   <g id="breakpoint2-breakpoint">
+    <g transform="translate(7.5000,7.5000) scale(0.15203,0.15203) translate(-50.0000,-50.0000)">
+     <path d="M4 50 A46 46 0 1 1 96 50 A46 46 0 1 1 4 50 z" style="fill:url(#breakpoint2-breakpoint2-a);stroke:#990000;stroke-width:6.5776;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="hollow39-arrow83-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffff99;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow40-clip">
+   <path d="M12 24 H28 V14 L45 29 L28 45 V36 H12 z" />
+  </clipPath>
+  <filter id="shadow40-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="arrow37-arrow38-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="hollow">
+  <g transform="translate(28.7500,30.7228) scale(0.72198,0.72198) translate(-23.2000,-23.0000)">
+   <g id="hollow39-arrow">
+    <g transform="translate(23.0000,23.0000) scale(0.45000,0.45000) translate(-50.0000,-50.0000)">
+     <path d="M4 32 H52 V8 L97 50 L52 92 V68 H4 z" style="fill:url(#hollow39-arrow83-a);stroke:#cc9900;stroke-width:10;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="arrow-shadow" clip-path="url(#shadow40-clip)">
+  <g transform="translate(1,0.75)" style="filter:url(#shadow40-blur);opacity:0.5">
+   <g transform="translate(18.0000,16.3722) scale(0.78261,0.78261) translate(-23.0000,-23.0000)">
+    <g id="shadow40-arrow37-arrow">
+     <g transform="translate(23.0000,23.0000) scale(0.46465,0.46465) translate(-50.5000,-50.0000)">
+      <path d="M4 32 H52 V8 L97 50 L52 92 V68 H4 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="arrow">
+  <g transform="translate(18.0000,16.3722) scale(0.78261,0.78261) translate(-23.0000,-23.0000)">
+   <g id="arrow37-arrow">
+    <g transform="translate(23.0000,23.0000) scale(0.46465,0.46465) translate(-50.5000,-50.0000)">
+     <path d="M4 32 H52 V8 L97 50 L52 92 V68 H4 z" style="fill:url(#arrow37-arrow38-a);stroke:#996600;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

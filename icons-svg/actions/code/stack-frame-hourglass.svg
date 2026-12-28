@@ -17,9 +17,7 @@
    <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
    <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
   </linearGradient>
-  <clipPath id="shadow80-clip">
-   <path d="M1 1 H45 V13 H1 z M1 16 H45 V28 H1 z M1 31 H45 V43 H1 z" />
-  </clipPath>
+  <clipPath id="shadow80-clip"><path d="M 0 2 L 0 14 L 46.002 14 L 46.002 2 L 0 2 z M 0 17 L 0 29 L 46.002 29 L 46.002 17 L 0 17 z M 0 32 L 0 44 L 46.002 44 L 46.002 32 L 0 32 z " transform="scale(3) scale(0.33333333) translate(23.0000,21.0000) scale(1.00000,1.00000) translate(-23.0000,-23.0000)"/></clipPath>
   <filter id="shadow80-blur" x="-.2" y="-.2" width="1.4" height="1.4">
    <feGaussianBlur stdDeviation="0.7" />
   </filter>
