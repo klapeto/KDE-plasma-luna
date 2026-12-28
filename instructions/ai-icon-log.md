@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — file-user, http-file, interface-file, java-web-file, json-schema, profile-file, regex-file — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do 20" (batch D20), a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** file types, each a page with one object.
+  - `file-user`: a type the user defined. `http-file`: HTTP requests, arrows up and down.
+  - `interface-file`: an interface definition (IDL). `profile-file`: a recording of a profiler.
+  - `json-schema`: JSON with a check mark. `java-web-file`: a Java server page. `regex-file`: a regular expression.
+- **Based on:** existing artwork: `mime/file`, `document`, `json`, `application-x-java`, `actions/user/user`, `actions/network/transfer`, `actions/code/interface`, the stopwatch of `actions/run/profile`, `emblems/checkmark`, `network/globe`, `actions/symbols/asterisk`.
+- **SVG:** `icons-svg/mime/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 7 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 14 SVGs, 0 errors. `check-icon.py --png`: 70 PNGs, 0 errors. All 7 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — comments, comments-unread, comment-unread, diff-applied, equal, unequal, merge-undo, file-ignored — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
