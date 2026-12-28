@@ -38,6 +38,23 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — profile-stop, style-error, style-suggestion, style-warning, cloud-error, security-info, security-unknown — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D30", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `security-info`, `security-unknown`: the shield with an "i" (low risk) or a question mark (not checked), beside `security-high`, `-medium` and `-low`.
+  - `profile-stop`: stop the timer, the counterpart of `profile`.
+  - `style-error`, `style-warning`, `style-suggestion`: remarks on writing style, a pencil above a red, orange or blue squiggle.
+  - `cloud-error`: the cloud service failed.
+- **Based on:** `status/security/shield`, `emblems/info`, `actions/symbols/question`, `actions/run/profile`, `actions/player/stop`, `actions/draw/pencil`, `network/cloud`, `actions/symbols/error`. The squiggles are new.
+- **SVG:** `icons-svg/actions/`, `network/`, `status/security/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 5 in `actions/`, 2 in `status/` (10 sizes each) · shadow navy, none under the squiggles (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 14 SVGs, 0 errors. `check-icon.py --png`: 70 PNGs, 0 errors. All 7 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — property-overriding, comment-important, link-check, checkmark-outdated, error-outdated, mustache-file — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
