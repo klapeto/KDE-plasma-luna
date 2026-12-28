@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — visual-studio-off, pie-chart-tools — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D95", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `apps/visual-studio-off`, `objects/pie-chart-tools`.
+- **Concept:** a version of Visual Studio that isn't available; settings of what a chart measures.
+- **Based on:** `apps/visual-studio` in grey; `objects/pie-chart` with `objects/tools`.
+- **SVG:** `icons-svg/apps/`, `icons-svg/objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 2 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 4 SVGs, 0 errors. `check-icon.py --png`: 20 PNGs, 0 errors. Both were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadow is clipped to the outline of the chart.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — document-error, document-warning, document-console, document-output, dialog-layers-configure, snail — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
