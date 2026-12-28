@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — flask-globe — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D54", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** an analysis of everything, not only of one file.
+- **Based on:** `objects/flask`, `network/globe`.
+- **SVG:** `icons-svg/objects/flask-globe.svg` and its `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `actions/flask-globe` in 10 sizes · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request this name; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 2 SVGs, 0 errors. `check-icon.py --png`: 10 PNGs, 0 errors. Looked at as SVG and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run. The internal shadow is clipped to the outline of the flask.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — bulb-external, bulb-gear, refresh-arrows-warning, resize-grip-left, resize-grip-right, gear-search — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
