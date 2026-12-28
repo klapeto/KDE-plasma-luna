@@ -38,6 +38,16 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — convert, vcs-locally-modified: no shadow — PNGs rendered again
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto), after the change of the two variants below: "fix the sister arrows"
+- **SVG:** not changed; `icons-svg/actions/refresh/refresh.svg` and `icons-svg/emblems/modified.svg` are the maintainer's drawings.
+- **PNGs:** `actions/convert` and `emblems/vcs-locally-modified` in all 10 sizes, which were the maintainer's own of 2024 · no shadow, `render-icon.sh --no-shadow` · Krita found as a local AppImage. Use the same option when rendering them again.
+- **Aliases:** `actions/convert-symbolic`, `status/appointment-recurring` and `emblems/vcs-update-required` are links to them and change with them.
+- **Verification:** compared with the old PNGs in every size: the artwork is the same, only the shadow is gone. `check-icon.py --png`: 20 PNGs, 0 errors. Looked at from 16 to 128 px.
+- **Open issues:** `vcs-locally-modified` is drawn on top of file icons, where it now has no shadow to separate it; not looked at in Dolphin.
+
 ### 2026-12-28 — refresh-arrows-warning, refresh-arrows-error: no shadow on the arrows — modified
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
@@ -45,7 +55,7 @@ Write "none" rather than deleting a line.
 - **SVG:** in both sizes the green arrows are marked `class="no-shadow"` (section 7.3), and the internal shadow of the sign on them is gone. Nothing else changed.
 - **PNGs:** the same 2 in `actions/` again (10 sizes each) · shadow navy, only under the signs · Krita found as a local AppImage.
 - **Verification:** `check-icon.py --ai`: 4 SVGs, 0 errors. `check-icon.py --png`: 20 PNGs, 0 errors. Looked at as PNG at 128, 48, 32 and 16 px.
-- **Open issues:** the maintainer's own icons with these arrows alone, such as `actions/modified`, were not changed.
+- **Open issues:** none. The maintainer's own icons with these arrows alone followed, see the entry above.
 
 ### 2026-12-28 — filter-error, refresh-arrows-error, errors, database-lock — new
 
