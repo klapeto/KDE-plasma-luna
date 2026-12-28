@@ -38,6 +38,15 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — class-document, class-key, class-nested, class-reference, class-return, class-transfer, class-search, class-check: no shadow under the lines — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "fix the class lines", about the same icons in intellij-luna-theme.
+- **SVG:** in both sizes the two thin black lines are marked `class="no-shadow"` (section 7.3 A), as in `class-info`. Nothing else changed.
+- **PNGs:** the same 8 in `actions/` again (10 sizes each) · shadow navy, under the tiles and signs only · Krita found as a local AppImage.
+- **Verification:** `check-icon.py --ai`: 16 SVGs, 0 errors. `check-icon.py --png`: 80 PNGs, 0 errors. Compared with the old PNGs in every size: only the shadow changed. Looked at as PNG at 128, 48, 32 and 16 px.
+- **Open issues:** none.
+
 ### 2026-12-28 — convert, vcs-locally-modified: no shadow — PNGs rendered again
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
