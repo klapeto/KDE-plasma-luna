@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — bulb-external, bulb-gear, refresh-arrows-warning, resize-grip-left, resize-grip-right, gear-search — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D53", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** `bulb-gear`, `bulb-external`: hints that are made inside a process and outside it. `refresh-arrows-warning`: a recursion with a problem. `resize-grip-left`, `resize-grip-right`: the dotted corner of a window for changing its size. `gear-search`: look into processes.
+- **Based on:** `actions/games/games-hint`, `actions/tools/configure`, `actions/navigation/up-right`, `actions/edit/search`, `emblems/modified`, `actions/symbols/warning`. The dots are new, after the size grip of Windows XP.
+- **SVG:** `icons-svg/actions/code/`, `actions/refresh/`, `actions/window/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 6 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 12 SVGs, 0 errors. `check-icon.py --png`: 60 PNGs, 0 errors. All 6 were looked at on one sheet as SVG and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** the size grips have six dots, more than three objects, because the dots are the subject.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — module-chip, unit-test-add, critical-off, critical-upload, gear-chip — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

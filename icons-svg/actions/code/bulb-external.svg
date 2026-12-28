@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="bulb15-light-bulb-bu" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffff80;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </radialGradient>
+  <linearGradient id="bulb15-light-bulb-s" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#808080;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow16-clip"><path d="M 23.001 0.098 C 12.237 0.098 5.6 7.613 5.6 16.597 C 5.6 20.871 7.831 23.705 9.998 26.199 C 12.165 28.693 14.241 30.89 14.607 34.094 A 0.8 0.8 0 0 0 14.643 34.25 C 14.552 34.484 14.499 34.738 14.499 35.002 L 14.499 40.199 C 14.499 41.35 15.45 42.302 16.602 42.302 L 18.771 42.302 L 20.399 45.198 L 25.602 45.198 L 27.231 42.302 L 29.4 42.302 C 30.551 42.302 31.503 41.35 31.503 40.199 L 31.503 35.002 C 31.503 34.738 31.449 34.484 31.358 34.25 A 0.8 0.8 0 0 0 31.395 34.094 C 31.761 30.89 33.836 28.693 36.003 26.199 C 38.17 23.705 40.401 20.871 40.401 16.597 C 40.401 7.613 33.765 0.098 23.001 0.098 z " transform="scale(3) scale(0.33333333) translate(16.9681,22.0000) scale(0.97518,0.97518) translate(-23.0000,-22.6400)"/></clipPath>
+  <filter id="shadow16-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="arrow13-arrow1-a" x1="0" y1="0" x2="0.7" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="bulb">
+  <g transform="translate(16.9681,22.0000) scale(0.97518,0.97518) translate(-23.0000,-22.6400)">
+   <g id="bulb15-light-bulb">
+    <path d="M23 .9 C12.6 .9 6.4 8 6.4 16.6 C6.4 24.6 14.6 27 15.4 34 H30.6 C31.4 27 39.6 24.6 39.6 16.6 C39.6 8 33.4 .9 23 .9 z" style="fill:url(#bulb15-light-bulb-bu);stroke:#996600;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M19.4 33 L17.4 20 L21 23 L23 19.4 L25 23 L28.6 20 L26.6 33" style="fill:none;stroke:#cc6600;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M11.6 16 C11.6 10.6 15 6.4 20 5.8" style="fill:none;stroke:#ffffff;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round" />
+    <rect x="15.2" y="33.6" width="15.6" height="8" rx="1.4" style="fill:url(#bulb15-light-bulb-s);stroke:#404050;stroke-width:1.4" />
+    <path d="M16 37.6 H30" style="fill:none;stroke:#404050;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M18.6 42 H27.4 L25.6 45.2 H20.4 z" style="fill:#404050;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="arrow-shadow" clip-path="url(#shadow16-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow16-blur);opacity:0.5">
+   <g transform="translate(34.5000,34.5000) scale(0.50000,0.50000) translate(-23.0000,-23.0000)">
+    <g id="shadow16-arrow13-arrow">
+     <g transform="translate(23.0000,23.0000) scale(0.48252,0.48252) translate(-50.3333,-49.6667)">
+      <path d="M88 4 H36 A11 11 0 0 0 36 26 H58 L8 76 A11 11 0 0 0 24 92 L74 42 V64 A11 11 0 0 0 96 64 V12 A8 8 0 0 0 88 4 z" style="fill:#000000;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="arrow">
+  <g transform="translate(34.5000,34.5000) scale(0.50000,0.50000) translate(-23.0000,-23.0000)">
+   <g id="arrow13-arrow">
+    <g transform="translate(23.0000,23.0000) scale(0.48252,0.48252) translate(-50.3333,-49.6667)">
+     <path d="M88 4 H36 A11 11 0 0 0 36 26 H58 L8 76 A11 11 0 0 0 24 92 L74 42 V64 A11 11 0 0 0 96 64 V12 A8 8 0 0 0 88 4 z" style="fill:url(#arrow13-arrow1-a);stroke:#006600;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
