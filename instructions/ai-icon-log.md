@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — run-next, package-off, variable-delete, console-python, notepad-python, notepad-run, list-package, folder-python — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D71", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** `run-next`: run this and go to the next. `package-off`: a package that is not installed. `variable-delete`: the deleter of a property. `console-python`, `notepad-python`, `folder-python`: Python console, notebook and environment. `notepad-run`: a running notebook. `list-package`: a list of required packages.
+- **Based on:** `actions/code/run`, `actions/code/package`, `actions/code/code-variable`, `actions/edit/delete`, `actions/file/list`, `apps/console`, `apps/notepad`, the Python sign of `mime/text-x-python`, the open folder of `places/my-music`. The blue arrow is the plain one of earlier batches.
+- **SVG:** `icons-svg/actions/run/`, `icons-svg/actions/code/`, `icons-svg/apps/`, `icons-svg/mime/`, `icons-svg/places/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 6 in `actions/`, 1 in `mimetypes/`, 1 in `places/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 16 SVGs, 0 errors. `check-icon.py --png`: 80 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — hook, json-package, unit-test-watch, ts-source-file-gear, ts-source-file-gear-off — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
