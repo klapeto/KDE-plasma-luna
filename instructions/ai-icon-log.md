@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — window-dock-top-half, window-dock-right, window-dock-top, window-check, user-download, document-star — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D93", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/window/window-dock-top-half`, `window-dock-right`, `window-dock-top`, `window-check`; `actions/user/user-download`; `mimetypes/document-star`.
+- **Concept:** where a window will dock; a window that is in order; how many users downloaded something; a page that stands out.
+- **Based on:** `actions/window/window` with the pane and the green arrows of the other `window-dock-*`; the checkmark of `actions/debug/breakpoint-yellow-valid`; `actions/user/user` with a blue arrow; `mime/document` with the star of `actions/code/variable-star`.
+- **SVG:** `icons-svg/actions/`, `icons-svg/mime/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 5 in `actions/`, 1 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 12 SVGs, 0 errors. `check-icon.py --png`: 60 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — window-dock-* (6), code-event, code-event-run, console-run, console-stop — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
