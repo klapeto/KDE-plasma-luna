@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="window5-linearGradient853">
+   <stop id="window5-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop id="window5-stop851" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(3.7798866,0,0,3.7798866,-84.443646,17.997292)" gradientUnits="userSpaceOnUse" y2="5.0270834" x2="28.442709" y1="7.4083333" x1="31.485418" id="window5-linearGradient855" xlink:href="#window5-linearGradient853" />
+  <clipPath id="shadow6-clip"><path d="M 14.566 27.998 C 13.466 27.998 12.566 28.899 12.566 29.998 L 12.566 30.498 L 12.566 30.997 L 12.566 47 L 35.568 47 L 35.568 30.997 L 35.568 30.498 L 35.568 29.998 C 35.568 28.898 34.667 27.998 33.568 27.998 L 14.566 27.998 z " transform="scale(3) scale(0.33333333) translate(22.0000,18.1739) scale(1.91304,1.91304) translate(-11.5000,-12.5000) translate(-12.567709) translate(0.001947,-24.99829)"/></clipPath>
+  <filter id="shadow6-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="flame3-f" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="46">
+   <stop offset="0" stop-color="#ff9933" />
+   <stop offset="0.5" stop-color="#ff5511" />
+   <stop offset="1" stop-color="#cc1100" />
+  </linearGradient>
+  <linearGradient id="flame3-i" gradientUnits="userSpaceOnUse" x1="0" y1="20" x2="0" y2="46">
+   <stop offset="0" stop-color="#ffff99" />
+   <stop offset="1" stop-color="#ffaa00" />
+  </linearGradient>
+ </defs>
+ <g id="window">
+  <g transform="translate(22.0000,18.1739) scale(1.91304,1.91304) translate(-11.5000,-12.5000)">
+   <g transform="translate(-12.567709)" id="window5-layer1">
+    <g id="window5-g1027" transform="translate(0.001947,-24.99829)">
+     <path id="window5-path1012" style="fill:url(#window5-linearGradient855);fill-opacity:1;stroke:none;stroke-width:0.997934;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 35.067709,30.49848 V 46.5 H 13.065643 V 30.49848" />
+     <path d="M 35.067709,30.49848 V 46.5 H 13.065643 V 30.49848" style="fill:none;fill-opacity:1;stroke:#016cd1;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="window5-rect2869" />
+     <path style="fill:#016cd1;fill-opacity:1;stroke:none;stroke-width:0.997934;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 35.065762,30.99829 H 13.063674 l 0.0019,-1.499906 1.500141,-1.000094 h 19.001805 l 1.500142,1.500142 z" id="window5-path839" />
+     <path d="m 13.065643,30.998528 1.19e-4,-1.000238 c 9.9e-5,-0.831079 0.668921,-1.5 1.5,-1.5 h 19 c 0.831079,0 1.501861,0.669063 1.5019,1.500142 l 4.7e-5,1.000096" style="fill:none;fill-opacity:1;stroke:#016cd1;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="window5-rect2865" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="flame-shadow" clip-path="url(#shadow6-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow6-blur);opacity:0.5">
+   <g transform="translate(35.0785,32.0000) scale(0.61082,0.61082) translate(-23.0000,-23.0800)">
+    <g id="shadow6-flame3-flame" transform="matrix(0.99243,0,0,0.99243,0.1741,0.0500) matrix(1.00000,0,0,1.00000,0,0)">
+     <path d="M25,.6 C27,11 40.5,15 40.5,29.5 A17.5,16 0 0 1 5.5,30 C5.5,21 11,18 12,11 C16.5,13 18,16 18,20 C23,16 26,8 25,.6 Z" stroke-width="1.0" stroke-linejoin="round" style="fill:#000000;stroke:#000000" />
+     <path d="M23.5,20 C24.5,26.5 32,28 32,35.5 A9,8.5 0 0 1 14,35.5 C14,31 17,30 18,26.5 C20,28 20.3,29.5 20.5,31 C23,28.5 24,24.5 23.5,20 Z" style="fill:#000000" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="flame">
+  <g transform="translate(35.0785,32.0000) scale(0.61082,0.61082) translate(-23.0000,-23.0800)">
+   <g id="flame3-flame" transform="matrix(0.99243,0,0,0.99243,0.1741,0.0500) matrix(1.00000,0,0,1.00000,0,0)">
+    <path d="M25,.6 C27,11 40.5,15 40.5,29.5 A17.5,16 0 0 1 5.5,30 C5.5,21 11,18 12,11 C16.5,13 18,16 18,20 C23,16 26,8 25,.6 Z" fill="url(#flame3-f)" stroke="#990000" stroke-width="1.0" stroke-linejoin="round" />
+    <path d="M23.5,20 C24.5,26.5 32,28 32,35.5 A9,8.5 0 0 1 14,35.5 C14,31 17,30 18,26.5 C20,28 20.3,29.5 20.5,31 C23,28.5 24,24.5 23.5,20 Z" fill="url(#flame3-i)" />
+   </g>
+  </g>
+ </g>
+</svg>
