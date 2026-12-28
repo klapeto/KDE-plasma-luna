@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — breakpoint-plus, breakpoint-plus-disabled, breakpoint-method-plus, breakpoint-method-plus-disabled, breakpoint-delete — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D96", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/debug/breakpoint-plus`, `breakpoint-plus-disabled`, `breakpoint-method-plus`, `breakpoint-method-plus-disabled`, `breakpoint-delete`.
+- **Concept:** a breakpoint with a condition, round or as a diamond, also disabled; a deleted breakpoint.
+- **Based on:** `actions/debug/breakpoint` and `breakpoint-method`; the plus signs and the white cross are newly drawn.
+- **SVG:** `icons-svg/actions/debug/`; each with a `.16.svg`, which intellij-luna-theme needs. There the plus signs lie on whole pixels.
+- **PNGs:** 5 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 10 SVGs, 0 errors. `check-icon.py --png`: 50 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadow of the cross is clipped to the outline of the breakpoint.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — visual-studio-off, pie-chart-tools — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

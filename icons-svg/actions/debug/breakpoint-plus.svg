@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="breakpoint1-breakpoint1-a" cx="0.36" cy="0.3" r="0.75">
+   <stop offset="0" style="stop-color:#ff9999;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="breakpoint">
+  <g transform="translate(23.0000,23.0000) scale(1.00000,1.00000) translate(-23.0000,-23.0000)">
+   <g id="breakpoint1-breakpoint">
+    <g transform="translate(23.0000,23.0000) scale(0.46622,0.46622) translate(-50.0000,-50.0000)">
+     <path d="M4 50 A46 46 0 1 1 96 50 A46 46 0 1 1 4 50 z" style="fill:url(#breakpoint1-breakpoint1-a);stroke:#990000;stroke-width:6.6;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="plus">
+  <path d="M19.8 12 H26.2 V19.8 H34 V26.2 H26.2 V34 H19.8 V26.2 H12 V19.8 H19.8 z" style="fill:#ffffff" />
+ </g>
+</svg>

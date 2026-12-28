@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="breakpoint9-breakpoint1-a" cx="0.36" cy="0.3" r="0.75">
+   <stop offset="0" style="stop-color:#ff9999;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </radialGradient>
+  <clipPath id="shadow13-clip"><path d="M 49.995 0.696 C 22.807 0.696 0.696 22.807 0.696 49.995 C 0.696 77.184 22.807 99.294 49.995 99.294 C 77.184 99.294 99.294 77.184 99.294 49.995 C 99.294 22.807 77.184 0.696 49.995 0.696 z " transform="scale(3) scale(0.33333333) translate(20.0000,20.0000) scale(0.86957,0.86957) translate(-23.0000,-23.0000) translate(23.0000,23.0000) scale(0.46622,0.46622) translate(-50.0000,-50.0000)"/></clipPath>
+  <filter id="shadow13-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+ </defs>
+ <g id="breakpoint">
+  <g transform="translate(20.0000,20.0000) scale(0.86957,0.86957) translate(-23.0000,-23.0000)">
+   <g id="breakpoint9-breakpoint">
+    <g transform="translate(23.0000,23.0000) scale(0.46622,0.46622) translate(-50.0000,-50.0000)">
+     <path d="M4 50 A46 46 0 1 1 96 50 A46 46 0 1 1 4 50 z" style="fill:url(#breakpoint9-breakpoint1-a);stroke:#990000;stroke-width:6.6;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="cross-shadow" clip-path="url(#shadow13-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow13-blur);opacity:0.5">
+   <g transform="translate(35.0000,35.0000) scale(0.22000,0.22000) translate(-50.0000,-50.0000)">
+    <path d="M22 4 L50 32 L78 4 L96 22 L68 50 L96 78 L78 96 L50 68 L22 96 L4 78 L32 50 L4 22 z" style="fill:#000000;stroke:#000000;stroke-width:8;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="cross">
+  <g transform="translate(35.0000,35.0000) scale(0.22000,0.22000) translate(-50.0000,-50.0000)">
+   <path d="M22 4 L50 32 L78 4 L96 22 L68 50 L96 78 L78 96 L50 68 L22 96 L4 78 L32 50 L4 22 z" style="fill:#ffffff;stroke:#990000;stroke-width:8;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>
