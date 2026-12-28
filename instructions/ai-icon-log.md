@@ -38,6 +38,23 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — property-overriding, comment-important, link-check, checkmark-outdated, error-outdated, mustache-file — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D29", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `error-outdated`, `checkmark-outdated`: a result that is no longer current, with a clock.
+  - `comment-important`: an important remark. `link-check`: linked, the counterpart of `remove-link`.
+  - `property-overriding`: a property that overrides another one, like `method-overriding`.
+  - `mustache-file`: a template file (Mustache, Handlebars), a page with double braces.
+- **Based on:** `actions/symbols/error`, `emblems/checkmark`, `emblems/important`, `objects/clock`, `actions/comment/comment-unread`, `actions/code/code-variable`, `actions/network/remove-link`, `mime/file`. The braces are new and follow `actions/code/mustache`.
+- **SVG:** `icons-svg/actions/`, `icons-svg/mime/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 5 in `actions/`, 1 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 12 SVGs, 0 errors. `check-icon.py --png`: 60 PNGs, 0 errors. All 6 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — mustache-block, mustache-inverse, mustache-partial, mustache, mustache-unescaped, heading-level-down, heading-level-up — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
