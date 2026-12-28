@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — camera-photo-gear, camera-photo-run, camera-photo-pause, ball-blue, ball-blue-search — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D90", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `devices/camera-photo-gear`, `devices/camera-photo-run`, `devices/camera-photo-pause`; `objects/ball-blue`, `objects/ball-blue-search`.
+- **Concept:** taking a snapshot under a condition, with that switched on or paused; an object in memory, and looking at objects.
+- **Based on:** `devices/camera-photo` with `actions/tools/configure`, `actions/code/run` and two newly drawn red bars; one ball of `objects/balls`, also with `actions/edit/search`.
+- **SVG:** `icons-svg/devices/`, `icons-svg/objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 3 in `devices/`, 2 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 10 SVGs, 0 errors. `check-icon.py --png`: 50 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — graph-line-search, graph-line-hourglass, graph-line-off, database-clock — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
