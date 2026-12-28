@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — coffee-bean-check, coffee-bean-code, software-globe, class-wand, package-link, variable-code, variable-wand, go-child-folder, folder-refresh — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D77", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `objects/coffee-bean-check` and `-code`; `objects/software-globe`; `actions/code/class-wand`, `package-link`, `variable-code` and `variable-wand`; `actions/navigation/go-child-folder`; `places/folder-refresh`.
+- **Concept:** a bean that is checked or described in code; a package for the web or linked to another one; a class and a variable made by a tool; a variable described in code; the folder below, as the counterpart of `go-parent-folder`; reload folders.
+- **Based on:** `objects/coffee-bean`, `objects/software`, `objects/wand`, `actions/code/code-class`, `code-variable`, `xml-node`, `variable-link`, `actions/navigation/go-parent-folder`, `go-down`, `emblems/checkmark`, `network/globe`, the green arrows of `emblems/modified`.
+- **SVG:** `icons-svg/objects/`, `icons-svg/actions/code/`, `icons-svg/actions/navigation/`, `icons-svg/places/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 8 in `actions/`, 1 in `places/` (10 sizes each) · shadow navy, none under the lines of `class-wand` (`class="no-shadow"`) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 18 SVGs, 0 errors. `check-icon.py --png`: 90 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — four coffee beans, software-java, class-bean, function-search, function-star, interface-globe, module-bean, module-java, window-down, xml-bean — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
