@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — xml-node-variable, function-annotation, document-shortcut — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D48", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** `xml-node-variable`: an attribute of a tag. `function-annotation`: a helper method in a Razor page, which is marked with @. `document-shortcut`: a reference to a file.
+- **Based on:** `actions/code/xml-node`, `code-variable`, `code-function`, `annotation` (only a 16 px drawing exists, enlarged for the master), `mime/document`, `emblems/shortcut`.
+- **SVG:** `icons-svg/actions/code/`, `mime/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 2 in `actions/`, 1 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 6 SVGs, 0 errors. `check-icon.py --png`: 30 PNGs, 0 errors. All 3 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** `function-annotation` shows the @ sign of `annotation`, which is the subject.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — annotation-warning, destructor, function-home, property-array, variables, xml-node-class, checkbox-important, document-compass, document-placeholder, document-wand, project-software, syringe-cancel — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
