@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — todo-edit, todo-error, todo-information — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D60", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** the list of `activities` with a sign, next to `todo-important` and `todo-question`: a pencil for editing, the error sign and the information balloon. The pencil is yellow, because the blue one could not be seen on the blue list; for the same reason the balloon and not the blue "i".
+- **Based on:** `actions/system/activities`, `actions/draw/pencil`, `actions/symbols/error`, `actions/symbols/information`.
+- **SVG:** `icons-svg/actions/system/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 3 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 6 SVGs, 0 errors. `check-icon.py --png`: 30 PNGs, 0 errors. All 3 were looked at on one sheet as SVG and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The side of the pencil's internal shadow was corrected afterwards and its PNGs rendered again. The internal shadows are clipped to the outline of the list.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — class-document, class-key, class-nested, class-reference, class-return, class-transfer, class-search, class-check: no shadow under the lines — modified
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
