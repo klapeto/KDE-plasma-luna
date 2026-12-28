@@ -38,6 +38,21 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — code-context-new, code-typedef-frame, function-globe, function-lock, variable-frame, variable-link, dialog-layers-add, vb-source-file — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D45", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `variable-link`: a property that depends on others. `variable-frame`, `code-typedef-frame`: a template of a property, of a type. `function-globe`, `function-lock`: an external method, a sealed one. `code-context-new`: a template that surrounds code. `dialog-layers-add`: add a settings layer.
+  - `vb-source-file`: a Visual Basic file, in the style of `cs-source-file` and `fs-source-file`.
+- **Based on:** `actions/code/code-variable`, `code-function`, `code-typedef`, `code-context`, `actions/window/dialog-layers`, `actions/network/remove-link` (its chain), `network/globe`, `actions/security/lock`, `actions/symbols/add`, `emblems/new`, `mime/file`. The letters and the dashed frame are drawn new.
+- **SVG:** `icons-svg/actions/code/`, `actions/window/`, `mime/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 7 in `actions/`, 1 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 16 SVGs, 0 errors. `check-icon.py --png`: 80 PNGs, 0 errors. All 8 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below; `code-context-new` has none, because the sign lies on thin braces.
+- **Deviations:** `vb-source-file` shows the letters VB, which are the subject, as on the C# and F# pages.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — array-lock, class-nested, class-reference, event-list, function-chip, function-code, variable-info, xml-node-frame, radio-button, radio-button-empty, document-tag, document-window — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
