@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — code-context-shortcut, event-attachment, function-question, module-game, module-gear, variable-attachment, variable-question, xml-node-extension, plugin-game, plugin-gear, folder-game, folder-shader — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D50", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** `variable-question`, `function-question`: a member that can't be found. `event-attachment`, `variable-attachment`: an attached event and property. `xml-node-extension`: a markup extension, with the arrow of `extension-method`. `code-context-shortcut`: another name for a namespace. `module-gear`, `plugin-gear`: a module and a plugin of a game engine; `module-game`, `plugin-game`: those of a game. `folder-shader`, `folder-game`: folders with shaders and with a game.
+- **Based on:** `actions/code/code-variable`, `code-function`, `event`, `xml-node`, `code-context`, `module`, `objects/plugin`, `objects/shader`, `actions/symbols/help`, `actions/tools/configure`, `status/mail/mail-attachment`, `devices/game-controller`, `emblems/shortcut` and the folder of the other `folder-*` icons.
+- **SVG:** `icons-svg/actions/code/`, `objects/`, `places/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 10 in `actions/`, 2 in `places/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 24 SVGs, 0 errors. `check-icon.py --png`: 120 PNGs, 0 errors. All 12 were looked at on one sheet as SVG and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — function-intercepted, method-hiding, property-anonymous, unit-tests, variable-globe, shader-file, shader, shader-pass, shader-pipeline — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

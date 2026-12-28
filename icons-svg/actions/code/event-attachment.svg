@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient xlink:href="#event15-linearGradient996" id="event15-linearGradient988" gradientUnits="userSpaceOnUse" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" x1="90.466614" y1="89.24865" x2="91.577782" y2="89.817749" />
+  <linearGradient id="event15-linearGradient996">
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" id="event15-stop990" />
+   <stop id="event15-stop992" offset="0.54039264" style="stop-color:#ffff00;stop-opacity:1" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="event15-stop994" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="90.923935" x2="91.340279" y1="90.819946" x1="91.198753" id="event15-linearGradient909-3" xlink:href="#event15-linearGradient978" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" />
+  <linearGradient id="event15-linearGradient978">
+   <stop id="event15-stop966" offset="0" style="stop-color:#ffff00;stop-opacity:1" />
+   <stop id="event15-stop976" offset="1" style="stop-color:#ff3300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="90.204994" x2="92.123573" y1="89.430618" x1="90.614632" id="event15-linearGradient901-2" xlink:href="#event15-linearGradient964" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" />
+  <linearGradient id="event15-linearGradient964">
+   <stop id="event15-stop960" offset="0" style="stop-color:#cc9900;stop-opacity:1" />
+   <stop id="event15-stop962" offset="1" style="stop-color:#996600;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow16-clip"><path d="M 83.272 4.994 A 2.5 2.5 0 0 0 80.966 6.543 L 23.271 144.754 A 2.5 2.5 0 0 0 25.887 148.197 L 114.184 136.699 L 59.829 239.695 A 2.5 2.5 0 0 0 63.822 242.621 L 211.087 94.84 A 2.5 2.5 0 0 0 209.022 90.571 L 133.462 99.521 L 138.384 94.909 L 233.463 9.366 A 2.5 2.5 0 0 0 231.776 4.994 L 83.272 4.994 z M 202.481 96.389 L 72.05 227.303 L 120.863 134.771 A 2.5 2.5 0 0 0 118.315 131.122 L 116.56 131.363 L 128.47 105.133 L 202.481 96.389 z " transform="scale(3) scale(0.33333333) translate(18.0000,20.2869) scale(0.92213,0.92213) translate(-24.0000,-22.0000) matrix(0.18458681,0,0,0.18458681,0.24794986,-0.92183035)"/></clipPath>
+  <filter id="shadow16-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="clip13-c" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="46" y2="46">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="0.5" stop-color="#ccccff" />
+   <stop offset="1" stop-color="#9999cc" />
+  </linearGradient>
+ </defs>
+ <g id="event">
+  <g transform="translate(18.0000,20.2869) scale(0.92213,0.92213) translate(-24.0000,-22.0000)">
+   <g id="event15-layer1">
+    <g id="event15-g1" transform="matrix(0.18458681,0,0,0.18458681,0.24794986,-0.92183035)">
+     <path id="event15-path986" d="M 83.272201,7.4929607 H 231.78229 L 129.23736,103.4968 l -13.9377,30.67809 -89.727987,11.53059 z" style="fill:url(#event15-linearGradient988);fill-opacity:1;stroke:none;stroke-width:4.99788;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path style="fill:url(#event15-linearGradient909-3);fill-opacity:1;stroke:none;stroke-width:4.99788;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 77.67636,111.50305 207.13441,94.892343 62.055912,240.86666 117.19807,133.90956 63.568526,139.19159 Z" id="event15-path893-2" />
+     <path id="event15-path982" d="M 83.272201,7.4929607 H 231.78229 L 125.70317,102.96388 209.32331,93.070204 62.055912,240.86641 118.64461,133.59093 25.571673,145.70548 Z" style="fill:none;fill-opacity:1;stroke:url(#event15-linearGradient901-2);stroke-width:5.00035728;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="clip-shadow" clip-path="url(#shadow16-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow16-blur);opacity:0.5">
+   <g transform="translate(35.8991,30.0000) scale(0.69565,0.69565) translate(-23.0000,-23.0000)">
+    <g id="shadow16-clip13-clip" transform="matrix(1.03146,0,0,1.03146,-0.3368,-0.7236) matrix(1.00000,0,0,1.00000,0,0)">
+     <path d="M11,17 V33.5 A11.6,9.3 0 0 0 34.2,33.5 V11 A8,7.8 0 0 0 18.2,11 V31 A4.4,4 0 0 0 27,31 V15" fill="none" stroke-width="4.9" stroke-linecap="round" style="stroke:#000000" />
+     <path d="M11,17 V33.5 A11.6,9.3 0 0 0 34.2,33.5 V11 A8,7.8 0 0 0 18.2,11 V31 A4.4,4 0 0 0 27,31 V15" fill="none" stroke-width="2.9" stroke-linecap="round" style="stroke:#000000" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="clip">
+  <g transform="translate(35.8991,30.0000) scale(0.69565,0.69565) translate(-23.0000,-23.0000)">
+   <g id="clip13-clip" transform="matrix(1.03146,0,0,1.03146,-0.3368,-0.7236) matrix(1.00000,0,0,1.00000,0,0)">
+    <path d="M11,17 V33.5 A11.6,9.3 0 0 0 34.2,33.5 V11 A8,7.8 0 0 0 18.2,11 V31 A4.4,4 0 0 0 27,31 V15" fill="none" stroke="#50508c" stroke-width="4.9" stroke-linecap="round" />
+    <path d="M11,17 V33.5 A11.6,9.3 0 0 0 34.2,33.5 V11 A8,7.8 0 0 0 18.2,11 V31 A4.4,4 0 0 0 27,31 V15" fill="none" stroke="url(#clip13-c)" stroke-width="2.9" stroke-linecap="round" />
+   </g>
+  </g>
+ </g>
+</svg>
