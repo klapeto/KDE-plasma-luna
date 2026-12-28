@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="back15-linearGradient880">
+   <stop style="stop-color:#b4e2ff;stop-opacity:1" offset="0" id="back15-stop876" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="back15-stop878" />
+  </linearGradient>
+  <linearGradient xlink:href="#back15-linearGradient880" id="back15-linearGradient882" x1="80" y1="27" x2="80" y2="12" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.48305638,0,0,0.48305638,-31.393058,-1.5650719)" />
+  <clipPath id="shadow16-clip">
+   <path d="M0 0 H15 V15 H0 z" />
+  </clipPath>
+  <filter id="shadow16-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="front12-linearGradient880">
+   <stop style="stop-color:#b4e2ff;stop-opacity:1" offset="0" id="front12-stop876" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="front12-stop878" />
+  </linearGradient>
+  <linearGradient xlink:href="#front12-linearGradient880" id="front12-linearGradient882" x1="80" y1="27" x2="80" y2="12" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.48305638,0,0,0.48305638,-31.393058,-1.5650719)" />
+ </defs>
+ <g id="back">
+  <g transform="translate(6.0901,4.5000) scale(0.81130,0.81130) translate(-7.5067,-8.8000)">
+   <path d="M 1.6977076,3.5 H 13.302292 c 0.802839,0 1.450573,0.647734 1.450573,1.4505737 v 5.0988523 c 0,0.80284 -0.647734,1.450574 -1.450573,1.450574 H 5.0823779 L 2.0200571,14.078796 3.1482806,11.5 H 1.6977076 C 0.89486796,11.5 0.24713465,10.852266 0.24713465,10.049426 V 4.9505737 C 0.24713465,4.147734 0.89486796,3.5 1.6977076,3.5 Z" style="fill:url(#back15-linearGradient882);fill-opacity:1;fill-rule:evenodd;stroke:#666699;stroke-width:0.494269;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="back15-rect874" />
+   <rect y="6" x="2.25" height="3" width="3" id="back15-rect884" style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#666699;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+   <path id="back15-path886" d="M 6.9082041,5.75 H 13" style="fill:none;stroke:#666699;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+   <path id="back15-path886-3" d="M 6.9082041,7.5 H 13" style="fill:none;stroke:#666699;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+   <path id="back15-path886-6" d="M 6.9082041,9.25 H 13" style="fill:none;stroke:#666699;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+ </g>
+ <g id="front-shadow" clip-path="url(#shadow16-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow16-blur);opacity:0.5">
+   <g transform="translate(8.9099,10.5000) scale(0.81130,0.81130) translate(-7.5067,-8.8000)">
+    <path d="M 1.6977076,3.5 H 13.302292 c 0.802839,0 1.450573,0.647734 1.450573,1.4505737 v 5.0988523 c 0,0.80284 -0.647734,1.450574 -1.450573,1.450574 H 5.0823779 L 2.0200571,14.078796 3.1482806,11.5 H 1.6977076 C 0.89486796,11.5 0.24713465,10.852266 0.24713465,10.049426 V 4.9505737 C 0.24713465,4.147734 0.89486796,3.5 1.6977076,3.5 Z" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.494269;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="shadow16-front12-rect874" />
+    <rect y="6" x="2.25" height="3" width="3" id="shadow16-front12-rect884" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+    <path id="shadow16-front12-path886" d="M 6.9082041,5.75 H 13" style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path id="shadow16-front12-path886-3" d="M 6.9082041,7.5 H 13" style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path id="shadow16-front12-path886-6" d="M 6.9082041,9.25 H 13" style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+   </g>
+  </g>
+ </g>
+ <g id="front">
+  <g transform="translate(8.9099,10.5000) scale(0.81130,0.81130) translate(-7.5067,-8.8000)">
+   <path d="M 1.6977076,3.5 H 13.302292 c 0.802839,0 1.450573,0.647734 1.450573,1.4505737 v 5.0988523 c 0,0.80284 -0.647734,1.450574 -1.450573,1.450574 H 5.0823779 L 2.0200571,14.078796 3.1482806,11.5 H 1.6977076 C 0.89486796,11.5 0.24713465,10.852266 0.24713465,10.049426 V 4.9505737 C 0.24713465,4.147734 0.89486796,3.5 1.6977076,3.5 Z" style="fill:url(#front12-linearGradient882);fill-opacity:1;fill-rule:evenodd;stroke:#666699;stroke-width:0.494269;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="front12-rect874" />
+   <rect y="6" x="2.25" height="3" width="3" id="front12-rect884" style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#666699;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+   <path id="front12-path886" d="M 6.9082041,5.75 H 13" style="fill:none;stroke:#666699;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+   <path id="front12-path886-3" d="M 6.9082041,7.5 H 13" style="fill:none;stroke:#666699;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+   <path id="front12-path886-6" d="M 6.9082041,9.25 H 13" style="fill:none;stroke:#666699;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+ </g>
+</svg>

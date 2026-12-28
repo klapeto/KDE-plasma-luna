@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — barrier-horizontal, barrier-vertical, password-box, image-button, tags, images, window-pane-top, window-pane-bottom, window-navigation-bottom, window-scrollbar-bottom, window-scrollbar-right, calendar-check, progress-bar — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D103", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/alignment/barrier-horizontal`, `barrier-vertical`, `actions/code/password-box`, `actions/gnumeric/image-button`, `actions/tag/tags`, `actions/view/images`, `actions/window/window-pane-top`, `window-pane-bottom`, `window-navigation-bottom`, `window-scrollbar-bottom`, `window-scrollbar-right`, `objects/calendar-check`, `objects/progress-bar`.
+- **Concept:** the building blocks of a user interface: a barrier that objects can't cross, a password field, a button with a picture, several labels, several pictures, bars and scroll bars in a window, choosing a date, and progress.
+- **Based on:** `actions/window/window` and the panes of the other `window-pane-*` icons, `actions/tag/tag`, `actions/view/preview`, `objects/calendar`, `emblems/checkmark`; the text box, the button frame, the striped bar and the green blocks of the progress bar are drawn from scratch after Windows XP's controls.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 13 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 26 SVGs, 0 errors. `check-icon.py --png`: 130 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — input-touchscreen-add, curve-connector-add, auto-transition-add, diamond, advertisement — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

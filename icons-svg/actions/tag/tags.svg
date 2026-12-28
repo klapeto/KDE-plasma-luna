@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="back13-linearGradient880">
+   <stop style="stop-color:#b4e2ff;stop-opacity:1" offset="0" id="back13-stop876" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="back13-stop878" />
+  </linearGradient>
+  <linearGradient xlink:href="#back13-linearGradient880" id="back13-linearGradient882" x1="80" y1="27" x2="80" y2="12" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.4985483,0,0,1.4985483,-97.654914,-4.212981)" />
+  <clipPath id="shadow14-clip">
+   <path d="M0 0 H46 V46 H0 z" />
+  </clipPath>
+  <filter id="shadow14-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="front11-linearGradient880">
+   <stop style="stop-color:#b4e2ff;stop-opacity:1" offset="0" id="front11-stop876" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="front11-stop878" />
+  </linearGradient>
+  <linearGradient xlink:href="#front11-linearGradient880" id="front11-linearGradient882" x1="80" y1="27" x2="80" y2="12" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.4985483,0,0,1.4985483,-97.654914,-4.212981)" />
+ </defs>
+ <g id="back">
+  <g transform="translate(19.0000,12.8209) scale(0.82609,0.82609) translate(-23.0000,-26.4800)">
+   <path d="m 5,11.5 h 36 c 2.490587,0 4.5,2.009412 4.5,4.5 v 13 c 0,2.490588 -2.009413,4.5 -4.5,4.5 H 15.5 l -9.5,8 3.5,-8 H 5 C 2.5094128,33.5 0.5,31.490588 0.5,29 V 16 c 0,-2.490588 2.0094128,-4.5 4.5,-4.5 z" style="fill:url(#back13-linearGradient882);fill-opacity:1;fill-rule:evenodd;stroke:#666699;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="back13-rect874" />
+   <rect y="17" x="5" height="11" width="11" id="back13-rect884" style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#666699;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+   <path id="back13-path886" d="M 19.5,18.5 H 40.499999" style="fill:none;stroke:#666699;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+   <path style="fill:none;stroke:#666699;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 19.5,22.5 H 40.499999" id="back13-path886-3" />
+   <path style="fill:none;stroke:#666699;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 19.5,26.5 H 40.499999" id="back13-path886-6" />
+  </g>
+ </g>
+ <g id="front-shadow" clip-path="url(#shadow14-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow14-blur);opacity:0.5">
+   <g transform="translate(27.0000,33.1791) scale(0.82609,0.82609) translate(-23.0000,-26.4800)">
+    <path d="m 5,11.5 h 36 c 2.490587,0 4.5,2.009412 4.5,4.5 v 13 c 0,2.490588 -2.009413,4.5 -4.5,4.5 H 15.5 l -9.5,8 3.5,-8 H 5 C 2.5094128,33.5 0.5,31.490588 0.5,29 V 16 c 0,-2.490588 2.0094128,-4.5 4.5,-4.5 z" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="shadow14-front11-rect874" />
+    <rect y="17" x="5" height="11" width="11" id="shadow14-front11-rect884" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+    <path id="shadow14-front11-path886" d="M 19.5,18.5 H 40.499999" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 19.5,22.5 H 40.499999" id="shadow14-front11-path886-3" />
+    <path style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 19.5,26.5 H 40.499999" id="shadow14-front11-path886-6" />
+   </g>
+  </g>
+ </g>
+ <g id="front">
+  <g transform="translate(27.0000,33.1791) scale(0.82609,0.82609) translate(-23.0000,-26.4800)">
+   <path d="m 5,11.5 h 36 c 2.490587,0 4.5,2.009412 4.5,4.5 v 13 c 0,2.490588 -2.009413,4.5 -4.5,4.5 H 15.5 l -9.5,8 3.5,-8 H 5 C 2.5094128,33.5 0.5,31.490588 0.5,29 V 16 c 0,-2.490588 2.0094128,-4.5 4.5,-4.5 z" style="fill:url(#front11-linearGradient882);fill-opacity:1;fill-rule:evenodd;stroke:#666699;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="front11-rect874" />
+   <rect y="17" x="5" height="11" width="11" id="front11-rect884" style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#666699;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+   <path id="front11-path886" d="M 19.5,18.5 H 40.499999" style="fill:none;stroke:#666699;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+   <path style="fill:none;stroke:#666699;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 19.5,22.5 H 40.499999" id="front11-path886-3" />
+   <path style="fill:none;stroke:#666699;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 19.5,26.5 H 40.499999" id="front11-path886-6" />
+  </g>
+ </g>
+</svg>

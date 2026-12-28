@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="box" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#cce6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#66aaff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="box">
+  <g transform="matrix(0 1 1 0 0 0)">
+   <rect x="3.5" y=".5" width="8" height="8" style="fill:url(#box);stroke:#000000;stroke-width:1" />
+  </g>
+ </g>
+ <g id="bar">
+  <g transform="matrix(0 1 1 0 0 0)">
+   <rect x="0" y="10" width="15" height="4" style="fill:#ffcc00" />
+   <path d="M1.2 14 L3.5999999999999996 10 h2 L3.2 14 z" style="fill:#333333" />
+   <path d="M5.2 14 L7.6 10 h2 L7.2 14 z" style="fill:#333333" />
+   <path d="M9.2 14 L11.6 10 h2 L11.2 14 z" style="fill:#333333" />
+   <rect x=".375" y="10.375" width="14.25" height="3.25" style="fill:none;stroke:#663300;stroke-width:.75" />
+  </g>
+ </g>
+</svg>
