@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — chain-vertical, chain-left, chain-right, chain-vertical-up, chain-vertical-down, chain-vertical-remove, object-width-wrap, object-height-wrap, tools-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D106", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/network/chain-vertical`, `chain-left`, `chain-right`, `chain-vertical-up`, `chain-vertical-down`, `chain-vertical-remove`, `actions/object/object-width-wrap`, `object-height-wrap`, `actions/tools/tools-off`.
+- **Concept:** a vertical chain; moving an object within a chain or taking it out; making an object as narrow or as low as its contents; tools switched off.
+- **Based on:** `actions/network/chain`, the red cross of `actions/edit/delete`, the box and arrows of `actions/object/object-width`, `objects/tools`. The green arrows are drawn for these icons, because the ones on a green ball look like a plus at 16 px.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 9 in `actions/` (10 sizes each) · shadow navy; `object-width-wrap` and `object-height-wrap` with none at 16, 22 and 24, like `object-width` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 18 SVGs, 0 errors. `check-icon.py --png`: 90 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — constrain-* (8), align-vertical-baseline-off, curve-connector-remove, object-width-remove, chain-add, chain-vertical-add, character-set-add, view-visible-tools, snap-off — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
