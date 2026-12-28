@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
     <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="p1-gradient3-2-4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,0.00550385,0.02404313,0,36.603919,5.9383667)">
       <stop stop-color="#9999cc" offset="0.0" />
@@ -67,7 +68,14 @@
       </g>
     </g>
   </g>
-  <g id="bolt" transform="matrix(0.42,0.092,0,0.42,1.0,2.6)">
+  <g id="bolt-shadow" clip-path="url(#bolt-shadow-clip)">
+  <defs>
+   <clipPath id="bolt-shadow-clip"><path d="M 31.17 4.804e-08 L 15.168 2.935 L 15.237 24.548 L 15.237 25.71 L 15.168 33.241 L 42.324 46.997 L 57.964 39.034 L 57.964 4.632 L 35.878 0.8 L 34.793 0.654 L 31.17 4.804e-08 z M 31.1 1.377 L 56.441 6.078 L 55.725 6.301 L 42.352 10.494 L 16.635 3.915 L 18.568 3.623 L 31.1 1.377 z " transform="matrix(0.28696,0,0,0.28696,-0.8768,0.0000) translate(-12.567709) matrix(0.97872341,0,0,0.97872341,0.77803615,-4.7019448e-8)"/></clipPath>
+   <filter id="bolt-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 6.338 -0.571 A 0.595 0.595 0 0 0 6.008 -0.336 L -0.488 9.165 A 0.595 0.595 0 0 0 0 10.095 L 3.464 10.094 L 2.018 16.875 A 0.595 0.595 0 0 0 3.083 17.348 L 10.482 7.148 A 0.595 0.595 0 0 0 9.998 6.207 L 6.515 6.203 L 9.142 0.243 A 0.595 0.595 0 0 0 8.598 -0.596 L 6.501 -0.597 A 0.595 0.595 0 0 0 6.338 -0.571 z " transform="translate(0.5,0.4) matrix(0.42,0.092,0,0.42,1.0,2.6)" style="opacity:0.5;filter:url(#bolt-shadow-blur)"/>
+ </g>
+ <g id="bolt" transform="matrix(0.42,0.092,0,0.42,1.0,2.6)">
     <path d="M 6.5,0 L 0,9.5 H 4.2 L 2.6,17 L 10,6.8 H 5.6 L 8.6,0 Z" fill="url(#b-bolt)" stroke="#996600" stroke-width="1.190" stroke-linejoin="round" />
   </g>
   <g id="battery" transform="matrix(0.2062,0,0,0.2062,9.432,5.700)">

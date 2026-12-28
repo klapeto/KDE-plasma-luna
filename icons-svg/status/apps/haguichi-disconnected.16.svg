@@ -2,6 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
   <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
     <linearGradient id="t" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="23">
       <stop offset="0" stop-color="#ffffff" />
@@ -18,7 +19,14 @@
       <path d="M2.5,23.7 H20.5 L42,45.4 H24 Z" fill="url(#b)" />
     </g>
   </g>
-  <g id="badge" transform="matrix(0.98777,0,0,0.98777,-0.1140,0.1535) matrix(0.03651,0,0,0.03651,6.2470,6.1354)">
+  <g id="badge-shadow" clip-path="url(#badge-shadow-clip)">
+  <defs>
+   <clipPath id="badge-shadow-clip"><path d="M 24.001 -0.422 A 1.022 1.022 0 0 0 23.274 -0.119 L 1.774 21.583 A 1.022 1.022 0 0 0 1.761 22.998 A 1.022 1.022 0 0 0 1.774 24.419 L 23.274 46.121 A 1.022 1.022 0 0 0 24.001 46.424 L 41.997 46.424 A 1.022 1.022 0 0 0 42.725 44.679 L 21.246 22.998 L 42.725 1.317 A 1.022 1.022 0 0 0 41.997 -0.422 L 24.001 -0.422 z " transform="matrix(0.98777,0,0,0.98777,-0.1140,0.1535) matrix(0.29348,0,0,0.29348,0,0)"/></clipPath>
+   <filter id="badge-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 108.072 89.879 C 107.44 89.871 106.83 90.514 107.632 91.416 C 107.93 91.752 109.517 93.41 111.364 95.207 C 110.02 96.356 108.77 97.574 107.745 98.955 C 106.827 100.193 109.004 100.346 109.136 100.015 C 109.684 98.643 110.839 97.216 112.118 95.933 C 113.702 97.446 115.373 98.947 116.531 99.745 C 117.107 100.142 118.055 99.882 116.898 98.906 C 115.447 97.682 114.118 96.397 112.934 95.15 C 114.255 93.924 115.597 92.882 116.465 92.229 C 117.12 91.737 116.398 91.176 115.84 91.624 C 114.665 92.569 113.448 93.49 112.276 94.445 C 110.829 92.868 109.633 91.384 108.741 90.21 C 108.57 89.984 108.319 89.882 108.072 89.879 z " transform="translate(-0.5,0.4) matrix(0.98777,0,0,0.98777,-0.1140,0.1535) matrix(0.03651,0,0,0.03651,6.2470,6.1354) translate(-91.93755,-88.636871) matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478) matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)" style="opacity:0.5;filter:url(#badge-shadow-blur)"/>
+ </g>
+ <g id="badge" transform="matrix(0.98777,0,0,0.98777,-0.1140,0.1535) matrix(0.03651,0,0,0.03651,6.2470,6.1354)">
     <g transform="translate(-91.93755,-88.636871)">
       <g transform="matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478)">
         <g transform="matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)">

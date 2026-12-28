@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
     <linearGradient id="p1-linearGradient9">
       <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" />
@@ -74,7 +75,14 @@
       <path style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#a8a8ab;stroke-width:0.5;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1" d="M 24.442162,10.105753 V 2.5779302" />
     </g>
   </g>
-  <g id="badge" transform="matrix(0.19111,0,0,0.19111,6.4000,6.4000)">
+  <g id="badge-shadow" clip-path="url(#badge-shadow-clip)">
+  <defs>
+   <clipPath id="badge-shadow-clip"><path d="M 26.459 0.017 L 24.811 0.268 L 23.281 0.442 A 0.25 0.25 0 0 0 23.061 0.692 L 23.061 1.728 L 15.327 1.03 L 13.717 1.241 L 13.717 9.283 L 15.213 9.821 L 15.213 10.629 L 21.626 13.207 L 22.198 12.919 L 22.198 12.324 L 23.061 12.633 L 23.061 13.56 A 0.25 0.25 0 0 0 23.189 13.779 L 24.027 14.244 L 24.027 14.761 A 0.25 0.25 0 0 0 24.356 14.999 L 25.852 14.5 A 0.25 0.25 0 0 0 26.022 14.264 L 26.022 13.679 L 26.516 12.985 A 0.25 0.25 0 0 0 26.562 12.841 L 26.562 1.09 C 26.787 1.045 26.99 0.993 27.145 0.939 C 27.25 0.902 27.33 0.88 27.424 0.792 C 27.471 0.749 27.544 0.648 27.518 0.518 C 27.492 0.388 27.403 0.333 27.346 0.305 L 27.328 0.296 L 26.459 0.017 z " transform="matrix(0.85363,0,0,0.85363,-0.9808,-0.0143) translate(-12.567709)"/></clipPath>
+   <filter id="badge-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 34.065 8.001 A 14.5 14.5 0 0 0 19.569 22.497 A 14.5 14.5 0 0 0 34.065 37 A 14.5 14.5 0 0 0 48.568 22.497 A 14.5 14.5 0 0 0 34.065 8.001 z " transform="translate(-0.5,0.4) matrix(0.19111,0,0,0.19111,6.4000,6.4000) translate(-12.567709) matrix(1.5517241,0,0,1.5517241,-17.795983,-12.413793)" style="opacity:0.5;filter:url(#badge-shadow-blur)"/>
+ </g>
+ <g id="badge" transform="matrix(0.19111,0,0,0.19111,6.4000,6.4000)">
     <g transform="translate(-12.567709)">
       <g transform="matrix(1.5517241,0,0,1.5517241,-17.795983,-12.413793)">
         <circle r="14.5" cy="22.5" cx="34.067711" style="opacity:1;fill:url(#p2-radialGradient1141);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-miterlimit:11.1;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />

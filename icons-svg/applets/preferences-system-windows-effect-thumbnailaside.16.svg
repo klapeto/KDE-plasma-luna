@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="ds" x1="0" y1="0" x2="0" y2="1">
    <stop offset="0" style="stop-color:#1a75e6;stop-opacity:1" />
@@ -39,6 +40,13 @@
    <rect x="1" y="4" width="44" height="38" rx="1" style="fill:none;stroke:#003380;stroke-width:2.850" />
   </g>
  </g>
+ <g id="thumbnail-0-shadow" clip-path="url(#thumbnail-0-shadow-clip)">
+  <defs>
+   <clipPath id="thumbnail-0-shadow-clip"><path d="M 2 2.574 C 0.681 2.574 -0.427 3.682 -0.427 5.001 L -0.427 40.999 C -0.427 42.317 0.681 43.425 2 43.425 L 44 43.425 C 45.318 43.425 46.426 42.317 46.426 40.999 L 46.426 5.001 C 46.426 3.682 45.318 2.574 44 2.574 L 2 2.574 z " transform="translate(0.150,0.150) scale(0.31957)"/></clipPath>
+   <filter id="thumbnail-0-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 14.863 27.144 C 13.587 27.144 12.548 28.193 12.548 29.47 L 12.548 30.129 A 0.79 0.79 0 0 0 12.548 30.232 L 12.548 30.499 A 0.79 0.79 0 0 0 12.548 30.602 L 12.548 47.121 L 35.592 47.121 L 35.592 30.232 L 35.592 29.964 L 35.592 29.47 C 35.592 28.193 34.543 27.144 33.266 27.144 L 14.863 27.144 z " transform="translate(0.5,0.4) translate(11.4125,3.6845) scale(0.29100,0.29100) translate(-7.4933,-7.5067) translate(-12.567709) matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" style="opacity:0.5;filter:url(#thumbnail-0-shadow-blur)"/>
+ </g>
  <g id="thumbnail-0">
   <g transform="translate(11.4125,3.6845) scale(0.29100,0.29100) translate(-7.4933,-7.5067)">
    <g transform="translate(-12.567709)" id="thumbnail-0126-layer1">
@@ -51,6 +59,13 @@
    </g>
   </g>
  </g>
+ <g id="thumbnail-1-shadow" clip-path="url(#thumbnail-1-shadow-clip)">
+  <defs>
+   <clipPath id="thumbnail-1-shadow-clip"><path d="M 2 2.574 C 0.681 2.574 -0.427 3.682 -0.427 5.001 L -0.427 40.999 C -0.427 42.317 0.681 43.425 2 43.425 L 44 43.425 C 45.318 43.425 46.426 42.317 46.426 40.999 L 46.426 5.001 C 46.426 3.682 45.318 2.574 44 2.574 L 2 2.574 z " transform="translate(0.150,0.150) scale(0.31957)"/></clipPath>
+   <filter id="thumbnail-1-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 14.863 27.143 C 13.587 27.143 12.548 28.193 12.548 29.469 L 12.548 30.128 A 0.79 0.79 0 0 0 12.548 30.231 L 12.548 30.498 A 0.79 0.79 0 0 0 12.548 30.601 L 12.548 47.12 L 35.592 47.12 L 35.592 30.231 L 35.592 29.963 L 35.592 29.469 C 35.592 28.193 34.543 27.143 33.266 27.143 L 14.863 27.143 z " transform="translate(0.5,0.4) translate(11.4125,6.8155) scale(0.29100,0.29100) translate(-7.4933,-7.5067) translate(-12.567709) matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" style="opacity:0.5;filter:url(#thumbnail-1-shadow-blur)"/>
+ </g>
  <g id="thumbnail-1">
   <g transform="translate(11.4125,6.8155) scale(0.29100,0.29100) translate(-7.4933,-7.5067)">
    <g transform="translate(-12.567709)" id="thumbnail-1129-layer1">
@@ -62,6 +77,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="thumbnail-2-shadow" clip-path="url(#thumbnail-2-shadow-clip)">
+  <defs>
+   <clipPath id="thumbnail-2-shadow-clip"><path d="M 2 2.574 C 0.681 2.574 -0.427 3.682 -0.427 5.001 L -0.427 40.999 C -0.427 42.317 0.681 43.425 2 43.425 L 44 43.425 C 45.318 43.425 46.426 42.317 46.426 40.999 L 46.426 5.001 C 46.426 3.682 45.318 2.574 44 2.574 L 2 2.574 z " transform="translate(0.150,0.150) scale(0.31957)"/></clipPath>
+   <filter id="thumbnail-2-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 14.863 27.137 C 13.587 27.137 12.548 28.187 12.548 29.463 L 12.548 30.132 A 0.79 0.79 0 0 0 12.548 30.235 L 12.548 30.503 A 0.79 0.79 0 0 0 12.548 30.606 L 12.548 47.125 L 35.592 47.125 L 35.592 30.235 L 35.592 29.968 L 35.592 29.463 C 35.592 28.187 34.543 27.137 33.266 27.137 L 14.863 27.137 z " transform="translate(0.5,0.4) translate(11.4125,9.9455) scale(0.29100,0.29100) translate(-7.4933,-7.5067) translate(-12.567709) matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" style="opacity:0.5;filter:url(#thumbnail-2-shadow-blur)"/>
  </g>
  <g id="thumbnail-2">
   <g transform="translate(11.4125,9.9455) scale(0.29100,0.29100) translate(-7.4933,-7.5067)">

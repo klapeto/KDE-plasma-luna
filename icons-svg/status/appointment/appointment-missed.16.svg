@@ -2,6 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
   <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
     <linearGradient id="p1-linearGradient910">
       <stop offset="0" style="stop-color:#ccccff;stop-opacity:1" />
@@ -46,7 +47,14 @@
       </g>
     </g>
   </g>
-  <g id="badge" transform="matrix(0.03651,0,0,0.03651,6.2470,6.1354)">
+  <g id="badge-shadow" clip-path="url(#badge-shadow-clip)">
+  <defs>
+   <clipPath id="badge-shadow-clip"><path d="M 15.758 0.027 C 14.013 0.027 12.596 1.445 12.596 3.19 C 12.596 4.935 14.013 6.352 15.758 6.352 C 17.503 6.352 18.919 4.935 18.919 3.19 C 18.919 1.445 17.503 0.027 15.758 0.027 z " transform="matrix(0.85333,0,0,0.85333,0.0000,0.0000) translate(-12.567709) matrix(2.372191,0,0,2.372191,-17.311873,-0.06657568)"/></clipPath>
+   <filter id="badge-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 108.071 89.88 C 107.439 89.872 106.831 90.513 107.632 91.415 C 107.93 91.751 109.518 93.409 111.365 95.206 C 110.021 96.356 108.769 97.574 107.744 98.955 C 106.826 100.193 109.004 100.344 109.136 100.014 C 109.685 98.642 110.84 97.218 112.119 95.935 C 113.703 97.448 115.372 98.947 116.53 99.745 C 117.106 100.142 118.054 99.883 116.897 98.906 C 115.446 97.683 114.116 96.397 112.932 95.15 C 114.254 93.923 115.599 92.882 116.467 92.23 C 117.122 91.737 116.396 91.174 115.838 91.623 C 114.663 92.568 113.447 93.489 112.276 94.445 C 110.829 92.867 109.631 91.386 108.739 90.212 C 108.568 89.986 108.318 89.883 108.071 89.88 z " transform="translate(-0.5,0.4) matrix(0.03651,0,0,0.03651,6.2470,6.1354) translate(-91.93755,-88.636871) matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478) matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)" style="opacity:0.5;filter:url(#badge-shadow-blur)"/>
+ </g>
+ <g id="badge" transform="matrix(0.03651,0,0,0.03651,6.2470,6.1354)">
     <g transform="translate(-91.93755,-88.636871)">
       <g transform="matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478)">
         <g transform="matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)">

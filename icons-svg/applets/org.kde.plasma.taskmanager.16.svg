@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="window190-linearGradient853">
    <stop id="window190-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
@@ -42,6 +43,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="task-buttons-shadow" clip-path="url(#task-buttons-shadow-clip)">
+  <defs>
+   <clipPath id="task-buttons-shadow-clip"><path d="M 14.865 27.354 C 13.71 27.354 12.759 28.308 12.759 29.464 L 12.759 30.23 A 0.575 0.575 0 0 0 12.759 30.233 L 12.759 30.499 L 12.759 46.909 L 35.378 46.909 L 35.378 30.233 L 35.378 29.965 L 35.378 29.464 C 35.378 28.308 34.424 27.354 33.269 27.354 L 14.865 27.354 z " transform="translate(7.5000,7.6000) scale(1.01534,1.01534) translate(-7.4933,-7.5067) translate(-12.567709) matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)"/></clipPath>
+   <filter id="task-buttons-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 6.601 11.337 C 5.144 11.337 3.937 12.544 3.937 14.001 L 3.937 19.399 C 3.937 20.658 4.839 21.733 6.024 22.001 C 4.839 22.269 3.937 23.338 3.937 24.597 L 3.937 30.001 C 3.937 31.261 4.839 32.329 6.024 32.597 C 4.839 32.865 3.937 33.94 3.937 35.2 L 3.937 40.597 C 3.937 42.055 5.144 43.262 6.601 43.262 L 39.398 43.262 C 40.856 43.262 42.063 42.055 42.063 40.597 L 42.063 35.2 C 42.063 33.94 41.16 32.865 39.975 32.597 C 41.16 32.329 42.063 31.261 42.063 30.001 L 42.063 24.597 C 42.063 23.338 41.16 22.269 39.975 22.001 C 41.16 21.733 42.063 20.658 42.063 19.399 L 42.063 14.001 C 42.063 12.544 40.856 11.337 39.398 11.337 L 6.601 11.337 z " transform="translate(0.5,0.4) translate(0.150,0.150) scale(0.31957) translate(2.53,1.2) scale(.89)" style="opacity:0.5;filter:url(#task-buttons-shadow-blur)"/>
  </g>
  <g id="task-buttons">
   <g transform="translate(0.150,0.150) scale(0.31957)">

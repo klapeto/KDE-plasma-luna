@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
     <linearGradient id="p1-linearGradient55884">
       <stop style="stop-color:#fffaff;stop-opacity:1" offset="0" />
@@ -53,7 +54,14 @@
       </g>
     </g>
   </g>
-  <g id="note" transform="matrix(0.04667,0,0,0.04667,4.8562,3.8000)">
+  <g id="note-shadow" clip-path="url(#note-shadow-clip)">
+  <defs>
+   <clipPath id="note-shadow-clip"><path d="M -128.351 76.25 C -140.713 76.25 -150.75 86.287 -150.75 98.649 C -150.75 111.012 -140.713 121.049 -128.351 121.049 C -115.988 121.049 -105.951 111.012 -105.951 98.649 C -105.951 86.287 -115.988 76.25 -128.351 76.25 z M -128.344 96.029 C -127.058 96.03 -125.78 97.363 -125.78 98.671 C -125.781 99.968 -127.071 101.226 -128.379 101.227 C -129.681 101.227 -130.906 99.966 -130.907 98.649 C -130.907 97.342 -129.635 96.029 -128.344 96.029 z " transform="matrix(0.27536,0,0,0.27536,0.0000,0.0000) translate(-12.567709) matrix(1.0044468,0,0,1.0044468,151.36446,-76.589066) translate(12.567709)"/></clipPath>
+   <filter id="note-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 0.862 -8.58 L 2.96 0.897 L 2.957 0.895 C 2.153 0.514 1.293 0.463 0.372 0.745 C -0.615 1.045 -1.393 1.636 -1.957 2.518 C -2.513 3.409 -2.686 4.326 -2.474 5.27 C -2.254 6.213 -1.719 6.907 -0.872 7.348 C -0.017 7.78 0.906 7.835 1.893 7.518 C 2.872 7.192 3.63 6.593 4.168 5.72 C 4.662 4.919 4.841 4.095 4.703 3.249 L 4.71 3.247 L 2.833 -5.285 C 4.94 -4.456 5.856 -3.449 5.583 -2.258 C 6.491 -3.757 6.606 -5.032 5.927 -6.081 C 5.371 -6.954 4.076 -7.897 2.038 -8.911 L 0.862 -8.58 z " transform="translate(-0.5,0.4) matrix(0.04667,0,0,0.04667,4.8562,3.8000) translate(-12.567709) matrix(16.10783,4.1556597,-3.5742362,14.637952,109.86615,122.02696)" style="opacity:0.5;filter:url(#note-shadow-blur)"/>
+ </g>
+ <g id="note" transform="matrix(0.04667,0,0,0.04667,4.8562,3.8000)">
     <g transform="translate(-12.567709)">
       <g transform="matrix(16.10783,4.1556597,-3.5742362,14.637952,109.86615,122.02696)">
         <path d="m 3.5598489,3.616543 1.150938,-0.370417 -1.878542,-8.5328123 q 3.161771,1.2435416 2.751667,3.0294791 1.362604,-2.2489583 0.343958,-3.8232291 -0.833438,-1.3096875 -3.889375,-2.8310417 L 0.86109889,-8.5807488 3.5598489,3.616543" style="fill:url(#p2-gradient7-7);fill-rule:evenodd;stroke:none;stroke-width:0.35189" />

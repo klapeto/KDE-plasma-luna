@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
     <linearGradient id="flameo" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#ffcc00" />
@@ -35,7 +36,14 @@
       </g>
     </g>
   </g>
-  <g id="flame" transform="matrix(0.97967,0,0,0.97967,0.4586,0.0300) matrix(0.20870,0,0,0.20870,5.6,5.4)">
+  <g id="flame-shadow" clip-path="url(#flame-shadow-clip)">
+  <defs>
+   <clipPath id="flame-shadow-clip"><path d="M -128.353 76.247 C -140.716 76.247 -150.749 86.288 -150.749 98.65 C -150.749 111.013 -140.716 121.053 -128.353 121.053 C -115.99 121.053 -105.95 111.013 -105.95 98.65 C -105.95 86.288 -115.99 76.247 -128.353 76.247 z M -128.346 96.034 C -127.06 96.034 -125.779 97.364 -125.78 98.672 C -125.78 99.969 -127.074 101.223 -128.382 101.224 C -129.684 101.224 -130.904 99.967 -130.905 98.65 C -130.905 97.343 -129.637 96.033 -128.346 96.034 z " transform="matrix(0.97967,0,0,0.97967,0.4586,0.0300) matrix(0.27536,0,0,0.27536,0.0000,0.0000) translate(-12.567709) matrix(1.0044468,0,0,1.0044468,151.36446,-76.589066) translate(12.567709)"/></clipPath>
+   <filter id="flame-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 24.974 -0.831 A 1.438 1.438 0 0 0 24.773 -0.812 A 1.438 1.438 0 0 0 23.579 0.793 C 24.361 6.58 22.343 12.733 19.041 16.727 C 18.797 15.765 18.438 14.839 17.905 13.986 C 16.792 12.206 15.023 10.771 12.584 9.687 A 1.438 1.438 0 0 0 10.578 10.795 C 10.126 13.958 8.644 16.247 7.11 19.058 C 5.576 21.87 4.063 25.203 4.063 29.996 A 1.438 1.438 0 0 0 4.063 30.025 C 4.228 39.711 12.917 47.339 23.292 47.191 C 33.663 47.043 42.096 39.169 41.939 29.49 C 41.935 21.801 38.258 16.742 34.574 12.562 C 30.888 8.381 27.309 4.97 26.416 0.325 A 1.438 1.438 0 0 0 24.974 -0.831 z " transform="translate(-0.5,0.4) matrix(0.97967,0,0,0.97967,0.4586,0.0300) matrix(0.20870,0,0,0.20870,5.6,5.4)" style="opacity:0.5;filter:url(#flame-shadow-blur)"/>
+ </g>
+ <g id="flame" transform="matrix(0.97967,0,0,0.97967,0.4586,0.0300) matrix(0.20870,0,0,0.20870,5.6,5.4)">
     <path d="M25,.6 C27,11 40.5,15 40.5,29.5 A17.5,16 0 0 1 5.5,30 C5.5,21 11,18 12,11 C16.5,13 18,16 18,20 C23,16 26,8 25,.6 Z" fill="url(#flameo)" stroke="#990000" stroke-width="2.875" stroke-linejoin="round" stroke-linecap="round" />
     <path d="M23.5,20 C24.5,26.5 32,28 32,35.5 A9,8.5 0 0 1 14,35.5 C14,31 17,30 18,26.5 C20,28 20.3,29.5 20.5,31 C23,28.5 24,24.5 23.5,20 Z" fill="url(#flamei)" />
   </g>

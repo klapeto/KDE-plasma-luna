@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
     <linearGradient id="b" gradientUnits="userSpaceOnUse" x1="5" y1="0" x2="41" y2="0">
       <stop offset="0" stop-color="#cc7a00" />
@@ -27,7 +28,14 @@
       <path d="M1,38.5 C8,33 9,27 9,20 C9,11 14,5.5 21,5.5 C28,5.5 33,11 33,20 C33,27 34,33 41,38.5 Z" />
     </g>
   </g>
-  <g id="badge" transform="matrix(0.98777,0,0,0.98777,0.1123,0.1535) matrix(0.57333,0,0,0.57333,6.4000,6.4000)">
+  <g id="badge-shadow" clip-path="url(#badge-shadow-clip)">
+  <defs>
+   <clipPath id="badge-shadow-clip"><path d="M 20.998 -0.432 C 18.785 -0.432 16.973 1.387 16.973 3.6 C 16.973 4.097 17.064 4.571 17.231 5.012 C 15.028 5.677 13.094 6.935 11.59 8.705 C 9.276 11.427 7.972 15.309 7.972 20 C 7.972 26.902 7.114 32.384 0.363 37.689 A 1.03 1.03 0 0 0 1.001 39.529 L 14.686 39.529 C 14.674 39.684 14.672 39.839 14.672 39.997 C 14.672 43.481 17.515 46.33 20.998 46.33 C 24.482 46.33 27.331 43.481 27.331 39.997 C 27.331 39.839 27.323 39.684 27.311 39.529 L 41.002 39.529 A 1.03 1.03 0 0 0 41.633 37.689 C 34.882 32.384 34.031 26.902 34.031 20 C 34.031 15.309 32.727 11.427 30.413 8.705 C 28.909 6.935 26.976 5.677 24.772 5.012 C 24.939 4.571 25.03 4.097 25.03 3.6 C 25.03 1.387 23.212 -0.432 20.998 -0.432 z " transform="matrix(0.98777,0,0,0.98777,0.1123,0.1535) matrix(0.29130,0,0,0.29130,0,0)"/></clipPath>
+   <filter id="badge-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 20.068 -0.001 C 15.93 -0.001 12.567 3.362 12.567 7.5 C 12.567 11.638 15.93 15.001 20.068 15.001 C 24.206 15.001 27.569 11.638 27.569 7.5 C 27.569 3.362 24.206 -0.001 20.068 -0.001 z " transform="translate(-0.5,0.4) matrix(0.98777,0,0,0.98777,0.1123,0.1535) matrix(0.57333,0,0,0.57333,6.4000,6.4000) translate(-12.567709)" style="opacity:0.5;filter:url(#badge-shadow-blur)"/>
+ </g>
+ <g id="badge" transform="matrix(0.98777,0,0,0.98777,0.1123,0.1535) matrix(0.57333,0,0,0.57333,6.4000,6.4000)">
     <g transform="translate(-12.567709)">
       <path d="M 18.559604,10.858372 V 4.0212726 l 4.099453,3.6464528 z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.61579;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
       <g transform="matrix(0.92983435,0,0,0.92983435,-0.52677181,-0.02730204)">

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs />
   <g id="brightness-low" transform="matrix(0.28444,0,0,0.28444,0.0000,-0.0000)">
     <g transform="translate(-12.567709)">
@@ -16,7 +17,14 @@
       </g>
     </g>
   </g>
-  <g id="badge" transform="matrix(0.19111,0,0,0.19111,6.5188,6.4000)">
+  <g id="badge-shadow" clip-path="url(#badge-shadow-clip)">
+  <defs>
+   <clipPath id="badge-shadow-clip"><path d="M 2.646 0.661 C 2.646 0.881 2.823 1.058 3.043 1.058 L 4.302 1.058 A 1.191 1.191 0 0 0 4.35 1.174 L 3.553 1.971 C 3.398 2.127 3.398 2.377 3.553 2.532 C 3.708 2.688 3.959 2.688 4.114 2.532 L 4.911 1.735 A 1.191 1.191 0 0 0 5.027 1.784 L 5.027 3.043 C 5.027 3.263 5.204 3.44 5.424 3.44 C 5.644 3.44 5.821 3.263 5.821 3.043 L 5.821 1.784 A 1.191 1.191 0 0 0 5.937 1.735 L 6.733 2.532 C 6.889 2.688 7.139 2.688 7.294 2.532 C 7.45 2.377 7.45 2.127 7.294 1.971 L 6.498 1.175 A 1.191 1.191 0 0 1 6.498 1.174 A 1.191 1.191 0 0 0 6.547 1.058 L 7.805 1.058 C 8.025 1.058 8.202 0.881 8.202 0.661 C 8.202 0.441 8.025 0.264 7.805 0.264 L 6.547 0.264 A 1.191 1.191 0 0 0 6.498 0.148 L 7.294 -0.648 C 7.45 -0.803 7.45 -1.054 7.294 -1.209 C 7.139 -1.365 6.889 -1.365 6.733 -1.209 L 5.937 -0.413 A 1.191 1.191 0 0 0 5.821 -0.461 L 5.821 -1.719 C 5.821 -1.939 5.644 -2.116 5.424 -2.116 C 5.204 -2.116 5.027 -1.939 5.027 -1.719 L 5.027 -0.461 A 1.191 1.191 0 0 0 4.911 -0.413 L 4.91 -0.413 L 4.114 -1.209 C 3.959 -1.365 3.708 -1.365 3.553 -1.209 C 3.398 -1.054 3.398 -0.803 3.553 -0.648 L 4.35 0.148 A 1.191 1.191 0 0 1 4.35 0.149 A 1.191 1.191 0 0 0 4.302 0.264 L 3.043 0.264 C 2.823 0.264 2.646 0.441 2.646 0.661 z " transform="matrix(0.28444,0,0,0.28444,0.0000,-0.0000) translate(-12.567709) matrix(8.0989875,0,0,8.0989875,40.424846,-21.428572) rotate(90)"/></clipPath>
+   <filter id="badge-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -67.829 1.002 A 21.5 21.5 0 0 0 -89.329 22.501 A 21.5 21.5 0 0 0 -85.425 34.781 A 21.5 21.5 0 0 0 -66.691 45.76 A 21.5 21.5 0 0 0 -45.191 24.26 A 21.5 21.5 0 0 0 -49.136 11.909 A 21.5 21.5 0 0 0 -67.829 1.002 z " transform="translate(-0.5,0.4) matrix(0.19111,0,0,0.19111,6.5188,6.4000) translate(-12.567709) matrix(1.0053781,0,0,1.0053781,102.38082,-1.0053781)" style="opacity:0.5;filter:url(#badge-shadow-blur)"/>
+ </g>
+ <g id="badge" transform="matrix(0.19111,0,0,0.19111,6.5188,6.4000)">
     <g transform="translate(-12.567709)">
       <g transform="matrix(1.0053781,0,0,1.0053781,102.38082,-1.0053781)">
         <circle style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.1005;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" cx="-67.310364" cy="22.756973" r="18.249216" />

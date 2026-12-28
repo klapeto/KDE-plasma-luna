@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="tf" x1="0" y1="0" x2="1" y2="1">
    <stop offset="0" style="stop-color:#ccccff;stop-opacity:1" />
@@ -23,6 +24,13 @@
  </defs>
  <g id="tray-back">
   <path d="M3.5 7.5 H14.5 V9.5 L12.5 11.5 H.5 z" style="fill:url(#ti);stroke:#333366;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="arrow-shadow" clip-path="url(#arrow-shadow-clip)">
+  <defs>
+   <clipPath id="arrow-shadow-clip"><path d="M 3.5 7.15 A 0.35 0.35 0 0 0 3.221 7.289 L 0.221 11.289 A 0.35 0.35 0 0 0 0.5 11.85 L 12.5 11.85 A 0.35 0.35 0 0 0 12.748 11.748 L 14.748 9.748 A 0.35 0.35 0 0 0 14.85 9.5 L 14.85 7.5 A 0.35 0.35 0 0 0 14.5 7.15 L 3.5 7.15 z " transform=""/></clipPath>
+   <filter id="arrow-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 5.801 0 A 0.35 0.35 0 0 0 5.449 0.35 L 5.449 4.32 L 3.301 4.32 A 0.35 0.35 0 0 0 3.049 4.914 L 7.248 9.244 A 0.35 0.35 0 0 0 7.752 9.244 L 11.951 4.914 A 0.35 0.35 0 0 0 11.699 4.32 L 9.551 4.32 L 9.551 0.35 A 0.35 0.35 0 0 0 9.199 0 L 5.801 0 z " transform="translate(0.5,0.4) " style="opacity:0.5;filter:url(#arrow-shadow-blur)"/>
  </g>
  <g id="arrow">
   <path d="M7.5 9 L11.7 4.67 H9.2 V0.35 H5.8 V4.67 H3.3 z" style="fill:url(#ar);stroke:#006600;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />

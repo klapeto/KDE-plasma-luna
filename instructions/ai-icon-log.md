@@ -38,6 +38,30 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — 57 icons in status, applets, devices and places: internal shadow at 16 px — edited
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "continue on 421", the fourth and last round of the generated icons that have an internal shadow in the master but none in their `.16.svg`.
+- **Icons:**
+  - `applets/`: `org.kde.plasma.pager`, `org.kde.plasma.taskmanager`, `org.kde.plasma.windowlist`, `osd-rotate-ccw`, `osd-rotate-cw`, `osd-rotate-flip`, `osd-shutd-laptop`, `osd-shutd-screen`, `osd-use-all`, `preferences-system-windows-effect-fadedesktop`, `preferences-system-windows-effect-highlightwindow`, `preferences-system-windows-effect-thumbnailaside`.
+  - `devices/`: `battery-ups`, `drive-multidisk`, `drive-multipartition`, `drive-partition`, `media-optical-audio`, `media-optical-data`, `media-optical-mixed-cd`, `media-optical-recordable`, `media-optical-video`, `media-write-cd`, `media-write-dvd`, `video-display-brightness`.
+  - `places/`: `mail-folder-inbox`, `mail-folder-outbox`.
+  - `status/`: `auth-sim-missing`, `printer-error`, `printer-warning`, `redshift-status-off`, `script-error`, `system-suspend-inhibited`, `video-card-inactive`.
+  - `status/alarm/`: `kalarm-disabled`, `kalarm-partdisabled`.
+  - `status/appointment/`: `appointment-missed`, `appointment-soon`.
+  - `status/apps/`: `dropboxstatus-idle`, `dropboxstatus-x`, `haguichi-disconnected`, `telegram-attention-panel`, `transmission-tray-icon`, `zeal-tray`.
+  - `status/irc/`: `konv_message`.
+  - `status/media/`: `video-off`.
+  - `status/rotation/`: `rotation-allowed`, `rotation-locked-landscape`, `rotation-locked-portrait`.
+  - `status/updates/`: `software-updates-security`, `uninstall`, `update-busy`.
+  - `status/user/`: `user-away`, `user-busy`, `user-idle`, `user-invisible`, `user-offline`, `user-online`.
+- **Change:** as in the first three rounds: the objects that have an internal shadow in the master have one in the `.16.svg` too, on the side where it shows, clipped to the outline of what lies below.
+- **Left without, 11:** hardly visible: `applets/osd-sbs-left`, `applets/osd-sbs-sright`, `places/folder-publicshare`, `status/computer-fail`. Muddy, on small objects close together, or a faded window that no longer looked faded: `applets/org.kde.plasma.binaryclock`, `applets/org.kde.plasma.colorpicker`, `applets/org.kde.plasma.systemloadviewer`, `applets/org.kde.plasma.systemtray`, `applets/preferences-system-windows-effect-fade`. One object at 16 px: `applets/osd-rotate-normal`, `devices/audio-speakers`.
+- **PNGs:** the 16 px ones, 57 files; the other sizes come from the unchanged masters.
+- **Verification:** `check-icon.py --ai`: 57 SVGs, 0 errors. `check-icon.py --png`: 0 errors. Each PNG was compared with its old version. All were looked at enlarged, before and after.
+- **All four rounds:** of the 421 icons, 359 got the shadow at 16 px and 62 stay without it, for the reasons named in each round.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — 143 icons in actions: internal shadow at 16 px — edited
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

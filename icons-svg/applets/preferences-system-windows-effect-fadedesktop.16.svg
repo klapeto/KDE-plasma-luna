@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="ds" x1="0" y1="0" x2="0" y2="1">
    <stop offset="0" style="stop-color:#1a75e6;stop-opacity:1" />
@@ -25,6 +26,13 @@
     <rect x="1" y="1.4" width="33" height="28" rx="1" style="fill:none;stroke:#003380;stroke-width:2.850" />
    </g>
   </g>
+ </g>
+ <g id="desktop-shadow" clip-path="url(#desktop-shadow-clip)">
+  <defs>
+   <clipPath id="desktop-shadow-clip"><path d="M 2 -0.023 C 0.681 -0.023 -0.427 1.084 -0.427 2.403 L -0.427 28.402 C -0.427 29.721 0.681 30.823 2 30.823 L 32.998 30.823 C 34.317 30.823 35.425 29.721 35.425 28.402 L 35.425 2.403 C 35.425 1.084 34.317 -0.023 32.998 -0.023 L 2 -0.023 z " transform="translate(0.150,0.150) scale(0.31957)"/></clipPath>
+   <filter id="desktop-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 13.001 14.174 C 11.682 14.174 10.575 15.282 10.575 16.601 L 10.575 43.602 C 10.575 44.921 11.682 46.023 13.001 46.023 L 44 46.023 C 45.318 46.023 46.426 44.921 46.426 43.602 L 46.426 16.601 C 46.426 15.282 45.318 14.174 44 14.174 L 13.001 14.174 z " transform="translate(-0.5,0.4) translate(0.150,0.150) scale(0.31957)" style="opacity:0.5;filter:url(#desktop-shadow-blur)"/>
  </g>
  <g id="desktop">
   <g transform="translate(0.150,0.150) scale(0.31957)">

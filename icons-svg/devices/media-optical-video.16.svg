@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
     <linearGradient id="dark" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#777777" />
@@ -36,7 +37,14 @@
       </g>
     </g>
   </g>
-  <g id="film" transform="matrix(0.19130,0,0,0.19130,6.2,6.2)">
+  <g id="film-shadow" clip-path="url(#film-shadow-clip)">
+  <defs>
+   <clipPath id="film-shadow-clip"><path d="M -128.351 76.25 C -140.713 76.25 -150.75 86.287 -150.75 98.649 C -150.75 111.012 -140.713 121.049 -128.351 121.049 C -115.988 121.049 -105.951 111.012 -105.951 98.649 C -105.951 86.287 -115.988 76.25 -128.351 76.25 z M -128.344 96.029 C -127.058 96.03 -125.78 97.363 -125.78 98.671 C -125.781 99.968 -127.071 101.226 -128.379 101.227 C -129.681 101.227 -130.906 99.966 -130.907 98.649 C -130.907 97.342 -129.635 96.029 -128.344 96.029 z " transform="matrix(0.27536,0,0,0.27536,0.0000,0.0000) translate(-12.567709) matrix(1.0044468,0,0,1.0044468,151.36446,-76.589066) translate(12.567709)"/></clipPath>
+   <filter id="film-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 3.569 -0.004 C 1.62 -0.004 -0.004 1.62 -0.004 3.569 L -0.004 42.428 C -0.004 44.377 1.62 46.001 3.569 46.001 L 42.428 46.001 C 44.377 46.001 46.001 44.377 46.001 42.428 L 46.001 3.569 C 46.001 1.62 44.377 -0.004 42.428 -0.004 L 3.569 -0.004 z " transform="translate(-0.5,0.4) matrix(0.19130,0,0,0.19130,6.2,6.2)" style="opacity:0.5;filter:url(#film-shadow-blur)"/>
+ </g>
+ <g id="film" transform="matrix(0.19130,0,0,0.19130,6.2,6.2)">
     <rect x="1.568" y="1.568" width="42.864" height="42.864" rx="2" fill="url(#dark)" stroke="#212121" stroke-width="3.136" />
     <rect x="3.6" y="3.83" width="5.8" height="7.67" rx=".8" fill="#ffffff" />
     <rect x="3.6" y="19.17" width="5.8" height="7.67" rx=".8" fill="#ffffff" />

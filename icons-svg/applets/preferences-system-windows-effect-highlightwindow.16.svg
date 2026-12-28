@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="ds" x1="0" y1="0" x2="0" y2="1">
    <stop offset="0" style="stop-color:#1a75e6;stop-opacity:1" />
@@ -50,6 +51,13 @@
   <g transform="translate(0.150,0.150) scale(0.31957)">
    <rect x="15.4" y="14.6" width="28" height="23.6" rx="1.4" style="fill:#ffdd33;stroke:#cc7a00;stroke-width:1.900" />
   </g>
+ </g>
+ <g id="highlighted-window-shadow" clip-path="url(#highlighted-window-shadow-clip)">
+  <defs>
+   <clipPath id="highlighted-window-shadow-clip"><path d="M 2 2.574 C 0.681 2.574 -0.427 3.682 -0.427 5.001 L -0.427 40.999 C -0.427 42.317 0.681 43.425 2 43.425 L 44 43.425 C 45.318 43.425 46.426 42.317 46.426 40.999 L 46.426 5.001 C 46.426 3.682 45.318 2.574 44 2.574 L 2 2.574 z " transform="translate(0.150,0.150) scale(0.31957)"/></clipPath>
+   <filter id="highlighted-window-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 14.866 27.356 C 13.711 27.356 12.757 28.31 12.757 29.465 L 12.757 30.228 A 0.575 0.575 0 0 0 12.757 30.234 L 12.757 30.5 L 12.757 46.907 L 35.378 46.907 L 35.378 30.234 L 35.378 29.963 L 35.378 29.465 C 35.378 28.31 34.424 27.356 33.269 27.356 L 14.866 27.356 z " transform="translate(0.5,0.4) translate(9.5870,8.5760) scale(0.52974,0.52974) translate(-7.4933,-7.5067) translate(-12.567709) matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" style="opacity:0.5;filter:url(#highlighted-window-shadow-blur)"/>
  </g>
  <g id="highlighted-window">
   <g transform="translate(9.5870,8.5760) scale(0.52974,0.52974) translate(-7.4933,-7.5067)">

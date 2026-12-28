@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
     <linearGradient id="p1-linearGradient230522">
       <stop offset="0" style="stop-color:#c47e18;stop-opacity:0" />
@@ -61,7 +62,14 @@
       </g>
     </g>
   </g>
-  <g id="badge" transform="matrix(0.19111,0,0,0.19111,6.5188,6.4000)">
+  <g id="badge-shadow" clip-path="url(#badge-shadow-clip)">
+  <defs>
+   <clipPath id="badge-shadow-clip"><path d="M 49.911 0.859 C 29.878 0.859 13.427 17.31 13.427 37.343 L 13.427 218.669 C 13.427 238.702 29.878 255.114 49.911 255.114 L 231.237 255.114 C 251.27 255.114 267.721 238.702 267.721 218.669 L 267.721 37.343 C 267.721 17.31 251.27 0.859 231.237 0.859 L 49.911 0.859 z " transform="matrix(0.26667,0,0,0.26667,-0.0000,-0.0000) translate(-12.567709) matrix(0.18750002,0,0,0.18750002,10.211276,1.3172626e-5)"/></clipPath>
+   <filter id="badge-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -67.829 1.002 A 21.5 21.5 0 0 0 -89.329 22.501 A 21.5 21.5 0 0 0 -85.425 34.781 A 21.5 21.5 0 0 0 -66.691 45.76 A 21.5 21.5 0 0 0 -45.191 24.26 A 21.5 21.5 0 0 0 -49.136 11.909 A 21.5 21.5 0 0 0 -67.829 1.002 z " transform="translate(-0.5,0.4) matrix(0.19111,0,0,0.19111,6.5188,6.4000) translate(-12.567709) matrix(1.0053781,0,0,1.0053781,102.38082,-1.0053781)" style="opacity:0.5;filter:url(#badge-shadow-blur)"/>
+ </g>
+ <g id="badge" transform="matrix(0.19111,0,0,0.19111,6.5188,6.4000)">
     <g transform="translate(-12.567709)">
       <g transform="matrix(1.0053781,0,0,1.0053781,102.38082,-1.0053781)">
         <circle style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.1005;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" cx="-67.310364" cy="22.756973" r="18.249216" />

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
 <defs>
     <linearGradient id="p1-linearGradient55884">
       <stop style="stop-color:#fffaff;stop-opacity:1" offset="0" />
@@ -69,7 +70,14 @@
       </g>
     </g>
   </g>
-  <g id="document" transform="matrix(0.69333,0,0,0.69333,5.2893,4.5963)">
+  <g id="document-shadow" clip-path="url(#document-shadow-clip)">
+  <defs>
+   <clipPath id="document-shadow-clip"><path d="M -128.351 76.25 C -140.713 76.25 -150.75 86.287 -150.75 98.649 C -150.75 111.012 -140.713 121.049 -128.351 121.049 C -115.988 121.049 -105.951 111.012 -105.951 98.649 C -105.951 86.287 -115.988 76.25 -128.351 76.25 z M -128.344 96.029 C -127.058 96.03 -125.78 97.363 -125.78 98.671 C -125.781 99.968 -127.071 101.226 -128.379 101.227 C -129.681 101.227 -130.906 99.966 -130.907 98.649 C -130.907 97.342 -129.635 96.029 -128.344 96.029 z " transform="matrix(0.27536,0,0,0.27536,0.0000,0.0000) translate(-12.567709) matrix(1.0044468,0,0,1.0044468,151.36446,-76.589066) translate(12.567709)"/></clipPath>
+   <filter id="document-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -39.433 7.499 L -39.433 21.999 A 0.5 0.5 0 0 0 -38.931 22.5 L -27.931 22.5 A 0.5 0.5 0 0 0 -27.866 22.494 A 0.5 0.5 0 0 0 -27.432 21.999 L -27.432 11.001 A 0.5 0.5 0 0 0 -27.931 10.5 L -28.427 10.5 L -28.432 10.491 L -28.432 10.001 L -28.827 10.001 L -30.117 8.39 A 0.5 0.5 0 0 0 -29.931 8.001 A 0.5 0.5 0 0 0 -30.432 7.499 L -39.433 7.499 z " transform="translate(-0.5,0.4) matrix(0.69333,0,0,0.69333,5.2893,4.5963) translate(-12.567709) translate(54.005865,-7.4946405)" style="opacity:0.5;filter:url(#document-shadow-blur)"/>
+ </g>
+ <g id="document" transform="matrix(0.69333,0,0,0.69333,5.2893,4.5963)">
     <g transform="translate(-12.567709)">
       <g transform="translate(54.005865,-7.4946405)">
         <path style="fill:url(#p2-linearGradient32816);fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m -38.932289,8 h 8.504071 l 2.495929,3.120377 V 22 h -11 z" />
