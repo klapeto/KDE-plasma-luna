@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="globe156-linearGradient112945">
    <stop style="stop-color:#c1fabb;stop-opacity:1" offset="0" id="globe156-stop112941" />
@@ -69,6 +70,13 @@
    </g>
   </g>
  </g>
+ <g id="clock-shadow" clip-path="url(#clock-shadow-clip)">
+  <defs>
+   <clipPath id="clock-shadow-clip"><path d="M -139.495 -60.076 C -161.028 -60.076 -179.438 -52.512 -194.715 -37.38 C -209.846 -22.249 -217.411 -3.929 -217.411 17.604 C -217.411 38.991 -209.846 57.338 -194.715 72.615 C -179.438 87.746 -161.028 95.311 -139.495 95.311 C -118.107 95.311 -99.787 87.746 -84.51 72.615 C -69.379 57.338 -61.814 38.991 -61.814 17.604 C -61.814 -3.929 -69.379 -22.249 -84.51 -37.38 C -99.787 -52.512 -118.107 -60.076 -139.495 -60.076 z " transform="translate(5.8000,5.7899) scale(0.25174,0.25174) translate(-23.0400,-23.0000) matrix(0.1865033,0,0,0.1865033,-2.343919,5.9630943e-8) matrix(1.5527891,0,0,1.5527891,350.16286,93.28853) matrix(1.0222222,0,0,1.0222222,4.8313802,1.3350676)"/></clipPath>
+   <filter id="clock-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 15.758 -0.004 C 13.997 -0.004 12.564 1.427 12.564 3.189 C 12.564 4.951 13.997 6.383 15.758 6.383 C 17.52 6.383 18.951 4.951 18.951 3.189 C 18.951 1.427 17.52 -0.004 15.758 -0.004 z " transform="translate(-0.5,0.4) translate(11.5000,3.5000) scale(0.46625,0.46625) translate(-7.5067,-7.5067) translate(-12.567709) matrix(2.372191,0,0,2.372191,-17.311873,-0.06657568)" style="opacity:0.5;filter:url(#clock-shadow-blur)"/>
+ </g>
  <g id="clock">
   <g transform="translate(11.5000,3.5000) scale(0.46625,0.46625) translate(-7.5067,-7.5067)">
    <g transform="translate(-12.567709)" id="clock158-layer1">
@@ -90,6 +98,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="arrow-shadow" clip-path="url(#arrow-shadow-clip)">
+  <defs>
+   <clipPath id="arrow-shadow-clip"><path d="M -63.125 -60.548 C -75.98 -60.548 -87.656 -55.406 -96.199 -47.077 C -108.882 -55.738 -123.314 -60.076 -139.495 -60.076 C -161.028 -60.076 -179.438 -52.512 -194.715 -37.38 C -209.846 -22.249 -217.411 -3.929 -217.411 17.604 C -217.411 38.991 -209.846 57.338 -194.715 72.615 C -179.438 87.746 -161.028 95.311 -139.495 95.311 C -118.107 95.311 -99.787 87.746 -84.51 72.615 C -73.455 61.453 -66.443 48.669 -63.465 34.246 C -63.359 34.247 -63.231 34.246 -63.125 34.246 C -36.976 34.246 -15.741 12.984 -15.741 -13.164 C -15.741 -39.312 -36.976 -60.548 -63.125 -60.548 z " transform="translate(5.8000,5.7899) scale(0.25174,0.25174) translate(-23.0400,-23.0000) matrix(0.1865033,0,0,0.1865033,-2.343919,5.9630943e-8) matrix(1.5527891,0,0,1.5527891,350.16286,93.28853) matrix(1.0222222,0,0,1.0222222,4.8313802,1.3350676)"/></clipPath>
+   <filter id="arrow-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 20.069 0.984 L 12.774 7.874 L 16.693 7.874 L 16.693 13.874 L 23.445 13.874 L 23.445 7.874 L 27.36 7.874 L 20.069 0.984 z " transform="translate(-0.5,0.4) translate(8.3000,11.1952) scale(0.58958,0.58958) translate(-7.5067,-7.4400) translate(-12.567709)" style="opacity:0.5;filter:url(#arrow-shadow-blur)"/>
  </g>
  <g id="arrow">
   <g transform="translate(8.3000,11.1952) scale(0.58958,0.58958) translate(-7.5067,-7.4400)">

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="star-yl" x1="0" y1="0" x2="1" y2="1">
    <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
@@ -32,6 +33,13 @@
   <g transform="translate(0.150,0.150) scale(0.31957)">
    <path d="M22.40 2.40 L28.09 16.57 L43.32 17.60 L31.61 27.39 L35.33 42.20 L22.40 34.08 L9.47 42.20 L13.19 27.39 L1.48 17.60 L16.71 16.57 z" style="fill:url(#star-yl);stroke:#994d00;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
   </g>
+ </g>
+ <g id="pencil-shadow" clip-path="url(#pencil-shadow-clip)">
+  <defs>
+   <clipPath id="pencil-shadow-clip"><path d="M 22.401 0.881 A 1.518 1.518 0 0 0 20.995 1.835 L 15.653 15.122 L 1.376 16.087 A 1.518 1.518 0 0 0 0.508 18.764 L 11.485 27.944 L 7.995 41.83 A 1.518 1.518 0 0 0 10.275 43.486 L 22.401 35.871 L 34.526 43.486 A 1.518 1.518 0 0 0 36.8 41.83 L 33.316 27.944 L 44.293 18.764 A 1.518 1.518 0 0 0 43.419 16.087 L 29.142 15.122 L 23.806 1.835 A 1.518 1.518 0 0 0 22.401 0.881 z " transform="translate(0.150,0.150) scale(0.31957)"/></clipPath>
+   <filter id="pencil-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 1263.292 347.046 C 1251.65 342.527 1238.97 342.054 1227.055 346.798 A 11.471 11.471 0 0 0 1225.163 347.421 L 1170.551 369.516 L 1170.288 369.624 C 1169.499 369.989 1168.565 370.47 1167.808 370.872 L 878.377 493.435 A 11.472 11.472 0 0 0 877.983 493.596 C 850.212 506.45 841.754 542.279 855.636 572.27 C 869.459 602.136 902.052 618.865 929.749 606.311 L 929.88 606.258 C 929.953 606.224 930.07 606.183 930.143 606.15 L 1220.755 483.102 A 11.471 11.471 0 0 0 1222.146 482.378 C 1222.238 482.336 1222.356 482.22 1222.447 482.177 L 1270.006 462.898 C 1272.272 462.241 1274.505 461.399 1276.719 460.375 C 1304.491 447.521 1312.948 411.692 1299.067 381.701 C 1291.484 365.316 1278.261 352.857 1263.292 347.046 z M 797.966 570.457 C 797.377 570.271 796.768 570.137 796.237 570.169 L 769.599 598.741 C 765.736 602.874 770.09 610.022 775.09 610.068 L 815.612 610.476 C 821.237 599.226 806.799 573.247 797.966 570.457 z " transform="translate(0.5,0.4) translate(10.8400,10.8000) scale(0.60000,0.60000) translate(-7.9200,-7.9867) translate(-12.567709) matrix(0.02991788,-0.0125123,0.01251183,0.02991899,-16.936217,6.4224817)" style="opacity:0.5;filter:url(#pencil-shadow-blur)"/>
  </g>
  <g id="pencil">
   <g transform="translate(10.8400,10.8000) scale(0.60000,0.60000) translate(-7.9200,-7.9867)">

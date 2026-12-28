@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="folder-one12-linearGradient99492">
    <stop style="stop-color:#d3a03a;stop-opacity:1" offset="0" id="folder-one12-stop99488" />
@@ -70,6 +71,13 @@
    </g>
   </g>
  </g>
+ <g id="folder-two-shadow" clip-path="url(#folder-two-shadow-clip)">
+  <defs>
+   <clipPath id="folder-two-shadow-clip"><path d="M 14.567 2 L 14.567 3 L 13.567 3 L 13.567 3.999 L 12.568 3.999 L 12.568 5.499 L 12.568 12.999 L 13.567 12.999 L 13.567 13.999 L 16.067 13.999 L 25.067 13.999 L 25.273 13.999 L 25.45 13.819 C 25.777 13.426 26.272 12.601 26.726 11.347 C 27.18 10.093 27.569 8.434 27.569 6.498 L 27.569 5.999 L 25.566 5.999 L 25.566 3.999 L 21.068 3.999 L 20.005 3.999 L 19.569 3.999 L 19.569 3 L 18.569 3 L 18.569 2 L 14.567 2 z " transform="translate(4.4000,3.5169) scale(0.58615,0.58615) translate(-7.5067,-8.0000) translate(-12.567709)"/></clipPath>
+   <filter id="folder-two-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 14.569 2.001 L 14.569 3.001 L 13.566 3.001 L 13.566 4 L 12.566 4 L 12.566 5.5 L 12.566 13 L 13.566 13 L 13.566 14 L 16.069 14 L 25.069 14 L 25.275 14 L 25.452 13.82 C 25.779 13.427 26.271 12.598 26.725 11.344 C 27.179 10.09 27.568 8.435 27.568 6.499 L 27.568 6 L 25.568 6 L 25.568 4 L 21.067 4 L 20.004 4 L 19.567 4 L 19.567 3.001 L 18.568 3.001 L 18.568 2.001 L 14.569 2.001 z " transform="translate(0.5,0.4) translate(10.6000,11.4831) scale(0.58615,0.58615) translate(-7.5067,-8.0000) translate(-12.567709)" style="opacity:0.5;filter:url(#folder-two-shadow-blur)"/>
+ </g>
  <g id="folder-two">
   <g transform="translate(10.6000,11.4831) scale(0.58615,0.58615) translate(-7.5067,-8.0000)">
    <g id="folder-two14-layer1" transform="translate(-12.567709)">
@@ -90,6 +98,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="equal-shadow" clip-path="url(#equal-shadow-clip)">
+  <defs>
+   <clipPath id="equal-shadow-clip"><path d="M 14.567 2 L 14.567 3 L 13.567 3 L 13.567 3.999 L 12.568 3.999 L 12.568 5.499 L 12.568 12.999 L 13.567 12.999 L 13.567 13.999 L 16.067 13.999 L 25.067 13.999 L 25.273 13.999 L 25.45 13.819 C 25.777 13.426 26.272 12.601 26.726 11.347 C 27.18 10.093 27.569 8.434 27.569 6.498 L 27.569 5.999 L 25.566 5.999 L 25.566 3.999 L 21.068 3.999 L 20.005 3.999 L 19.569 3.999 L 19.569 3 L 18.569 3 L 18.569 2 L 14.567 2 z M 25.147 15.592 L 25.147 16.591 L 24.144 16.591 L 24.144 17.591 L 23.144 17.591 L 23.144 19.09 L 23.144 26.591 L 24.144 26.591 L 24.144 27.591 L 26.646 27.591 L 35.646 27.591 L 35.853 27.591 L 36.029 27.411 C 36.357 27.018 36.848 26.189 37.302 24.935 C 37.756 23.681 38.145 22.026 38.145 20.09 L 38.145 19.59 L 36.146 19.59 L 36.146 17.591 L 31.644 17.591 L 30.581 17.591 L 30.145 17.591 L 30.145 16.591 L 29.145 16.591 L 29.145 15.592 L 25.147 15.592 z " transform="translate(4.4000,3.5169) scale(0.58615,0.58615) translate(-7.5067,-8.0000) translate(-12.567709)"/></clipPath>
+   <filter id="equal-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 23 11.882 C 16.877 11.882 11.882 16.877 11.882 23 C 11.882 29.122 16.877 34.117 23 34.117 C 29.122 34.117 34.117 29.122 34.117 23 C 34.117 16.877 29.122 11.882 23 11.882 z " transform="translate(0.5,0.4) translate(0.150,0.150) scale(0.31957)" style="opacity:0.5;filter:url(#equal-shadow-blur)"/>
  </g>
  <g id="equal">
   <g transform="translate(0.150,0.150) scale(0.31957)">

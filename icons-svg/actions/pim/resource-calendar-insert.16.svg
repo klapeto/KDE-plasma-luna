@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="calendar16-linearGradient173729">
    <stop style="stop-color:#99ccff;stop-opacity:1" offset="0" id="calendar16-stop173725" />
@@ -72,6 +73,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="plus-shadow" clip-path="url(#plus-shadow-clip)">
+  <defs>
+   <clipPath id="plus-shadow-clip"><path d="M -109.115 23.879 A 0.717 0.717 0 0 0 -109.187 23.888 L -133.949 27.315 A 0.717 0.717 0 0 0 -134.567 28.087 L -134.303 31.088 A 0.717 0.717 0 0 0 -134.303 31.093 L -132.51 49.943 A 0.717 0.717 0 0 0 -132.165 50.493 L -129.663 51.991 A 0.717 0.717 0 0 0 -129.105 52.068 L -128.769 51.977 A 0.717 0.717 0 0 0 -128.701 52.018 C -128.701 52.018 -123.273 50.841 -117.241 48.822 L -117.205 48.808 L -105.9 45.717 A 0.717 0.717 0 0 0 -105.373 45.027 L -105.373 43.442 C -104.415 42.805 -103.512 42.153 -102.799 41.44 C -102.38 41.02 -102.172 40.491 -102.086 39.932 C -102.044 39.653 -102.028 39.363 -102.168 39.029 C -102.308 38.695 -102.754 38.366 -103.162 38.366 C -103.828 38.366 -104.094 38.266 -104.334 37.962 C -104.573 37.658 -104.803 36.974 -104.897 35.756 L -105.373 27.983 A 0.717 0.717 0 0 0 -105.373 27.974 L -105.596 25.014 A 0.717 0.717 0 0 0 -106.191 24.36 L -108.969 23.892 A 0.717 0.717 0 0 0 -109.115 23.879 z " transform="translate(7.0000,6.0799) scale(0.31083,0.31083) translate(-22.5200,-24.5200) translate(-12.567709) matrix(1.3840057,0,0,1.3840057,181.42072,-28.050536) translate(12.567709)"/></clipPath>
+   <filter id="plus-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 97.937 90.637 L 97.937 94.636 L 93.938 94.636 L 93.938 98.638 L 97.937 98.638 L 97.937 102.637 L 101.939 102.634 L 101.939 98.638 L 105.938 98.638 L 105.938 94.636 L 101.939 94.636 L 101.939 90.637 L 97.937 90.637 z " transform="translate(-0.5,0.4) translate(11.0000,11.0000) scale(0.66667,0.66667) translate(-8.0000,-8.0000) translate(-91.93755,-88.636871)" style="opacity:0.5;filter:url(#plus-shadow-blur)"/>
  </g>
  <g id="plus">
   <g transform="translate(11.0000,11.0000) scale(0.66667,0.66667) translate(-8.0000,-8.0000)">

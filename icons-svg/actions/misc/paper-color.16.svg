@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="drop16-linearGradient1704">
    <stop style="stop-color:#b4e2ff;stop-opacity:1" offset="0" id="drop16-stop1700" />
@@ -13,6 +14,13 @@
    <path d="M9 1.4 H33 L44.6 13 V44.6 H9 z" style="fill:#ffcc99;stroke:#994d00;stroke-width:2.800;stroke-linejoin:round;stroke-linecap:round" />
    <path d="M33 1.4 V13 H44.6 z" style="fill:#ffe6cc;stroke:#994d00;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
   </g>
+ </g>
+ <g id="drop-shadow" clip-path="url(#drop-shadow-clip)">
+  <defs>
+   <clipPath id="drop-shadow-clip"><path d="M 32.998 -0.115 A 1.518 1.518 0 0 0 32.418 -0.005 A 1.518 1.518 0 0 0 32.418 0.001 L 8.998 0.001 A 1.4 1.4 0 0 0 7.598 1.401 L 7.598 44.599 A 1.4 1.4 0 0 0 8.998 45.998 L 44.599 45.998 A 1.4 1.4 0 0 0 45.998 44.599 L 45.998 13.588 A 1.518 1.518 0 0 0 45.674 11.925 L 34.074 0.325 A 1.518 1.518 0 0 0 32.998 -0.115 z " transform="translate(0.150,0.150) scale(0.31957)"/></clipPath>
+   <filter id="drop-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 115.92 92.542 A 0.548 0.548 0 0 0 115.406 92.97 C 113.956 99.369 110.891 104.244 108.154 108.415 C 105.418 112.587 102.949 116.059 102.949 119.746 C 102.949 126.912 108.769 132.731 115.934 132.731 C 123.099 132.731 128.926 126.912 128.926 119.746 C 128.926 116.078 126.645 112.521 123.992 108.301 C 121.338 104.082 118.261 99.194 116.462 92.942 A 0.548 0.548 0 0 0 115.92 92.542 z " transform="translate(0.5,0.4) translate(3.5498,9.5000) scale(0.27390,0.27390) translate(-24.0000,-24.0000) translate(-91.93755,-88.636871)" style="opacity:0.5;filter:url(#drop-shadow-blur)"/>
  </g>
  <g id="drop">
   <g transform="translate(3.5498,9.5000) scale(0.27390,0.27390) translate(-24.0000,-24.0000)">

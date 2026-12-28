@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="page2-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="page2-stop33214" />
@@ -57,6 +58,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="objects-shadow" clip-path="url(#objects-shadow-clip)">
+  <defs>
+   <clipPath id="objects-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.932 22.5 L -27.931 22.5 A 0.5 0.5 0 0 0 -27.867 22.496 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11 A 0.5 0.5 0 0 0 -27.931 10.499 L -28.428 10.499 L -28.432 10.495 L -28.432 10.001 L -28.829 10.001 L -30.117 8.388 A 0.5 0.5 0 0 0 -29.931 8.001 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(8.9920,7.5000) scale(0.99911,0.99911) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   <filter id="objects-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 12.28 18.416 L 12.28 39.85 L 24.515 39.85 L 24.515 18.416 L 12.28 18.416 z M 27.614 18.416 L 27.614 39.85 L 39.85 39.85 L 39.85 18.416 L 27.614 18.416 z " transform="translate(0.5,0.4) translate(0.150,0.150) scale(0.31957)" style="opacity:0.5;filter:url(#objects-shadow-blur)"/>
  </g>
  <g id="objects">
   <g transform="translate(0.150,0.150) scale(0.31957)">

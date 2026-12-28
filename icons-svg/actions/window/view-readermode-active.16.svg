@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="book65-c" x1="0" y1="0" x2="0" y2="1">
    <stop offset="0" style="stop-color:#ffcc66;stop-opacity:1" />
@@ -35,6 +36,13 @@
    <path d="M50 20 C60 8 80 8 93 13 V80 C80 75 60 75 50 86 z" style="fill:url(#book65-q);stroke:#333399;stroke-width:3.4376;stroke-linejoin:round;stroke-linecap:round" />
    <path d="M16 30 Q30 28 41 34 M84 30 Q70 28 59 34 M16 45 Q30 43 41 49 M84 45 Q70 43 59 49 M16 60 Q30 58 41 64 M84 60 Q70 58 59 64" style="fill:none;stroke:#3e7fd6;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
   </g>
+ </g>
+ <g id="checkmark-shadow" clip-path="url(#checkmark-shadow-clip)">
+  <defs>
+   <clipPath id="checkmark-shadow-clip"><path d="M 23.649 8.136 C 17.495 8.235 11.462 9.445 6.38 11.399 A 1.719 1.719 0 0 0 5.279 12.997 L 5.279 16.287 L 2.002 16.287 A 1.719 1.719 0 0 0 0.284 18.006 L 0.284 87.993 A 1.719 1.719 0 0 0 2.002 89.712 L 43.469 89.712 C 45.497 91.537 47.673 92.72 49.995 92.72 C 52.316 92.72 54.506 91.537 56.534 89.712 L 98 89.712 A 1.719 1.719 0 0 0 99.719 87.993 L 99.719 18.006 A 1.719 1.719 0 0 0 98 16.287 L 94.724 16.287 L 94.724 12.997 A 1.719 1.719 0 0 0 93.623 11.399 C 88.541 9.445 82.494 8.235 76.341 8.136 C 74.29 8.103 72.237 8.191 70.191 8.418 C 63.205 9.194 56.372 11.6 51.19 16.287 L 48.8 16.287 C 43.618 11.6 36.797 9.194 29.812 8.418 C 27.766 8.191 25.7 8.103 23.649 8.136 z " transform="translate(7.2000,6.6091) scale(0.14545,0.14545) translate(-50.0000,-50.5000)"/></clipPath>
+   <filter id="checkmark-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 35.066 -0.85 C 22.187 -0.85 11.713 9.623 11.713 22.502 C 11.713 35.381 22.187 45.854 35.066 45.854 C 47.944 45.854 58.418 35.381 58.418 22.502 C 58.418 9.623 47.944 -0.85 35.066 -0.85 z " transform="translate(-0.5,0.4) translate(10.8000,10.6000) scale(0.55654,0.55654) translate(-7.5467,-7.5467) translate(-12.567709) matrix(0.32280694,0,0,0.32280693,8.7858844,0.27511793)" style="opacity:0.5;filter:url(#checkmark-shadow-blur)"/>
  </g>
  <g id="checkmark">
   <g transform="translate(10.8000,10.6000) scale(0.55654,0.55654) translate(-7.5467,-7.5467)">

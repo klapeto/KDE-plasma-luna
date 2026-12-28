@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="clock8-linearGradient910">
    <stop id="clock8-stop904" offset="0" style="stop-color:#ccccff;stop-opacity:1" />
@@ -51,6 +52,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="notes-shadow" clip-path="url(#notes-shadow-clip)">
+  <defs>
+   <clipPath id="notes-shadow-clip"><path d="M 15.758 0.027 C 14.013 0.027 12.596 1.444 12.596 3.189 C 12.596 4.934 14.013 6.352 15.758 6.352 C 17.503 6.352 18.92 4.934 18.92 3.189 C 18.92 1.444 17.503 0.027 15.758 0.027 z " transform="translate(6.1000,6.1000) scale(0.81261,0.81261) translate(-7.5067,-7.5067) translate(-12.567709) matrix(2.372191,0,0,2.372191,-17.311873,-0.06657568)"/></clipPath>
+   <filter id="notes-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 92.172 2.338 A 2.658 2.658 0 0 0 91.446 2.4 L 31.428 15.396 A 2.658 2.658 0 0 0 29.352 17.991 L 29.352 68.335 C 26 68.01 22.365 68.451 18.806 69.747 C 13.898 71.533 9.945 74.627 7.471 78.341 C 4.996 82.056 4.004 86.553 5.519 90.714 C 7.034 94.876 10.702 97.722 14.986 98.977 C 19.269 100.232 24.278 100.037 29.186 98.25 C 34.093 96.464 38.067 93.391 40.542 89.676 C 42.908 86.125 43.899 81.828 42.659 77.822 L 42.659 40.122 L 81.335 31.34 L 81.335 56.335 C 77.984 56.01 74.369 56.452 70.81 57.747 C 65.903 59.533 61.95 62.627 59.475 66.342 C 57 70.057 56.009 74.554 57.523 78.715 C 59.038 82.876 62.686 85.723 66.969 86.978 C 71.253 88.232 76.283 88.037 81.19 86.251 C 86.098 84.465 90.05 81.392 92.525 77.677 C 94.891 74.126 95.903 69.829 94.664 65.823 L 94.664 4.995 A 2.658 2.658 0 0 0 92.172 2.338 z " transform="translate(-0.5,0.4) translate(10.8293,10.5000) scale(0.09408,0.09408) translate(-50.0000,-51.0000)" style="opacity:0.5;filter:url(#notes-shadow-blur)"/>
  </g>
  <g id="notes">
   <g transform="translate(10.8293,10.5000) scale(0.09408,0.09408) translate(-50.0000,-51.0000)">

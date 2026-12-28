@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="build26-linearGradient2">
    <stop style="stop-color:#0099ff;stop-opacity:1" offset="0" id="build26-stop1" />
@@ -78,6 +79,13 @@
     <path id="build26-path1407-9-7" style="fill:url(#build26-linearGradient5);fill-opacity:1;stroke:none;stroke-width:0.629415;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 24.567709,1.026481 v 0.9933798 h 0.99338 V 1.026481 Z m 0,1.9867596 V 5 h -1.98676 L 25.119585,8.0766468 27.647151,5 H 25.561089 V 3.0132406 Z" />
    </g>
   </g>
+ </g>
+ <g id="document-shadow" clip-path="url(#document-shadow-clip)">
+  <defs>
+   <clipPath id="document-shadow-clip"><path d="M 14.575 1.026 L 14.575 2.02 L 15.569 2.02 L 15.569 1.026 L 14.575 1.026 z M 19.567 1.026 L 19.567 2.02 L 20.56 2.02 L 20.56 1.026 L 19.567 1.026 z M 24.567 1.026 L 24.567 2.02 L 25.56 2.02 L 25.56 1.026 L 24.567 1.026 z M 14.575 3.013 L 14.575 5.001 L 12.588 5.001 L 15.126 8.076 L 17.618 5.044 L 20.12 8.076 L 22.614 5.039 L 25.12 8.076 L 27.647 5.001 L 25.56 5.001 L 25.56 3.013 L 24.567 3.013 L 24.567 5.001 L 22.647 5.001 L 22.582 5.001 L 20.56 5.001 L 20.56 3.013 L 19.567 3.013 L 19.567 5.001 L 17.653 5.001 L 15.569 5.001 L 15.569 3.013 L 14.575 3.013 z M 12.694 8.126 L 12.694 14.876 L 27.444 14.876 L 27.444 8.126 L 12.694 8.126 z " transform="translate(6.8000,6.2695) scale(0.90426,0.90426) translate(-7.5467,-7.9467) translate(-12.567709)"/></clipPath>
+   <filter id="document-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -39.431 7.501 L -39.431 22.001 A 0.5 0.5 0 0 0 -38.933 22.499 L -27.931 22.499 A 0.5 0.5 0 0 0 -27.867 22.496 A 0.5 0.5 0 0 0 -27.433 22.001 L -27.433 10.999 A 0.5 0.5 0 0 0 -27.931 10.501 L -28.426 10.501 L -28.432 10.495 L -28.432 10 L -28.829 10 L -30.118 8.39 A 0.5 0.5 0 0 0 -29.931 7.999 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.431 7.501 z " transform="translate(-0.5,0.4) translate(11.1549,10.2000) scale(0.63943,0.63943) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)" style="opacity:0.5;filter:url(#document-shadow-blur)"/>
  </g>
  <g id="document">
   <g transform="translate(11.1549,10.2000) scale(0.63943,0.63943) translate(-8.0133,-7.5067)">

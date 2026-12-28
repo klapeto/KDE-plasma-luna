@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="sheet-a" x1="0" y1="0" x2="1" y2="1">
    <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
@@ -25,6 +26,13 @@
    <rect x="6" y="24.4" width="8.8" height="8.8" rx="0" style="fill:#ffffff;stroke:#003399;stroke-width:2.800" />
    <path d="M19.933 10.733 H32.2" style="fill:none;stroke:#003399;stroke-width:3.000;stroke-linejoin:round;stroke-linecap:round" />
   </g>
+ </g>
+ <g id="tick-shadow" clip-path="url(#tick-shadow-clip)">
+  <defs>
+   <clipPath id="tick-shadow-clip"><path d="M 1.401 -0.097 A 1.5 1.5 0 0 0 -0.097 1.401 L -0.097 40.002 A 1.5 1.5 0 0 0 1.401 41.5 L 37.998 41.5 A 1.5 1.5 0 0 0 39.501 40.002 L 39.501 1.401 A 1.5 1.5 0 0 0 37.998 -0.097 L 1.401 -0.097 z " transform="translate(0.150,0.150) scale(0.31957)"/></clipPath>
+   <filter id="tick-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 35.074 -0.848 C 22.195 -0.848 11.72 9.616 11.72 22.495 C 11.72 35.374 22.195 45.849 35.074 45.849 C 47.953 45.849 58.416 35.374 58.416 22.495 C 58.416 9.616 47.953 -0.848 35.074 -0.848 z " transform="translate(-0.5,0.4) translate(10.9000,10.9000) scale(0.54329,0.54329) translate(-7.5467,-7.5467) translate(-12.567709) matrix(0.32280694,0,0,0.32280693,8.7858844,0.27511793)" style="opacity:0.5;filter:url(#tick-shadow-blur)"/>
  </g>
  <g id="tick">
   <g transform="translate(10.9000,10.9000) scale(0.54329,0.54329) translate(-7.5467,-7.5467)">

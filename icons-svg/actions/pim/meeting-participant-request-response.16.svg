@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <radialGradient spreadMethod="pad" r="819.20001" id="person42-gradient0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.0208,0,0,0.0208,11.718027,21.957457)" cy="0" cx="0">
    <stop id="person42-stop51" stop-color="#ccffcc" offset="0.0" />
@@ -55,6 +56,13 @@
     <path style="fill:url(#person42-gradient5);fill-rule:evenodd;stroke:none" id="person42-path24" d="m 10.818027,7.757457 2.5,-1.05 q 1.65,-0.8 3.55,-0.8 4.25,0 5.15,3.75 0.5,-3.3 -2.8,-4.7 -3.6,-1.55 -6.15,-0.4 l -1.75,1.05 q -0.95,0.65 -1.4499995,0.75 -1.4,0.35 -2.1,0 l -0.4,-0.3 -0.3,-0.15 q 0,-0.75 -0.4,-0.1 -0.4,0.7 -0.05,1 0.6,0.5 1.9,0.8 l 2.2999995,0.15" />
    </g>
   </g>
+ </g>
+ <g id="balloon-shadow" clip-path="url(#balloon-shadow-clip)">
+  <defs>
+   <clipPath id="balloon-shadow-clip"><path d="M 13.544 1.038e-05 C 12.038 0.01 10.665 0.391 9.472 1.149 C 8.698 1.64 8.005 2.284 7.383 3.075 C 5.795 4.929 4.893 7.362 4.668 10.317 C 4.429 13.395 4.947 16.167 6.228 18.59 C 6.563 19.227 6.936 19.8 7.349 20.308 C 7.078 20.374 6.806 20.451 6.532 20.528 C 4.071 21.212 2.296 22.217 1.266 23.614 C 0.201 25.048 -0.168 27.031 0.073 29.505 A 0.5 0.5 0 0 0 0.073 29.51 C 0.156 30.261 0.589 30.936 1.266 31.493 C 1.943 32.049 2.87 32.517 4.054 32.929 C 6.114 33.65 8.721 34.118 11.882 34.354 C 14.771 34.622 17.416 34.641 19.817 34.404 C 21.068 34.286 22.053 34.129 22.802 33.914 C 23.551 33.701 24.1 33.464 24.396 32.963 C 25.328 31.431 25.265 29.494 24.329 27.308 C 23.464 25.337 22.184 23.728 20.516 22.51 L 20.516 22.505 C 19.781 21.955 19.012 21.489 18.212 21.102 C 18.474 20.87 18.732 20.617 18.984 20.348 C 20.783 18.41 21.989 15.966 22.605 13.06 C 22.787 12.219 22.906 11.405 22.954 10.616 A 0.5 0.5 0 0 0 23.016 10.357 L 23.016 10.351 L 23.016 10.346 L 23.016 10.34 L 23.016 10.334 L 23.016 10.329 L 23.016 10.323 C 23.012 9.816 22.985 9.326 22.943 8.853 C 22.9 8.266 22.816 7.694 22.69 7.141 C 22.372 5.656 21.816 4.385 21.011 3.34 C 19.676 1.604 17.673 0.527 15.098 0.113 A 0.5 0.5 0 0 0 15.092 0.113 C 14.561 0.034 14.046 -0.003 13.544 1.038e-05 z " transform="translate(4.3588,9.0000) scale(0.26643,0.26643) translate(-23.6400,-22.5200) matrix(1.3016752,0,0,1.3016752,7.3248882,0)"/></clipPath>
+   <filter id="balloon-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 5 0 L 5 7 L 7.5 7 L 7.5 9.707 L 10.207 7 L 15 7 L 15 0 L 5 0 z " transform="translate(-0.5,0.4) " style="opacity:0.5;filter:url(#balloon-shadow-blur)"/>
  </g>
  <g id="balloon">
   <path d="M5.5 .5 H14.5 V6.5 H10 L8 8.5 V6.5 H5.5 z" style="fill:url(#a);stroke:#0066cc;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linejoin:miter" />

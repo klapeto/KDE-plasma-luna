@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="funnel42-linearGradient1279">
    <stop style="stop-color:#99ccff;stop-opacity:1" offset="0" id="funnel42-stop1275" />
@@ -46,6 +47,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="minus-shadow" clip-path="url(#minus-shadow-clip)">
+  <defs>
+   <clipPath id="minus-shadow-clip"><path d="M 53.796 1.681 A 0.477 0.477 0 0 0 53.32 2.158 L 53.32 3.113 A 0.477 0.477 0 0 0 53.444 3.435 L 58.092 8.548 L 58.092 13.612 A 0.477 0.477 0 0 0 58.571 14.091 L 62.386 14.091 A 0.477 0.477 0 0 0 62.864 13.612 L 62.864 8.548 L 67.512 3.435 A 0.477 0.477 0 0 0 67.637 3.113 L 67.637 2.158 A 0.477 0.477 0 0 0 67.16 1.681 L 53.796 1.681 z " transform="translate(6.5215,5.6527) scale(0.86876,0.86876) translate(-7.5067,-8.5067) translate(-12.567709) matrix(1.0477104,0,0,1.0477104,-43.296042,0.23846323)"/></clipPath>
+   <filter id="minus-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 96.255 96.748 L 96.255 102.119 L 112.362 102.119 L 112.362 96.748 L 96.255 96.748 z " transform="translate(-0.5,0.4) translate(10.7000,9.1667) scale(0.71667,0.71667) translate(-8.0000,-8.0000) translate(-91.93755,-88.636871) matrix(0.74497829,0,0,0.74497829,22.230598,22.560157)" style="opacity:0.5;filter:url(#minus-shadow-blur)"/>
  </g>
  <g id="minus">
   <g transform="translate(10.7000,9.1667) scale(0.71667,0.71667) translate(-8.0000,-8.0000)">

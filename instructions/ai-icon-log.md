@@ -38,6 +38,35 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — 143 icons in actions: internal shadow at 16 px — edited
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "continue on 421", the third round of the generated icons that have an internal shadow in the master but none in their `.16.svg`.
+- **Icons:**
+  - `actions/alignment/`: `distribute-horizontal-page`, `distribute-vertical-page`.
+  - `actions/file/`: `document-edit-decrypt`, `document-edit-decrypt-verify`, `document-edit-sign-encrypt`, `document-new-from-template`, `document-page-setup-symbolic`, `document-replace`, `document-revert`, `document-revert-symbolic-rtl`, `document-scan`, `document-swap`, `document-unequal`.
+  - `actions/krusader/`: `kr_comparedirs`, `kr_syncbrowse_on`, `kt-add-feeds`, `kt-remove-filters`, `kt-start-all`.
+  - `actions/mail/`: `mail-flag`, `mail-forward`, `mail-forwarded`, `mail-forwarded-replied`, `mail-invitation`, `mail-mark-junk`, `mail-mark-task`, `mail-meeting-request-reply`, `mail-message-new`, `mail-message-new-list`, `mail-queue`, `mail-receive`, `mail-reply-all`, `mail-reply-author`, `mail-reply-custom-all`, `mail-signed-full`, `mail-signed-part`, `mail-tagged`.
+  - `actions/map/`: `country`, `find-location`.
+  - `actions/misc/`: `backgroundtool`, `dontknow`, `errornext`, `errorprev`, `know`, `messagebox_warning`, `multiple`, `nextfuzzy`, `nextuntranslated`, `paper-color`, `preflight-verifier`, `prevfuzzy`, `prevuntranslated`, `story-editor`, `view-unsplit-effect`, `warnnext`, `warnprev`.
+  - `actions/navigation/`: `sidebar-collapse-left`, `sidebar-collapse-right`, `sidebar-expand-left`, `sidebar-expand-right`.
+  - `actions/network/`: `open-link`, `open-link-rtl`, `upload-later`, `upload-media`.
+  - `actions/photo/`: `flash`, `lensautofix`, `preview-render-off`.
+  - `actions/pim/`: `journal-new`, `kontact-import-wizard`, `meeting-participant-no-response`, `meeting-participant-request-response`, `news-unsubscribe`, `resource-calendar-child`, `resource-calendar-child-insert`, `resource-calendar-insert`, `view-calendar-journal`, `view-calendar-special-occasion`, `view-calendar-upcoming-events`, `view-calendar-whatsnext`, `view-pim-tasks-pending`, `view-task-child`, `view-time-schedule-baselined-add`, `view-time-schedule-calculus`, `view-time-schedule-edit`, `view-time-schedule-insert`.
+  - `actions/player/`: `filename-group-length`, `media-album-track`, `media-playlist-append`, `media-playlist-append-next`, `media-playlist-play`, `media-random-albums-amarok`, `media-random-tracks-amarok`, `media-repeat-album-amarok`, `media-track-show-active`, `new-audio-alarm`, `similarartists-amarok`, `smiley-add`, `tools-media-optical-burn-image`, `tools-media-optical-copy`, `tools-rip-video-dvd`.
+  - `actions/step/`: `step_object_CircularMotor`, `step_object_LinearMotor`.
+  - `actions/system/`: `mobile-task-switcher`, `run-build-clean`, `run-build-configure`, `run-build-file`, `run-build-install`, `run-build-install-root`, `system-user-list`, `system-user-prompt`, `task-new`, `user-group-delete`, `user-group-properties`.
+  - `actions/text/`: `text-flow-into-frame`, `text-frame-link`, `text-frame-unlink`, `text-unflow`.
+  - `actions/user/`: `list-add-font`, `list-add-user`, `list-remove-user`.
+  - `actions/vcs/`: `vcs-stash`.
+  - `actions/video/`: `kdenlive-add-clip`, `kdenlive-add-color-clip`, `kdenlive-custom-effect`, `kdenlive-insert-rect`, `keyframe-add`, `keyframe-disable`, `keyframe-duplicate`, `keyframe-next`, `keyframe-previous`, `keyframe-record`, `keyframe-remove`, `keyframe-warn`.
+  - `actions/window/`: `dialog-xml-editor`, `project-defaults`, `project-development-close`, `view-catalog`, `view-readermode-active`, `view-split-effect`, `view-web-browser-dom-tree`, `window-minimize-pip`, `window-next`, `window-previous`, `window-restore-pip`.
+- **Change:** as in the first two rounds: the objects that have an internal shadow in the master have one in the `.16.svg` too, on the side where it shows, clipped to the outline of what lies below.
+- **Left without, 27:** hardly visible: `actions/favourites/bookmarks-bookmarked`, `actions/krusader/kr_mountman`, `actions/krusader/kr_syncbrowse_off`, `actions/krusader/kr_unselect`, `actions/krusader/kt-remove-feeds`, `actions/photo/boost-boosted`, `actions/player/tools-media-optical-erase`, `actions/stars/kstars_indi`. Muddy, on thin lines or small objects close together: `actions/pim/view-time-schedule-baselined-remove`, `actions/pim/view-time-schedule-child-insert`, `actions/system/run-build-prune`, `actions/window/window-unpin`. One object at 16 px: `actions/alignment/distribute-horizontal-margin`, `actions/alignment/distribute-vertical-margin`, `actions/alignment/escape-direction-all`, `actions/alignment/escape-direction-down`, `actions/alignment/escape-direction-horizontal`, `actions/alignment/escape-direction-left`, `actions/alignment/escape-direction-right`, `actions/alignment/escape-direction-up`, `actions/alignment/escape-direction-vertical`, `actions/draw/mask-alpha`, `actions/draw/paint-swatch`, `actions/map/city`, `actions/photo/lighttable`, `actions/pim/view-calendar-wedding-anniversary`, `actions/window/dialog-layers`.
+- **PNGs:** the 16 px ones, 143 files; the other sizes come from the unchanged masters.
+- **Verification:** `check-icon.py --ai`: 143 SVGs, 0 errors. `check-icon.py --png`: 0 errors. Each PNG was compared with its old version. All were looked at enlarged, before and after.
+- **Open issues:** 68 of the 421 icons, in `status/`, `applets/`, `devices/` and `places/`, are not looked at yet. Pending manual review by the maintainer.
+
 ### 2026-12-28 — 142 icons in mime, apps and preferences: internal shadow at 16 px — edited
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

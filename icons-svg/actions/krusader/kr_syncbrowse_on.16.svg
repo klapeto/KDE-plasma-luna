@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="folder20-linearGradient99492">
    <stop style="stop-color:#d3a03a;stop-opacity:1" offset="0" id="folder20-stop99488" />
@@ -44,6 +45,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="arrows-shadow" clip-path="url(#arrows-shadow-clip)">
+  <defs>
+   <clipPath id="arrows-shadow-clip"><path d="M 14.569 2 L 14.569 3 L 13.568 3 L 13.568 4.001 L 12.568 4.001 L 12.568 5.499 L 12.568 13 L 13.568 13 L 13.568 14.001 L 16.067 14.001 L 25.067 14.001 L 25.276 14.001 L 25.45 13.82 C 25.778 13.427 26.273 12.601 26.727 11.347 C 27.181 10.093 27.568 8.435 27.568 6.5 L 27.568 6 L 25.567 6 L 25.567 4.001 L 21.067 4.001 L 20.006 4.001 L 19.569 4.001 L 19.569 3 L 18.568 3 L 18.568 2 L 14.569 2 z " transform="translate(6.8000,5.4352) scale(0.90586,0.90586) translate(-7.5067,-8.0000) translate(-12.567709)"/></clipPath>
+   <filter id="arrows-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 180.844 52.079 C 177.342 61.34 173.086 68.128 169.084 69.38 C 138.989 35.757 83.886 78.43 84.045 133.15 C 99.495 93.281 133.092 79.63 147.815 95.939 C 144.826 107.141 138.564 111.35 126.547 117.207 C 145.701 123.107 165.172 123.899 185.026 122.533 C 186.782 94.013 189.53 71.304 180.844 52.079 z M 190.996 132.292 C 175.918 169.449 141.834 169.969 129.478 158.243 C 134.681 152.698 142.498 150.003 155.751 146.268 C 137.222 140.561 112.259 139.621 93.053 140.942 C 89.54 164.574 88.32 190.599 97.2 205.82 C 100.588 196.863 104.606 189.874 108.316 187.554 C 137.427 220.078 192.53 184.919 190.996 132.292 z " transform="translate(0.5,0.4) translate(12.0783,10.8000) scale(0.18261,0.18261) translate(-24.0000,-23.0000) translate(-12.567709) matrix(0.2992156,0,0,0.2992156,-4.5815403,-15.584833)" style="opacity:0.5;filter:url(#arrows-shadow-blur)"/>
  </g>
  <g id="arrows">
   <g transform="translate(12.0783,10.8000) scale(0.18261,0.18261) translate(-24.0000,-23.0000)">

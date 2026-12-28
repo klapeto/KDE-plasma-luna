@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="list57-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="list57-stop33214" />
@@ -74,6 +75,13 @@
     <circle cy="11.5" cx="18.067709" id="list57-path979-5-3-9-0-93" style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:url(#list57-linearGradient4);stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" r="1" />
    </g>
   </g>
+ </g>
+ <g id="active-shadow" clip-path="url(#active-shadow-clip)">
+  <defs>
+   <clipPath id="active-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   <filter id="active-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 45.956 2.993 A 3 3 0 0 0 43.822 3.936 L 1.841 47.926 A 3 3 0 0 0 1.841 52.069 L 43.822 96.084 A 3 3 0 0 0 49.007 94 L 49.007 73.01 L 95.999 73.01 A 3 3 0 0 0 99.002 70.008 L 99.002 30.012 A 3 3 0 0 0 95.999 27.01 L 49.007 27.01 L 49.007 5.995 A 3 3 0 0 0 47.122 3.216 A 3 3 0 0 0 45.956 2.993 z " transform="translate(-0.5,0.4) translate(11.1426,7.3000) scale(0.07872,0.07872) translate(-50.0000,-50.0000)" style="opacity:0.5;filter:url(#active-shadow-blur)"/>
  </g>
  <g id="active">
   <g transform="translate(11.1426,7.3000) scale(0.07872,0.07872) translate(-50.0000,-50.0000)">

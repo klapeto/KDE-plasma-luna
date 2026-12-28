@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="document22-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="document22-stop33214" />
@@ -139,6 +140,13 @@
     <path id="document22-path908-36-2-7-7-9" d="m 17.067709,11.5 h 7" style="fill:none;stroke:url(#document22-linearGradient1218);stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
    </g>
   </g>
+ </g>
+ <g id="rosette-shadow" clip-path="url(#rosette-shadow-clip)">
+  <defs>
+   <clipPath id="rosette-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   <filter id="rosette-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 36.87 -0.286 C 30.157 -0.286 24.706 5.173 24.706 11.887 C 24.706 16.58 27.373 20.656 31.271 22.686 C 31.537 28.675 30.428 34.856 27.293 39.448 L 26.035 41.282 L 28.108 40.467 C 32.031 38.909 35.15 35.763 36.87 31.617 C 38.429 35.691 41.732 38.914 45.641 40.467 L 47.688 41.282 L 46.456 39.457 C 43.338 34.843 42.261 28.619 42.514 22.669 C 46.392 20.632 49.043 16.564 49.043 11.887 C 49.043 5.173 43.584 -0.286 36.87 -0.286 z " transform="translate(0.5,0.4) translate(2.8387,10.5000) scale(0.19634,0.19634) translate(-24.0000,-22.9200) translate(-12.567709) matrix(1.1228286,0,0,1.1228286,-4.8355918,0.01369752)" style="opacity:0.5;filter:url(#rosette-shadow-blur)"/>
  </g>
  <g id="rosette">
   <g transform="translate(2.8387,10.5000) scale(0.19634,0.19634) translate(-24.0000,-22.9200)">

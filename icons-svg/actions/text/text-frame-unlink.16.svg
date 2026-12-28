@@ -2,6 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
   <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
    <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
@@ -14,6 +15,13 @@
  </g>
  <g id="frame-2">
   <rect x="9.5" y="0.5" width="5" height="14" style="fill:url(#a);stroke:#0066cc;stroke-width:0.9" />
+ </g>
+ <g id="cross-shadow" clip-path="url(#cross-shadow-clip)">
+  <defs>
+   <clipPath id="cross-shadow-clip"><path d="M 0.051 0.051 L 0.051 14.949 L 5.949 14.949 L 5.949 0.051 L 0.051 0.051 z M 9.051 0.051 L 9.051 14.949 L 14.949 14.949 L 14.949 0.051 L 9.051 0.051 z " transform=""/></clipPath>
+   <filter id="cross-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 108.071 89.879 C 107.44 89.871 106.83 90.513 107.632 91.415 C 107.93 91.75 109.517 93.41 111.364 95.207 C 110.02 96.356 108.768 97.574 107.743 98.955 C 106.825 100.192 109.004 100.346 109.136 100.015 C 109.685 98.643 110.839 97.218 112.118 95.935 C 113.702 97.447 115.373 98.946 116.531 99.745 C 117.107 100.142 118.054 99.882 116.897 98.905 C 115.447 97.682 114.116 96.396 112.933 95.149 C 114.254 93.922 115.599 92.884 116.466 92.231 C 117.121 91.739 116.397 91.176 115.839 91.624 C 114.663 92.57 113.448 93.49 112.277 94.446 C 110.829 92.868 109.633 91.386 108.741 90.211 C 108.57 89.986 108.319 89.882 108.071 89.879 z " transform="translate(-0.5,0.4) translate(7.9326,10.1000) scale(0.03821,0.03821) translate(-122.8800,-125.0133) translate(-91.93755,-88.636871) matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478) matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)" style="opacity:0.5;filter:url(#cross-shadow-blur)"/>
  </g>
  <g id="cross">
   <g transform="translate(7.9326,10.1000) scale(0.03821,0.03821) translate(-122.8800,-125.0133)">

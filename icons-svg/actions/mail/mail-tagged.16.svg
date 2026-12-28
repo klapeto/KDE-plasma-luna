@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="envelope39-e1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="27.599999999999998" y2="46">
    <stop offset="0" stop-color="#ffffff" />
@@ -24,6 +25,13 @@
     <path d="M1.5,7.5 H44.5 L25,26.5 Q23,28 21,26.5 Z" fill="url(#envelope39-e2)" stroke="#cc8020" stroke-width="1.84" stroke-linejoin="round" />
    </g>
   </g>
+ </g>
+ <g id="tag-shadow" clip-path="url(#tag-shadow-clip)">
+  <defs>
+   <clipPath id="tag-shadow-clip"><path d="M 2.421 6.079 C 1.096 6.079 0 7.175 0 8.5 L 0 37.503 C 0 38.828 1.096 39.917 2.421 39.917 L 43.578 39.917 C 44.903 39.917 45.999 38.828 45.999 37.503 L 45.999 8.5 C 45.999 7.175 44.903 6.079 43.578 6.079 L 2.421 6.079 z " transform="translate(6.5000,4.7798) scale(0.86590,0.86590) translate(-7.5067,-7.4933) matrix(0.32609,0,0,0.32609,0,0)"/></clipPath>
+   <filter id="tag-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 45.998 3.74 A 2.25 2.25 0 0 0 44.312 4.509 L 5.318 48.497 A 2.25 2.25 0 0 0 5.275 48.561 C 3.392 50.821 2.245 53.239 2.245 55.754 C 2.245 58.269 3.445 60.625 5.403 62.584 L 39.403 96.584 C 41.335 98.515 43.596 99.776 46.041 99.999 C 48.487 100.221 50.955 99.398 53.255 97.864 A 2.25 2.25 0 0 0 53.554 97.629 L 97.542 55.626 A 2.25 2.25 0 0 0 98.247 54.004 L 98.247 14.006 C 98.247 10.965 97.464 8.272 95.6 6.408 C 93.737 4.545 91.044 3.74 88.002 3.74 L 45.998 3.74 z " transform="translate(-0.5,0.4) translate(10.6000,10.5924) scale(0.09151,0.09151) translate(-50.2500,-51.8333)" style="opacity:0.5;filter:url(#tag-shadow-blur)"/>
  </g>
  <g id="tag">
   <g transform="translate(10.6000,10.5924) scale(0.09151,0.09151) translate(-50.2500,-51.8333)">

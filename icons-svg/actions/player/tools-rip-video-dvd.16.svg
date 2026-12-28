@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="disc113-p1-linearGradient55884">
    <stop style="stop-color:#fffaff;stop-opacity:1" offset="0" />
@@ -44,6 +45,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="film-shadow" clip-path="url(#film-shadow-clip)">
+  <defs>
+   <clipPath id="film-shadow-clip"><path d="M -128.353 76.25 C -140.715 76.25 -150.75 86.285 -150.75 98.647 C -150.75 111.01 -140.715 121.052 -128.353 121.052 C -115.99 121.052 -105.948 111.01 -105.948 98.647 C -105.948 86.285 -115.99 76.25 -128.353 76.25 z M -128.345 96.034 C -127.06 96.035 -125.782 97.361 -125.783 98.669 C -125.783 99.966 -127.074 101.224 -128.381 101.225 C -129.684 101.225 -130.908 99.964 -130.908 98.647 C -130.909 97.34 -129.637 96.034 -128.345 96.034 z " transform="translate(6.1000,6.1000) scale(0.81261,0.81261) translate(-7.5067,-7.5067) matrix(0.33333,0,0,0.33333,0.0001,0.0001) translate(-12.567709) matrix(1.0044468,0,0,1.0044468,151.36446,-76.589066) translate(12.567709)"/></clipPath>
+   <filter id="film-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 3.573 0.004 C 1.623 0.004 0.004 1.623 0.004 3.573 L 0.004 42.43 C 0.004 44.38 1.623 46 3.573 46 L 42.43 46 C 44.38 46 46 44.38 46 42.43 L 46 3.573 C 46 1.623 44.38 0.004 42.43 0.004 L 3.573 0.004 z " transform="translate(-0.5,0.4) translate(11.2000,11.2000) scale(0.86103,0.86103) translate(-10.6000,-10.6000) matrix(0.19130,0,0,0.19130,6.2,6.2)" style="opacity:0.5;filter:url(#film-shadow-blur)"/>
  </g>
  <g id="film">
   <g transform="translate(11.2000,11.2000) scale(0.86103,0.86103) translate(-10.6000,-10.6000)">

@@ -2,6 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
   <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="album29-linearGradient3586">
    <stop style="stop-color:#adc5ff;stop-opacity:1" offset="0" id="album29-stop3582" />
@@ -76,6 +77,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="note-shadow" clip-path="url(#note-shadow-clip)">
+  <defs>
+   <clipPath id="note-shadow-clip"><path d="M 37.391 -0.707 A 2.703 2.703 0 0 0 36.371 -0.32 L 28.03 4.642 A 2.905 2.515 47.061 0 0 27.995 4.642 A 2.905 2.515 47.061 0 0 26.059 6.965 L 26.059 7.282 A 2.703 2.703 0 0 0 26.059 7.458 L 26.059 212.639 A 2.905 2.515 47.061 0 0 28.769 215.736 L 233.669 245.264 A 2.703 2.703 0 0 0 234.443 245.369 A 2.905 2.515 47.061 0 0 236.695 244.454 L 244.825 239.633 A 2.703 2.703 0 0 0 246.127 237.31 L 246.127 31.636 A 2.703 2.703 0 0 0 243.804 28.961 L 38.13 -0.672 A 2.703 2.703 0 0 0 37.391 -0.707 z " transform="translate(6.0848,6.8000) scale(0.05682,0.05682) translate(-128.0000,-120.1067) translate(-12.567709) matrix(0.97669648,0,0,0.97669648,7.6488673,0.50277771)"/></clipPath>
+   <filter id="note-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 0.862 -8.582 L 2.959 0.895 L 2.956 0.893 C 2.152 0.512 1.291 0.465 0.371 0.747 C -0.617 1.047 -1.391 1.638 -1.955 2.52 C -2.511 3.41 -2.683 4.326 -2.472 5.269 C -2.251 6.213 -1.719 6.906 -0.872 7.347 C -0.017 7.779 0.906 7.837 1.894 7.519 C 2.873 7.193 3.631 6.592 4.169 5.719 C 4.663 4.918 4.841 4.095 4.703 3.249 L 4.711 3.246 L 2.833 -5.286 C 4.941 -4.457 5.859 -3.448 5.585 -2.257 C 6.494 -3.756 6.608 -5.03 5.929 -6.08 C 5.373 -6.953 4.074 -7.898 2.037 -8.912 L 0.862 -8.582 z " transform="translate(-0.5,0.4) translate(11.3446,10.1000) scale(0.04080,0.04080) translate(-128.0000,-120.1067) translate(-12.567709) matrix(16.10783,4.1556597,-3.5742362,14.637952,109.86615,122.02696)" style="opacity:0.5;filter:url(#note-shadow-blur)"/>
  </g>
  <g id="note">
   <g transform="translate(11.3446,10.1000) scale(0.04080,0.04080) translate(-128.0000,-120.1067)">

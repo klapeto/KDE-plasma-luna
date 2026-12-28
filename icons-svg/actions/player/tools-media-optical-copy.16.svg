@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="disc-1105-linearGradient55884">
    <stop style="stop-color:#fffaff;stop-opacity:1" offset="0" id="disc-1105-stop55880" />
@@ -39,6 +40,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="disc-2-shadow" clip-path="url(#disc-2-shadow-clip)">
+  <defs>
+   <clipPath id="disc-2-shadow-clip"><path d="M -128.347 76.25 C -140.71 76.249 -150.751 86.29 -150.75 98.653 C -150.751 111.015 -140.71 121.048 -128.347 121.047 C -115.985 121.048 -105.952 111.015 -105.953 98.653 C -105.952 86.29 -115.985 76.249 -128.347 76.25 z M -128.347 96.034 C -127.062 96.035 -125.781 97.362 -125.781 98.67 C -125.782 99.967 -127.075 101.227 -128.382 101.228 C -129.685 101.228 -130.904 99.97 -130.905 98.653 C -130.905 97.345 -129.639 96.034 -128.347 96.034 z " transform="translate(5.0000,5.0000) scale(0.22202,0.22202) translate(-22.5200,-22.5200) translate(-12.567709) matrix(1.0044468,0,0,1.0044468,151.36446,-76.589066) translate(12.567709)"/></clipPath>
+   <filter id="disc-2-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -128.347 76.25 C -140.71 76.249 -150.751 86.29 -150.75 98.653 C -150.751 111.015 -140.71 121.048 -128.347 121.047 C -115.985 121.048 -105.952 111.015 -105.953 98.653 C -105.952 86.29 -115.985 76.249 -128.347 76.25 z M -128.347 96.034 C -127.062 96.035 -125.781 97.362 -125.781 98.67 C -125.782 99.967 -127.075 101.227 -128.382 101.228 C -129.685 101.228 -130.904 99.97 -130.905 98.653 C -130.905 97.345 -129.639 96.034 -128.347 96.034 z " transform="translate(-0.5,0.4) translate(10.0000,10.0000) scale(0.22202,0.22202) translate(-22.5200,-22.5200) translate(-12.567709) matrix(1.0044468,0,0,1.0044468,151.36446,-76.589066) translate(12.567709)" style="opacity:0.5;filter:url(#disc-2-shadow-blur)"/>
  </g>
  <g id="disc-2">
   <g transform="translate(10.0000,10.0000) scale(0.22202,0.22202) translate(-22.5200,-22.5200)">

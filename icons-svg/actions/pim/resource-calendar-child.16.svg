@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="calendar20-linearGradient173729">
    <stop style="stop-color:#99ccff;stop-opacity:1" offset="0" id="calendar20-stop173725" />
@@ -66,6 +67,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="child-calendar-shadow" clip-path="url(#child-calendar-shadow-clip)">
+  <defs>
+   <clipPath id="child-calendar-shadow-clip"><path d="M -109.113 23.88 A 0.717 0.717 0 0 0 -109.189 23.884 L -133.95 27.314 A 0.717 0.717 0 0 0 -134.566 28.087 L -134.305 31.09 A 0.717 0.717 0 0 0 -134.305 31.094 L -132.508 49.945 A 0.717 0.717 0 0 0 -132.166 50.49 L -129.666 51.994 A 0.717 0.717 0 0 0 -129.107 52.07 L -128.77 51.975 A 0.717 0.717 0 0 0 -128.703 52.018 C -128.703 52.018 -123.275 50.839 -117.243 48.82 L -117.205 48.806 L -105.902 45.718 A 0.717 0.717 0 0 0 -105.375 45.026 L -105.375 43.441 C -104.417 42.804 -103.513 42.153 -102.8 41.44 C -102.38 41.02 -102.174 40.49 -102.088 39.931 C -102.045 39.652 -102.024 39.359 -102.164 39.025 C -102.304 38.691 -102.757 38.366 -103.165 38.366 C -103.831 38.366 -104.092 38.267 -104.332 37.963 C -104.571 37.659 -104.803 36.971 -104.896 35.752 L -105.375 27.983 A 0.717 0.717 0 0 0 -105.375 27.973 L -105.594 25.013 A 0.717 0.717 0 0 0 -106.191 24.359 L -108.971 23.889 A 0.717 0.717 0 0 0 -109.113 23.88 z " transform="translate(6.7000,5.8194) scale(0.29751,0.29751) translate(-22.5200,-24.5200) translate(-12.567709) matrix(1.3840057,0,0,1.3840057,181.42072,-28.050536) translate(12.567709)"/></clipPath>
+   <filter id="child-calendar-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 7 7 L 7 15 L 15 15 L 15 7 L 7 7 z " transform="translate(-0.5,0.4) " style="opacity:0.5;filter:url(#child-calendar-shadow-blur)"/>
  </g>
  <g id="child-calendar">
   <rect x="7.5" y="7.5" width="7" height="7" rx="0" style="fill:#ffffff;stroke:#4d4d80;stroke-width:1" />

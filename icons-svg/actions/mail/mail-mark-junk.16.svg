@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="envelope19-e1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="27.599999999999998" y2="46">
    <stop offset="0" stop-color="#ffffff" />
@@ -19,6 +20,13 @@
     <path d="M1.5,7.5 H44.5 L25,26.5 Q23,28 21,26.5 Z" fill="url(#envelope19-e2)" stroke="#cc8020" stroke-width="1.84" stroke-linejoin="round" />
    </g>
   </g>
+ </g>
+ <g id="junk-sign-shadow" clip-path="url(#junk-sign-shadow-clip)">
+  <defs>
+   <clipPath id="junk-sign-shadow-clip"><path d="M 2.421 6.079 C 1.096 6.079 0 7.175 0 8.5 L 0 37.503 C 0 38.828 1.096 39.917 2.421 39.917 L 43.578 39.917 C 44.903 39.917 45.999 38.828 45.999 37.503 L 45.999 8.5 C 45.999 7.175 44.903 6.079 43.578 6.079 L 2.421 6.079 z " transform="translate(6.5000,4.7798) scale(0.86590,0.86590) translate(-7.5067,-7.4933) matrix(0.32609,0,0,0.32609,0,0)"/></clipPath>
+   <filter id="junk-sign-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -67.832 0.996 A 21.5 21.5 0 0 0 -89.336 22.5 A 21.5 21.5 0 0 0 -85.396 34.821 A 21.5 21.5 0 0 0 -66.695 45.76 A 21.5 21.5 0 0 0 -45.19 24.255 A 21.5 21.5 0 0 0 -49.111 11.954 A 21.5 21.5 0 0 0 -67.832 0.996 z " transform="translate(-0.5,0.4) translate(10.6000,10.5366) scale(0.19820,0.19820) translate(-22.2000,-22.5200) translate(-12.567709) matrix(1.0053781,0,0,1.0053781,102.38082,-1.0053781)" style="opacity:0.5;filter:url(#junk-sign-shadow-blur)"/>
  </g>
  <g id="junk-sign">
   <g transform="translate(10.6000,10.5366) scale(0.19820,0.19820) translate(-22.2000,-22.5200)">

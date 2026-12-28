@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="window49-linearGradient853">
    <stop id="window49-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
@@ -28,6 +29,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="star-shadow" clip-path="url(#star-shadow-clip)">
+  <defs>
+   <clipPath id="star-shadow-clip"><path d="M 14.865 27.355 C 13.71 27.355 12.759 28.309 12.759 29.464 L 12.759 30.231 L 12.759 30.499 L 12.759 46.909 L 35.378 46.909 L 35.378 30.231 L 35.378 29.966 L 35.378 29.464 C 35.378 28.309 34.424 27.355 33.269 27.355 L 14.865 27.355 z " transform="translate(7.5000,7.5000) scale(1.01534,1.01534) translate(-7.4933,-7.5067) translate(-12.567709) matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)"/></clipPath>
+   <filter id="star-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 38.966 5.351 C 37.333 5.366 35.625 6.475 35.198 8.397 L 32.492 20.564 L 20.82 19.219 C 18.577 18.96 16.776 20.153 16.358 21.839 C 15.94 23.526 16.797 25.447 18.667 26.585 L 29.022 32.874 L 24.092 43.172 C 23.166 45.109 23.405 47.171 24.786 48.229 C 26.168 49.287 28.283 48.985 30.155 47.394 L 39.164 39.744 L 48.173 47.861 C 49.814 49.338 51.901 49.362 53.188 48.343 C 54.475 47.323 55.015 45.445 54.293 43.711 L 49.774 32.888 L 59.704 26.571 C 61.599 25.364 62.251 23.349 61.701 21.754 C 61.151 20.16 59.473 19.011 57.536 19.219 L 44.929 20.564 L 42.677 8.425 C 42.313 6.459 40.599 5.336 38.966 5.351 z " transform="translate(0.5,0.4) translate(4.4000,8.5000) scale(0.41297,0.41297) translate(-7.5067,-7.1867) translate(-12.567709) matrix(1.0240214,0,0,1.0240214,-4.441224,-5.8515273) matrix(0.32604495,0,0,0.32604495,11.195301,3.8521055)" style="opacity:0.5;filter:url(#star-shadow-blur)"/>
  </g>
  <g id="star">
   <g transform="translate(4.4000,8.5000) scale(0.41297,0.41297) translate(-7.5067,-7.1867)">

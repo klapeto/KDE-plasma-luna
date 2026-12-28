@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="envelope11-e1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="27.599999999999998" y2="46">
    <stop offset="0" stop-color="#ffffff" />
@@ -28,6 +29,13 @@
     <path d="M1.5,7.5 H44.5 L25,26.5 Q23,28 21,26.5 Z" fill="url(#envelope11-e2)" stroke="#cc8020" stroke-width="1.84" stroke-linejoin="round" />
    </g>
   </g>
+ </g>
+ <g id="flag-shadow" clip-path="url(#flag-shadow-clip)">
+  <defs>
+   <clipPath id="flag-shadow-clip"><path d="M 2.421 6.079 C 1.096 6.079 0 7.175 0 8.5 L 0 37.503 C 0 38.828 1.096 39.917 2.421 39.917 L 43.578 39.917 C 44.903 39.917 45.999 38.828 45.999 37.503 L 45.999 8.5 C 45.999 7.175 44.903 6.079 43.578 6.079 L 2.421 6.079 z " transform="translate(6.5000,4.7798) scale(0.86590,0.86590) translate(-7.5067,-7.4933) matrix(0.32609,0,0,0.32609,0,0)"/></clipPath>
+   <filter id="flag-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 19.003 -0.673 C 14.789 -0.673 11.343 2.795 11.343 7.01 C 11.343 8.117 11.566 9.16 11.994 10.113 L 11.994 98.003 A 2 2 0 0 0 13.99 100 L 23.995 100 A 2 2 0 0 0 25.991 98.003 L 25.991 57.14 C 32.919 53.258 38.677 55.02 45.045 57.378 C 51.686 59.838 58.908 63.187 66.747 59.852 L 66.79 59.831 C 71.813 57.821 76.2 55.919 80.332 55.23 C 84.476 54.539 88.332 54.926 92.962 57.704 A 2 2 0 0 0 96 55.99 L 96 12.001 A 2 2 0 0 0 94.893 10.221 C 86.416 5.983 77.609 5.998 67.267 10.135 A 2 2 0 0 0 67.115 10.221 C 63.503 12.028 60.279 12.219 56.959 11.675 C 53.64 11.132 50.257 9.781 46.738 8.398 C 43.219 7.016 39.543 5.608 35.562 5.23 C 34.566 5.136 33.554 5.107 32.523 5.165 C 30.609 5.273 28.638 5.675 26.642 6.445 C 26.353 2.489 23.03 -0.673 19.003 -0.673 z " transform="translate(-0.5,0.4) translate(11.1975,10.5000) scale(0.09000,0.09000) translate(-53.7500,-50.0000)" style="opacity:0.5;filter:url(#flag-shadow-blur)"/>
  </g>
  <g id="flag">
   <g transform="translate(11.1975,10.5000) scale(0.09000,0.09000) translate(-53.7500,-50.0000)">

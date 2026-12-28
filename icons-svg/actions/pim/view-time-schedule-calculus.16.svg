@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="p" x1="0" y1="0" x2="1" y2="1">
    <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
@@ -79,6 +80,13 @@
   <rect x="2" y="5" width="5" height="2" rx="0" style="fill:#1a80e6;stroke:none;stroke-width:0" />
   <rect x="5" y="8" width="5" height="2" rx="0" style="fill:#33a600;stroke:none;stroke-width:0" />
   <rect x="8" y="11" width="5" height="2" rx="0" style="fill:#ffaa00;stroke:none;stroke-width:0" />
+ </g>
+ <g id="calculator-shadow" clip-path="url(#calculator-shadow-clip)">
+  <defs>
+   <clipPath id="calculator-shadow-clip"><path d="M 3 0 L 3 1 L 0 1 L 0 15 L 15 15 L 15 1 L 12 1 L 12 0 L 10 0 L 10 1 L 5 1 L 5 0 L 3 0 z " transform=""/></clipPath>
+   <filter id="calculator-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M -106.314 75.512 C -106.557 75.51 -106.802 75.513 -107.043 75.532 L -153.047 79.041 C -155.091 79.196 -156.767 80.405 -157.956 81.86 C -159.146 83.314 -159.934 85.032 -159.912 86.788 L -158.934 164.395 C -158.901 167.038 -157.028 168.892 -155.118 169.899 C -153.208 170.905 -151.272 171.368 -149.576 170.934 L -104.569 159.428 C -103.249 159.091 -101.896 158.522 -100.811 157.472 C -99.725 156.423 -98.984 154.856 -98.97 152.985 L -98.433 82.032 C -98.416 79.826 -99.783 78.062 -101.443 76.989 C -102.897 76.05 -104.613 75.53 -106.314 75.512 z " transform="translate(-0.5,0.4) translate(11.9331,10.2000) scale(0.21239,0.21239) translate(-24.5200,-22.6000) translate(-12.567709) matrix(0.47954418,0,0,0.47954418,124.21922,-35.341808) translate(-52.500001,-2.5)" style="opacity:0.5;filter:url(#calculator-shadow-blur)"/>
  </g>
  <g id="calculator">
   <g transform="translate(11.9331,10.2000) scale(0.21239,0.21239) translate(-24.5200,-22.6000)">

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <radialGradient spreadMethod="pad" r="819.20001" id="person50-gradient0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.0208,0,0,0.0208,11.718027,21.957457)" cy="0" cx="0">
    <stop id="person50-stop51" stop-color="#ccffcc" offset="0.0" />
@@ -42,6 +43,13 @@
   <path d="M2 3 H6" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
   <rect x="2" y="10" width="2" height="2" rx="0" style="fill:#000000;stroke:none;stroke-width:0" />
   <rect x="5" y="10" width="2" height="2" rx="0" style="fill:#000000;stroke:none;stroke-width:0" />
+ </g>
+ <g id="person-shadow" clip-path="url(#person-shadow-clip)">
+  <defs>
+   <clipPath id="person-shadow-clip"><path d="M 0 0 L 0 6 L 15 6 L 15 0 L 0 0 z M 0 8 L 0 14 L 15 14 L 15 8 L 0 8 z " transform=""/></clipPath>
+   <filter id="person-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 13.539 0.002 C 12.033 0.012 10.669 0.388 9.476 1.145 C 8.702 1.637 8.005 2.286 7.383 3.077 C 5.795 4.931 4.895 7.364 4.669 10.319 C 4.43 13.396 4.946 16.171 6.226 18.594 C 6.562 19.231 6.937 19.804 7.35 20.312 C 7.08 20.378 6.804 20.448 6.53 20.525 C 4.068 21.209 2.295 22.216 1.265 23.613 C 0.2 25.047 -0.171 27.031 0.07 29.505 A 0.5 0.5 0 0 0 0.07 29.511 C 0.153 30.262 0.588 30.938 1.265 31.495 C 1.942 32.051 2.872 32.517 4.056 32.929 C 6.116 33.65 8.717 34.121 11.879 34.356 C 14.767 34.624 17.416 34.638 19.818 34.402 C 21.068 34.283 22.053 34.131 22.803 33.917 C 23.552 33.703 24.102 33.462 24.398 32.961 C 25.33 31.429 25.264 29.494 24.327 27.308 C 23.463 25.337 22.184 23.727 20.516 22.509 C 19.781 21.96 19.009 21.487 18.21 21.1 C 18.471 20.868 18.733 20.621 18.985 20.351 A 0.5 0.5 0 0 0 18.985 20.345 C 20.784 18.407 21.993 15.97 22.609 13.064 L 22.609 13.058 C 22.79 12.217 22.903 11.405 22.951 10.616 A 0.5 0.5 0 0 0 23.016 10.357 L 23.016 10.351 L 23.016 10.344 L 23.016 10.338 L 23.016 10.332 L 23.016 10.325 C 23.012 9.818 22.987 9.325 22.945 8.852 C 22.902 8.265 22.819 7.693 22.693 7.14 C 22.375 5.655 21.818 4.387 21.013 3.342 C 19.678 1.606 17.671 0.527 15.096 0.112 A 0.5 0.5 0 0 0 15.09 0.112 C 14.558 0.033 14.041 -0.002 13.539 0.002 z " transform="translate(0.5,0.4) translate(11.2000,9.7692) scale(0.23227,0.23227) translate(-23.6400,-22.5200) matrix(1.3016752,0,0,1.3016752,7.3248882,0)" style="opacity:0.5;filter:url(#person-shadow-blur)"/>
  </g>
  <g id="person">
   <g transform="translate(11.2000,9.7692) scale(0.23227,0.23227) translate(-23.6400,-22.5200)">

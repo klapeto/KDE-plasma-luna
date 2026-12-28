@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="globe68-linearGradient112945">
    <stop style="stop-color:#c1fabb;stop-opacity:1" offset="0" id="globe68-stop112941" />
@@ -54,6 +55,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="tree-shadow" clip-path="url(#tree-shadow-clip)">
+  <defs>
+   <clipPath id="tree-shadow-clip"><path d="M -139.508 -60.077 C -161.041 -60.077 -179.435 -52.509 -194.711 -37.378 C -209.843 -22.246 -217.411 -3.909 -217.411 17.623 C -217.411 39.011 -209.843 57.322 -194.711 72.599 C -179.435 87.731 -161.041 95.299 -139.508 95.299 C -118.12 95.299 -99.783 87.731 -84.507 72.599 C -69.375 57.322 -61.807 39.011 -61.807 17.623 C -61.807 -3.909 -69.375 -22.246 -84.507 -37.378 C -99.783 -52.509 -118.12 -60.077 -139.508 -60.077 z " transform="translate(6.0000,5.9896) scale(0.26042,0.26042) translate(-23.0400,-23.0000) matrix(0.1865033,0,0,0.1865033,-2.343919,5.9630943e-8) matrix(1.5527891,0,0,1.5527891,350.16286,93.28853) matrix(1.0222222,0,0,1.0222222,4.8313802,1.3350676)"/></clipPath>
+   <filter id="tree-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 6.051 4.449 L 6.051 8.551 L 8.025 8.551 L 8.025 9.4 L 8.025 13 A 0.375 0.375 0 0 0 8.4 13.375 L 10.449 13.375 L 10.449 14.949 L 14.949 14.949 L 14.949 11.35 L 10.449 11.35 L 10.449 12.625 L 8.775 12.625 L 8.775 9.775 L 10.449 9.775 L 10.449 11.051 L 14.949 11.051 L 14.949 7.449 L 10.75 7.449 L 10.75 4.449 L 6.051 4.449 z M 8.775 8.551 L 10.449 8.551 L 10.449 9.025 L 8.775 9.025 L 8.775 8.551 z " transform="translate(-0.5,0.4) " style="opacity:0.5;filter:url(#tree-shadow-blur)"/>
  </g>
  <g id="tree">
   <path d="M8.4 8 V13 H11 M8.4 9.4 H11" style="fill:none;stroke:#333333;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round" />

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="list53-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="list53-stop33214" />
@@ -74,6 +75,13 @@
     <circle cy="11.5" cx="18.067709" id="list53-path979-5-3-9-0-93" style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:url(#list53-linearGradient4);stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" r="1" />
    </g>
   </g>
+ </g>
+ <g id="shuffle-shadow" clip-path="url(#shuffle-shadow-clip)">
+  <defs>
+   <clipPath id="shuffle-shadow-clip"><path d="M -39.432 7.501 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.501 L -27.932 22.501 A 0.5 0.5 0 0 0 -27.866 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.932 10.499 L -28.427 10.499 L -28.431 10.495 L -28.431 10 L -28.827 10 L -30.117 8.389 A 0.5 0.5 0 0 0 -29.931 8 A 0.5 0.5 0 0 0 -30.432 7.501 L -39.432 7.501 z " transform="translate(6.0000,7.4900) scale(0.99778,0.99778) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)"/></clipPath>
+   <filter id="shuffle-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 62.051 3.498 A 2.5 2.5 0 0 0 60.779 3.821 A 2.5 2.5 0 0 0 59.508 6.001 L 59.508 15.89 C 55.142 16.792 51.54 19.818 48.669 23.701 C 46.126 27.142 43.937 31.266 41.847 35.529 C 39.83 31.727 37.722 28.09 35.268 25.033 C 31.838 20.763 27.48 17.505 22.007 17.505 L 4.004 17.505 A 2.5 2.5 0 0 0 1.501 20.008 L 1.501 37.991 A 2.5 2.5 0 0 0 4.004 40.494 L 20.009 40.494 C 20.745 40.494 21.412 40.788 22.371 41.705 C 23.33 42.622 24.405 44.154 25.499 46.105 C 27.063 48.895 28.671 52.495 30.484 56.378 C 27.797 59.71 25.127 61.504 22.007 61.504 L 4.004 61.504 A 2.5 2.5 0 0 0 1.501 64.007 L 1.501 81.99 A 2.5 2.5 0 0 0 4.004 84.493 L 20.009 84.493 C 22.444 84.493 24.628 83.419 26.347 81.869 C 28.065 80.319 29.43 78.324 30.706 76.036 C 32.352 73.087 33.847 69.635 35.389 66.046 C 37.645 69.981 40.288 73.773 43.583 76.924 C 47.71 80.872 53.045 83.64 59.508 84.251 L 59.508 93.999 A 2.5 2.5 0 0 0 63.322 96.119 L 97.311 75.128 A 2.5 2.5 0 0 0 97.311 70.869 L 63.524 50 L 97.311 29.131 A 2.5 2.5 0 0 0 97.311 24.872 L 63.322 3.881 A 2.5 2.5 0 0 0 62.051 3.498 z M 59.508 38.758 L 59.508 48.002 A 2.5 2.5 0 0 0 60.497 50 A 2.5 2.5 0 0 0 59.508 51.998 L 59.508 60.737 C 57.087 59.683 54.862 57.663 52.686 54.783 C 50.69 52.142 48.804 48.861 46.954 45.378 C 47.098 45.221 47.251 45.066 47.398 44.914 C 50.669 41.519 54.514 39.341 59.508 38.758 z " transform="translate(-0.5,0.4) translate(10.3065,10.5000) scale(0.09677,0.09677) translate(-50.0000,-50.0000)" style="opacity:0.5;filter:url(#shuffle-shadow-blur)"/>
  </g>
  <g id="shuffle">
   <g transform="translate(10.3065,10.5000) scale(0.09677,0.09677) translate(-50.0000,-50.0000)">

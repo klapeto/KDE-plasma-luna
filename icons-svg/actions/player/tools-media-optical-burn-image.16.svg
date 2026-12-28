@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="disc99-linearGradient55884">
    <stop style="stop-color:#fffaff;stop-opacity:1" offset="0" id="disc99-stop55880" />
@@ -73,6 +74,13 @@
    </g>
   </g>
  </g>
+ <g id="picture-shadow" clip-path="url(#picture-shadow-clip)">
+  <defs>
+   <clipPath id="picture-shadow-clip"><path d="M -128.351 76.25 C -140.714 76.25 -150.749 86.285 -150.749 98.647 C -150.749 111.01 -140.714 121.052 -128.351 121.052 C -115.989 121.052 -105.946 111.01 -105.947 98.647 C -105.946 86.285 -115.989 76.25 -128.351 76.25 z M -128.344 96.034 C -127.059 96.035 -125.781 97.361 -125.781 98.669 C -125.782 99.966 -127.072 101.224 -128.38 101.224 C -129.682 101.225 -130.906 99.964 -130.907 98.647 C -130.907 97.34 -129.636 96.034 -128.344 96.034 z " transform="translate(7.5000,6.1000) scale(0.27087,0.27087) translate(-22.5200,-22.5200) translate(-12.567709) matrix(1.0044468,0,0,1.0044468,151.36446,-76.589066) translate(12.567709)"/></clipPath>
+   <filter id="picture-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 364.912 79.955 L 364.912 107.851 L 392.808 107.851 L 392.808 79.955 L 364.912 79.955 z " transform="translate(0.5,0.4) translate(4.0000,11.0000) scale(0.57143,0.57143) translate(-7.0000,-7.0000) translate(-12.567709) matrix(0.28061136,0,0,0.28061136,9.3063952,0.26532743) matrix(1.8563947,0,0,1.8563947,-690.13929,-148.52444) matrix(0.9634058,0,0,0.9634058,26.465341,2.4683025)" style="opacity:0.5;filter:url(#picture-shadow-blur)"/>
+ </g>
  <g id="picture">
   <g transform="translate(4.0000,11.0000) scale(0.57143,0.57143) translate(-7.0000,-7.0000)">
    <g transform="translate(-12.567709)" id="picture101-layer1">
@@ -91,6 +99,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="flame-shadow" clip-path="url(#flame-shadow-clip)">
+  <defs>
+   <clipPath id="flame-shadow-clip"><path d="M -128.351 76.25 C -140.714 76.25 -150.749 86.285 -150.749 98.647 C -150.749 99.778 -150.667 100.892 -150.505 101.978 L -155.896 101.978 L -155.896 131.382 L -126.492 131.382 L -126.492 120.973 C -114.997 120.027 -105.946 110.384 -105.947 98.647 C -105.946 86.285 -115.989 76.25 -128.351 76.25 z M -128.344 96.034 C -127.059 96.035 -125.781 97.361 -125.781 98.669 C -125.782 99.966 -127.072 101.224 -128.38 101.224 C -129.682 101.225 -130.906 99.964 -130.907 98.647 C -130.907 97.34 -129.636 96.034 -128.344 96.034 z " transform="translate(7.5000,6.1000) scale(0.27087,0.27087) translate(-22.5200,-22.5200) translate(-12.567709) matrix(1.0044468,0,0,1.0044468,151.36446,-76.589066) translate(12.567709)"/></clipPath>
+   <filter id="flame-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 24.968 -0.836 A 1.438 1.438 0 0 0 24.772 -0.813 A 1.438 1.438 0 0 0 23.579 0.797 C 24.36 6.584 22.34 12.729 19.038 16.723 C 18.793 15.761 18.436 14.843 17.903 13.99 C 16.79 12.21 15.026 10.765 12.587 9.681 A 1.438 1.438 0 0 0 10.571 10.793 C 10.119 13.956 8.642 16.252 7.108 19.063 C 5.574 21.875 4.062 25.204 4.062 29.997 A 1.438 1.438 0 0 0 4.062 30.02 C 4.227 39.707 12.925 47.334 23.301 47.186 C 33.671 47.038 42.094 39.167 41.937 29.488 C 41.933 21.799 38.266 16.744 34.582 12.565 C 30.896 8.384 27.309 4.978 26.416 0.334 A 1.438 1.438 0 0 0 24.968 -0.836 z " transform="translate(-0.5,0.4) translate(11.8000,10.9423) scale(0.82474,0.82474) translate(-10.6533,-10.0667) matrix(0.97967,0,0,0.97967,0.4586,0.0300) matrix(0.20870,0,0,0.20870,5.6,5.4)" style="opacity:0.5;filter:url(#flame-shadow-blur)"/>
  </g>
  <g id="flame">
   <g transform="translate(11.8000,10.9423) scale(0.82474,0.82474) translate(-10.6533,-10.0667)">

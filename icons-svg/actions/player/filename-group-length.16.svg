@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="documents17-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="documents17-stop33214" />
@@ -146,6 +147,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="clock-shadow" clip-path="url(#clock-shadow-clip)">
+  <defs>
+   <clipPath id="clock-shadow-clip"><path d="M -39.433 7.5 L -39.433 22 A 0.5 0.5 0 0 0 -38.933 22.5 L -36.684 22.5 L -36.684 23.999 A 0.5 0.5 0 0 0 -36.184 24.499 L -34.175 24.499 L -34.175 25.631 A 0.5 0.5 0 0 0 -33.675 26.131 L -22.676 26.131 A 0.5 0.5 0 0 0 -22.61 26.126 A 0.5 0.5 0 0 0 -22.176 25.631 L -22.176 14.629 A 0.5 0.5 0 0 0 -22.676 14.13 L -23.173 14.13 L -23.175 14.127 L -23.175 13.63 L -23.572 13.63 L -24.862 12.019 A 0.5 0.5 0 0 0 -24.677 11.631 A 0.5 0.5 0 0 0 -25.177 11.131 L -26.777 11.131 L -27.369 10.39 A 0.5 0.5 0 0 0 -27.184 10.001 A 0.5 0.5 0 0 0 -27.684 9.499 L -29.232 9.499 L -30.117 8.388 A 0.5 0.5 0 0 0 -29.932 8 A 0.5 0.5 0 0 0 -30.432 7.5 L -39.433 7.5 z " transform="translate(6.2206,6.7000) scale(0.89893,0.89893) translate(-7.9067,-7.4533) translate(-12.567709) matrix(0.8,0,0,0.8,2.7135434,-0.0042876) translate(52.999998,-7.4946405)"/></clipPath>
+   <filter id="clock-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 15.757 0.023 C 14.01 0.023 12.592 1.443 12.592 3.189 C 12.592 4.936 14.01 6.356 15.757 6.356 C 17.504 6.356 18.922 4.936 18.922 3.189 C 18.922 1.443 17.504 0.023 15.757 0.023 z " transform="translate(-0.5,0.4) translate(10.6000,10.6000) scale(0.58615,0.58615) translate(-7.5067,-7.5067) translate(-12.567709) matrix(2.372191,0,0,2.372191,-17.311873,-0.06657568)" style="opacity:0.5;filter:url(#clock-shadow-blur)"/>
  </g>
  <g id="clock">
   <g transform="translate(10.6000,10.6000) scale(0.58615,0.58615) translate(-7.5067,-7.5067)">

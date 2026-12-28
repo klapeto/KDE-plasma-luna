@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="journal26-linearGradient2">
    <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" id="journal26-stop1" />
@@ -69,6 +70,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="plus-shadow" clip-path="url(#plus-shadow-clip)">
+  <defs>
+   <clipPath id="plus-shadow-clip"><path d="M -173.648 99.127 A 0.75 0.75 0 0 0 -173.748 99.139 L -199.06 103.185 A 0.75 0.75 0 0 0 -199.109 103.198 C -199.644 103.307 -200.156 103.492 -200.493 103.98 C -201.101 104.723 -201.239 105.669 -201.306 106.456 C -201.375 107.257 -201.332 107.919 -201.331 107.926 L -201.331 107.933 L -201.145 110.88 L -201.145 110.893 L -201.145 110.93 L -200.872 115.317 L -199.885 131.321 L -199.656 135.081 L -199.376 139.556 C -199.376 140.327 -198.949 140.968 -198.39 141.486 C -197.83 142.003 -197.1 142.43 -196.286 142.77 C -194.66 143.448 -192.681 143.789 -190.949 143.409 A 0.75 0.75 0 0 0 -190.931 143.415 C -190.608 143.341 -190.203 143.222 -189.82 143.062 L -189.795 143.056 L -189.789 143.049 C -189.784 143.047 -189.781 143.045 -189.776 143.043 L -165.854 134.585 A 0.75 0.75 0 0 0 -165.352 133.865 L -165.854 102.366 A 0.75 0.75 0 0 0 -166.717 101.64 L -169.286 102.037 C -170.702 101.812 -171.823 101.56 -172.879 101.206 L -172.879 99.878 A 0.75 0.75 0 0 0 -173.648 99.127 z " transform="translate(5.6696,7.0000) scale(0.93250,0.93250) translate(-8.0000,-7.5067) translate(-12.567709) matrix(0.3375252,0,0,0.3375252,78.21056,-33.457847) translate(12.567709)"/></clipPath>
+   <filter id="plus-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 97.937 90.637 L 97.937 94.636 L 93.938 94.636 L 93.938 98.638 L 97.937 98.638 L 97.937 102.637 L 101.939 102.634 L 101.939 98.638 L 105.938 98.638 L 105.938 94.636 L 101.939 94.636 L 101.939 90.637 L 97.937 90.637 z " transform="translate(-0.5,0.4) translate(11.0000,11.0000) scale(0.66667,0.66667) translate(-8.0000,-8.0000) translate(-91.93755,-88.636871)" style="opacity:0.5;filter:url(#plus-shadow-blur)"/>
  </g>
  <g id="plus">
   <g transform="translate(11.0000,11.0000) scale(0.66667,0.66667) translate(-8.0000,-8.0000)">
