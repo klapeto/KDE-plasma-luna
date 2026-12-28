@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — comments, comments-unread, comment-unread, diff-applied, equal, unequal, merge-undo, file-ignored — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D19", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** code reviews and file states.
+  - `comment-unread`, `comments`, `comments-unread`: one or two balloons, unread with a blue ball.
+  - `equal`, `unequal`: the result of a comparison. `merge-undo`: take back a merge.
+  - `diff-applied`: a patch that has been applied. `file-ignored`: a file that version control ignores.
+- **Based on:** existing artwork: `actions/comment/comment`, `actions/system/notification-progress-active`, `actions/vcs/vcs-merge`, `actions/edit/edit-undo`, `actions/file/diff`, `mime/file`, `actions/symbols/cancel`, `emblems/checkmark`, the sign of `actions/file/document-unequal`; `equal` follows the sign of `actions/krusader/kr_comparedirs`, drawn again on whole pixels.
+- **SVG:** `icons-svg/actions/` (`comment`, `file`, `symbols`, `vcs`), `mime/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 7 in `actions/`, 1 in `mimetypes/` (10 sizes each) · shadow navy, none at 16 to 32 px for `merge-undo` (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 16 SVGs, 0 errors. `check-icon.py --png`: 80 PNGs, 0 errors. All 8 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — arrows-in-out, up-right, conflict-all, conflict-content-property, conflict-content, conflict-content-tree, conflict-property, conflict-property-tree, conflict-tree, merge-cancel, merge-check, pull-request-closed, process-dots-1, process-dots-2, process-dots-3, process-dots-4, process-dots-5 — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
