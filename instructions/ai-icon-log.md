@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — bulb-cancel, function-wand, down-right-double, up-left, sort-by-type, balls, wand-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D51", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** `function-wand`: a generated method. `bulb-cancel`: turn a hint off. `up-left`: the caller, the counterpart of `down-right`. `down-right-double`: a call that can reach more than one method. `sort-by-type`: an arrow and different shapes. `balls`: several instances. `wand-off`: the assistant is off.
+- **Based on:** `actions/code/code-function`, `objects/wand`, `actions/games/games-hint`, `actions/symbols/cancel`. `up-left` and the arrows of `down-right-double` are drawn after `actions/navigation/up-right`. The shapes, the balls and the arrow of `sort-by-type` are new.
+- **SVG:** `icons-svg/actions/code/`, `actions/navigation/`, `actions/sort/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 7 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 14 SVGs, 0 errors. `check-icon.py --png`: 70 PNGs, 0 errors. All 7 were looked at on one sheet as SVG and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** `sort-by-type` has two shapes instead of three at 16 px, because three ran together.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — code-context-shortcut, event-attachment, function-question, module-game, module-gear, variable-attachment, variable-question, xml-node-extension, plugin-game, plugin-gear, folder-game, folder-shader — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

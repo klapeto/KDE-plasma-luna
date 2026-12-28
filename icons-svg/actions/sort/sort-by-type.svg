@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="arrow21-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="sb" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#cce5ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3399ff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="arrow">
+  <g transform="translate(14.5000,23.0000) scale(0.32222,0.32222) translate(-50.0000,-50.5000)">
+   <path d="M32 4 V52 H8 L50 97 L92 52 H68 V4 z" style="fill:url(#arrow21-a);stroke:#006600;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="shapes">
+  <g style="fill:url(#sb);stroke:#003399;stroke-width:1.5;stroke-linejoin:round">
+   <path d="M32.75 .75 H45.25 V13.25 H32.75 z" />
+   <path d="M39 16.75 a6.25 6.25 0 1 0 .01 0 z" />
+   <path d="M39 32 L45.5 45.25 H32.5 z" />
+  </g>
+ </g>
+</svg>
