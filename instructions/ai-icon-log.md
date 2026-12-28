@@ -38,6 +38,29 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — folder-network — changed
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** part of "do D31" of the intellij-luna-theme repository, which uses this folder.
+- **Change:** the blurred internal shadow under the network at 16 px, to the lower left, like the other folders (rule 8).
+- **PNGs:** only the 16 px one of `places/folder-network` changed.
+- **Verification:** `check-icon.py --ai`: 0 errors.
+
+### 2026-12-28 — xpath-file, xslt-file, cloud-folder, server-key, server-lock — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D31", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `server-lock`, `server-key`: file servers with encryption (FTPS) and with a key (SFTP), beside `preferences-system-network-server-ftp`. `cloud-folder`: files in the cloud (WebDAV).
+  - `xslt-file`: an XML page that is transformed. `xpath-file`: a search in an XML page.
+- **Based on:** `devices/server`, `actions/security/lock`, `objects/key`, `network/cloud`, `places/folder-closed`, `mime/xml`, `actions/edit/search`. The arrow is the usual green one.
+- **SVG:** `icons-svg/network/`, `icons-svg/mime/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 3 in `actions/`, 2 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 10 SVGs, 0 errors. `check-icon.py --png`: 50 PNGs, 0 errors. All 5 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — profile-stop, style-error, style-suggestion, style-warning, cloud-error, security-info, security-unknown — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

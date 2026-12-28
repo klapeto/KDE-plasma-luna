@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="folder77-linearGradient1">
    <stop style="stop-color:#cc9900;stop-opacity:1" offset="0" id="folder77-stop1" />
@@ -97,6 +98,79 @@
    </g>
   </g>
  </g>
+ <g id="network-shadow" clip-path="url(#shadow1-clip)"><defs><clipPath id="shadow1-clip"><path d="M0 0 H6 L7.6 1.4 H12.2 L13 2.6 V10.8 H.4 L0 10 z" /></clipPath><filter id="shadow1-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25" /></filter></defs><g transform="translate(-0.5,0.4)" style="filter:url(#shadow1-blur);opacity:0.5">
+  <g transform="translate(9.8000,9.8545) scale(0.04254) translate(-122.6667,-120.9600)">
+   <g transform="translate(-12.568)" id="shadow1-network76-g189">
+    <g transform="translate(-.21721 -2.625)" id="shadow1-network76-g127">
+     <g fill="none" stroke-width="5.33px" id="shadow1-network76-g87" style="stroke:#000000">
+      <path d="m142.48 144.12v-21.32" id="shadow1-network76-path81" style="stroke-width:7.0522" />
+      <path d="m179.79 186.77h21.32" id="shadow1-network76-path83" style="stroke-width:7.0522" />
+      <path d="m105.17 186.77h-21.32" id="shadow1-network76-path85" style="stroke-width:7.0522" />
+     </g>
+     <g transform="matrix(5.33 0 0 5.33 -55.097 2.8789)" id="shadow1-network76-g125">
+      <g transform="matrix(0 1 1 0 11.568 30.432)" id="shadow1-network76-g97">
+       <rect transform="matrix(0,1,1,0,0,0)" x="25.5" y="3.0677" width="7" height="2" id="shadow1-network76-rect89" style="fill:#000000" />
+       <g transform="matrix(0 .62381 .62381 0 -6.1656 69.52)" fill="none" stroke-linecap="round" id="shadow1-network76-g95">
+        <path d="m-70.566 16.405v-1.6031h11.221" id="shadow1-network76-path91" style="stroke-width:2.121;stroke:#000000" />
+        <path d="m-59.345 14.802v3.2061l-11.221-1e-6" stroke-linejoin="round" id="shadow1-network76-path93" style="stroke-width:2.121;stroke:#000000" />
+       </g>
+      </g>
+      <g transform="translate(33 1)" id="shadow1-network76-g107">
+       <rect transform="matrix(0,1,1,0,0,0)" x="25.5" y="3.0677" width="7" height="2" id="shadow1-network76-rect99" style="fill:#000000" />
+       <g transform="matrix(0 .62381 .62381 0 -6.1656 69.52)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6031" id="shadow1-network76-g105">
+        <path d="m-59.345 14.802v3.2061l-11.221-1e-6" id="shadow1-network76-path101" style="stroke-width:2.121;stroke:#000000" />
+        <path d="m-70.566 18.008v-3.2061h9.6183" id="shadow1-network76-path103" style="stroke-width:2.121;stroke:#000000" />
+       </g>
+      </g>
+      <g transform="matrix(0 1 1 0 4.5677 30.432)" id="shadow1-network76-g117">
+       <rect transform="matrix(0,1,1,0,0,0)" x="25.5" y="3.0677" width="7" height="2" id="shadow1-network76-rect109" style="fill:#000000" />
+       <g transform="matrix(0 .62381 .62381 0 -6.1656 69.52)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6031" id="shadow1-network76-g115">
+        <path d="m-70.566 18.008v-3.2061h11.221" id="shadow1-network76-path111" style="stroke-width:2.121;stroke:#000000" />
+        <path d="m-59.345 16.405v1.6031l-11.221-1e-6" id="shadow1-network76-path113" style="stroke-width:2.121;stroke:#000000" />
+       </g>
+      </g>
+      <g transform="matrix(.62381 0 0 .62381 63.23 28.079)" id="shadow1-network76-g123">
+       <rect x="-45.146" y="7.0878" width="6.4122" height="6.4122" id="shadow1-network76-rect119" style="fill:#000000" />
+       <path d="m-45.146 7.0878h6.4122v6.4122h-6.4122z" fill="none" stroke-linecap="square" id="shadow1-network76-path121" style="stroke-width:2.121;stroke:#000000" />
+      </g>
+     </g>
+    </g>
+    <g transform="matrix(.50498 0 0 .50498 123.02 1.0218)" fill-rule="evenodd" stroke-width="4.5374" id="shadow1-network76-g147">
+     <path d="m-46.252 199.81q0 17.923 22.233 30.628 22.007 12.705 53.542 12.705 31.308 0 53.542-12.705 22.007-12.705 22.007-30.628 0-17.923-22.007-30.401-22.234-12.705-53.542-12.705-31.535 0-53.542 12.705-22.233 12.478-22.233 30.401" id="shadow1-network76-path129" style="fill:#000000" />
+     <path d="m-41.261 199.13q0 16.562 20.419 28.132 20.645 11.797 49.685 11.797 29.04 0 49.685-11.797 20.645-11.57 20.645-28.132 0-16.335-20.645-28.132-20.645-11.57-49.685-11.57-29.04 0-49.685 11.57-20.419 11.797-20.419 28.132" id="shadow1-network76-path131" style="fill:#000000" />
+     <path d="m72.175 140.37-53.769 17.696c4.9912 9.8311 8.9993 19.587 12.024 29.267l7.9405 32.216 11.117 6.8062c14.369-4.3862 23.822-8.9993 28.359-13.839 0.10469-1.9893 0.0644-3.8799 0-6.3524" id="shadow1-network76-path133" style="fill:#000000" />
+     <path d="m73.31 140.6-47.643 18.604c9.5286 17.545 16.108 36.526 19.738 56.945l4.0837 3.63c13.612-4.84 23.368-9.0749 28.359-13.612 0-24.653-1.5125-46.509-4.5374-65.566" id="shadow1-network76-path135" style="fill:#000000" />
+     <path d="m36.783 188.92 6.1256 26.771 6.5793 4.0837q-2.0418-24.502-9.9824-51.5-6.1256-2.9493-12.478-5.6718 7.4868 17.696 9.7555 26.317" id="shadow1-network76-path137" style="fill:#000000" />
+     <path d="m-9.7256 178.94 113.89-49.004q4.9912-2.2687 4.3106-8.848l-13.159-115.7q-1.3612-9.0749-8.1674-7.033l-127.28 22.46q-11.117 2.2687-7.9405 12.024 2.0419 5.6718 31.082 144.29 2.0419 3.63 7.2599 1.815" id="shadow1-network76-path139" style="fill:#000000" />
+     <path d="m-7.0032 166.46 108.22-43.333-13.612-104.36-115.48 24.048 20.872 123.65" id="shadow1-network76-path141" style="fill:#000000" />
+     <path d="m-11.541 173.27-25.637-139.07q1.3612-4.5374 3.1762-5.2181l120.47-22.233q3.63-5.4449-2.4956-4.0837l-122.51 22.687q-4.0837 1.3612-4.5374 7.4868l28.359 142.7q0.22686 1.815 2.2687 1.1344 1.815-0.45372 0.90748-3.4031" id="shadow1-network76-path143" style="fill:#000000" />
+     <path d="m-7.0032 166.46q0 2.9493 2.9493 1.815l108.67-44.467-3.4031-0.90749-108.22 43.56" id="shadow1-network76-path145" style="fill:#000000" />
+    </g>
+    <g transform="matrix(.50498 0 0 .50498 37.686 119.11)" fill-rule="evenodd" stroke-width="4.5374" id="shadow1-network76-g167">
+     <path d="m-46.252 199.81q0 17.923 22.233 30.628 22.007 12.705 53.542 12.705 31.308 0 53.542-12.705 22.007-12.705 22.007-30.628 0-17.923-22.007-30.401-22.234-12.705-53.542-12.705-31.535 0-53.542 12.705-22.233 12.478-22.233 30.401" id="shadow1-network76-path149" style="fill:#000000" />
+     <path d="m-41.261 199.13q0 16.562 20.419 28.132 20.645 11.797 49.685 11.797 29.04 0 49.685-11.797 20.645-11.57 20.645-28.132 0-16.335-20.645-28.132-20.645-11.57-49.685-11.57-29.04 0-49.685 11.57-20.419 11.797-20.419 28.132" id="shadow1-network76-path151" style="fill:#000000" />
+     <path d="m72.175 140.37-53.769 17.696c4.9912 9.8311 8.9993 19.587 12.024 29.267l7.9405 32.216 11.117 6.8062c14.369-4.3862 23.822-8.9993 28.359-13.839 0.10469-1.9893 0.0644-3.8799 0-6.3524" id="shadow1-network76-path153" style="fill:#000000" />
+     <path d="m73.31 140.6-47.643 18.604c9.5286 17.545 16.108 36.526 19.738 56.945l4.0837 3.63c13.612-4.84 23.368-9.0749 28.359-13.612 0-24.653-1.5125-46.509-4.5374-65.566" id="shadow1-network76-path155" style="fill:#000000" />
+     <path d="m36.783 188.92 6.1256 26.771 6.5793 4.0837q-2.0418-24.502-9.9824-51.5-6.1256-2.9493-12.478-5.6718 7.4868 17.696 9.7555 26.317" id="shadow1-network76-path157" style="fill:#000000" />
+     <path d="m-9.7256 178.94 113.89-49.004q4.9912-2.2687 4.3106-8.848l-13.159-115.7q-1.3612-9.0749-8.1674-7.033l-127.28 22.46q-11.117 2.2687-7.9405 12.024 2.0419 5.6718 31.082 144.29 2.0419 3.63 7.2599 1.815" id="shadow1-network76-path159" style="fill:#000000" />
+     <path d="m-7.0032 166.46 108.22-43.333-13.612-104.36-115.48 24.048 20.872 123.65" id="shadow1-network76-path161" style="fill:#000000" />
+     <path d="m-11.541 173.27-25.637-139.07q1.3612-4.5374 3.1762-5.2181l120.47-22.233q3.63-5.4449-2.4956-4.0837l-122.51 22.687q-4.0837 1.3612-4.5374 7.4868l28.359 142.7q0.22686 1.815 2.2687 1.1344 1.815-0.45372 0.90748-3.4031" id="shadow1-network76-path163" style="fill:#000000" />
+     <path d="m-7.0032 166.46q0 2.9493 2.9493 1.815l108.67-44.467-3.4031-0.90749-108.22 43.56" id="shadow1-network76-path165" style="fill:#000000" />
+    </g>
+    <g transform="matrix(.50498 0 0 .50498 202.69 118.52)" fill-rule="evenodd" stroke-width="4.5374" id="shadow1-network76-g187">
+     <path d="m-46.252 199.81q0 17.923 22.233 30.628 22.007 12.705 53.542 12.705 31.308 0 53.542-12.705 22.007-12.705 22.007-30.628 0-17.923-22.007-30.401-22.234-12.705-53.542-12.705-31.535 0-53.542 12.705-22.233 12.478-22.233 30.401" id="shadow1-network76-path169" style="fill:#000000" />
+     <path d="m-41.261 199.13q0 16.562 20.419 28.132 20.645 11.797 49.685 11.797 29.04 0 49.685-11.797 20.645-11.57 20.645-28.132 0-16.335-20.645-28.132-20.645-11.57-49.685-11.57-29.04 0-49.685 11.57-20.419 11.797-20.419 28.132" id="shadow1-network76-path171" style="fill:#000000" />
+     <path d="m72.175 140.37-53.769 17.696c4.9912 9.8311 8.9993 19.587 12.024 29.267l7.9405 32.216 11.117 6.8062c14.369-4.3862 23.822-8.9993 28.359-13.839 0.10469-1.9893 0.0644-3.8799 0-6.3524" id="shadow1-network76-path173" style="fill:#000000" />
+     <path d="m73.31 140.6-47.643 18.604c9.5286 17.545 16.108 36.526 19.738 56.945l4.0837 3.63c13.612-4.84 23.368-9.0749 28.359-13.612 0-24.653-1.5125-46.509-4.5374-65.566" id="shadow1-network76-path175" style="fill:#000000" />
+     <path d="m36.783 188.92 6.1256 26.771 6.5793 4.0837q-2.0418-24.502-9.9824-51.5-6.1256-2.9493-12.478-5.6718 7.4868 17.696 9.7555 26.317" id="shadow1-network76-path177" style="fill:#000000" />
+     <path d="m-9.7256 178.94 113.89-49.004q4.9912-2.2687 4.3106-8.848l-13.159-115.7q-1.3612-9.0749-8.1674-7.033l-127.28 22.46q-11.117 2.2687-7.9405 12.024 2.0419 5.6718 31.082 144.29 2.0419 3.63 7.2599 1.815" id="shadow1-network76-path179" style="fill:#000000" />
+     <path d="m-7.0032 166.46 108.22-43.333-13.612-104.36-115.48 24.048 20.872 123.65" id="shadow1-network76-path181" style="fill:#000000" />
+     <path d="m-11.541 173.27-25.637-139.07q1.3612-4.5374 3.1762-5.2181l120.47-22.233q3.63-5.4449-2.4956-4.0837l-122.51 22.687q-4.0837 1.3612-4.5374 7.4868l28.359 142.7q0.22686 1.815 2.2687 1.1344 1.815-0.45372 0.90748-3.4031" id="shadow1-network76-path183" style="fill:#000000" />
+     <path d="m-7.0032 166.46q0 2.9493 2.9493 1.815l108.67-44.467-3.4031-0.90749-108.22 43.56" id="shadow1-network76-path185" style="fill:#000000" />
+    </g>
+   </g>
+  </g>
+ </g></g>
  <g id="network">
   <g transform="translate(9.8000,9.8545) scale(0.04254) translate(-122.6667,-120.9600)">
    <g transform="translate(-12.568)" id="network76-g189">
