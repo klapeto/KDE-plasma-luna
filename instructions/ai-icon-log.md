@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — makefile-refresh, database-refresh, computer-bug, interface-extension — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D66", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** C and C++ tools. `makefile-refresh`: reload a Makefile project. `database-refresh`: reload the compilation database. `computer-bug`: debug on a computer, beside the existing `cpu-bug`. `interface-extension`: something added to an interface from outside, like `class-extension`.
+- **Corrected after feedback:** the maintainer found that `makefile-refresh` "does not look well". The build symbol now sits in the upper left, clear of the arrows, and its 16 px version is drawn by hand on whole pixels: two arrows over a dotted bar.
+- **Based on:** `mime/application-x-m4` (page), `actions/code/build` (symbol), `emblems/modified` (arrows), `objects/database`, `devices/computer`, `actions/debug/bug`, `actions/code/interface`. The blue arrow is the plain one of earlier batches.
+- **SVG:** `icons-svg/actions/code/`, `devices/`, `mime/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 2 in `actions/`, 1 in `devices/`, 1 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 8 SVGs, 0 errors. `check-icon.py --png`: 40 PNGs, 0 errors. All 4 were looked at on one sheet as SVG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — cmake-bug, cmake-refresh, application-add, class-thread, class-extension, enum-extension, struct-extension, ball-green — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
