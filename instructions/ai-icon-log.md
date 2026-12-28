@@ -38,6 +38,15 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — application-vnd.nokia.xml.qt.resource — edited (16 px)
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "make the Qt more visible in the 16x16"
+- **Change:** only the tile in `icons-svg/mime/application-vnd.nokia.xml.qt.resource.16.svg`: the letters are drawn by hand with 1 px strokes on whole pixels instead of the scaled-down serif letters, the tile is 11 px wide instead of 10, and its green is darker for contrast. The page and the 48 px master are the same.
+- **PNGs:** `mimetypes/application-vnd.nokia.xml.qt.resource` at 16 px; the other sizes are unchanged.
+- **Verification:** `check-icon.py --ai` and `--png`: 0 errors. Compared with the old PNG at 16 px.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — game-controller-start, game-controller-pause, game-controller-stop, game-controller-skip, cpu-refresh — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
