@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — breakpoint-add, build-cancel, build-check, build-leaf, build-start, calculator-breakpoint, console-add, flask, flask-cancel, flask-check, key-0, key-1, key-2, key-3, key-4, key-5, key-6, key-7, key-8, key-9, next-statement-hollow, stack-frame-hourglass, text-field-framed-add — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D38", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `build-cancel`, `build-check`, `build-leaf`, `build-start`: cancel a build, build the selection, compile while running, build the startup project.
+  - `flask`, `flask-check`, `flask-cancel`: code analysis, switched on and off. `key-0` to `key-9`: number keys of a keyboard.
+  - `console-add`: add a command line argument. `text-field-framed-add`: add a value. `breakpoint-add`: add a breakpoint. `calculator-breakpoint`: evaluate and stop at breakpoints. `next-statement-hollow`: the statement after the next. `stack-frame-hourglass`: a waiting (async) stack frame.
+- **Based on:** the maintainer's `actions/code/build`, `apps/console`, `apps/calculator`, `actions/text/text-field-framed`, `actions/symbols/add`, `actions/symbols/cancel`, `actions/player/start`, `actions/gnumeric/gnumeric-object-checkbox`, `emblems/checkmark`, and the existing `objects/leaf`, `objects/key-cap`, `objects/hourglass`, `actions/debug/breakpoint`, `actions/code/stack-frame`, `actions/debug/next-statement`. The flask is new; the digits are DejaVu Sans Bold as paths, and drawn on whole pixels at 16 px.
+- **SVG:** `icons-svg/actions/`, `icons-svg/objects/`, `icons-svg/apps/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 23 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 46 SVGs, 0 errors. `check-icon.py --png`: 230 PNGs, 0 errors. All 23 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** the ten keys show digits; the key with this number is the subject.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — internal shadows of 40 more generated icons — modified, re-rendered
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

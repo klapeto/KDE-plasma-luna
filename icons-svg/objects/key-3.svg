@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="key-cap39-side" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#e6e6e6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#999999;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="key-cap39-top" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cccccc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="key-cap">
+  <g transform="translate(23.0000,23.0000) scale(1.00000,1.00000) translate(-23.0000,-23.0000)">
+   <g id="key-cap39-key-cap">
+    <rect x="1.0" y="1.0" width="44" height="44" rx="4" style="fill:url(#key-cap39-side);stroke:#666666;stroke-width:2" />
+    <rect x="7" y="4" width="32" height="32" rx="3" style="fill:url(#key-cap39-top);stroke:#cccccc;stroke-width:1" />
+   </g>
+  </g>
+ </g>
+ <g id="digit">
+  <path d="m 26.773437,18.421875 q 2.359375,0.609375 3.578125,2.125 1.234375,1.5 1.234375,3.828125 0,3.46875 -2.65625,5.28125 -2.65625,1.796875 -7.75,1.796875 -1.796875,0 -3.609375,-0.296875 Q 15.773438,30.875 14.007813,30.296875 V 25.65625 q 1.6875,0.84375 3.343749,1.28125 1.671875,0.421875 3.28125,0.421875 2.390625,0 3.65625,-0.828125 1.28125,-0.828125 1.28125,-2.375 0,-1.59375 -1.3125,-2.40625 -1.296875,-0.828125 -3.84375,-0.828125 h -2.40625 v -3.875 h 2.53125 q 2.265625,0 3.375,-0.703125 1.109375,-0.71875 1.109375,-2.171875 0,-1.34375 -1.078125,-2.078125 -1.078125,-0.734375 -3.046875,-0.734375 -1.453125,0 -2.9375,0.328125 -1.484375,0.328125 -2.953124,0.96875 V 8.25 q 1.781249,-0.5 3.531249,-0.75 1.75,-0.25 3.4375,-0.25 4.546875,0 6.796875,1.5 2.265625,1.484375 2.265625,4.484375 0,2.046875 -1.078125,3.359375 -1.078125,1.296875 -3.1875,1.828125 z" style="fill:#003399;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>
