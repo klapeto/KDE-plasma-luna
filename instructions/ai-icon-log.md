@@ -38,6 +38,24 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — function-plug, function-run, database-index-function, database-index-function-unique, database-index-unique, table-go, table-link, table-plug, tables-hash, tables-index, hash-sign-key, document-table, json-key, schema-link, database-blue-chip, database-blue-gear, database-blue-plugin, database-blue-star, database-green-chip, database-green-gear, database-green-plugin, database-green-star, database-red-chip, database-red-gear, database-red-plugin, database-red-star, database-violet-chip, database-violet-gear, database-violet-plugin, database-violet-star, key-grey, plugin-plug, level-low — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D23", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** database tools.
+  - `database-<colour>-<mark>`: 16 database drivers that must only differ: blue, green, violet, red with a gear, plugin box, chip or star.
+  - `-plug`: from outside (`table-plug`, `function-plug`, `plugin-plug`). `table-link`, `schema-link`, `table-go`, `function-run`.
+  - `database-index-*`: index on a function, unique, both. `tables-index`, `tables-hash`: clusters of tables.
+  - `hash-sign-key`, `json-key`: a hash table and a document with a key. `key-grey`: the grey key. `document-table`: result in the editor.
+  - `level-low`: a gauge that is filled a little; more levels follow in batch D25.
+- **Based on:** existing artwork: `objects/database`, `plugin`, `key`, `actions/table/table`, `column-index`, `unique_constraint`, `actions/database/database-index`, `actions/text/hash-sign`, `actions/code/code-function`, `run`, `actions/tools/configure`, `actions/favourites/favourites`, `actions/navigation/go-jump`, `actions/network/connect`, `emblems/shortcut`, `devices/cpu`, `mime/json`, `schema`, `document`. The databases and the grey key are recoloured. `level-low` is drawn from scratch.
+- **SVG:** `icons-svg/objects/`, `actions/`, `mime/`, `status/level/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 29 in `actions/`, 3 in `mimetypes/`, 1 in `status/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 66 SVGs, 0 errors. `check-icon.py --png`: 330 PNGs, 0 errors. All 33 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — folder-database — changed
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
