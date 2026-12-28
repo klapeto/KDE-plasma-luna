@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — cmake-bug, cmake-refresh, application-add, class-thread, class-extension, enum-extension, struct-extension, ball-green — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D65", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** C and C++ tools. `cmake-bug`, `cmake-refresh`: debug and reload a CMake project. `application-add`: a new program. `class-thread`: a class that guards its data between threads (actor). `class-extension`, `enum-extension`, `struct-extension`: something added to a type from outside, with the arrow of `extension-method`. `ball-green`: ready.
+- **Based on:** `mime/text-x-cmake`, `actions/debug/bug`, `emblems/modified` (arrows), `objects/window-xp`, `actions/symbols/add`, `actions/code/code-class`, `actions/code/thread`, `actions/code/enum-member` (its gold plate, twice) and `actions/code/enum.16`, `actions/code/package`, `actions/system/notification-progress-active` (recoloured). The arrow is the plain blue one of earlier batches.
+- **SVG:** `icons-svg/actions/code/`, `apps/`, `mime/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 6 in `actions/`, 2 in `mimetypes/` (10 sizes each) · shadow navy, none under the lines of the two class icons and the thread (`class="no-shadow"`) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 16 SVGs, 0 errors. `check-icon.py --png`: 80 PNGs, 0 errors. All 8 were looked at on one sheet as SVG and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below; the thread casts none, because it is a line.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — cubes, cube-lock, cube-green-warning, ship-wheel-blue-refresh, shield-user, globe-lock, browser-off, eye-off, hard-disk-claim, hard-disk-gear — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
