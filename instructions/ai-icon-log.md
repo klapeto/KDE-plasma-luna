@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — cell-merge-above, cell-merge-below, cells-merge, cell-split, notepad-hourglass, notepad-error, notepad-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D72", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** the cells of a notebook lie one above the other: `cell-merge-above` and `cell-merge-below` move the white cell to the blue one, `cells-merge` brings two together, `cell-split` cuts one at the red line. `notepad-hourglass`, `notepad-error`, `notepad-off`: a notebook server that is busy, has failed or is stopped.
+- **Based on:** the cells are drawn new, in the colours of `actions/edit/edit-table-cell-merge` and `edit-table-cell-split`, which join and cut cells side by side. `apps/notepad`, `objects/hourglass`, `actions/symbols/error`.
+- **SVG:** `icons-svg/actions/table/`, `icons-svg/apps/`; each with a `.16.svg`, which intellij-luna-theme needs. At 16 px the arrows of the merge icons have no shaft, so that their direction shows.
+- **PNGs:** 7 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 14 SVGs, 0 errors. `check-icon.py --png`: 70 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — run-next, package-off, variable-delete, console-python, notepad-python, notepad-run, list-package, folder-python — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

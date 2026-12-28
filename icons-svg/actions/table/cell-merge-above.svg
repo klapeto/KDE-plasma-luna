@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a0" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="a1" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cce6ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="a2" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="cell0">
+  <rect x="1.75" y="1.75" width="44.5" height="9.5" style="fill:url(#a0);stroke:#0052cc;stroke-width:1.5" />
+ </g>
+ <g id="cell1">
+  <rect x="1.75" y="33.75" width="44.5" height="12.5" style="fill:url(#a1);stroke:#0052cc;stroke-width:1.5" />
+ </g>
+ <g id="arrow2">
+  <path d="M20 30.5 V25 H13 L24 14.5 L35 25 H28 V30.5 z" style="fill:url(#a2);stroke:#006600;stroke-width:1.2000000000000002;stroke-linejoin:round" />
+ </g>
+</svg>
