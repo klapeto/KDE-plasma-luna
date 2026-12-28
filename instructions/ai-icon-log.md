@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — completion-error, text-style-outline, text-style-plain, text-style-semi-transparent, text-style-solid, window-pane-left-tabs, cellphone-android, cellphone-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D33", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `text-style-plain`, `-outline`, `-semi-transparent`, `-solid`: the background of a text in a picture: none, only an outline, half transparent, filled.
+  - `window-pane-left-tabs`: a window with a side pane and editor tabs, beside `window-pane-left`.
+  - `completion-error`: a suggested completion with errors. `cellphone-android`: an Android phone. `cellphone-off`: remote control by phone is off.
+- **Based on:** the letter of `actions/text/format-text-color`, `actions/window/window-pane-left`, `actions/code/completion`, `actions/symbols/error`, `cancel`, `devices/cellphone`, the robot of `actions/run/profile-android`. The tiles, dashed frames and tabs are new.
+- **SVG:** `icons-svg/actions/`, `icons-svg/devices/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 6 in `actions/`, 2 in `devices/` (10 sizes each) · shadow navy, none for `text-style-plain` and `-outline` (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 16 SVGs, 0 errors. `check-icon.py --png`: 80 PNGs, 0 errors. All 8 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** the four text styles show a letter, because the letter is the subject (section 4, no letters).
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — git-add, project-add, comment-lock, text-compact, schema-add, leaf, robot — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

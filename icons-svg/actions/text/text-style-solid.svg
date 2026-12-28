@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="tile-fill" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="tile">
+  <rect x="1" y="1" width="44" height="44" rx="6" style="fill:url(#tile-fill);stroke:#003399;stroke-width:2" />
+ </g>
+ <g id="letter">
+  <path transform="translate(8.1944 36) scale(0.040899)" d="M208.98437 -35.644531 V0 H9.765625 V-35.644531 L58.59375 -48.828125 291.50391 -660.15625 h141.60156 l231.93359 611.328125 49.80469 13.183594 V0 H423.33984 v-35.644531 l75.6836 -13.183594 -62.5 -169.433595 H185.05859 L125 -48.828125 z M312.98828 -561.52344 205.07812 -271.97266 h212.89063 z" style="fill:#ffffff;fill-rule:evenodd" />
+ </g>
+</svg>
