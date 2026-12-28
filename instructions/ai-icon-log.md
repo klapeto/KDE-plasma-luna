@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — arrows-in-out, up-right, conflict-all, conflict-content-property, conflict-content, conflict-content-tree, conflict-property, conflict-property-tree, conflict-tree, merge-cancel, merge-check, pull-request-closed, process-dots-1, process-dots-2, process-dots-3, process-dots-4, process-dots-5 — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D18", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** version control.
+  - `conflict-*`: what is in conflict, with the warning sign: a page (content), a gear (properties), boxes (tree), and every combination.
+  - `merge-check`, `merge-cancel` (mark as merged or not), `pull-request-closed`; `up-right` and `arrows-in-out` for outgoing, and incoming and outgoing changes.
+  - `process-dots-1` to `-5`: a small progress animation of three balls.
+- **Based on:** existing artwork: `mime/document`, the gear of `actions/code/property`, `actions/code/hierarchy`, `actions/symbols/warning`, `cancel`, `error`, `emblems/checkmark`, `actions/vcs/vcs-merge`, `actions/code/pull-request`, `actions/navigation/down-left`; the balls of `status/process/process-working-*`.
+- **SVG:** `icons-svg/actions/` (`navigation`, `vcs`), `status/process/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 12 in `actions/`, 5 in `status/` (10 sizes each) · shadow navy, none under the lines of the boxes; none at 16 to 32 px for the merge and pull request icons and the balls (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 34 SVGs, 0 errors. `check-icon.py --png`: 170 PNGs, 0 errors. All 17 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** `conflict-all` has four objects instead of three, because it stands for all three kinds of conflict.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — checkbox-empty, checkbox-partial, arrow-double-both, arrow-double-left, arrow-double-right, down-left, approved-edit, compare-3-left-middle, compare-3-left-right, compare-3-middle-right, compare-4-left-bottom, compare-4-left-middle, compare-4-left-right, compare-4-middle-bottom, compare-4-middle-right, compare-4-right-bottom — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
