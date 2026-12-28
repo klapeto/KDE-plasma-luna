@@ -38,6 +38,25 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — character-set: no shadow — PNGs rendered again
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto), after the change of the four variants below: "fix the sisters as well"
+- **SVG:** not changed; `icons-svg/actions/localization/character-set.svg` and its `.16.svg` are the maintainer's drawings.
+- **PNGs:** `actions/character-set` in all 10 sizes, which were the maintainer's own of 2024 · no shadow, `render-icon.sh --no-shadow` (only plain letters, section 7.3) · Krita found as a local AppImage. Use the same option when rendering it again.
+- **Aliases:** `actions/character-set-symbolic` is a link to it and changes with it.
+- **Verification:** compared with the old PNGs in every size: the artwork is the same, only the shadow is gone. `check-icon.py --png`: 10 PNGs, 0 errors. Looked at from 16 to 128 px.
+- **Open issues:** none.
+
+### 2026-12-28 — character-set-cancel, character-set-up, character-set-down, character-set-up-down: no shadow on the letters — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto), about the same icons in intellij-luna-theme: 'the "localization letters" are not very recognizable because of their shadows. maybe remove the shadow from this?'
+- **SVG:** in both sizes the letters are marked `class="no-shadow"` (section 7.3), and the internal shadow of the sign or arrow on them is gone. Nothing else changed.
+- **PNGs:** the same 4 in `actions/` again (10 sizes each) · shadow navy, only under the signs and arrows · Krita found as a local AppImage.
+- **Verification:** `check-icon.py --ai`: 8 SVGs, 0 errors. `check-icon.py --png`: 40 PNGs, 0 errors. Looked at as PNG at 128, 48, 32 and 16 px.
+- **Open issues:** none. `character-set` itself followed, see the entry above.
+
 ### 2026-12-28 — array-new, character-set-down, character-set-up, character-set-up-down, window-users — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
