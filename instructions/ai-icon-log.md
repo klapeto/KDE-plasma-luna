@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — fs-source-file, fs-script-file, fs-signature-file — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Fix the F# and map", in the intellij-luna-theme repository.
+- **Concept:** the letters "F#" are now `#0066cc`, from the palette, instead of `#006699`, which isn't in it. Nothing else changed.
+- **Based on:** the existing icons.
+- **SVG:** `icons-svg/mime/`, each with its `.16.svg`.
+- **PNGs:** `mimetypes/`, 10 sizes each, rendered again · shadow navy · Krita found as a local AppImage.
+- **Aliases:** unchanged.
+- **Verification:** `check-icon.py --ai`: 6 SVGs, 0 errors. `check-icon.py --png`: 30 PNGs, 0 errors. Compared with the old PNGs at 48 px.
+- **Deviations:** the letters are the subject, as before.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — code-context-new, code-typedef-frame, function-globe, function-lock, variable-frame, variable-link, dialog-layers-add, vb-source-file — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
