@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="clipboard32-linearGradient4379">
    <stop id="clipboard32-stop4375" offset="0" style="stop-color:#d2d6dd;stop-opacity:1" />
@@ -112,6 +113,13 @@
     <path id="clipboard32-path4355-7" d="m 17.567709,0.5 c 0,0 0.182927,1.5 -0.5,1.5 -0.682927,0 -0.682927,1.5 0,1.5 h 5 c 0.682926,0 0.682926,-1.4999992 0,-1.5 -0.682927,8e-7 -0.5,-1.5 -0.5,-1.5 z" style="fill:url(#clipboard32-linearGradient1593);fill-opacity:1;stroke:#818ca0;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
    </g>
   </g>
+ </g>
+ <g id="brush-shadow" clip-path="url(#brush-shadow-clip)">
+  <defs>
+   <clipPath id="brush-shadow-clip"><path d="M 17.569 -4.009e-05 A 0.5 0.5 0 0 0 17.072 0.56 C 17.072 0.56 17.093 0.767 17.088 1 L 16.068 1 C 14.688 1 13.568 2.139 13.568 3.527 L 13.568 11.473 C 13.568 12.861 14.688 14 16.068 14 L 23.068 14 C 24.448 14 25.569 12.861 25.569 11.473 L 25.569 3.527 C 25.569 2.139 24.448 1 23.068 1 L 22.046 1 C 22.041 0.767 22.065 0.56 22.065 0.56 A 0.5 0.5 0 0 0 21.568 -4.009e-05 L 17.569 -4.009e-05 z " transform="translate(6.0000,6.9845) scale(0.99778,0.99778) translate(-7.0000,-7.0000) translate(-12.567709)"/></clipPath>
+   <filter id="brush-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 122.77 166.146 C 120.28 168.636 117.699 170.179 115.053 170.801 L 101.055 173.129 L 91.489 178.741 C 88.844 180.764 86.128 181.77 83.326 181.77 C 81.77 181.77 80.195 183.011 78.639 185.501 C 77.394 187.68 75.382 188.149 72.581 186.904 C 72.587 186.985 72.574 187.078 72.581 187.159 C 73.207 196.48 75.554 203.644 79.596 208.618 C 89.21 220.019 97.774 225.666 105.328 225.55 L 105.966 228.005 L 141.615 243.853 C 147.858 251.175 154.885 257.088 162.692 261.614 C 170.006 265.816 184.389 272.822 205.866 282.627 L 241.355 298.251 C 247.736 302.142 252.73 301.673 256.31 296.848 C 259.734 292.179 259.265 287.988 254.907 284.253 C 215.221 251.104 191.319 232.363 183.226 228.005 C 181.481 227.008 174.299 223.798 161.671 218.408 L 161.99 218.184 L 141.455 196.023 L 139.893 196.916 L 139.893 196.884 C 138.321 191.854 135.104 187.997 130.231 185.278 C 127.274 183.566 124.793 177.196 122.77 166.146 z " transform="translate(-0.5,0.4) translate(9.3000,10.8700) scale(0.04688,0.04688) translate(-121.6000,-128.2133) translate(-12.567709) matrix(1.306584,0,0,1.306584,-82.260413,-177.08737)" style="opacity:0.5;filter:url(#brush-shadow-blur)"/>
  </g>
  <g id="brush">
   <g transform="translate(9.3000,10.8700) scale(0.04688,0.04688) translate(-121.6000,-128.2133)">

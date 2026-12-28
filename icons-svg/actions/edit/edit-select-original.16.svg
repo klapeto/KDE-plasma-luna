@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient id="documents42-linearGradient3825">
    <stop id="documents42-stop3821" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
@@ -98,6 +99,13 @@
     </g>
    </g>
   </g>
+ </g>
+ <g id="cursor-shadow" clip-path="url(#cursor-shadow-clip)">
+  <defs>
+   <clipPath id="cursor-shadow-clip"><path d="M -39.432 7.5 L -39.432 19 A 0.5 0.5 0 0 0 -38.931 19.501 L -34.431 19.501 L -34.431 22.001 A 0.5 0.5 0 0 0 -33.932 22.5 L -24.932 22.5 A 0.5 0.5 0 0 0 -24.865 22.495 A 0.5 0.5 0 0 0 -24.433 22.001 L -24.433 14.001 A 0.5 0.5 0 0 0 -24.932 13.499 L -25.431 13.499 L -25.431 13 L -25.83 13 L -27.119 11.388 A 0.5 0.5 0 0 0 -27.117 11.388 A 0.5 0.5 0 0 0 -26.932 11 A 0.5 0.5 0 0 0 -27.431 10.501 L -30.427 10.501 L -30.432 10.496 L -30.432 10 L -30.829 10 L -32.118 8.389 A 0.5 0.5 0 0 0 -31.931 7.999 A 0.5 0.5 0 0 0 -32.433 7.5 L -39.432 7.5 z " transform="translate(6.2000,6.2000) scale(0.82593,0.82593) translate(-7.5067,-7.5067) translate(-12.567709) translate(52,-7.5)"/></clipPath>
+   <filter id="cursor-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>
+  </defs>
+  <path d="M 102.156 38.958 A 3.06 3.06 0 0 0 99.248 42.623 C 101.828 55.62 112.322 94.205 122.95 132.611 C 133.579 171.017 144.323 209.075 147.17 219.85 A 3.06 3.06 0 0 0 153.066 219.89 C 157.302 205.034 163.197 193.436 174.736 183.879 L 220.507 243.114 A 3.06 3.06 0 0 0 224.968 243.512 L 253.012 218.257 A 3.06 3.06 0 0 0 253.371 214.074 L 210.827 161.412 C 224.036 154.754 241.963 151.327 253.69 151.692 A 3.06 3.06 0 0 0 255.562 146.155 C 240.051 135.198 207.071 111.21 175.533 88.633 C 143.995 66.055 114.25 45.048 103.71 39.316 A 3.06 3.06 0 0 0 102.156 38.958 z " transform="translate(-0.5,0.4) translate(11.1715,10.0000) scale(0.04903,0.04903) translate(-165.5467,-141.6533) translate(-12.567709)" style="opacity:0.5;filter:url(#cursor-shadow-blur)"/>
  </g>
  <g id="cursor">
   <g transform="translate(11.1715,10.0000) scale(0.04903,0.04903) translate(-165.5467,-141.6533)">

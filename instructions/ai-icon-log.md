@@ -38,6 +38,17 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — 17 icons in actions/edit: internal shadow at 16 px — edited
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "421", the generated icons that have an internal shadow in the master but none in their `.16.svg`. This is the first folder of them, for the maintainer to judge.
+- **Icons:** `edit-clone`, `edit-clone-unlink`, `edit-image-face-add`, `edit-image-face-detect`, `edit-image-face-recognize`, `edit-image-face-show`, `edit-paste-style`, `edit-select-original`, `edit-table-delete-column`, `edit-table-delete-row`, `insert-button`, `insert-table`, `insertcellcopy`, `password-copy`, `special_paste`, `username-copy`, `xml-node-delete`.
+- **Change:** the objects that have an internal shadow in the master have one in the `.16.svg` too, with the values for 16 px, clipped to the outline of what lies below, on the side where it shows. Nothing else in the drawings changed.
+- **Left without, 6:** `edit-delete-shred` and `entry-new`, where it can hardly be seen; `edit-table-cell-merge` and `edit-table-cell-split`, where it only made the small cells look dirty; `edit-group` and `edit-select-all-layers`, whose sheets are one object at 16 px.
+- **PNGs:** the 16 px ones, 17 files; the other sizes come from the unchanged masters.
+- **Verification:** `check-icon.py --ai`: 17 SVGs, 0 errors. `check-icon.py --png`: 0 errors. Each PNG was compared with its old version: only pixels inside the artwork changed. All were looked at enlarged, before and after.
+- **Open issues:** 398 of the 421 icons are in other folders and not looked at yet. Pending manual review by the maintainer.
+
 ### 2026-12-28 — js-source-file, ts-source-file — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
