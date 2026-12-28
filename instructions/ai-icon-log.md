@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — *-monitor (6), vr-headset, laptop-cloud, foldable-* (5), cloud-gear — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D108", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `devices/car-monitor`, `laptop-monitor`, `video-television-monitor`, `smartwatch-monitor`, `glasses-monitor`, `vr-headset`, `vr-headset-monitor`, `laptop-cloud`, `foldable-half-folded`, `foldable-flipped`, `foldable-dual-display`, `foldable-rear-display`, `foldable-tent`, `network/cloud-gear`.
+- **Concept:** devices that exist only on the computer, with a small monitor in front; a virtual reality headset; a computer used over the network; the ways a folding phone can be held: half open, turned round, with both screens, with the rear screen, and standing like a tent; settings of a cloud service.
+- **Based on:** `applets/car`, `devices/laptop`, `video-television`, `smartwatch`, `glasses`, `monitor`, `network/cloud`, `actions/tools/configure`. The headset and the folding phones are drawn from scratch.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 13 in `devices/`, `cloud-gear` in `actions/` like the other cloud icons (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 28 SVGs, 0 errors. `check-icon.py --png`: 140 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — car-cloud, cellphone-cloud, video-television-cloud, smartwatch-cloud, auth-sim-globe, glasses, clock-run, hourglass-warning, escape-direction-all-eye, aspect-ratio — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
