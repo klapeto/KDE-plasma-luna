@@ -38,6 +38,15 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — application-x-m4 — edited (16 px)
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Sharpen makefile page"
+- **Change:** only the symbol in `icons-svg/mime/application-x-m4.16.svg`: two arrows over a dotted bar, drawn by hand on whole pixels, as in `makefile-refresh`. The scaled-down symbol was blurred. The page and the 48 px master are the same.
+- **PNGs:** `mimetypes/application-x-m4` at 16 px; the other nine sizes are identical to before. The alias `text-x-makefile` shows it too.
+- **Verification:** `check-icon.py --ai` and `--png`: 0 errors. Compared with the old PNGs at every size.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — makefile-refresh, database-refresh, computer-bug, interface-extension — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
