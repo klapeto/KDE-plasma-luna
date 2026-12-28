@@ -38,6 +38,21 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — git-add, project-add, comment-lock, text-compact, schema-add, leaf, robot — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D32", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `robot`: an AI agent. `leaf`: economical mode. `text-compact`: a long text is shortened.
+  - `git-add`, `project-add`, `schema-add`: the known picture with the green plus. `comment-lock`: the chat is blocked.
+- **Based on:** `actions/code/git`, `actions/code/project`, `mime/schema`, `actions/comment/comment`, `actions/symbols/add`, `actions/security/lock`. The robot, the leaf and the text lines are new; the arrows are the usual blue ones.
+- **SVG:** `icons-svg/actions/`, `mime/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 6 in `actions/`, 1 in `mimetypes/` (10 sizes each) · shadow navy, none under the text lines (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 14 SVGs, 0 errors. `check-icon.py --png`: 70 PNGs, 0 errors. All 7 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** the front of the robot has two lamps and so resembles a face; it shows a machine, not a person (section 4, no faces).
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — folder-network — changed
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
