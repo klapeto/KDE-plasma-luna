@@ -38,6 +38,23 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — pseudo-class, pseudo-element, office-chart-bubble, office-chart-stock, globe-check, globe-new, globe-warning, ball, paw — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D27", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `globe-check`, `globe-new`, `globe-warning`: a web feature that all, only new or not all browsers support.
+  - `pseudo-class`, `pseudo-element`: CSS selectors, a tile with two or four dots.
+  - `office-chart-bubble`, `office-chart-stock`: bubble chart and stock (candlestick) chart, on the graph paper of the other charts.
+  - `ball` (sports), `paw` (animals): categories of the emoji picker.
+- **Based on:** `network/globe`, `emblems/checkmark`, `emblems/new`, `actions/symbols/warning`, and the graph paper and colours of `actions/graphs/office-chart-scatter`. The tiles, bubbles, candles, ball and paw are new.
+- **SVG:** `icons-svg/actions/`, `network/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 9 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 18 SVGs, 0 errors. `check-icon.py --png`: 90 PNGs, 0 errors. All 9 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — folder-table — changed
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
@@ -49,7 +66,7 @@ Write "none" rather than deleting a line.
 ### 2026-12-28 — code-context-sort-key, code-context-sort, media-seek-forward-key, column-violet, table-number, table-row-view, table-search-violet, tables, table-trigger, text-key, script-function, text-refresh, key-violet, folder-scroll, folder-server, shield — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
-- **Requested by / request:** maintainer (klapeto): "do D23", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Requested by / request:** maintainer (klapeto): "do D26", a batch of the intellij-luna-theme repository, whose new designs are made here first.
 - **Concept:** database tools.
   - `table-number` (sequence), `table-trigger`, `table-row-view` (one record), `tables` (cluster), `column-violet`, `key-violet`, `table-search-violet`: virtual column, key and view.
   - `code-context-sort`, `code-context-sort-key`: a sorted set, with a key. `media-seek-forward-key`: a stream with a key. `text-key`: a text with a key.
@@ -65,7 +82,7 @@ Write "none" rather than deleting a line.
 ### 2026-12-28 — array-key, code-context-key, operator-class, operator-family, operator, procedure, type-cast, table-camera-refresh, table-camera, table-partition, table-projection, user-key, view-upload, document-camera, database-run, database-tools, factory-user, folder-function, level-auto, level-empty-red, level-full-blue, level-full, level-full-yellow, level-half-blue, level-half, level-half-yellow, level-low-blue, level-low-yellow — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
-- **Requested by / request:** maintainer (klapeto): "do D23", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Requested by / request:** maintainer (klapeto): "do D25", a batch of the intellij-luna-theme repository, whose new designs are made here first.
 - **Concept:** database tools.
   - `level-*`: a gauge that is empty, filled a little, half or full, in grey, blue, yellow or red. `level-auto`: three dots.
   - `array-key`, `code-context-key`: a list and a document field with a key. `operator`: a tile with ±, `operator-class`, `operator-family`: its class and its group. `procedure`: a method with a gear. `type-cast`: one value becomes another.
@@ -82,7 +99,7 @@ Write "none" rather than deleting a line.
 ### 2026-12-28 — function-plug, function-run, database-index-function, database-index-function-unique, database-index-unique, table-go, table-link, table-plug, tables-hash, tables-index, hash-sign-key, document-table, json-key, schema-link, database-blue-chip, database-blue-gear, database-blue-plugin, database-blue-star, database-green-chip, database-green-gear, database-green-plugin, database-green-star, database-red-chip, database-red-gear, database-red-plugin, database-red-star, database-violet-chip, database-violet-gear, database-violet-plugin, database-violet-star, key-grey, plugin-plug, level-low — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
-- **Requested by / request:** maintainer (klapeto): "do D23", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Requested by / request:** maintainer (klapeto): "do D24", a batch of the intellij-luna-theme repository, whose new designs are made here first.
 - **Concept:** database tools.
   - `database-<colour>-<mark>`: 16 database drivers that must only differ: blue, green, violet, red with a gear, plugin box, chip or star.
   - `-plug`: from outside (`table-plug`, `function-plug`, `plugin-plug`). `table-link`, `schema-link`, `table-go`, `function-run`.
