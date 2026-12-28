@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — array-new, character-set-down, character-set-up, character-set-up-down, window-users — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D57", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** `character-set-up`, `character-set-down`, `character-set-up-down`: the general language, a specific one, and both. `array-new`: a new array. `window-users`: a template that is shared, next to `window-user`.
+- **Based on:** `actions/localization/character-set`, `actions/code/array`, `emblems/new`, `actions/window/window`, `actions/user/users`. The arrows are new, in the style of the blue arrow of `actions/symbols/critical-upload`.
+- **SVG:** `icons-svg/actions/localization/`, `actions/code/`, `actions/window/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 5 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 10 SVGs, 0 errors. `check-icon.py --png`: 50 PNGs, 0 errors. All 5 were looked at on one sheet as SVG and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — completion-edit, completion-key, completion-popup, completion-tools, character-set-cancel — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
