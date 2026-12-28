@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — search-warning, favourites-add-off, link-show, save-transfer, library-remove — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D55", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** `save-transfer`: how settings are saved and loaded. `search-warning`: find suppressed warnings. `favourites-add-off`: adding a bookmark is not available. `link-show`: show references. `library-remove`: leave a library out.
+- **Based on:** `actions/save/save`, `actions/network/transfer`, `actions/edit/search`, `actions/symbols/warning`, `actions/favourites/favourites-add` (in grey), the chain of `actions/network/remove-link`, `actions/view/view-visible`, `mime/library`, `actions/symbols/remove`.
+- **SVG:** `icons-svg/actions/save/`, `actions/edit/`, `actions/favourites/`, `actions/network/`, `mime/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 4 in `actions/`, 1 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 10 SVGs, 0 errors. `check-icon.py --png`: 50 PNGs, 0 errors. All 5 were looked at on one sheet as SVG and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — flask-globe — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
