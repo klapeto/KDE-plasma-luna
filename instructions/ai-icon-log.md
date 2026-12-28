@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — hook, json-package, unit-test-watch, ts-source-file-gear, ts-source-file-gear-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D70", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** `hook`: a React hook, as a steel fishing hook. `json-package`: the `package.json` file. `unit-test-watch`: tests that run again when a file changes. `ts-source-file-gear`: the TypeScript service, and the same switched off.
+- **Based on:** `mime/json`, `mime/ts-source-file`, `actions/code/package`, `actions/code/unit-test`, `actions/view/view-visible`, `actions/tools/configure`. The hook is drawn new, with a wider body and thinner outline at 16 px.
+- **SVG:** `icons-svg/objects/`, `icons-svg/mime/`, `icons-svg/actions/code/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 2 in `actions/`, 3 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 10 SVGs, 0 errors. `check-icon.py --png`: 50 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — wand-add, view-list-tree-goto — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
