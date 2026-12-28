@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — three change logs, database-index-add and -delete, two relations, three check constraints, table-delete, table-number-add and -delete, database-camera — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D79", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `mime/changelog-add`, `-move` and `-star`; `actions/database/database-index-add` and `-delete`, `relation-many-to-many` and `-many-to-one`; `actions/table/check-constraint-add`, `-delete` and `-edit`, `table-delete`, `table-number-add` and `-delete`; `objects/database-camera`.
+- **Concept:** create, drop or rename a part of a database; add, move or mark a change log; a snapshot of a database; relations between tables, drawn as in a database diagram.
+- **Based on:** `mime/text-x-changelog`, `actions/database/database-index`, `actions/table/check-constraint`, `table` and `table-number`, `objects/database`, `devices/camera-photo`, `actions/symbols/add`, `actions/edit/delete`, `actions/draw/pencil`, `actions/code/variable-star`; the relations are new.
+- **SVG:** `icons-svg/actions/database/`, `icons-svg/actions/table/`, `icons-svg/objects/`, `icons-svg/mime/`; each with a `.16.svg`, which intellij-luna-theme needs. The relations are drawn on whole pixels at 16 px.
+- **PNGs:** 11 in `actions/`, 3 in `mimetypes/` (10 sizes each) · shadow navy, none for the relations (`--no-shadow`) and under the letters of the constraints (`class="no-shadow"`) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 28 SVGs, 0 errors. `check-icon.py --png`: 140 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — cloud-transfer, heart-pulse — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
