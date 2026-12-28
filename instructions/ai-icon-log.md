@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — comment-add, comment-off, graph-line-external, hourglass — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D34", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `hourglass`: waiting, after the wait cursor of Windows. `comment-add`: a new chat. `comment-off`: chat is not available. `graph-line-external`: statistics that open outside the program.
+- **Based on:** `actions/comment/comment`, `actions/symbols/add`, `actions/graphs/graph-line`, `actions/navigation/up-right`. The hourglass is new.
+- **SVG:** `icons-svg/actions/`, `icons-svg/objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 4 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 8 SVGs, 0 errors. `check-icon.py --png`: 40 PNGs, 0 errors. All 4 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — completion-error, text-style-outline, text-style-plain, text-style-semi-transparent, text-style-solid, window-pane-left-tabs, cellphone-android, cellphone-off — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

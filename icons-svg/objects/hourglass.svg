@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc66;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cc6600;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#803300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cce6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="hourglass">
+  <path d="M10 6 H36 V11 C36 18 26 20 26 23 C26 26 36 28 36 35 V40 H10 V35 C10 28 20 26 20 23 C20 20 10 18 10 11 z" style="fill:url(#glass);stroke:#336699;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M13.5 14 H32.5 C30.5 18 24.5 19.5 24 23 V34 L34 38.6 H12 L22 34 V23 C21.5 19.5 15.5 18 13.5 14 z" style="fill:url(#sand);stroke:#cc9900;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M13 9 V12 C13 13 13.4 14 14 15" style="fill:none;stroke:#ffffff;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="5" y="0.8" width="36" height="6" rx="2" style="fill:url(#wood);stroke:#662200;stroke-width:1.6" />
+  <rect x="5" y="39.2" width="36" height="6" rx="2" style="fill:url(#wood);stroke:#662200;stroke-width:1.6" />
+ </g>
+</svg>
