@@ -38,6 +38,21 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — package-add, assembly-file-add, assembly-file-diff, assembly-file-error, assembly-file-search, library-add, gear-add, folder-diff, folder-link, folder-package-diff, folder-package-off, folder-tar-diff, folder-tar-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D43", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `assembly-file-add`, `-error`, `-search`, `-diff`: add, find or compare an assembly, or one that is broken. `library-add`, `package-add`: add a library, a package. `gear-add`: add a process.
+  - `folder-diff`, `folder-package-diff`, `folder-tar-diff`: compare folders, also of packages and archives. `folder-link`: a folder of references. `folder-package-off`, `folder-tar-off`: not loaded.
+- **Based on:** the maintainer's `mime/library`, `objects/software`, `places/folder-flatpak`, `actions/tools/configure`, `actions/symbols/add`, `error`, `actions/edit/search`, `emblems/shortcut`, and the existing `mime/assembly-file`, `places/folder-tar`, `actions/vcs/vcs-diff`.
+- **SVG:** `icons-svg/mime/`, `actions/code/`, `objects/`, `places/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 2 in `actions/`, 5 in `mimetypes/`, 6 in `places/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 26 SVGs, 0 errors. `check-icon.py --png`: 130 PNGs, 0 errors. All 13 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — lambda-wand, document-nested, cs-script-file, database-class — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
