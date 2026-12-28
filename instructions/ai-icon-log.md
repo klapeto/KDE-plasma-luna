@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — cubes, cube-lock, cube-green-warning, ship-wheel-blue-refresh, shield-user, globe-lock, browser-off, eye-off, hard-disk-claim, hard-disk-gear — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D64", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** cluster tools. `cubes`: several units of work (pods); `cube-lock`: a rule for their security; `cube-green-warning`: running with errors. `ship-wheel-blue-refresh`: reload the cluster's settings. `shield-user`: an account of a service. `globe-lock`: a rule for the network. `hard-disk-claim`: storage that is asked for; `hard-disk-gear`: a kind of storage. `browser-off`, `eye-off`: inactive.
+- **Based on:** `actions/code/unit-test` (cube), `objects/ship-wheel`, `emblems/modified` (arrows), `status/security/shield`, `actions/user/user`, `actions/security/lock`, `actions/symbols/warning`, `network/globe`, `network/browser`, `actions/view/view-visible`, `devices/hard-disk`, `actions/tools/configure` (gear). The arrow to the disk is new.
+- **SVG:** `icons-svg/actions/view/`, `devices/`, `network/`, `objects/`, `status/security/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 7 in `actions/`, 2 in `devices/`, 1 in `status/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 20 SVGs, 0 errors. `check-icon.py --png`: 100 PNGs, 0 errors. All 10 were looked at on one sheet as SVG and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — ship-wheel-blue, ship-wheel-blue-error, ship-wheel-off, json-wheel, json-wheel-blue, list-wheel, cube, cube-warning, cube-resize, server-clock, server-warning, server-go-off, copy-off, chain, console-show — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
