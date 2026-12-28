@@ -38,6 +38,21 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — mustache-block, mustache-inverse, mustache-partial, mustache, mustache-unescaped, heading-level-down, heading-level-up — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D28", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `heading-level-up`, `heading-level-down`: heading of a higher or lower level, a letter H with an arrow.
+  - `mustache` and `-block`, `-inverse`, `-partial`, `-unescaped`: the opening braces of a template tag, with the sign that follows them (`#`, `^`, `>`) or a third brace.
+- **Based on:** the braces follow `actions/code/code-context`, the arrows the other small arrows. Letters and signs are the subject here, as in the text formatting icons.
+- **SVG:** `icons-svg/actions/text/`, `icons-svg/actions/code/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 7 in `actions/` (10 sizes each) · shadow navy, only under the arrows (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 14 SVGs, 0 errors. `check-icon.py --png`: 70 PNGs, 0 errors. All 7 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — pseudo-class, pseudo-element, office-chart-bubble, office-chart-stock, globe-check, globe-new, globe-warning, ball, paw — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
