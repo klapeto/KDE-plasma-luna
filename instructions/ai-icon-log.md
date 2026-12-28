@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — document-error, document-warning, document-console, document-output, dialog-layers-configure, snail — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D94", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `mimetypes/document-error`, `document-warning`, `document-console`, `document-output`; `actions/window/dialog-layers-configure`; `objects/snail`.
+- **Concept:** a log page with errors, with warnings, from a console, or with output; settings of layers; something slow.
+- **Based on:** `mime/document` with `actions/symbols/error`, `actions/symbols/warning`, `apps/console` or a blue arrow; `actions/window/dialog-layers` with `actions/tools/configure`. The snail is newly drawn, with fewer turns of its shell at 16 px.
+- **SVG:** `icons-svg/mime/`, `icons-svg/actions/`, `icons-svg/objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 4 in `mimetypes/`, 2 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 12 SVGs, 0 errors. `check-icon.py --png`: 60 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — window-dock-top-half, window-dock-right, window-dock-top, window-check, user-download, document-star — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
