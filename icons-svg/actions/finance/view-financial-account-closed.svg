@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <linearGradient xlink:href="#sheet45-linearGradient861" id="sheet45-linearGradient1832" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.8634903,0,0,3.8634903,-389.1189,-322.7853)" x1="110.94085" y1="94.871544" x2="102.62605" y2="83.838333" />
   <linearGradient id="sheet45-linearGradient861">
@@ -130,7 +131,7 @@
   <path d="M4.20 35.82 H8.96 M11.68 35.82 H16.44 M19.16 35.82 H23.92" style="fill:none;stroke:#ffffff;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
  </g>
  <g id="closed-sign-shadow" clip-path="url(#shadow49-clip)">
-  <g transform="translate(1,0.75)" style="filter:url(#shadow49-blur);opacity:0.5">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow49-blur);opacity:0.5">
    <circle cx="34.4" cy="34.4" r="8.8" style="fill:#000000;stroke:none;stroke-width:0" />
    <path d="M28.2 28.2 L40.6 40.6" style="fill:none;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
    <circle cx="34.4" cy="34.4" r="8.8" style="fill:none;stroke:#000000;stroke-width:5.6" />

@@ -2,6 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
   <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0"/><feGaussianBlur stdDeviation="0.8474"/></filter><filter id="surface-white" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0"/></filter><mask id="under2-surface" maskUnits="userSpaceOnUse" x="-400" y="-400" width="900" height="900"><g style="filter:url(#surface-white)"><use xlink:href="#under1"/></g></mask><mask id="under3-surface" maskUnits="userSpaceOnUse" x="-400" y="-400" width="900" height="900"><g style="filter:url(#surface-white)"><use xlink:href="#under1"/><use xlink:href="#under2"/></g></mask><linearGradient id="layers27-g" x1="0" y1="0" x2="0.8" y2="1">
    <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1"/>
@@ -51,7 +52,7 @@
    <g id="layers27-layers">
     <g transform="translate(0,0) scale(1)">
      <path id="under1" d="M23 24.7 L45.3 36 L23 44.5 L.7 36 z" style="fill:url(#layers27-g);stroke:#006600;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round"/>
-     <g id="under2-shadow" style="mask:url(#under2-surface)"><use transform="translate(1.2105,0.9079)" style="filter:url(#object-shadow)" xlink:href="#under2"/></g>
+     <g id="under2-shadow" style="mask:url(#under2-surface)"><use transform="translate(-1.2105,0.9079)" style="filter:url(#object-shadow)" xlink:href="#under2"/></g>
 <path id="under2" d="M23 12.7 L45.3 24 L23 32.5 L.7 24 z" style="fill:url(#layers27-y);stroke:#996600;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round"/>
      <g id="under3-shadow" style="mask:url(#under3-surface)"><use transform="translate(1.2105,0.9079)" style="filter:url(#object-shadow)" xlink:href="#under3"/></g>
 <path id="under3" d="M23 0.7000000000000002 L45.3 12 L23 20.5 L.7 12 z" style="fill:url(#layers27-b);stroke:#003399;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round"/>

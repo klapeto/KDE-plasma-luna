@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs id="defs">
   <filter id="object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
    <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
@@ -30,7 +31,7 @@
   <path d="M13 20.6 L37 32.8 L13 45 z" style="fill:url(#play-s);stroke:#666666;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
  </g>
  <g id="prohibited-shadow" mask="url(#prohibited-surface)">
-  <use xlink:href="#prohibited" transform="translate(1,0.75)" style="filter:url(#object-shadow)" />
+  <use xlink:href="#prohibited" transform="translate(-1,0.75)" style="filter:url(#object-shadow)" />
  </g>
  <g id="prohibited">
   <g transform="translate(34.6634,34.5000) scale(0.51066,0.51066) translate(-22.2000,-22.5200)">

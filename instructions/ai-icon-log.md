@@ -38,6 +38,35 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — internal shadows of 40 more generated icons — modified, re-rendered
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Correct the 40", after a check of all generated icons.
+- **Concept:** unchanged. The internal shadow (section 5, rule 8) of one object in each icon fell on the side where it lies outside the object below and can't be seen. It is on the lower left now; in `application-x-designer`, where it was on the left, on the lower right.
+- **Based on:** the existing drawings; nothing else in them changed. 3 were made for intellij-luna-theme (`method-implementing-sibling`, `folder-globe-remove`, `folder-orange-add`) and missed by the entry below.
+- **SVG:** 70 files, masters and `.16.svg`:
+  - `actions/barcode/`: `view-barcode-add`
+  - `actions/certificate/`: `view-certificate-export`, `view-certificate-export-secret`, `view-certificate-export-server`
+  - `actions/code/`: `method-implementing-sibling`
+  - `actions/finance/`: `taxes-finances`, `view-financial-account-asset-closed`, `view-financial-account-cash-closed`, `view-financial-account-checking-closed`, `view-financial-account-closed`, `view-financial-account-credit-card-closed`, `view-financial-account-investment`, `view-financial-account-investment-closed`, `view-financial-account-investment-security-closed`, `view-financial-account-loan-closed`, `view-financial-account-savings-closed`, `view-financial-category-delete`, `view-financial-transfer-reconcile`, `view-financial-transfer-reconciled`, `view-financial-transfer-unreconciled`, `view-institution-delete`
+  - `actions/im/`: `kmouth-phresebook-new`
+  - `actions/krusader/`: `kr_syncbrowse_off`
+  - `actions/layers/`: `layer-visible-off`
+  - `actions/misc/`: `messagebox_warning`
+  - `actions/object/`: `selection-move-to-layer-above`
+  - `actions/photo/`: `oilpaint`, `preview-render-off`
+  - `actions/video/`: `keyframe-remove`
+  - `applets/`: `org.kde.plasma.vault`, `preferences-system-windows-effect-login`, `preferences-system-windows-effect-logout`, `preferences-system-windows-effect-screenshot`, `preferences-system-windows-effect-showpaint`
+  - `apps/`: `rocs`
+  - `mime/`: `application-x-designer`
+  - `places/`: `folder-globe-remove`, `folder-orange-add`
+  - `preferences/`: `preferences-security-apparmor`, `preferences-web-browser-ssl`
+- **PNGs:** 40 icons rendered again (10 sizes each) · shadow navy · Krita found as a local AppImage. The 256 px PNG of `preferences-security-apparmor` stays the maintainer's original, as restored on 2026-12-26.
+- **Aliases:** none changed.
+- **Verification:** `check-icon.py --ai`: 70 SVGs, 0 errors; `--png`: 40 icons, 0 errors. Measured that each shadow shows and that none falls outside the object below; all looked at before and after at 16 and 48 px. The outer shadows were compared with the earlier PNGs.
+- **Deviations:** none.
+- **Open issues:** 421 other generated icons have an internal shadow in the master but none in their `.16.svg`; not looked at one by one.
+
 ### 2026-12-28 — internal shadows of 258 generated icons — modified, re-rendered
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
