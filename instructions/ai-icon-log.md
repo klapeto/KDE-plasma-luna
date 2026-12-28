@@ -38,6 +38,22 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — array-lock, class-nested, class-reference, event-list, function-chip, function-code, variable-info, xml-node-frame, radio-button, radio-button-empty, document-tag, document-window — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D44", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:**
+  - `array-lock`: a security attribute. `class-nested`, `class-reference`: a class inside another one, a reference to a class. `event-list`: a list of events. `variable-info`: details of a field. `function-chip`, `function-code`: a native method, a generic method. `xml-node-frame`: a constraint on a type parameter.
+  - `radio-button`, `radio-button-empty`: an option that is chosen or not, as in Windows XP, in the colours of `checkbox-empty`.
+  - `document-tag`: a page with a header or metadata. `document-window`: decompiled sources.
+- **Based on:** `actions/code/array`, `code-class`, `event`, `code-variable`, `code-function`, `xml-node`, `mime/document`, `actions/tag/tag`, `actions/file/list`, `actions/security/lock`, `actions/system/notification-progress-inactive`, `devices/cpu`, `objects/window-xp`, `emblems/shortcut`, `info`. The radio buttons and the dashed frame are drawn new.
+- **SVG:** `icons-svg/actions/code/`, `actions/layout/`, `mime/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 10 in `actions/`, 2 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 24 SVGs, 0 errors. `check-icon.py --png`: 120 PNGs, 0 errors. All 12 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below; `array-lock` has none, because the lock lies on a thin line.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — package-add, assembly-file-add, assembly-file-diff, assembly-file-error, assembly-file-search, library-add, gear-add, folder-diff, folder-link, folder-package-diff, folder-package-off, folder-tar-diff, folder-tar-off — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
