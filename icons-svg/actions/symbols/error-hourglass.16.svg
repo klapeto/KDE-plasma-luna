@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="error5-linearGradient1053">
+   <stop style="stop-color:#fc4c4c;stop-opacity:1" offset="0" id="error5-stop1047" />
+   <stop id="error5-stop1049" offset="0.53080672" style="stop-color:#ce0000;stop-opacity:1" />
+   <stop style="stop-color:#9e0000;stop-opacity:1" offset="0.83750206" id="error5-stop1055" />
+   <stop style="stop-color:#770101;stop-opacity:1" offset="1" id="error5-stop1051" />
+  </linearGradient>
+  <radialGradient xlink:href="#error5-linearGradient1053" id="error5-radialGradient892-1" cx="-73.449471" cy="6.6143513" fx="-73.449471" fy="6.6143513" r="22.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.8635202,9.282772,-7.848616,3.26662,431.96578,673.89845)" />
+  <clipPath id="shadow6-clip">
+   <path d="M0.0 6.5 a6.5 6.5 0 1 0 13.0 0 a6.5 6.5 0 1 0 -13.0 0 z" />
+  </clipPath>
+  <filter id="shadow6-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="hourglass2-wood" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc66;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cc6600;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#803300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="hourglass2-glass" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cce6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="error">
+  <g transform="translate(6.5000,6.5000) scale(0.28863,0.28863) translate(-22.5200,-22.5200)">
+   <g id="error5-layer1" transform="translate(-12.567709)">
+    <g id="error5-g1131" transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">
+     <circle style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke-width:25.196;stroke-linecap:round;stop-color:#000000" id="error5-path855" cx="135.4584" cy="119.19077" r="100.98163" />
+     <clipPath id="error5-shadow-clip1">
+      <use xlink:href="#error5-path855" />
+     </clipPath>
+     <g clip-path="url(#error5-shadow-clip1)" />
+     <path id="error5-path884-4" style="fill:url(#error5-radialGradient892-1);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:190.545;stroke-linecap:round;stop-color:#000000" d="M 133.5677,-3.613399e-6 A 121,121 0 0 0 12.567705,121 121,121 0 0 0 133.5677,242 a 121,121 0 0 0 121,-121 121,121 0 0 0 -121,-121.000003613399 z M 86.354581,52.286299 l 46.456849,46.456849 46.45684,-46.456849 24.2,24.2 -46.45685,46.456851 46.45685,46.45685 -24.2,24.2 -46.45684,-46.45685 -46.456849,46.45685 -24.2,-24.2 46.456849,-46.45685 -46.456849,-46.456851 z" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="hourglass-shadow" clip-path="url(#shadow6-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow6-blur);opacity:0.5">
+   <g transform="translate(11.7500,11.2505) scale(0.49949,0.49949) translate(-7.4933,-7.5067)">
+    <g id="shadow6-hourglass2-hourglass">
+     <path d="M3.5 2.5 H11.5 V4 C11.5 6 8.5 6.5 8.5 7.5 C8.5 8.5 11.5 9 11.5 11 V12.5 H3.5 V11 C3.5 9 6.5 8.5 6.5 7.5 C6.5 6.5 3.5 6 3.5 4 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M5 4 H10 V5 H9 V6 H8 V10 H9 V11 H11 V12 H4 V11 H6 V10 H7 V6 H6 V5 H5 z" style="fill:#000000" />
+     <rect x="1.5" y="0.5" width="12" height="2" rx="0.6" style="fill:#000000;stroke:#000000;stroke-width:1" />
+     <rect x="1.5" y="12.5" width="12" height="2" rx="0.6" style="fill:#000000;stroke:#000000;stroke-width:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="hourglass">
+  <g transform="translate(11.7500,11.2505) scale(0.49949,0.49949) translate(-7.4933,-7.5067)">
+   <g id="hourglass2-hourglass">
+    <path d="M3.5 2.5 H11.5 V4 C11.5 6 8.5 6.5 8.5 7.5 C8.5 8.5 11.5 9 11.5 11 V12.5 H3.5 V11 C3.5 9 6.5 8.5 6.5 7.5 C6.5 6.5 3.5 6 3.5 4 z" style="fill:url(#hourglass2-glass);stroke:#336699;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M5 4 H10 V5 H9 V6 H8 V10 H9 V11 H11 V12 H4 V11 H6 V10 H7 V6 H6 V5 H5 z" style="fill:#ffcc00" />
+    <rect x="1.5" y="0.5" width="12" height="2" rx="0.6" style="fill:url(#hourglass2-wood);stroke:#662200;stroke-width:1" />
+    <rect x="1.5" y="12.5" width="12" height="2" rx="0.6" style="fill:url(#hourglass2-wood);stroke:#662200;stroke-width:1" />
+   </g>
+  </g>
+ </g>
+</svg>

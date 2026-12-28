@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — class-check, class-search, error-hourglass, warning-hourglass — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D58", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** `class-check`: checking the type of a value. `class-search`: asking for a type. `error-hourglass`, `warning-hourglass`: an analysis that is still running and has found errors or warnings.
+- **Based on:** `actions/code/code-class`, `emblems/checkmark`, `actions/edit/search`, `actions/symbols/error`, `actions/symbols/warning`, `objects/hourglass`.
+- **SVG:** `icons-svg/actions/code/`, `actions/symbols/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 4 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 8 SVGs, 0 errors. `check-icon.py --png`: 40 PNGs, 0 errors. All 4 were looked at on one sheet as SVG and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — character-set: no shadow — PNGs rendered again
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
