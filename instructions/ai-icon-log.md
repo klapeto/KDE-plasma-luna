@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — go-previous-off, go-next-off, method-recursive-off, office-chart-bar-cancel, window-information — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D86", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/navigation/go-previous-off`, `actions/navigation/go-next-off`, `actions/code/method-recursive-off`, `actions/graphs/office-chart-bar-cancel`, `actions/window/window-information`.
+- **Concept:** back and forward when not available; recursive calls that are folded; a chart that leaves something out; information about the whole.
+- **Based on:** `go-previous`, `go-next`, `method-recursive` (all in grey), `office-chart-bar` with `actions/symbols/cancel`, `window` with `actions/symbols/information`.
+- **SVG:** `icons-svg/actions/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 5 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 10 SVGs, 0 errors. `check-icon.py --png`: 50 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — server-monitor, application-monitor, windows-monitor, globe-monitor, gears-monitor, stack-frame-external-off — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
