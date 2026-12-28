@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <filter id="pad45-object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="pad45-surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="pad45-sheet1-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0">
+   <g style="filter:url(#pad45-surface-white)">
+    <use xlink:href="#pad45-shape-part" />
+   </g>
+  </mask>
+  <mask id="pad45-sheet2-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0">
+   <g style="filter:url(#pad45-surface-white)">
+    <use xlink:href="#pad45-shape-part" />
+    <use xlink:href="#pad45-sheet1" />
+   </g>
+  </mask>
+  <mask id="pad45-sheet3-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0">
+   <g style="filter:url(#pad45-surface-white)">
+    <use xlink:href="#pad45-shape-part" />
+    <use xlink:href="#pad45-sheet1" />
+    <use xlink:href="#pad45-sheet2" />
+   </g>
+  </mask>
+  <mask id="pad45-sheet4-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0">
+   <g style="filter:url(#pad45-surface-white)">
+    <use xlink:href="#pad45-shape-part" />
+    <use xlink:href="#pad45-sheet1" />
+    <use xlink:href="#pad45-sheet2" />
+    <use xlink:href="#pad45-sheet3" />
+   </g>
+  </mask>
+  <mask id="pad45-sheet5-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0">
+   <g style="filter:url(#pad45-surface-white)">
+    <use xlink:href="#pad45-shape-part" />
+    <use xlink:href="#pad45-sheet1" />
+    <use xlink:href="#pad45-sheet2" />
+    <use xlink:href="#pad45-sheet3" />
+    <use xlink:href="#pad45-sheet4" />
+   </g>
+  </mask>
+  <linearGradient id="pad45-shape-r" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ffcccc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff6666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="pad45-shape-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow46-clip">
+   <path d="M0 0 H38 V38 H0 z" />
+  </clipPath>
+  <filter id="shadow46-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="eye43-linearGradient1273">
+   <stop style="stop-color:#abd5ff;stop-opacity:1" offset="0" id="eye43-stop1267" />
+   <stop id="eye43-stop1269" offset="0.5" style="stop-color:#cacaff;stop-opacity:1" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="eye43-stop1271" />
+  </linearGradient>
+  <linearGradient id="eye43-linearGradient1242">
+   <stop id="eye43-stop1238" offset="0" style="stop-color:#9999ff;stop-opacity:1" />
+   <stop id="eye43-stop1240" offset="1" style="stop-color:#333399;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="eye43-linearGradient1232">
+   <stop id="eye43-stop1228" offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop id="eye43-stop1230" offset="1" style="stop-color:#5465fd;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="translate(312.94178,56.365261)" gradientUnits="userSpaceOnUse" y2="44.046867" x2="-252.34164" y1="128.5479" x1="-119.68574" id="eye43-linearGradient1298" xlink:href="#eye43-linearGradient1273" />
+  <linearGradient gradientTransform="translate(-4.2971419)" gradientUnits="userSpaceOnUse" y2="164.9482" x2="168.00951" y1="102.87228" x1="89.51149" id="eye43-linearGradient1345" xlink:href="#eye43-linearGradient1232" />
+  <linearGradient xlink:href="#eye43-linearGradient1242" id="eye43-linearGradient1139" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.2264564,0,0,1.2264564,-38.761422,-19.815461)" x1="102.2962" y1="95.171394" x2="173.05869" y2="142.0565" />
+ </defs>
+ <g id="pad">
+  <g transform="translate(19.0000,19.0000) scale(0.83774,0.83774) translate(-23.0000,-23.0000)">
+   <g id="pad45-shape">
+    <path d="M1.533 1.533 H44.467 V44.467 H1.533 z" style="fill:#99ccff;stroke:#000000;stroke-width:2.4;stroke-linejoin:miter" id="pad45-shape-part" />
+    <g id="pad45-sheet1-shadow" style="mask:url(#pad45-sheet1-surface)">
+     <use transform="translate(1.0,0.75)" style="filter:url(#pad45-object-shadow)" xlink:href="#pad45-sheet1" />
+    </g>
+    <g transform="rotate(0 23.0 10.0)" id="pad45-sheet1">
+     <path d="M23.0 1.8000000000000007 L29.4 8.8 H25.6 V18.2 H20.4 V8.8 H16.6 z" style="fill:url(#pad45-shape-r);stroke:#800000;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+    <g id="pad45-sheet2-shadow" style="mask:url(#pad45-sheet2-surface)">
+     <use transform="translate(1.0,0.75)" style="filter:url(#pad45-object-shadow)" xlink:href="#pad45-sheet2" />
+    </g>
+    <g transform="rotate(90 36.0 23.0)" id="pad45-sheet2">
+     <path d="M36.0 14.8 L42.4 21.8 H38.6 V31.2 H33.4 V21.8 H29.6 z" style="fill:url(#pad45-shape-r);stroke:#800000;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+    <g id="pad45-sheet3-shadow" style="mask:url(#pad45-sheet3-surface)">
+     <use transform="translate(1.0,0.75)" style="filter:url(#pad45-object-shadow)" xlink:href="#pad45-sheet3" />
+    </g>
+    <g transform="rotate(180 23.0 36.0)" id="pad45-sheet3">
+     <path d="M23.0 27.8 L29.4 34.8 H25.6 V44.2 H20.4 V34.8 H16.6 z" style="fill:url(#pad45-shape-r);stroke:#800000;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+    <g id="pad45-sheet4-shadow" style="mask:url(#pad45-sheet4-surface)">
+     <use transform="translate(1.0,0.75)" style="filter:url(#pad45-object-shadow)" xlink:href="#pad45-sheet4" />
+    </g>
+    <g transform="rotate(-90 10.0 23.0)" id="pad45-sheet4">
+     <path d="M10.0 14.8 L16.4 21.8 H12.6 V31.2 H7.4 V21.8 H3.5999999999999996 z" style="fill:url(#pad45-shape-r);stroke:#800000;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+    <g id="pad45-sheet5-shadow" style="mask:url(#pad45-sheet5-surface)">
+     <use transform="translate(1.0,0.75)" style="filter:url(#pad45-object-shadow)" xlink:href="#pad45-sheet5" />
+    </g>
+    <circle cx="23" cy="23" r="6.4" style="fill:url(#pad45-shape-h);stroke:#003399;stroke-width:1.6" id="pad45-sheet5" />
+   </g>
+  </g>
+ </g>
+ <g id="eye-shadow" clip-path="url(#shadow46-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow46-blur);opacity:0.5">
+   <g transform="translate(29.0000,37.5451) scale(0.14104,0.14104) translate(-121.3867,-120.9600)">
+    <g id="shadow46-eye43-layer1" transform="translate(-12.567709)">
+     <g id="shadow46-eye43-g1149" transform="translate(0,-15.01593)">
+      <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 15.798101,136.23701 c 14.49656,-17.65202 61.35576,-57.926466 119.814449,-57.926466 57.27207,0 104.96398,43.360606 116.05349,56.867006 -15.46749,15.74938 -45.89469,56.96005 -114.18044,56.96005 -66.227532,0 -105.627019,-39.70743 -121.687499,-55.90059 z" id="shadow46-eye43-path1183" />
+      <path d="m 185.17194,127.59549 c 0,28.50499 -23.10786,51.61285 -51.61285,51.61285 -28.50499,0 -51.612853,-23.10786 -51.612854,-51.61285 0,-19.22594 10.51219,-35.996635 26.102364,-44.877858 l 49.07224,-1.055269 c 16.65654,8.561315 28.0511,25.916547 28.0511,45.933127" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="shadow46-eye43-path1133" />
+      <path id="shadow46-eye43-path1203" style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 185.17194,127.59549 c 0,28.50499 -23.10786,51.61285 -51.61285,51.61285 -28.50499,0 -51.612853,-23.10786 -51.612854,-51.61285 0,-19.22594 10.51219,-35.996635 26.102364,-44.877858 l 2.81422,-1.450838 m 41.36607,-1.250536 4.89195,1.646105 c 16.65654,8.561315 28.0511,25.916547 28.0511,45.933127" />
+      <circle r="25.990171" cy="127.59549" cx="133.5591" id="shadow46-eye43-path1203-3" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+      <path style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 136.51542,193.14058 c -58.458689,0 -105.795739,-39.59502 -120.5913,-57.1635 14.197559,-17.56848 61.534609,-57.163504 119.9933,-57.163504 57.27207,0 104.48613,42.681184 115.87464,57.163504 -10.79051,14.48232 -58.00457,57.1635 -115.27664,57.1635 z" id="shadow46-eye43-path1130" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="eye">
+  <g transform="translate(29.0000,37.5451) scale(0.14104,0.14104) translate(-121.3867,-120.9600)">
+   <g id="eye43-layer1" transform="translate(-12.567709)">
+    <g id="eye43-g1149" transform="translate(0,-15.01593)">
+     <path style="fill:url(#eye43-linearGradient1298);fill-opacity:1;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 15.798101,136.23701 c 14.49656,-17.65202 61.35576,-57.926466 119.814449,-57.926466 57.27207,0 104.96398,43.360606 116.05349,56.867006 -15.46749,15.74938 -45.89469,56.96005 -114.18044,56.96005 -66.227532,0 -105.627019,-39.70743 -121.687499,-55.90059 z" id="eye43-path1183" />
+     <path d="m 185.17194,127.59549 c 0,28.50499 -23.10786,51.61285 -51.61285,51.61285 -28.50499,0 -51.612853,-23.10786 -51.612854,-51.61285 0,-19.22594 10.51219,-35.996635 26.102364,-44.877858 l 49.07224,-1.055269 c 16.65654,8.561315 28.0511,25.916547 28.0511,45.933127" style="fill:url(#eye43-linearGradient1345);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="eye43-path1133" />
+     <path id="eye43-path1203" style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:url(#eye43-linearGradient1139);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 185.17194,127.59549 c 0,28.50499 -23.10786,51.61285 -51.61285,51.61285 -28.50499,0 -51.612853,-23.10786 -51.612854,-51.61285 0,-19.22594 10.51219,-35.996635 26.102364,-44.877858 l 2.81422,-1.450838 m 41.36607,-1.250536 4.89195,1.646105 c 16.65654,8.561315 28.0511,25.916547 28.0511,45.933127" />
+     <circle r="25.990171" cy="127.59549" cx="133.5591" id="eye43-path1203-3" style="fill:#212121;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+     <path style="fill:none;fill-opacity:1;stroke:#7075ad;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 136.51542,193.14058 c -58.458689,0 -105.795739,-39.59502 -120.5913,-57.1635 14.197559,-17.56848 61.534609,-57.163504 119.9933,-57.163504 57.27207,0 104.48613,42.681184 115.87464,57.163504 -10.79051,14.48232 -58.00457,57.1635 -115.27664,57.1635 z" id="eye43-path1130" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

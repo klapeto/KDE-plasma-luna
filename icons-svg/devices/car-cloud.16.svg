@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="car5-w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ff8080;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#e62626;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#990000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="car5-u" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#4da6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e6f5ff;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="car5-k" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#666666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a1a1a;stop-opacity:1" />
+  </radialGradient>
+  <clipPath id="shadow6-clip">
+   <path d="M0 0 H15 V15 H0 z" />
+  </clipPath>
+  <filter id="shadow6-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="cloud2-linearGradient95909">
+   <stop style="stop-color:#c6c8c7;stop-opacity:1" offset="0" id="cloud2-stop95905" />
+   <stop style="stop-color:#8c8c8c;stop-opacity:1;" offset="1" id="cloud2-stop95907" />
+  </linearGradient>
+  <linearGradient id="cloud2-linearGradient82462">
+   <stop style="stop-color:#e7e8eb;stop-opacity:1" offset="0" id="cloud2-stop82456" />
+   <stop style="stop-color:#e4e7e9;stop-opacity:1" offset="0.40000001" id="cloud2-stop82458" />
+   <stop style="stop-color:#e4e7e9;stop-opacity:0.02971155" offset="1" id="cloud2-stop82460" />
+  </linearGradient>
+  <linearGradient id="cloud2-linearGradient51552">
+   <stop style="stop-color:#e7e8eb;stop-opacity:1" offset="0" id="cloud2-stop51546" />
+   <stop style="stop-color:#e4e7e9;stop-opacity:1" offset="0.52030897" id="cloud2-stop51548" />
+   <stop style="stop-color:#e4e7e9;stop-opacity:0.02971155" offset="1" id="cloud2-stop51550" />
+  </linearGradient>
+  <linearGradient id="cloud2-linearGradient35988">
+   <stop style="stop-color:#edeef3;stop-opacity:0.03074069" offset="0" id="cloud2-stop35984" />
+   <stop style="stop-color:#d8dadd;stop-opacity:0.33944157" offset="0.50000155" id="cloud2-stop46258" />
+   <stop style="stop-color:#c4c7c7;stop-opacity:1" offset="1" id="cloud2-stop35986" />
+  </linearGradient>
+  <radialGradient xlink:href="#cloud2-linearGradient35988" id="cloud2-radialGradient35990" cx="-132.21642" cy="170.82607" fx="-132.21642" fy="170.82607" r="9.4543056" gradientTransform="matrix(-0.03684655,0.34203388,-0.82495504,-0.08887057,3.8356972,230.45155)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#cloud2-linearGradient51552" id="cloud2-radialGradient46681" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.07212281,0.56290708,-0.50447349,-0.06463597,-54.609334,259.00527)" cx="-147.12257" cy="170.57724" fx="-147.12257" fy="170.57724" r="9.4543056" />
+  <radialGradient xlink:href="#cloud2-linearGradient82462" id="cloud2-radialGradient82264" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.12607325,-0.18133952,0.71657331,-0.49818559,-249.21411,216.53399)" cx="-146.41907" cy="152.64612" fx="-146.41907" fy="152.64612" r="9.4543056" />
+  <linearGradient xlink:href="#cloud2-linearGradient95909" id="cloud2-linearGradient95911" x1="-138.14404" y1="168.90457" x2="-125.18527" y2="173.68549" gradientUnits="userSpaceOnUse" />
+  <filter style="color-interpolation-filters:sRGB" id="cloud2-filter1" x="-0.14475684" y="-0.22066098" width="1.2888126" height="1.441037">
+   <feGaussianBlur stdDeviation="0.9602756" id="cloud2-feGaussianBlur1" />
+  </filter>
+ </defs>
+ <g id="car">
+  <g transform="translate(7.0000,6.3025) scale(0.93416,0.93416) translate(-7.4933,-7.5200)">
+   <g id="car5-car">
+    <g transform="translate(0.150,0.150) scale(0.31957)">
+     <rect x="4.4" y="33" width="8.4" height="10" rx="2" style="fill:url(#car5-k);stroke:#000000;stroke-width:2.280" />
+     <rect x="33.2" y="33" width="8.4" height="10" rx="2" style="fill:url(#car5-k);stroke:#000000;stroke-width:2.280" />
+     <path d="M12.4 5.6 C13 4 14 3.4 15.6 3.4 H30.4 C32 3.4 33 4 33.6 5.6 L38.4 19 C43 20 45 22 45 26 V35 C45 36.4 44.4 37 43 37 H3 C1.6 37 1 36.4 1 35 V26 C1 22 3 20 7.6 19 z" style="fill:url(#car5-w);stroke:#660000;stroke-width:2.850;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M15.4 7.4 H30.6 L34.4 18.4 H11.6 z" style="fill:url(#car5-u);stroke:#660000;stroke-width:2.090;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="8.8" cy="26.6" r="3.6" style="fill:#fff2a6;stroke:#660000;stroke-width:2.090" />
+     <circle cx="37.2" cy="26.6" r="3.6" style="fill:#fff2a6;stroke:#660000;stroke-width:2.090" />
+     <rect x="16.4" y="24.6" width="13.2" height="5" rx="1" style="fill:#4d0d0d;stroke:#660000;stroke-width:1.520" />
+     <path d="M2 32.8 H44" style="fill:none;stroke:#ffb3b3;stroke-width:1.600;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="cloud-shadow" clip-path="url(#shadow6-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow6-blur);opacity:0.5">
+   <g transform="translate(10.2500,11.5455) scale(0.19992,0.19992) translate(-23.7600,-24.0800)">
+    <g transform="translate(-12.567709)" id="shadow6-cloud2-layer1">
+     <g id="shadow6-cloud2-g95436" transform="matrix(2.3278959,0,0,2.3278959,332.79137,-368.35825)" style="stroke-width:0.874271;stroke-miterlimit:4;stroke-dasharray:none">
+      <path style="opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="shadow6-cloud2-path35944" />
+      <path style="opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="shadow6-cloud2-path35982" />
+      <path style="opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="shadow6-cloud2-path46660" />
+      <path style="opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="shadow6-cloud2-path82243" />
+      <path style="opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="shadow6-cloud2-path1293" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="cloud">
+  <g transform="translate(10.2500,11.5455) scale(0.19992,0.19992) translate(-23.7600,-24.0800)">
+   <g transform="translate(-12.567709)" id="cloud2-layer1">
+    <g id="cloud2-g95436" transform="matrix(2.3278959,0,0,2.3278959,332.79137,-368.35825)" style="stroke-width:0.874271;stroke-miterlimit:4;stroke-dasharray:none">
+     <path style="opacity:1;fill:#edeef3;fill-opacity:1;stroke:none;stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="cloud2-path35944" />
+     <path style="opacity:1;fill:url(#cloud2-radialGradient35990);fill-opacity:1;stroke:none;stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="cloud2-path35982" />
+     <path style="opacity:1;fill:url(#cloud2-radialGradient46681);fill-opacity:1;stroke:none;stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="cloud2-path46660" />
+     <path style="opacity:1;fill:url(#cloud2-radialGradient82264);fill-opacity:1;stroke:none;stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="cloud2-path82243" />
+     <path style="opacity:1;fill:none;fill-opacity:1;stroke:url(#cloud2-linearGradient95911);stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;filter:url(#cloud2-filter1)" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="cloud2-path1293" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

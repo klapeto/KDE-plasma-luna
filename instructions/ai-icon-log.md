@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — car-cloud, cellphone-cloud, video-television-cloud, smartwatch-cloud, auth-sim-globe, glasses, clock-run, hourglass-warning, escape-direction-all-eye, aspect-ratio — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D107", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `devices/car-cloud`, `cellphone-cloud`, `video-television-cloud`, `smartwatch-cloud`, `auth-sim-globe`, `glasses`, `objects/clock-run`, `hourglass-warning`, `actions/alignment/escape-direction-all-eye`, `actions/view/aspect-ratio`.
+- **Concept:** devices that run somewhere else and are used over the network; the country a SIM card belongs to; smart glasses; starting a reserved time; time running out; whether the direction keys are visible; the proportions of a screen.
+- **Based on:** `applets/car`, `devices/cellphone`, `video-television`, `smartwatch`, `auth-sim`, `network/cloud`, `network/globe`, `objects/clock`, `actions/player/start`, `objects/hourglass`, `actions/symbols/warning`, `actions/alignment/escape-direction-all`, `actions/view/view-visible`. The glasses and the screen with 4:3 are drawn from scratch.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 6 in `devices/`, 4 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 20 SVGs, 0 errors. `check-icon.py --png`: 100 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — chain-vertical, chain-left, chain-right, chain-vertical-up, chain-vertical-down, chain-vertical-remove, object-width-wrap, object-height-wrap, tools-off — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
