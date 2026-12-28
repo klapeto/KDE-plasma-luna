@@ -38,6 +38,23 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — array-key, code-context-key, operator-class, operator-family, operator, procedure, type-cast, table-camera-refresh, table-camera, table-partition, table-projection, user-key, view-upload, document-camera, database-run, database-tools, factory-user, folder-function, level-auto, level-empty-red, level-full-blue, level-full, level-full-yellow, level-half-blue, level-half, level-half-yellow, level-low-blue, level-low-yellow — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D23", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** database tools.
+  - `level-*`: a gauge that is empty, filled a little, half or full, in grey, blue, yellow or red. `level-auto`: three dots.
+  - `array-key`, `code-context-key`: a list and a document field with a key. `operator`: a tile with ±, `operator-class`, `operator-family`: its class and its group. `procedure`: a method with a gear. `type-cast`: one value becomes another.
+  - `table-camera`, `table-camera-refresh`, `document-camera`: a stored snapshot of a table, its refresh, its log. `table-partition`, `table-projection`: a part of a table.
+  - `view-upload`: look at changes before sending them. `database-tools`, `database-run`, `folder-function`, `user-key` (role), `factory-user` (role and warehouse).
+- **Based on:** existing artwork: `objects/database`, `key`, `tools`, `pie-chart`, `factory`, `actions/table/table`, `table-view`, `actions/code/array`, `code-context`, `code-class`, `code-function`, `code-variable`, `run`, `actions/tools/configure`, `actions/refresh/refresh`, `actions/user/user`, `devices/camera-photo`, `mime/document`. The gauges, the operator tile and the dashed frame are drawn from scratch.
+- **SVG:** `icons-svg/status/level/`, `actions/`, `objects/`, `mime/`, `places/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 16 in `actions/`, 10 in `status/`, 1 in `mimetypes/`, 1 in `places/` (10 sizes each) · shadow navy, none under brackets, braces and the lines of `operator-class` (7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 56 SVGs, 0 errors. `check-icon.py --png`: 280 PNGs, 0 errors. All 28 were looked at on one sheet as SVG at 96, 32 and 16 px and as PNG at 128, 48, 32 and 16 px; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — function-plug, function-run, database-index-function, database-index-function-unique, database-index-unique, table-go, table-link, table-plug, tables-hash, tables-index, hash-sign-key, document-table, json-key, schema-link, database-blue-chip, database-blue-gear, database-blue-plugin, database-blue-star, database-green-chip, database-green-gear, database-green-plugin, database-green-star, database-red-chip, database-red-gear, database-red-plugin, database-red-star, database-violet-chip, database-violet-gear, database-violet-plugin, database-violet-star, key-grey, plugin-plug, level-low — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

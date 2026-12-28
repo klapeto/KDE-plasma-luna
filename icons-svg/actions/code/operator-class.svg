@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="tile-f" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66b3ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow45-clip">
+   <path d="M0 0 H38 V38 H0 z" />
+  </clipPath>
+  <filter id="shadow45-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="class44-linearGradient1217">
+   <stop style="stop-color:#996600;stop-opacity:1" offset="0" id="class44-stop1213" />
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="1" id="class44-stop1215" />
+  </linearGradient>
+  <linearGradient id="class44-linearGradient1211">
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="0" id="class44-stop1207" />
+   <stop style="stop-color:#ffff00;stop-opacity:1" offset="1" id="class44-stop1209" />
+  </linearGradient>
+  <linearGradient id="class44-linearGradient1172">
+   <stop id="class44-stop1168" offset="0" style="stop-color:#0083d7;stop-opacity:1" />
+   <stop id="class44-stop1170" offset="1" style="stop-color:#b4e2ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="class44-linearGradient1166">
+   <stop id="class44-stop1162" offset="0" style="stop-color:#003399;stop-opacity:1" />
+   <stop id="class44-stop1164" offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="class44-linearGradient1125">
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="0" id="class44-stop1121" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="class44-stop1123" />
+  </linearGradient>
+  <linearGradient id="class44-linearGradient1117">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="class44-stop1113" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="class44-stop1115" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="123.19199" x2="20.958782" y1="123.1142" x1="-19.166828" id="class44-linearGradient1226-7-2" xlink:href="#class44-linearGradient1211" gradientTransform="matrix(0.40155973,0,0,0.40155973,8.4582848,-27.004105)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="133.46864" x2="24.762819" y1="131.37627" x1="-22.381079" id="class44-linearGradient1218-3-8" xlink:href="#class44-linearGradient1217" gradientTransform="matrix(0.40155973,0,0,0.40155973,8.4582848,-27.004105)" />
+  <linearGradient xlink:href="#class44-linearGradient1125" id="class44-linearGradient1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33664353,0,0,0.33664353,21.347897,0.55788673)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
+  <linearGradient xlink:href="#class44-linearGradient1117" id="class44-linearGradient2" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33664353,0,0,0.33664353,21.347897,0.55788673)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
+  <linearGradient xlink:href="#class44-linearGradient1172" id="class44-linearGradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33664353,0,0,0.33664353,7.4651588,14.440621)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
+  <linearGradient xlink:href="#class44-linearGradient1166" id="class44-linearGradient4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33664353,0,0,0.33664353,7.4651588,14.440621)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
+ </defs>
+ <g id="tile">
+  <rect x="1.0" y="1.0" width="36" height="36" rx="3.80" style="fill:url(#tile-f);stroke:#003399;stroke-width:2" />
+  <g transform="translate(0,0) scale(0.8261)">
+   <path d="M23 7 V25 M14 16 H32 M14 34 H32" style="fill:none;stroke:#ffffff;stroke-width:4.4;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="class-shadow" clip-path="url(#shadow45-clip)">
+  <g transform="translate(1,0.75)" style="filter:url(#shadow45-blur);opacity:0.5">
+   <g transform="translate(33.4450,33.0000) scale(0.58559,0.58559) translate(-22.7200,-23.4800)">
+    <g transform="translate(-12.567709)" id="shadow45-class44-layer1">
+     <path style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.5;stroke-dasharray:none;stroke-opacity:1" d="M 25.567709,12.5 V 37 h 15.878144" id="shadow45-class44-path1" />
+     <path style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.5;stroke-dasharray:none;stroke-opacity:1" d="M 26.067709,19 H 40.387775" id="shadow45-class44-path2" />
+     <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.78925;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="shadow45-class44-rect1134-6-2" width="19.274866" height="11.645233" x="-0.75072151" y="20.576004" rx="1.7892505" ry="1.7892505" transform="rotate(-45)" />
+     <rect style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="shadow45-class44-rect1134-3" width="16.15889" height="9.7626629" x="13.627617" y="40.446198" rx="1.5" ry="1.5" transform="rotate(-45)" />
+     <rect y="54.328934" x="-0.25511903" height="9.7626629" width="16.15889" id="shadow45-class44-rect1134-6-1" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" rx="1.5" ry="1.5" transform="rotate(-45)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="class">
+  <g transform="translate(33.4450,33.0000) scale(0.58559,0.58559) translate(-22.7200,-23.4800)">
+   <g transform="translate(-12.567709)" id="class44-layer1">
+    <path class="no-shadow" style="fill:none;fill-rule:evenodd;stroke:#070707;stroke-width:1.5;stroke-dasharray:none;stroke-opacity:1" d="M 25.567709,12.5 V 37 h 15.878144" id="class44-path1" />
+    <path class="no-shadow" style="fill:none;fill-rule:evenodd;stroke:#070707;stroke-width:1.5;stroke-dasharray:none;stroke-opacity:1" d="M 26.067709,19 H 40.387775" id="class44-path2" />
+    <rect style="fill:url(#class44-linearGradient1226-7-2);fill-opacity:1;fill-rule:evenodd;stroke:url(#class44-linearGradient1218-3-8);stroke-width:1.78925;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="class44-rect1134-6-2" width="19.274866" height="11.645233" x="-0.75072151" y="20.576004" rx="1.7892505" ry="1.7892505" transform="rotate(-45)" />
+    <rect style="fill:url(#class44-linearGradient1);fill-opacity:1;fill-rule:evenodd;stroke:url(#class44-linearGradient2);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="class44-rect1134-3" width="16.15889" height="9.7626629" x="13.627617" y="40.446198" rx="1.5" ry="1.5" transform="rotate(-45)" />
+    <rect y="54.328934" x="-0.25511903" height="9.7626629" width="16.15889" id="class44-rect1134-6-1" style="fill:url(#class44-linearGradient3);fill-opacity:1;fill-rule:evenodd;stroke:url(#class44-linearGradient4);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" rx="1.5" ry="1.5" transform="rotate(-45)" />
+   </g>
+  </g>
+ </g>
+</svg>
