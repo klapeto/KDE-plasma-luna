@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — document-cube, database-search, android-off, detective, window-search, build-module, office-chart-area-run, cellphone-search, cellphone-link, tablet-cellphone, smartwatch-list, smartwatch-dots — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D101", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `mime/document-cube`, `objects/database-search`, `android-off`, `detective`, `actions/window/window-search`, `actions/code/build-module`, `actions/graphs/office-chart-area-run`, `devices/cellphone-search`, `cellphone-link`, `tablet-cellphone`, `smartwatch-list`, `smartwatch-dots`.
+- **Concept:** the description of a 3D object, looking into a database, a window or a phone, an Android service that is not managed, an inspection, building one module, recording a profile, links that open an app, several devices, and a watch with a list or with small displays on its face.
+- **Based on:** `mime/document`, `objects/cube`, `objects/database`, `actions/edit/search`, the robot of `devices/cellphone-android`, `actions/window/window`, `actions/code/build`, `actions/code/module`, `actions/graphs/office-chart-area`, `actions/player/start`, `devices/cellphone`, `actions/network/chain`, `devices/tablet-pc` and `devices/smartwatch`. The hat and glasses are drawn from scratch.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 6 in `actions/`, 5 in `devices/` and 1 in `mimetypes/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 24 SVGs, 0 errors. `check-icon.py --png`: 120 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — pill-empty, tiles-one, tiles-two, warning-multiple, gem, cellphone-run, document-android, folder-event, folder-plugin — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

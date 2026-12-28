@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="hat" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#cc9966;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#996633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#663300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#66aaff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="detective">
+  <path d="M11 21 L13.5 7 C14.5 2 20 1.5 23 5 C26 1.5 31.5 2 32.5 7 L35 21 z" style="fill:url(#hat);stroke:#331a00;stroke-width:1.5;stroke-linejoin:round" />
+  <path d="M12 15.5 H34 L35 21 H11 z" style="fill:#333333" />
+  <path d="M.75 22.5 C.75 19 5 20 11 20.5 H35 C41 20 45.25 19 45.25 22.5 C45.25 26 38 26.5 23 26.5 C8 26.5 .75 26 .75 22.5 z" style="fill:url(#hat);stroke:#331a00;stroke-width:1.5" />
+  <path d="M18.5 35 C20.5 32.5 25.5 32.5 27.5 35" style="fill:none;stroke:#000000;stroke-width:2.5" />
+  <circle cx="12" cy="36.5" r="7.25" style="fill:url(#lens);stroke:#000000;stroke-width:2.5" />
+  <circle cx="34" cy="36.5" r="7.25" style="fill:url(#lens);stroke:#000000;stroke-width:2.5" />
+ </g>
+</svg>

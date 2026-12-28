@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="chart29-chart-ar" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ff8080;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e02020;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="chart29-chart-ab" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66b3ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow30-clip">
+   <path d="M0 0 H15 V15 H0 z" />
+  </clipPath>
+  <filter id="shadow30-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="start26-linearGradient1478">
+   <stop id="start26-stop1474" offset="0" style="stop-color:#009900;stop-opacity:1" />
+   <stop style="stop-color:#66cc33;stop-opacity:1" offset="0.69999999" id="start26-stop1496" />
+   <stop id="start26-stop1476" offset="1" style="stop-color:#ccf4cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="start26-linearGradient1470">
+   <stop id="start26-stop1466" offset="0" style="stop-color:#006600;stop-opacity:1" />
+   <stop id="start26-stop1468" offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(2.7526583,0,0,2.7526583,28.339404,-7.8755353)" gradientUnits="userSpaceOnUse" y2="3.9215407" x2="-4.1303921" y1="7.7993326" x1="-0.98493528" id="start26-linearGradient1492" xlink:href="#start26-linearGradient1478" />
+  <linearGradient gradientTransform="translate(-1.0000006)" gradientUnits="userSpaceOnUse" y2="1.4135063" x2="18.283899" y1="12.930144" x1="28.650116" id="start26-linearGradient903" xlink:href="#start26-linearGradient1470" />
+ </defs>
+ <g id="chart">
+  <g transform="translate(6.5000,6.5000) scale(0.86590,0.86590) translate(-7.5067,-7.5067)">
+   <g id="chart29-graph-paper">
+    <linearGradient id="chart29-pg" x1="0" y1="0" x2="1" y2="1">
+     <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+     <stop offset="1" style="stop-color:#a8c4ff;stop-opacity:1" />
+    </linearGradient>
+    <rect x="0" y="0" width="15" height="15" rx="0" style="fill:url(#chart29-pg);stroke:none;stroke-width:0" />
+    <rect x="3" y="1" width="1" height="13" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+    <rect x="1" y="3" width="13" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+    <rect x="6" y="1" width="1" height="13" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+    <rect x="1" y="6" width="13" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+    <rect x="8" y="1" width="1" height="13" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+    <rect x="1" y="8" width="13" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+    <rect x="11" y="1" width="1" height="13" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+    <rect x="1" y="11" width="13" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+    <path d="M0 0 h15 v15 h-15 z M1 1 v13 h13 v-13 z" style="fill-rule:evenodd;fill:#0066cc;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <g id="chart29-chart">
+    <g transform="translate(0.150,0.150) scale(0.31957)">
+     <path d="M4 42 L4 20 L14 12 L23 22 L32 7 L42 15 L42 42 z" style="fill:url(#chart29-chart-ar);stroke:#a00000;stroke-width:2.280;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M4 42 L4 34 L14 24 L23 32 L33 22 L42 33 L42 42 z" style="fill:url(#chart29-chart-ab);stroke:#003d80;stroke-width:2.280;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="start-shadow" clip-path="url(#shadow30-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow30-blur);opacity:0.5">
+   <g transform="translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">
+    <g id="shadow30-start26-layer1" transform="translate(-12.567709)">
+     <g style="stroke-width:0.675495;stroke-miterlimit:4;stroke-dasharray:none" transform="matrix(0.91081536,0,0,0.91081536,0.72344331,-0.08645775)" id="shadow30-start26-g909">
+      <circle style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.810154;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="shadow30-start26-path1464" cx="21.238405" cy="8.3293037" r="7.8293033" />
+      <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.675495;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 19.570788,12 V 4.5000001 l 4.496921,4.0000001 z" id="shadow30-start26-path905" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="start">
+  <g transform="translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">
+   <g id="start26-layer1" transform="translate(-12.567709)">
+    <g style="stroke-width:0.675495;stroke-miterlimit:4;stroke-dasharray:none" transform="matrix(0.91081536,0,0,0.91081536,0.72344331,-0.08645775)" id="start26-g909">
+     <circle style="fill:url(#start26-linearGradient1492);fill-opacity:1;stroke:url(#start26-linearGradient903);stroke-width:0.810154;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="start26-path1464" cx="21.238405" cy="8.3293037" r="7.8293033" />
+     <path style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.675495;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 19.570788,12 V 4.5000001 l 4.496921,4.0000001 z" id="start26-path905" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="android31-android8-android12-android1-g" cx="0.3" cy="0.2" r="1">
+   <stop offset="0" style="stop-color:#eaeaf8;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#d0d0de;stop-opacity:1" />
+   <stop offset="0.75" style="stop-color:#a7a7b5;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3c3c4a;stop-opacity:1" />
+  </radialGradient>
+  <linearGradient id="android31-android8-android12-android1-l" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#d0d0de;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#a7a7b5;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3c3c4a;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="android">
+  <g transform="translate(23.0000,23.0000) scale(1.64286,1.64286) translate(-32.6400,-32.0000)">
+   <g id="android31-android">
+    <g transform="translate(32.6242,32.0000) scale(1.11465,1.11465) translate(-34.0000,-33.4400)">
+     <g id="android31-android8-android">
+      <g transform="translate(34.0000,33.4320) scale(0.88757,0.88757) translate(-30.4800,-14.4000)">
+       <g id="android31-android8-android12-android">
+        <g transform="translate(30.5000,14.4201) scale(0.28622) translate(-50.0000,-50.3333)">
+         <path d="M33 17 L25 4 M67 17 L75 4" style="fill:none;stroke:#262634;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="M33 17 L25 4 M67 17 L75 4" style="fill:none;stroke:#a7a7b5;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="M4 42 a6.5 6.5 0 0 1 13 0 v26 a6.5 6.5 0 0 1 -13 0 z" style="fill:url(#android31-android8-android12-android1-l);stroke:#262634;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="M83 42 a6.5 6.5 0 0 1 13 0 v26 a6.5 6.5 0 0 1 -13 0 z" style="fill:url(#android31-android8-android12-android1-l);stroke:#262634;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="M30 76 h15 v15 a7.5 7.5 0 0 1 -15 0 z" style="fill:url(#android31-android8-android12-android1-l);stroke:#262634;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="M55 76 h15 v15 a7.5 7.5 0 0 1 -15 0 z" style="fill:url(#android31-android8-android12-android1-l);stroke:#262634;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="M20 40 H80 V75 a7 7 0 0 1 -7 7 H27 a7 7 0 0 1 -7 -7 z" style="fill:url(#android31-android8-android12-android1-g);stroke:#262634;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="M20 36 C20 18 34 9 50 9 C66 9 80 18 80 36 z" style="fill:url(#android31-android8-android12-android1-g);stroke:#262634;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+         <circle cx="37" cy="24" r="4" style="fill:#ffffff" />
+         <circle cx="63" cy="24" r="4" style="fill:#ffffff" />
+         <path d="M24 44 V72" style="fill:none;stroke:#eaeaf8;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round" />
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
