@@ -38,6 +38,19 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — variable-abstract, constant-abstract, code-typedef-abstract, function-warning, package-lock, bug-search, bug-record, configure-cancel, go-module, go-lock, go-workspace — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D73", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Concept:** `variable-abstract`, `constant-abstract`, `code-typedef-abstract`: abstract members, with the A of `method-abstract`. `function-warning`: an unsafe function. `package-lock`: locked package versions. `bug-search`: a checker looks for bugs. `bug-record`: record while debugging. `configure-cancel`: no settings. `go-module`, `go-lock`, `go-workspace`: Go's module, checksum and workspace files.
+- **Based on:** `actions/code/method-abstract`, `code-variable`, `constant`, `code-typedef`, `code-function`, `module` and `projects`, `objects/software`, `actions/debug/bug`, `actions/edit/search`, `actions/player/media-record`, `actions/tools/configure`, `actions/symbols/warning` and `cancel`, `actions/security/lock`, `mime/text-x-go`, whose letters moved up to make room.
+- **SVG:** `icons-svg/actions/code/`, `icons-svg/actions/debug/`, `icons-svg/actions/tools/`, `icons-svg/mime/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 8 in `actions/`, 3 in `mimetypes/` (10 sizes each) · shadow navy, none under the letter A · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 22 SVGs, 0 errors. `check-icon.py --png`: 110 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each. The internal shadows are clipped to the outline of the object below.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-28 — cell-merge-above, cell-merge-below, cells-merge, cell-split, notepad-hourglass, notepad-error, notepad-off — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
