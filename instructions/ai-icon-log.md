@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — twitch, twitter, youtube, weather-sunrise, weather-sunset, weather-wind, truck, umbrella, lightning-off, trend-up, trend-down, toggle-switch-off, error-octagon, error-square, command-key, user-remove — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D137", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** in `apps/`: `twitch`, `twitter`, `youtube`; in `status/`: `weather-sunrise`, `weather-sunset`, `weather-wind`; in `actions/`: `truck`, `umbrella`, `lightning-off`, `trend-up`, `trend-down`, `toggle-switch-off`, `error-octagon`, `error-square`, `command-key`, `user-remove`.
+- **Concept:** the logos keep their own shapes and colours. `toggle-switch-off` is the grey counterpart of `toggle-switch`. `error-octagon` and `error-square` are `error` in another shape. `trend-up` is green, `trend-down` red.
+- **Based on:** `lightning-off`: `objects/lightning`, `actions/symbols/cancel`; `user-remove`: `actions/user/user`, `actions/symbols/error`; the sun and the wind: the colours of `applets/weather-clear-wind`. The others are drawn new.
+- **SVG:** `icons-svg/`: `apps/`, `status/`, `objects/`, `actions/graphs/`, `actions/layout/`, `actions/symbols/`, `actions/user/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 16 (10 sizes each) · shadow navy, none for `command-key`, `weather-wind` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 32 SVGs, 0 errors after a correction. `check-icon.py --png`: 160 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — pocket, slack, octagon-shape, plus-circle, plus-square, call-ringing, call-forwarded, refresh-arrows-left — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

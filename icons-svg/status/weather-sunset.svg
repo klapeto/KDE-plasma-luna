@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="s" gradientUnits="userSpaceOnUse" cx="21" cy="30" r="14">
+   <stop offset="0" stop-color="#ffff99" />
+   <stop offset=".5" stop-color="#ffdd33" />
+   <stop offset="1" stop-color="#ff9900" />
+  </radialGradient>
+  <linearGradient id="g" x1="0" y1="0" x2="0.5" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <path d="M8.404734318974802 36.371779101467574 L2.319037186743632 32.35338826899446 L9.412092482700235 30.65876706168805 z" style="fill:#ffcc00;stroke:#ff794b;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M10.174239594515203 29.024337305954475 L6.913066694501463 22.501460196582677 L13.903143374900836 24.58040282924177 z" style="fill:#ffcc00;stroke:#ff794b;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M32.096856625099164 24.580402829241763 L39.08693330549853 22.50146019658267 L35.82576040548479 29.024337305954468 z" style="fill:#ffcc00;stroke:#ff794b;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M36.58790751729977 30.65876706168805 L43.68096281325637 32.353388268994465 L37.5952656810252 36.371779101467574 z" style="fill:#ffcc00;stroke:#ff794b;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M11 36 A12 12 0 0 1 35 36 z" style="fill:url(#s);stroke:#ff794b;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="0" y="36" width="46" height="3.6" rx="1.8" style="fill:#003399;stroke:none;stroke-width:0.00" />
+  <rect x="6" y="42.4" width="34" height="3.2" rx="1.6" style="fill:#3399ff;stroke:none;stroke-width:0.00" />
+  <path d="M23 20.6 L33 10.2 H26.8 V1.6 H19.2 V10.2 H13 z" style="fill:url(#g);stroke:#003399;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>
