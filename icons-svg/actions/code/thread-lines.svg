@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <clipPath id="shadow26-clip">
+   <path d="M0 0 H46 V46 H0 z" />
+  </clipPath>
+  <filter id="shadow26-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="ln" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="thread">
+  <g transform="translate(23.0000,10.6043) scale(1.03417,1.03417) translate(-22.8000,-25.3600)">
+   <g transform="translate(-12.567709)" id="thread25-layer1">
+    <path style="fill:none;stroke:#003399;stroke-width:2.96123;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 14.610566,27.404898 c 0,0 1.776734,-5.922449 6.514694,-5.922449 4.737959,0 7.106939,10.660408 11.844898,10.660408 4.737959,0 7.106938,-4.737959 7.106938,-4.737959" id="thread25-path470" />
+    <path style="fill:none;stroke:#ff3300;stroke-width:2.96123;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 30.601179,24.443674 c 0,0 1.776734,-5.922449 6.514693,-5.922449 4.73796,0 7.106939,10.660408 11.844898,10.660408 4.737959,0 7.106939,-4.737959 7.106939,-4.737959" id="thread25-path470-6" />
+   </g>
+  </g>
+ </g>
+ <g id="lines-shadow" clip-path="url(#shadow26-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow26-blur);opacity:0.5">
+   <rect x="22" y="22" width="23" height="5" rx="1" style="fill:#000000;stroke:#000000;stroke-width:2" />
+   <rect x="22" y="31" width="23" height="5" rx="1" style="fill:#000000;stroke:#000000;stroke-width:2" />
+   <rect x="22" y="40" width="23" height="5" rx="1" style="fill:#000000;stroke:#000000;stroke-width:2" />
+  </g>
+ </g>
+ <g id="lines">
+  <rect x="22" y="22" width="23" height="5" rx="1" style="fill:url(#ln);stroke:#996600;stroke-width:2" />
+  <rect x="22" y="31" width="23" height="5" rx="1" style="fill:url(#ln);stroke:#996600;stroke-width:2" />
+  <rect x="22" y="40" width="23" height="5" rx="1" style="fill:url(#ln);stroke:#996600;stroke-width:2" />
+ </g>
+</svg>

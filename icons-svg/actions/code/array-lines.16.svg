@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <clipPath id="shadow20-clip">
+   <path d="M0 0 H15 V15 H0 z" />
+  </clipPath>
+  <filter id="shadow20-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="ln" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="brackets">
+  <g transform="translate(5.6341,6.5000) scale(0.86590,0.86590) translate(-7.4933,-7.5067)">
+   <g id="brackets19-brackets" class="no-shadow">
+    <rect x="1" y="0" width="2" height="15" style="fill:#0066cc;stroke:none" />
+    <rect x="3" y="0" width="2" height="1" style="fill:#0066cc;stroke:none" />
+    <rect x="3" y="14" width="2" height="1" style="fill:#0066cc;stroke:none" />
+    <rect x="12" y="0" width="2" height="15" style="fill:#0066cc;stroke:none" />
+    <rect x="10" y="0" width="2" height="1" style="fill:#0066cc;stroke:none" />
+    <rect x="10" y="14" width="2" height="1" style="fill:#0066cc;stroke:none" />
+   </g>
+  </g>
+ </g>
+ <g id="lines-shadow" clip-path="url(#shadow20-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow20-blur);opacity:0.5">
+   <rect x="7" y="7" width="8" height="2" style="fill:#000000" />
+   <rect x="7" y="10" width="8" height="2" style="fill:#000000" />
+   <rect x="7" y="13" width="8" height="2" style="fill:#000000" />
+  </g>
+ </g>
+ <g id="lines">
+  <rect x="7" y="7" width="8" height="2" style="fill:#ff9900" />
+  <rect x="7" y="10" width="8" height="2" style="fill:#ff9900" />
+  <rect x="7" y="13" width="8" height="2" style="fill:#ff9900" />
+ </g>
+</svg>

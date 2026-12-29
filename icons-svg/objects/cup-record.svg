@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="cup65-cup79-cup57-java57-c" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#deffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3e9ade;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="cup65-cup79-cup57-java57-s" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="cup65-cup79-cup57-java57-k" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#996600;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#663300;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow66-clip">
+   <path d="M0 0 H46 V46 H0 z" />
+  </clipPath>
+  <filter id="shadow66-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="record63-disc80-linearGradient1024">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="record63-disc80-stop1020" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="record63-disc80-stop1022" />
+  </linearGradient>
+  <linearGradient id="record63-disc80-linearGradient1018">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="record63-disc80-stop1012" />
+   <stop id="record63-disc80-stop1014" offset="0.69999999" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="record63-disc80-stop1016" />
+  </linearGradient>
+  <linearGradient xlink:href="#record63-disc80-linearGradient1018" id="record63-disc80-linearGradient1492-3" x1="-0.98493528" y1="7.7993326" x2="-4.1303921" y2="3.9215407" gradientUnits="userSpaceOnUse" gradientTransform="matrix(7.5832234,0,0,7.5832234,54.448793,-22.323534)" />
+  <linearGradient xlink:href="#record63-disc80-linearGradient1024" id="record63-disc80-linearGradient903-3" x1="28.650116" y1="12.930144" x2="18.283899" y2="1.4135063" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.7548727,0,0,2.7548727,-26.377534,-0.62743723)" />
+ </defs>
+ <g id="cup">
+  <g transform="translate(20.9314,22.0000) scale(1.57143,1.57143) translate(-32.6800,-32.0000)">
+   <g id="cup65-cup">
+    <g transform="translate(32.6569,32.0000) scale(1.02639,1.02639) translate(-23.0000,-26.8400)">
+     <g id="cup65-cup79-cup">
+      <g transform="translate(23.0000,27.0000) scale(0.96154,0.96154) translate(-30.4800,-14.0400)">
+       <g id="cup65-cup79-cup57-java">
+        <g transform="translate(30.5000,14.1763) scale(0.28223) translate(-49.5000,-49.1667)">
+         <path d="M34 34 C24 24 44 18 34 6" style="fill:none;stroke:#990000;stroke-width:8;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="M34 34 C24 24 44 18 34 6" style="fill:none;stroke:#ff794b;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="M54 34 C42 22 66 16 54 2" style="fill:none;stroke:#990000;stroke-width:8;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="M54 34 C42 22 66 16 54 2" style="fill:none;stroke:#ff794b;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+         <ellipse cx="46" cy="87" rx="43" ry="10" style="fill:url(#cup65-cup79-cup57-java57-s);stroke:#003399;stroke-width:2.6" />
+         <path d="M76 52 C98 46 98 76 70 74" style="fill:none;stroke:#003399;stroke-width:11;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="M76 52 C98 46 98 76 70 74" style="fill:none;stroke:#b4e2ff;stroke-width:5.5;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="M12 46 C12 72 22 86 46 86 C70 86 80 72 80 46 z" style="fill:url(#cup65-cup79-cup57-java57-c);stroke:#003399;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+         <ellipse cx="46" cy="46" rx="34" ry="9.5" style="fill:#ffffff;stroke:#003399;stroke-width:2.6" />
+         <ellipse cx="46" cy="47" rx="27.5" ry="6" style="fill:url(#cup65-cup79-cup57-java57-k);stroke:#663300;stroke-width:1.2" />
+         <path d="M21 58 C22 68 27 76 33 79" style="fill:none;stroke:#ffffff;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="record-shadow" clip-path="url(#shadow66-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow66-blur);opacity:0.5">
+   <g transform="translate(36.0000,36.0000) scale(0.43478,0.43478) translate(-23.0000,-23.0000)">
+    <g id="shadow66-record63-disc">
+     <g transform="translate(23.0000,23.0000) scale(1.03047,1.03047) translate(-22.3200,-22.3200)">
+      <g id="shadow66-record63-disc80-layer1" transform="translate(-12.567709)">
+       <path id="shadow66-record63-disc80-path905" d="M 30.324992,32.476543 V 11.796896 L 42.724291,22.82604 Z" style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.86253;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       <circle style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="shadow66-record63-disc80-path1464-9" cx="34.886444" cy="22.318733" r="21.568733" />
+      </g>
+     </g>
+    </g>
+    <g id="shadow66-record63-glyph">
+     <circle cx="23" cy="23" r="9.5" style="fill:#000000;stroke:none;stroke-width:0" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="record">
+  <g transform="translate(36.0000,36.0000) scale(0.43478,0.43478) translate(-23.0000,-23.0000)">
+   <g id="record63-disc">
+    <g transform="translate(23.0000,23.0000) scale(1.03047,1.03047) translate(-22.3200,-22.3200)">
+     <g id="record63-disc80-layer1" transform="translate(-12.567709)">
+      <path id="record63-disc80-path905" d="M 30.324992,32.476543 V 11.796896 L 42.724291,22.82604 Z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.86253;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <circle style="fill:url(#record63-disc80-linearGradient1492-3);fill-opacity:1;stroke:url(#record63-disc80-linearGradient903-3);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="record63-disc80-path1464-9" cx="34.886444" cy="22.318733" r="21.568733" />
+     </g>
+    </g>
+   </g>
+   <g id="record63-glyph">
+    <circle cx="23" cy="23" r="9.5" style="fill:#ffffff;stroke:none;stroke-width:0" />
+   </g>
+  </g>
+ </g>
+</svg>

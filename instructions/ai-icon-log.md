@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — *-lines (7), dram-down, dram-raindrop, dram-cup, raindrop-question, raindrop-cancel, checkmark-note, cup-record, rocket, level-empty — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D111", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/code/class-lines`, `member-lines`, `interface-lines`, `function-lines`, `array-lines`, `package-lines`, `thread-lines`, `devices/dram-down`, `dram-raindrop`, `dram-cup`, `actions/photo/raindrop-question`, `raindrop-cancel`, `actions/symbols/checkmark-note`, `objects/cup-record`, `objects/rocket`, `status/level/level-empty`.
+- **Concept:** code elements with the call stack they were found in; saving the memory's contents, memory that leaks, memory used by Java; a possible leak and none; a passed test with a note; recording a test; how fast an application starts; an empty level.
+- **Based on:** `actions/code/code-class`, `member`, `interface`, `code-function`, `array`, `thread`, `objects/software`, the lines of `actions/run/profile-lines`, `devices/dram`, `actions/photo/raindrop-single`, `actions/symbols/question`, `actions/symbols/cancel`, `emblems/checkmark`, `apps/notepad`, the cup of `mime/xml-java`, `actions/player/media-record`, `status/level/level-low`. The rocket is drawn from scratch.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 3 in `devices/`, `level-empty` in `status/`, 12 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 32 SVGs, 0 errors. `check-icon.py --png`: 160 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — clock-note, error-note, warning-note, lightning, explosion, connect-lock, database-delete, dialog-layers-delete, dialog-layers-up, cellphone-refresh — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

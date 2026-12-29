@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="cup67-w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow68-clip">
+   <path d="M0 0 H15 V15 H0 z" />
+  </clipPath>
+  <filter id="shadow68-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="record64-disc81-linearGradient1024">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="record64-disc81-stop1020" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="record64-disc81-stop1022" />
+  </linearGradient>
+  <linearGradient id="record64-disc81-linearGradient1018">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="record64-disc81-stop1012" />
+   <stop id="record64-disc81-stop1014" offset="0.69999999" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="record64-disc81-stop1016" />
+  </linearGradient>
+  <linearGradient xlink:href="#record64-disc81-linearGradient1018" id="record64-disc81-linearGradient1492-3" x1="-0.98493528" y1="7.7993326" x2="-4.1303921" y2="3.9215407" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.5071635,0,0,2.5071635,26.535408,-7.2596157)" />
+  <linearGradient xlink:href="#record64-disc81-linearGradient1024" id="record64-disc81-linearGradient903-3" x1="28.650116" y1="12.930144" x2="18.283899" y2="1.4135063" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.91081534,0,0,0.91081534,-0.18737169,-0.08645755)" />
+ </defs>
+ <g id="cup">
+  <g transform="translate(7.0000,5.9215) scale(1.58610,1.58610) translate(-10.4933,-11.1733)">
+   <g id="cup67-cup">
+    <ellipse cx="10.5" cy="13.5" rx="4.1" ry="1.1" style="fill:#cce6ff;stroke:#003399;stroke-width:.6" />
+    <path d="M12.6 9.6 C15.2 9 15 12 12 12" style="fill:none;stroke:#003399;stroke-width:0.63048" />
+    <path d="M7.3 8.7 C7.3 11.6 8 13.4 10.2 13.4 C12.4 13.4 13.1 11.6 13.1 8.7 z" style="fill:url(#cup67-w);stroke:#003399;stroke-width:0.63048;stroke-linejoin:round" />
+    <ellipse cx="10.2" cy="8.7" rx="2.8" ry="1" style="fill:#804000;stroke:#663300;stroke-width:.5" />
+   </g>
+  </g>
+ </g>
+ <g id="record-shadow" clip-path="url(#shadow68-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow68-blur);opacity:0.5">
+   <g transform="translate(11.7500,11.7500) scale(0.43372,0.43372) translate(-7.4933,-7.4933)">
+    <g id="shadow68-record64-disc">
+     <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+      <g id="shadow68-record64-disc81-layer1" transform="translate(-12.567709)">
+       <path id="shadow68-record64-disc81-path905" d="M 18.559603,10.858372 V 4.0212724 l 4.099453,3.646453 z" style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.61579;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       <circle style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.737901;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="shadow68-record64-disc81-path1464-9" cx="20.067709" cy="7.4999995" r="7.1310492" />
+      </g>
+     </g>
+    </g>
+    <g id="shadow68-record64-glyph">
+     <circle cx="7.5" cy="7.5" r="3.1" style="fill:#000000;stroke:none;stroke-width:0" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="record">
+  <g transform="translate(11.7500,11.7500) scale(0.43372,0.43372) translate(-7.4933,-7.4933)">
+   <g id="record64-disc">
+    <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+     <g id="record64-disc81-layer1" transform="translate(-12.567709)">
+      <path id="record64-disc81-path905" d="M 18.559603,10.858372 V 4.0212724 l 4.099453,3.646453 z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.61579;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <circle style="fill:url(#record64-disc81-linearGradient1492-3);fill-opacity:1;stroke:url(#record64-disc81-linearGradient903-3);stroke-width:0.737901;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="record64-disc81-path1464-9" cx="20.067709" cy="7.4999995" r="7.1310492" />
+     </g>
+    </g>
+   </g>
+   <g id="record64-glyph">
+    <circle cx="7.5" cy="7.5" r="3.1" style="fill:#ffffff;stroke:none;stroke-width:0" />
+   </g>
+  </g>
+ </g>
+</svg>
