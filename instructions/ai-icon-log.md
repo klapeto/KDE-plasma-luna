@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — array-bytes, array-colors, array-floats, draw-null, draw-polygon-arrow, edit-path, node-root, container-nine-patch, data-container, location-arrow-up-red, map-pin-blue, region-blue, region-blue-link, region-red, region-red-link, chevrons-down, mesh-steel-cutout, mesh-yellow-arrow, warning-dots-2, warning-dots-3, warning-dots-4, network-wireless-hotspot-add, network-wireless-hotspot-sync, bulb-red, crescent-red, cube-rgb, onion, ring-blue, ring-off, ring-red, shadow-polygon-blue, traffic-cone-blue, traffic-cone-red — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D149", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `array-bytes`, `array-colors`, `array-floats`, `draw-null`, `draw-polygon-arrow`, `edit-path`, `node-root`, `container-nine-patch`, `data-container`, `location-arrow-up-red`, `map-pin-blue`, `region-blue`, `region-blue-link`, `region-red`, `region-red-link`, `chevrons-down`, `mesh-steel-cutout`, `mesh-yellow-arrow`, `warning-dots-2`, `warning-dots-3`, `warning-dots-4`, `network-wireless-hotspot-add`, `network-wireless-hotspot-sync`, `bulb-red`, `crescent-red`, `cube-rgb`, `onion`, `ring-blue`, `ring-off`, `ring-red`, `shadow-polygon-blue`, `traffic-cone-blue`, `traffic-cone-red`.
+- **Concept:** node types and editor signs of the Godot game engine.
+- **Based on:** `network-wireless-hotspot-*`: `devices/network-wireless-hotspot`; `location-arrow-up-red`: `actions/map/location-arrow-up`; `map-pin-blue`: `actions/map/map-pin`; `region-*-link`: `actions/network/chain`; `mesh-*`: `actions/selection/mesh-yellow` and `mesh-steel`; `draw-polygon-arrow`: `actions/draw/draw-polygon`; `warning-dots-*`: `actions/symbols/warning`; `ring-*`: `objects/ring-green`; `cube-rgb`: `objects/cube`; `bulb-red`: `objects/bulb-half-blue`; `array-*`: `actions/code/array`; `edit-path`: `actions/edit/edit-copy-path`. The others are new drawings.
+- **SVG:** `icons-svg/actions/`, `devices/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `actions/`, 31, and `devices/`, 2 (10 sizes each) · shadow navy, none for `array-*`, `chevrons-down` and `node-root` (flat signs, simple lines) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 66 SVGs, 0 errors after corrections. `check-icon.py --png`: 330 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — method-overriding-slot, edit-add, interpolation-loop, container-margin, menu-bar, menu-button, chain-green, handle-red-select, mesh-blue, mesh-blue-add, mesh-red, mesh-red-add, mesh-steel, mesh-steel-image, mesh-yellow, mesh-yellow-add, mesh-yellow-book, view-list-select, ball-off, cube-off, drop-rainbow, sun-yellow-1, sun-yellow-1-off, sun-yellow-2, sun-yellow-2-off — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
