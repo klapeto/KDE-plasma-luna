@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#92bcff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#0d6bff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0a50bf;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-2.543,-2.543) scale(0.21286)">
+   <circle cx="120" cy="120" r="105" style="fill:url(#a);stroke:#0a3d99;stroke-width:5.64" />
+   <path d="M133 223 V143 H163 L169 108 H133 V88 C133 74 140 64 158 64 H171 V33 C164 31.5 152 30 143 30 C112 30 96 49 96 83 V108 H65 V143 H96 V223 z" style="fill:#ffffff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

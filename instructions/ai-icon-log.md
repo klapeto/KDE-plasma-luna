@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — codepen, codesandbox, dribbble, facebook, cloud-off, cup, feather, film, divide, document-add, folder-minus, turn arrows and others — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D134", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** in `apps/`: `codepen`, `codesandbox`, `dribbble`, `facebook`; in `actions/`: `cloud-off`, `cup`, `feather`, `film`, `divide`, `divide-circle`, `divide-square`, `document-add`, `document-minus`, `folder-minus`, `turn-down-left`, `turn-down-right`, `turn-left-down`, `turn-left-up`, `turn-right-down`, `turn-right-up`, `turn-up-left`, `turn-up-right`.
+- **Concept:** the logos keep their own shapes and colours. The `turn-*` arrows are one blue arrow, turned and mirrored; the last word is where it points. The minus is a red bar in the style of the green plus.
+- **Based on:** `cloud-off`: `network/cloud` and `actions/symbols/cancel`; `cup`: the cup of `mime/xml-java`; `document-add`, `document-minus`: `mime/document`, the first with `actions/symbols/add`; `folder-minus`: the folder of `actions/folder/folder-add`. The others are drawn new.
+- **SVG:** `icons-svg/`: `apps/`, `network/`, `objects/`, `actions/symbols/`, `actions/file/`, `actions/folder/`, `actions/navigation/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 22 (10 sizes each) · shadow navy, none for `codepen`, `codesandbox` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 44 SVGs, 0 errors after corrections. `check-icon.py --png`: 220 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — award, bell, bell-off, book-open, briefcase, aperture, at-sign, bars-ascending, arrow-double-up, arrow-double-down — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
