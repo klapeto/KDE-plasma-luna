@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="back29-gl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow30-clip">
+   <path d="M0 0 H15 V15 H0 z" />
+  </clipPath>
+  <filter id="shadow30-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="nb" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g transform="translate(7.5000,5.9956) scale(0.99911,0.99911) translate(-7.5067,-7.0000)">
+   <g id="back29-glasses">
+    <path d="M1 6.5 L3 2.5 M14 6.5 L12 2.5 M6 7.5 Q7.5 6 9 7.5" style="fill:none;stroke:#333333;stroke-width:1;stroke-linecap:round" />
+    <rect x="0.5" y="5.5" width="6" height="6" rx="2" style="fill:url(#back29-gl);stroke:#333333;stroke-width:1" />
+    <rect x="8.5" y="5.5" width="6" height="6" rx="2" style="fill:url(#back29-gl);stroke:#333333;stroke-width:1" />
+   </g>
+  </g>
+ </g>
+ <g id="number-shadow" clip-path="url(#shadow30-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow30-blur);opacity:0.5">
+   <circle cx="11.5" cy="11.5" r="3.5" style="fill:#000000;stroke:#000000;stroke-width:0.8" />
+   <path d="M10 9 H13 V12 H11 V13 H13 V14 H10 V11 H12 V10 H10 z" style="fill:#000000" />
+  </g>
+ </g>
+ <g id="number">
+  <circle cx="11.5" cy="11.5" r="3.5" style="fill:#0066cc;stroke:#003399;stroke-width:0.8" />
+  <path d="M10 9 H13 V12 H11 V13 H13 V14 H10 V11 H12 V10 H10 z" style="fill:#ffffff" />
+ </g>
+</svg>

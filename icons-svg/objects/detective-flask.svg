@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="detective33-hat" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#cc9966;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#996633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#663300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="detective33-lens" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#66aaff;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow34-clip">
+   <path d="M0 0 H46 V46 H0 z" />
+  </clipPath>
+  <filter id="shadow34-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="flask31-glass" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b4e2ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="flask31-liquid" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="detective">
+  <g transform="translate(21.0000,19.6487) scale(0.91304,0.91304) translate(-23.0000,-23.5200)">
+   <g id="detective33-detective">
+    <path d="M11 21 L13.5 7 C14.5 2 20 1.5 23 5 C26 1.5 31.5 2 32.5 7 L35 21 z" style="fill:url(#detective33-hat);stroke:#331a00;stroke-width:1.5;stroke-linejoin:round" />
+    <path d="M12 15.5 H34 L35 21 H11 z" style="fill:#333333" />
+    <path d="M.75 22.5 C.75 19 5 20 11 20.5 H35 C41 20 45.25 19 45.25 22.5 C45.25 26 38 26.5 23 26.5 C8 26.5 .75 26 .75 22.5 z" style="fill:url(#detective33-hat);stroke:#331a00;stroke-width:1.5" />
+    <path d="M18.5 35 C20.5 32.5 25.5 32.5 27.5 35" style="fill:none;stroke:#000000;stroke-width:2.5" />
+    <circle cx="12" cy="36.5" r="7.25" style="fill:url(#detective33-lens);stroke:#000000;stroke-width:2.5" />
+    <circle cx="34" cy="36.5" r="7.25" style="fill:url(#detective33-lens);stroke:#000000;stroke-width:2.5" />
+   </g>
+  </g>
+ </g>
+ <g id="flask-shadow" clip-path="url(#shadow34-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow34-blur);opacity:0.5">
+   <g transform="translate(35.0000,33.7184) scale(0.53398,0.53398) translate(-23.0000,-23.0000)">
+    <g id="shadow34-flask31-flask" transform="translate(2,0)">
+     <path d="M14 5 V18 L2.3 38 Q-.6 45 6.5 45 H35.5 Q42.6 45 39.7 38 L28 18 V5 z" style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M11 27 H31 L37.6 38.3 Q39.4 43 35 43 H7 Q2.6 43 4.4 38.3 z" style="fill:#000000;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M17 7 V18.6 L13 25.5" style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
+     <rect x="10.5" y="1" width="21" height="4.5" rx="2" style="fill:#000000;stroke:#000000;stroke-width:2" />
+     <circle cx="17" cy="35" r="2.4" style="fill:#000000" />
+     <circle cx="26" cy="38" r="1.7" style="fill:#000000" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="flask">
+  <g transform="translate(35.0000,33.7184) scale(0.53398,0.53398) translate(-23.0000,-23.0000)">
+   <g id="flask31-flask" transform="translate(2,0)">
+    <path d="M14 5 V18 L2.3 38 Q-.6 45 6.5 45 H35.5 Q42.6 45 39.7 38 L28 18 V5 z" style="fill:url(#flask31-glass);stroke:#003399;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M11 27 H31 L37.6 38.3 Q39.4 43 35 43 H7 Q2.6 43 4.4 38.3 z" style="fill:url(#flask31-liquid);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M17 7 V18.6 L13 25.5" style="fill:none;stroke:#ffffff;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
+    <rect x="10.5" y="1" width="21" height="4.5" rx="2" style="fill:url(#flask31-glass);stroke:#003399;stroke-width:2" />
+    <circle cx="17" cy="35" r="2.4" style="fill:#ccffcc" />
+    <circle cx="26" cy="38" r="1.7" style="fill:#ccffcc" />
+   </g>
+  </g>
+ </g>
+</svg>

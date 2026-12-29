@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — plugin-add, plugin-lightning, plugin-sleep, plugin-2, detective-flask, detective-eye, services-document, process-back, process-error, process-back-error, glasses-button-1, glasses-button-2 — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D119", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `objects/plugin-add`, `plugin-lightning`, `plugin-sleep`, `plugin-2`, `objects/detective-flask`, `detective-eye`, `apps/services-document`, `actions/navigation/process-back`, `process-error`, `process-back-error`, `devices/glasses-button-1`, `glasses-button-2`.
+- **Concept:** a plugin that is added, waking up, asleep or of the second generation; something experimental or exposed under review; services of one project; the winding way of a process, forwards or back, with an error; the first and second button of glasses.
+- **Based on:** `objects/plugin` and `plugin-off`, `objects/detective`, `objects/flask`, `objects/lightning`, `applets/weather-clear-night`, `actions/view/view-visible`, `apps/services`, `mime/file`, `devices/glasses`, `actions/symbols/add` and `error`. The winding way and the numbered balls are drawn from scratch.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs. The digits are on whole pixels at 16 px.
+- **PNGs:** 10 in `actions/` and 2 in `devices/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 24 SVGs, 0 errors. `check-icon.py --png`: 120 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — clock-focus, eye-focus-cancel, pause-focus, checkmark-focus, focus-frame, like-dislike, notepad-insert, folder-go — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

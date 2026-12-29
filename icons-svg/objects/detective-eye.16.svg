@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="detective41-hat" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#cc9966;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#996633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#663300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="detective41-lens" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#66aaff;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow42-clip">
+   <path d="M0 0 H15 V15 H0 z" />
+  </clipPath>
+  <filter id="shadow42-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="eye38-linearGradient1273">
+   <stop style="stop-color:#abd5ff;stop-opacity:1" offset="0" id="eye38-stop1267" />
+   <stop id="eye38-stop1269" offset="0.5" style="stop-color:#cacaff;stop-opacity:1" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="eye38-stop1271" />
+  </linearGradient>
+  <linearGradient id="eye38-linearGradient1242">
+   <stop id="eye38-stop1238" offset="0" style="stop-color:#9999ff;stop-opacity:1" />
+   <stop id="eye38-stop1240" offset="1" style="stop-color:#333399;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="eye38-linearGradient1232">
+   <stop id="eye38-stop1228" offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop id="eye38-stop1230" offset="1" style="stop-color:#5465fd;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="translate(312.94178,56.365261)" gradientUnits="userSpaceOnUse" y2="44.046867" x2="-252.34164" y1="128.5479" x1="-119.68574" id="eye38-linearGradient1298" xlink:href="#eye38-linearGradient1273" />
+  <linearGradient gradientTransform="translate(-4.2971419)" gradientUnits="userSpaceOnUse" y2="164.9482" x2="168.00951" y1="102.87228" x1="89.51149" id="eye38-linearGradient1345" xlink:href="#eye38-linearGradient1232" />
+  <linearGradient xlink:href="#eye38-linearGradient1242" id="eye38-linearGradient1139" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.2264564,0,0,1.2264564,-38.761422,-19.815461)" x1="102.2962" y1="95.171394" x2="173.05869" y2="142.0565" />
+ </defs>
+ <g id="detective">
+  <g transform="translate(6.8860,6.2500) scale(0.91732,0.91732) translate(-7.5067,-7.6933)">
+   <g id="detective41-detective">
+    <path d="M3.75 6.5 L4.3 2.6 C4.6 .8 6.4 .8 7.5 1.8 C8.6 .8 10.4 .8 10.7 2.6 L11.25 6.5 z" style="fill:url(#detective41-hat);stroke:#331a00;stroke-width:.5;stroke-linejoin:round" />
+    <rect x="4" y="5" width="7" height="2" style="fill:#333333" />
+    <rect x=".25" y="7.25" width="14.5" height="1.5" rx=".75" style="fill:url(#detective41-hat);stroke:#331a00;stroke-width:.5" />
+    <rect x="6" y="11" width="3" height="1" style="fill:#000000" />
+    <circle cx="4" cy="12" r="2" style="fill:url(#detective41-lens);stroke:#000000;stroke-width:1" />
+    <circle cx="11" cy="12" r="2" style="fill:url(#detective41-lens);stroke:#000000;stroke-width:1" />
+   </g>
+  </g>
+ </g>
+ <g id="eye-shadow" clip-path="url(#shadow42-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow42-blur);opacity:0.5">
+   <g transform="translate(10.0000,12.5133) scale(0.04148,0.04148) translate(-121.3867,-120.9600)">
+    <g id="shadow42-eye38-layer1" transform="translate(-12.567709)">
+     <g id="shadow42-eye38-g1149" transform="translate(0,-15.01593)">
+      <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 15.798101,136.23701 c 14.49656,-17.65202 61.35576,-57.926466 119.814449,-57.926466 57.27207,0 104.96398,43.360606 116.05349,56.867006 -15.46749,15.74938 -45.89469,56.96005 -114.18044,56.96005 -66.227532,0 -105.627019,-39.70743 -121.687499,-55.90059 z" id="shadow42-eye38-path1183" />
+      <path d="m 185.17194,127.59549 c 0,28.50499 -23.10786,51.61285 -51.61285,51.61285 -28.50499,0 -51.612853,-23.10786 -51.612854,-51.61285 0,-19.22594 10.51219,-35.996635 26.102364,-44.877858 l 49.07224,-1.055269 c 16.65654,8.561315 28.0511,25.916547 28.0511,45.933127" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="shadow42-eye38-path1133" />
+      <path id="shadow42-eye38-path1203" style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:7.2324;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 185.17194,127.59549 c 0,28.50499 -23.10786,51.61285 -51.61285,51.61285 -28.50499,0 -51.612853,-23.10786 -51.612854,-51.61285 0,-19.22594 10.51219,-35.996635 26.102364,-44.877858 l 2.81422,-1.450838 m 41.36607,-1.250536 4.89195,1.646105 c 16.65654,8.561315 28.0511,25.916547 28.0511,45.933127" />
+      <circle r="25.990171" cy="127.59549" cx="133.5591" id="shadow42-eye38-path1203-3" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+      <path style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:7.2324;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 136.51542,193.14058 c -58.458689,0 -105.795739,-39.59502 -120.5913,-57.1635 14.197559,-17.56848 61.534609,-57.163504 119.9933,-57.163504 57.27207,0 104.48613,42.681184 115.87464,57.163504 -10.79051,14.48232 -58.00457,57.1635 -115.27664,57.1635 z" id="shadow42-eye38-path1130" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="eye">
+  <g transform="translate(10.0000,12.5133) scale(0.04148,0.04148) translate(-121.3867,-120.9600)">
+   <g id="eye38-layer1" transform="translate(-12.567709)">
+    <g id="eye38-g1149" transform="translate(0,-15.01593)">
+     <path style="fill:url(#eye38-linearGradient1298);fill-opacity:1;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 15.798101,136.23701 c 14.49656,-17.65202 61.35576,-57.926466 119.814449,-57.926466 57.27207,0 104.96398,43.360606 116.05349,56.867006 -15.46749,15.74938 -45.89469,56.96005 -114.18044,56.96005 -66.227532,0 -105.627019,-39.70743 -121.687499,-55.90059 z" id="eye38-path1183" />
+     <path d="m 185.17194,127.59549 c 0,28.50499 -23.10786,51.61285 -51.61285,51.61285 -28.50499,0 -51.612853,-23.10786 -51.612854,-51.61285 0,-19.22594 10.51219,-35.996635 26.102364,-44.877858 l 49.07224,-1.055269 c 16.65654,8.561315 28.0511,25.916547 28.0511,45.933127" style="fill:url(#eye38-linearGradient1345);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="eye38-path1133" />
+     <path id="eye38-path1203" style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:url(#eye38-linearGradient1139);stroke-width:7.2324;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 185.17194,127.59549 c 0,28.50499 -23.10786,51.61285 -51.61285,51.61285 -28.50499,0 -51.612853,-23.10786 -51.612854,-51.61285 0,-19.22594 10.51219,-35.996635 26.102364,-44.877858 l 2.81422,-1.450838 m 41.36607,-1.250536 4.89195,1.646105 c 16.65654,8.561315 28.0511,25.916547 28.0511,45.933127" />
+     <circle r="25.990171" cy="127.59549" cx="133.5591" id="eye38-path1203-3" style="fill:#212121;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+     <path style="fill:none;fill-opacity:1;stroke:#7075ad;stroke-width:7.2324;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 136.51542,193.14058 c -58.458689,0 -105.795739,-39.59502 -120.5913,-57.1635 14.197559,-17.56848 61.534609,-57.163504 119.9933,-57.163504 57.27207,0 104.48613,42.681184 115.87464,57.163504 -10.79051,14.48232 -58.00457,57.1635 -115.27664,57.1635 z" id="eye38-path1130" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
