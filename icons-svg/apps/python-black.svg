@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="k" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#8c8c8c;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#333333;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0d0d0d;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-2.543,-2.543) scale(0.15964)">
+   <ellipse cx="160" cy="160" rx="139" ry="74" transform="rotate(0 160 160)" style="fill:url(#k);stroke:#000000;stroke-width:7.52" />
+   <ellipse cx="160" cy="160" rx="128" ry="64" transform="rotate(0 160 160)" style="fill:none;stroke:#ffffff;stroke-width:5.00" />
+   <path d="M85 125 C70 150 72 170 60 188 M66 133 C85 105 125 108 118 130 C113 144 95 148 85 148 C108 146 118 158 110 174 C102 190 80 192 66 186 M136 115 C130 145 122 170 124 184 C126 190 134 186 138 180 M170 154 C152 148 140 164 142 180 C146 192 164 182 170 156 C166 170 164 186 172 186 M204 156 C190 150 180 166 182 180 C186 192 198 186 204 180 M226 118 C220 145 214 170 212 188 M218 168 C230 150 244 152 238 162 C232 170 222 168 222 168 C230 170 232 186 244 184" style="fill:none;stroke:#ffffff;stroke-width:7;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

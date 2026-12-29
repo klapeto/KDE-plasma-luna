@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f9b1ae;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#f2524b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b63e38;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="k" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#8c8c8c;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#333333;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0d0d0d;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-384.908,-176.336) scale(0.32989)">
+   <g transform="translate(1236.5,551) rotate(0)">
+    <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:url(#a);stroke:#73140d;stroke-width:3.64" />
+   </g>
+   <g transform="translate(1283,578) rotate(-30)">
+    <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:url(#a);stroke:#73140d;stroke-width:3.64" />
+   </g>
+   <g transform="translate(1283,631) rotate(30)">
+    <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:url(#a);stroke:#73140d;stroke-width:3.64" />
+   </g>
+   <g transform="translate(1236.5,657.5) rotate(0)">
+    <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:url(#a);stroke:#73140d;stroke-width:3.64" />
+   </g>
+   <g transform="translate(1190,631) rotate(-30)">
+    <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:url(#a);stroke:#73140d;stroke-width:3.64" />
+   </g>
+   <g transform="translate(1190,578) rotate(30)">
+    <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:url(#a);stroke:#73140d;stroke-width:3.64" />
+   </g>
+   <rect x="1222" y="590" width="29" height="29" rx="0" style="fill:url(#k);stroke:#000000;stroke-width:3.64" />
+  </g>
+ </g>
+</svg>

@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — 36 logos and a folder: youtrack, eclipse, aws, cassandra, elasticsearch, cucumber and 30 others, folder-github — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D127", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons, in `apps/`:** `activemq`, `amazon-athena`, `apache`, `apache-derby`, `apache-ignite`, `apache-phoenix`, `aws`, `aws-cube`, `basedpyright`, `bigquery`, `cassandra`, `clickhouse`, `cockroachdb`, `couchbase`, `cucumber`, `cvs`, `cvs-roots`, `databricks`, `db2`, `denodo`, `documentdb`, `duckdb`, `dynamodb`, `eclipse`, `elasticsearch`, `exasol`, `firebird`, `gaussdb`, `geminidb`, `github-warning`, `gitlab-warning`, `pyright`, `python-black`, `ruff`, `uv`, `youtrack`. In `places/`: `folder-github`.
+- **Concept:** the logos of development tools: their own shapes, colours and letters with the Luna finish (gradient, dark outline, light from the upper left). `folder-github` is the usual folder with `github`; `github-warning` and `gitlab-warning` are the logos with the warning sign.
+- **Based on:** the products' logos, redrawn with fewer and simpler shapes, not traced. At 16 px faces, letters and small signs are drawn on whole pixels.
+- **SVG:** `icons-svg/apps/`, `icons-svg/places/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 36 in `apps/`, 1 in `places/` (10 sizes each) · shadow navy; none for `cockroachdb`, `databricks`, `gaussdb`, `geminidb` (lines, 7.3) and `aws` (flat letters), and at 16 px for `clickhouse`, `basedpyright` (flat bars and tiles) · Krita found as a local AppImage.
+- **Aliases:** none. The icon name is the name of the SVG; an application that requests such a name, such as `eclipse`, gets this icon.
+- **Verification:** `check-icon.py --ai`: 74 SVGs, 0 errors. `check-icon.py --png`: 370 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** letters (section 4 says none) and colours outside the palette, because a logo isn't recognised without them. At 16 px `python-black` shows only its B and `activemq` no lines.
+- **Open issues:** pending manual review by the maintainer. The logos are trademarks of their owners.
+
 ### 2026-12-29 — 34 logos: vue, vite, qt, swagger, trello, spring-boot and 28 others — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

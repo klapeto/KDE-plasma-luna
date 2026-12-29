@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#9ad8a5;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#1fa838;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#177e2a;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-222.519,-61.268) scale(0.33111)">
+   <path d="M731 322 V304 C700 299 683 275 683 246 A58.5 58.5 0 0 1 800 246 C800 285 772 313 731 322 z" style="fill:url(#a);stroke:#0a4d14;stroke-width:3.6241610738255035;stroke-linejoin:round;stroke-linecap:round" />
+   <ellipse cx="741.5" cy="217" rx="7.5" ry="13.5" transform="rotate(0 741.5 246)" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   <ellipse cx="741.5" cy="217" rx="7.5" ry="13.5" transform="rotate(45 741.5 246)" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   <ellipse cx="741.5" cy="217" rx="7.5" ry="13.5" transform="rotate(90 741.5 246)" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   <ellipse cx="741.5" cy="217" rx="7.5" ry="13.5" transform="rotate(135 741.5 246)" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   <ellipse cx="741.5" cy="217" rx="7.5" ry="13.5" transform="rotate(180 741.5 246)" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   <ellipse cx="741.5" cy="217" rx="7.5" ry="13.5" transform="rotate(225 741.5 246)" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   <ellipse cx="741.5" cy="217" rx="7.5" ry="13.5" transform="rotate(270 741.5 246)" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   <ellipse cx="741.5" cy="217" rx="7.5" ry="13.5" transform="rotate(315 741.5 246)" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+  </g>
+ </g>
+</svg>

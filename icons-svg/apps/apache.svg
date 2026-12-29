@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="1" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#80297a;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#c7203f;stop-opacity:1" />
+   <stop offset="0.7" style="stop-color:#e05a2b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#f99b1c;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-159.854,-54.209) scale(0.15887)">
+   <path d="M1012 621 L1080 548" style="fill:none;stroke:#66247a;stroke-width:7;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M1070 556 L1042 551 L1062 545 L1067 507 L1092 532 L1143 540 C1130 562 1100 568 1075 572 z" style="fill:#80297a;stroke:#4d1452;stroke-width:4.846875000000001;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M1087 522 C1095 485 1150 430 1243 365 C1262 350 1285 345 1291 366 C1292 385 1285 395 1275 408 C1262 428 1245 442 1222 446 L1236 447 C1228 462 1212 474 1196 474 L1211 477 C1192 505 1170 528 1140 536 L1098 540 C1088 536 1085 530 1087 522 z" style="fill:url(#a);stroke:#661433;stroke-width:6.924107142857144;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M1082 546 C1130 480 1190 420 1268 372" style="fill:none;stroke:#ffe0d1;stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="o" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#fbcf9a;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#f7941e;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b96f16;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a6a0c6;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3a2c80;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2c2160;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-166.318,-231.889) scale(0.32868)">
+   <circle cx="572" cy="775.5" r="63" style="fill:url(#o);stroke:#8a4d00;stroke-width:3.65" />
+   <circle cx="583" cy="775.5" r="60.5" style="fill:url(#a);stroke:#120a2e;stroke-width:3.65" />
+   <rect x="524" y="757" width="119" height="8.6" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   <rect x="524" y="771.2" width="119" height="8.6" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   <rect x="524" y="785.4" width="119" height="8.6" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+  </g>
+ </g>
+</svg>

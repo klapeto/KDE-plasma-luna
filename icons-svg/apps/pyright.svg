@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#e1e1c8;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#bcbc85;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#8d8d64;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="c" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#c3c3b1;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#7a7a52;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#5c5c3e;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="d" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a8a89d;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3d3d26;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2e2e1c;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-51.998,-1.388) scale(0.15290)">
+   <path d="M478 13 L593 72 L609 112 L528 130 L460 125 L494 93 z" style="fill:url(#c);stroke:#24240f;stroke-width:5.755357142857144;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M494 93 L460 125 L528 112 L548 150 L607 112 z" style="fill:url(#d);stroke:#24240f;stroke-width:5.755357142857144;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M478 13 L401 98 L404 110 L455 85 L460 125 L494 93 z" style="fill:url(#a);stroke:#24240f;stroke-width:5.755357142857144;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M545 146 L599 153 L592 273 L500 262 L566 209 z" style="fill:url(#c);stroke:#24240f;stroke-width:5.755357142857144;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M599 153 L625 114 L619 222 L592 273 z" style="fill:url(#d);stroke:#24240f;stroke-width:5.755357142857144;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M535 127 L609 110 L625 114 L599 153 L545 146 z" style="fill:url(#a);stroke:#24240f;stroke-width:5.755357142857144;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M386 241 L548 171 L566 209 L513 262 L436 306 z" style="fill:url(#d);stroke:#24240f;stroke-width:5.755357142857144;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M356 130 L450 87 L457 128 L525 111 L548 171 L386 241 z" style="fill:url(#a);stroke:#24240f;stroke-width:5.755357142857144;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

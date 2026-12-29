@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="k" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#8c8c8c;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#333333;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0d0d0d;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#b4d8bc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#59a869;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#437e4f;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-331.786,-177.157) scale(0.33111)">
+   <rect x="1004" y="537" width="135" height="135" rx="0" style="fill:url(#a);stroke:#0d0d0d;stroke-width:3.62" />
+   <rect x="1004" y="537" width="135" height="67" rx="0" style="fill:url(#k);stroke:none;stroke-width:0.00" />
+   <g transform="translate(1071.5,548.5) scale(3.4)">
+    <g transform="translate(-16.94,0) scale(1.16)">
+     <path d="M0 0 H4.6 M2.3 0 V11 M0 11 H4.6" style="fill:none;stroke:#ffffff;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+    <g transform="translate(-6.96,0) scale(1.16)">
+     <path d="M0 0 H4 C8 0 8 5.2 4 5.2 H0 H4.4 C8.8 5.2 8.8 11 4.4 11 H0 z" style="fill:none;stroke:#ffffff;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+    <g transform="translate(6.50,0) scale(1.16)">
+     <path d="M0 11 V0 L4.5 7 L9 0 V11" style="fill:none;stroke:#ffffff;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+   <g transform="translate(1071.5,616) scale(3.4)">
+    <g transform="translate(-17.86,0) scale(1.16)">
+     <path d="M0 0 V11 H3.2 C6.4 11 8.2 8.8 8.2 5.5 C8.2 2.2 6.4 0 3.2 0 z" style="fill:none;stroke:#ffffff;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+    <g transform="translate(-3.71,0) scale(1.16)">
+     <path d="M0 0 H4 C8 0 8 5.2 4 5.2 H0 H4.4 C8.8 5.2 8.8 11 4.4 11 H0 z" style="fill:none;stroke:#ffffff;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+    <g transform="translate(9.74,0) scale(1.16)">
+     <path d="M.4 2.6 C1 -1 7 -.8 6.8 3 C6.6 6 2 7.6 0 11 H7" style="fill:none;stroke:#ffffff;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
