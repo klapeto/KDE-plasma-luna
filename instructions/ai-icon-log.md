@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — 35 logos: gradle, maven, spring, nodejs, bootstrap, jira and 29 others — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D125", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons, all in `apps/`:** `bootstrap`, `express`, `foundation`, `gradle`, `hibernate`, `htmx`, `jakarta-ee`, `jest`, `jira`, `karma`, `ktor`, `lauterbach`, `lighthouse`, `lombok`, `mantis`, `maven`, `megachat`, `meson`, `meson-rc`, `micronaut`, `microprofile`, `mingw`, `mistral`, `msvc`, `nextjs`, `nodejs`, `noesis`, `nuxt`, `nx`, `openapi`, `opencode`, `platformio`, `pnpm`, `spring`, `yarn`.
+- **Concept:** the logos of development tools: their own shapes, colours and letters with the Luna finish (gradient, dark outline, light from the upper left). `meson-rc` is `meson` with an orange and a green triangle.
+- **Based on:** the products' logos, redrawn with fewer and simpler shapes, not traced. At 16 px faces, letters and small signs are drawn on whole pixels.
+- **SVG:** `icons-svg/apps/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 35 in `apps/` (10 sizes each) · shadow navy; none for `express`, `htmx`, `maven` (flat letters and signs, 7.3), and at 16 px for `nx`, `mistral`, `pnpm` (flat signs and tiles) · Krita found as a local AppImage.
+- **Aliases:** none. The icon name is the name of the SVG; an application that requests such a name, such as `gradle`, gets this icon.
+- **Verification:** `check-icon.py --ai`: 70 SVGs, 0 errors. `check-icon.py --png`: 350 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** letters (section 4 says none) and colours outside the palette, because a logo isn't recognised without them. `nuxt` and `microprofile` use strokes thicker than 1 px at 16 px (stroke exception: the logo itself is one thick line). No internal shadow at 16 px under the triangles of `meson-rc`.
+- **Open issues:** pending manual review by the maintainer. The logos are trademarks of their owners.
+
 ### 2026-12-29 — 35 logos: google, gitlab, openai, figma, numpy, pandas and 29 others — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

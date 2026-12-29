@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffe6bf;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#ffb340;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#f2991a;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-50.950,-157.450) scale(0.30000)">
+   <path d="M189 632 C205 625 212 600 222 575 C235 595 240 618 252 618 C266 612 270 595 279 578 C285 600 292 625 306 625" style="fill:none;stroke:#8a5200;stroke-width:20.0;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="222" cy="574" r="20.0" style="fill:#8a5200;stroke:#8a5200;stroke-width:4.00" />
+   <circle cx="189" cy="632" r="17.0" style="fill:#8a5200;stroke:#8a5200;stroke-width:4.00" />
+   <circle cx="252" cy="618" r="13.0" style="fill:#8a5200;stroke:#8a5200;stroke-width:4.00" />
+   <circle cx="279" cy="578" r="15.0" style="fill:#8a5200;stroke:#8a5200;stroke-width:4.00" />
+   <circle cx="306" cy="625" r="15.0" style="fill:#8a5200;stroke:#8a5200;stroke-width:4.00" />
+   <path d="M189 632 C205 625 212 600 222 575 C235 595 240 618 252 618 C266 612 270 595 279 578 C285 600 292 625 306 625" style="fill:none;stroke:#ffb340;stroke-width:12;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="222" cy="574" r="18" style="fill:url(#a);stroke:None;stroke-width:0.00" />
+   <circle cx="189" cy="632" r="15" style="fill:url(#a);stroke:None;stroke-width:0.00" />
+   <circle cx="252" cy="618" r="11" style="fill:url(#a);stroke:None;stroke-width:0.00" />
+   <circle cx="279" cy="578" r="13" style="fill:url(#a);stroke:None;stroke-width:0.00" />
+   <circle cx="306" cy="625" r="13" style="fill:url(#a);stroke:None;stroke-width:0.00" />
+   <circle cx="279" cy="578" r="6" style="fill:#ffffff;stroke:#8a5200;stroke-width:2.40" />
+  </g>
+ </g>
+</svg>

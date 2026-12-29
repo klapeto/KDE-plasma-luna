@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffdb95;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffb014;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bf840f;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffc898;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff8519;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bf6413;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="c" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#9aa1d1;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#1f2e99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#172273;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-266.592,-2.383) scale(0.31929)">
+   <path d="M935 27 C941 60 930 95 908 121 L860 107 z" style="fill:url(#b);stroke:#994500;stroke-width:3.758389261744967;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M970 12 C983 55 972 100 941 131 L888 122 C926 95 955 55 970 12 z" style="fill:url(#a);stroke:#996300;stroke-width:3.758389261744967;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M837 109 L945 132 C910 130 890 135 876 147 C868 130 855 118 837 109 z" style="fill:url(#c);stroke:#0a1140;stroke-width:3.758389261744967;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

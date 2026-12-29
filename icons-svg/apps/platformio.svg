@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f8c19a;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#f0761f;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b45817;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-380.442,-59.711) scale(0.32628)">
+   <path d="M1216 220 L1206 196" style="fill:none;stroke:#803300;stroke-width:10;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M1216 220 L1206 196" style="fill:none;stroke:#e66c17;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="1206" cy="195" r="8.5" style="fill:url(#a);stroke:#803300;stroke-width:3.68" />
+   <path d="M1257 220 L1267 196" style="fill:none;stroke:#803300;stroke-width:10;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M1257 220 L1267 196" style="fill:none;stroke:#e66c17;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="1267" cy="195" r="8.5" style="fill:url(#a);stroke:#803300;stroke-width:3.68" />
+   <path d="M1236.5 322 C1205 308 1178 285 1178 253 C1178 226 1205 213 1236.5 213 C1268 213 1295 226 1295 253 C1295 285 1268 308 1236.5 322 z" style="fill:url(#a);stroke:#803300;stroke-width:3.6778523489932886;stroke-linejoin:round;stroke-linecap:round" />
+   <ellipse cx="1209" cy="254" rx="15" ry="24" transform="rotate(-24 1209 254)" style="fill:#ffffff" />
+   <circle cx="1209" cy="263" r="7.5" style="fill:#b34700;stroke:None;stroke-width:0.00" />
+   <ellipse cx="1264" cy="254" rx="15" ry="24" transform="rotate(24 1264 254)" style="fill:#ffffff" />
+   <circle cx="1264" cy="263" r="7.5" style="fill:#b34700;stroke:None;stroke-width:0.00" />
+  </g>
+ </g>
+</svg>
