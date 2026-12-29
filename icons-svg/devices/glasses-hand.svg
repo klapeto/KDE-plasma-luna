@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="glasses35-gl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow36-clip">
+   <path d="M0 0 H46 V46 H0 z" />
+  </clipPath>
+  <filter id="shadow36-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="hand33-hand-hd" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.55" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b3d1ff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="glasses">
+  <g transform="translate(20.0748,14.0000) scale(0.87282,0.87282) translate(-23.0000,-21.9600)">
+   <g id="glasses35-glasses">
+    <path d="M3 20 L9 9 Q10.5 6.5 13 8 M43 20 L37 9 Q35.5 6.5 33 8 M19 22 Q23 17.5 27 22" style="fill:none;stroke:#333333;stroke-width:3;stroke-linecap:round" />
+    <rect x="1.5" y="17.5" width="18" height="19" rx="6" style="fill:url(#glasses35-gl);stroke:#333333;stroke-width:3" />
+    <rect x="26.5" y="17.5" width="18" height="19" rx="6" style="fill:url(#glasses35-gl);stroke:#333333;stroke-width:3" />
+    <path d="M6 27 L11.5 21.5 M31 27 L36.5 21.5" style="fill:none;stroke:#ffffff;stroke-width:2;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="hand-shadow" clip-path="url(#shadow36-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow36-blur);opacity:0.5">
+   <g transform="translate(32.3951,32.0000) scale(0.61728,0.61728) translate(-22.2000,-22.9200)">
+    <g id="shadow36-hand33-hand">
+     <path d="M15.2 44.6 C13.4 39.6 9.6 36.6 6.6 32 C4.4 28.6 2.4 25.8 1.4 23.4 C.4 20.6 3.6 18.6 6 20.4 C8.2 22 9.8 24.8 12.2 26.6 L9.4 9.6 C8.8 5.2 14.4 4.2 15.4 8.4 L18.2 20.6 L18.6 4.6 C18.8 .2 25 .2 25 4.6 L25.2 20.4 L28.6 6.6 C29.8 2.6 35.2 3.8 34.6 8 L32.2 22 L37.4 13.6 C39.6 10.2 44.4 12.6 43 16.4 C40.8 22.4 39.6 26.4 38.8 31.4 C38 36.4 36.4 40 34.8 44.6 z" style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="hand">
+  <g transform="translate(32.3951,32.0000) scale(0.61728,0.61728) translate(-22.2000,-22.9200)">
+   <g id="hand33-hand">
+    <path d="M15.2 44.6 C13.4 39.6 9.6 36.6 6.6 32 C4.4 28.6 2.4 25.8 1.4 23.4 C.4 20.6 3.6 18.6 6 20.4 C8.2 22 9.8 24.8 12.2 26.6 L9.4 9.6 C8.8 5.2 14.4 4.2 15.4 8.4 L18.2 20.6 L18.6 4.6 C18.8 .2 25 .2 25 4.6 L25.2 20.4 L28.6 6.6 C29.8 2.6 35.2 3.8 34.6 8 L32.2 22 L37.4 13.6 C39.6 10.2 44.4 12.6 43 16.4 C40.8 22.4 39.6 26.4 38.8 31.4 C38 36.4 36.4 40 34.8 44.6 z" style="fill:url(#hand33-hand-hd);stroke:#262659;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="watch45-strap" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#666666;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#333333;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#000000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="watch45-case" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666666;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="watch45-screen" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#003399;stop-opacity:1" />
+  </radialGradient>
+  <clipPath id="shadow46-clip">
+   <path d="M0 0 H46 V46 H0 z" />
+  </clipPath>
+  <filter id="shadow46-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="watch">
+  <g transform="translate(13.5000,29.0142) scale(0.73851,0.73851) translate(-24.5200,-23.0000)">
+   <g id="watch45-watch">
+    <path d="M16 0.75 H30 L32 23 L30 45.25 H16 L14 23 z" style="fill:url(#watch45-strap);stroke:#000000;stroke-width:1.5;stroke-linejoin:round" />
+    <rect x="38" y="20" width="4" height="6" rx="1" style="fill:#999999;stroke:#333333;stroke-width:1.5" />
+    <circle cx="23" cy="23" r="16" style="fill:url(#watch45-case);stroke:#333333;stroke-width:1.5" />
+    <circle cx="23" cy="23" r="12" style="fill:url(#watch45-screen);stroke:#003366;stroke-width:1.5" />
+    <path d="M23 15 V23 H29" style="fill:none;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round" />
+   </g>
+  </g>
+ </g>
+ <g id="turn-shadow" clip-path="url(#shadow46-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow46-blur);opacity:0.5">
+   <path d="M17 12 V10 Q17 1.5 25.5 1.5 H31 Q39.5 1.5 39.5 10 V16 H45 L36 26 L27 16 H32.5 V10.5 Q32.5 8.5 30.5 8.5 H26 Q24 8.5 24 10.5 V12 z" style="fill:#000000;stroke:#000000;stroke-width:1.6;stroke-linejoin:round" />
+  </g>
+ </g>
+ <g id="turn">
+  <path d="M17 12 V10 Q17 1.5 25.5 1.5 H31 Q39.5 1.5 39.5 10 V16 H45 L36 26 L27 16 H32.5 V10.5 Q32.5 8.5 30.5 8.5 H26 Q24 8.5 24 10.5 V12 z" style="fill:url(#tg);stroke:#006600;stroke-width:1.6;stroke-linejoin:round" />
+ </g>
+</svg>

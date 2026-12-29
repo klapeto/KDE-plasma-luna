@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — cellphone-gear, *-resize (4), smartwatch-1, smartwatch-2, smartwatch-hand, smartwatch-rotate, glasses-hand, glasses-camera, shutdown-sound, *-focus (3) — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D109", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `devices/cellphone-gear`, `laptop-resize`, `cellphone-resize`, `tablet-resize`, `foldable-resize`, `smartwatch-1`, `smartwatch-2`, `smartwatch-hand`, `smartwatch-rotate`, `glasses-hand`, `glasses-camera`, `actions/system/shutdown-sound`, `actions/view/eye-focus`, `actions/navigation/hand-focus`, `actions/player/media-record-focus`.
+- **Concept:** controls of an emulated device: its settings, changing it to the size of another device, the two buttons of a watch, covering it with the palm, tilting it, touching smart glasses and using their camera, the menu for power and volume; following the eyes or the hand, and recording the screen, inside the corners of a view finder.
+- **Based on:** `devices/cellphone`, `laptop`, `tablet`, `smartwatch`, `glasses`, `camera-photo`, `sound-h`, `actions/tools/configure`, `actions/transform/transform-browse`, `actions/system/system-shutdown`, `actions/view/view-visible`, `actions/player/media-record` and the corners of `actions/window/window-focus`. The two green arrows and the open folding phone are drawn for these icons.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 11 in `devices/`, 4 in `actions/` (10 sizes each) · shadow navy, none under the corners of the `-focus` icons (7.3 A) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 30 SVGs, 0 errors. `check-icon.py --png`: 150 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — *-monitor (6), vr-headset, laptop-cloud, foldable-* (5), cloud-gear — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
