@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#c6c6d1;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#8c8c9c;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffcce6;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff3399;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0066;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="sign" class="no-shadow">
+  <g transform="translate(20.4,20.4) scale(.55)">
+   <path d="M37.73 38.86 L39.84 36.77 L41.88 34.05 L43.50 31.04 L44.63 27.82 L45.26 24.47 L45.38 21.06 L44.98 17.67 L44.07 14.39 L42.67 11.28 L40.81 8.42 L38.54 5.87 L35.91 3.70 L32.98 1.95 L29.82 0.66 L26.50 -0.12 L23.10 -0.40 L19.70 -0.16 L16.38 0.60 L13.20 1.86 L10.26 3.58 L7.61 5.72 L5.32 8.25 L3.43 11.09 L2.00 14.19 L1.06 17.47 L0.63 20.85 L0.71 24.26 L1.32 27.62 L2.42 30.85 L3.78 33.49 A5.800000000000001 5.800000000000001 0 0 0 14.06 28.11 L14.06 28.11 L13.08 26.27 L12.55 24.71 L12.26 23.09 L12.21 21.45 L12.42 19.82 L12.88 18.24 L13.57 16.74 L14.47 15.37 L15.58 14.15 L16.86 13.12 L18.28 12.29 L19.81 11.68 L21.41 11.32 L23.05 11.20 L24.69 11.33 L26.29 11.71 L27.81 12.33 L29.23 13.17 L30.49 14.22 L31.59 15.45 L32.48 16.83 L33.16 18.33 L33.60 19.91 L33.79 21.55 L33.73 23.19 L33.43 24.81 L32.88 26.36 L32.11 27.81 L31.12 29.12 L29.61 30.57 A5.800000000000001 5.800000000000001 0 0 0 37.73 38.86 z" style="fill:#80003d;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M1.6 37 L17.6 27 L17.2 44 z" style="fill:url(#a);stroke:#80003d;stroke-linejoin:round;stroke-width:4.16;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M35.91 37.00 L37.88 35.06 L39.69 32.65 L41.12 29.99 L42.12 27.15 L42.68 24.18 L42.78 21.17 L42.43 18.18 L41.62 15.27 L40.38 12.52 L38.74 9.99 L36.74 7.74 L34.41 5.82 L31.82 4.28 L29.03 3.14 L26.10 2.44 L23.09 2.20 L20.08 2.42 L17.14 3.09 L14.34 4.19 L11.74 5.71 L9.40 7.61 L7.37 9.85 L5.70 12.36 L4.44 15.10 L3.61 18.00 L3.23 20.99 L3.30 24.00 L3.83 26.97 L4.81 29.82 L6.09 32.28 A3.2 3.2 0 0 0 11.76 29.31 L11.76 29.31 L10.69 27.29 L10.03 25.36 L9.67 23.35 L9.62 21.31 L9.88 19.29 L10.44 17.33 L11.30 15.48 L12.42 13.77 L13.79 12.26 L15.38 10.98 L17.14 9.95 L19.04 9.20 L21.03 8.75 L23.06 8.60 L25.10 8.76 L27.08 9.24 L28.97 10.00 L30.72 11.05 L32.30 12.35 L33.65 13.87 L34.76 15.59 L35.60 17.45 L36.15 19.41 L36.39 21.44 L36.32 23.48 L35.94 25.48 L35.26 27.41 L34.30 29.21 L33.07 30.84 L31.43 32.43 A3.2 3.2 0 0 0 35.91 37.00 z" style="fill:url(#a);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="23" cy="22" r="5.4" style="fill:url(#a);stroke:#80003d;stroke-width:2.60" />
+  </g>
+ </g>
+ <g id="diamond">
+  <path d="M13.4 1 L25.8 13.4 L13.4 25.8 L1 13.4 z" style="fill:url(#g);stroke:#4d4d66;stroke-linejoin:round;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

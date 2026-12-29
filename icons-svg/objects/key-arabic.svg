@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="key3-side" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#e6e6e6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#999999;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="key3-top" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cccccc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="key">
+  <g transform="translate(23.0000,23.0000) scale(1.00000,1.00000) translate(-23.0000,-23.0000)">
+   <g id="key3-key-cap">
+    <rect x="1.0" y="1.0" width="44" height="44" rx="4" style="fill:url(#key3-side);stroke:#666666;stroke-width:2" />
+    <rect x="7" y="4" width="32" height="32" rx="3" style="fill:url(#key3-top);stroke:#cccccc;stroke-width:1" />
+   </g>
+  </g>
+ </g>
+ <g id="letter">
+  <path d="M34 17 V21.4 C34 25 28.6 25 28.6 21.4 V18.6 M28.6 21.4 C28.6 25 23.2 25 23.2 21.4 V18.6 M23.2 21.4 V25 C23.2 32.6 12 32.6 12 23.6" style="fill:none;stroke:#003399;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="29" cy="7.8" r="1.8" style="fill:#003399;stroke:None;stroke-width:0.00" />
+  <circle cx="26.2" cy="12" r="1.8" style="fill:#003399;stroke:None;stroke-width:0.00" />
+  <circle cx="31.8" cy="12" r="1.8" style="fill:#003399;stroke:None;stroke-width:0.00" />
+ </g>
+</svg>

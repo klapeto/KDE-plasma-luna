@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="k" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ff8066;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#990000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="t" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ff8066;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e62e00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <rect x="0.5" y="0.5" width="14" height="14" rx="1.5" style="fill:url(#k);stroke:#800000;stroke-width:1.00" />
+  <rect x="2" y="1" width="11" height="11" rx="1" style="fill:url(#t);stroke:none;stroke-width:0.00" />
+  <rect x="6" y="3" width="1" height="1" style="fill:#ffffff" />
+  <rect x="7" y="3" width="1" height="1" style="fill:#ffffff" />
+  <rect x="8" y="3" width="1" height="1" style="fill:#ffffff" />
+  <rect x="5" y="4" width="1" height="1" style="fill:#ffffff" />
+  <rect x="6" y="4" width="1" height="1" style="fill:#ffffff" />
+  <rect x="8" y="4" width="1" height="1" style="fill:#ffffff" />
+  <rect x="9" y="4" width="1" height="1" style="fill:#ffffff" />
+  <rect x="8" y="5" width="1" height="1" style="fill:#ffffff" />
+  <rect x="9" y="5" width="1" height="1" style="fill:#ffffff" />
+  <rect x="7" y="6" width="1" height="1" style="fill:#ffffff" />
+  <rect x="8" y="6" width="1" height="1" style="fill:#ffffff" />
+  <rect x="7" y="7" width="1" height="1" style="fill:#ffffff" />
+  <rect x="8" y="7" width="1" height="1" style="fill:#ffffff" />
+  <rect x="7" y="9" width="1" height="1" style="fill:#ffffff" />
+  <rect x="8" y="9" width="1" height="1" style="fill:#ffffff" />
+ </g>
+</svg>

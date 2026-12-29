@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow13-clip">
+   <path d="M1 23 L15 7.4 H45 V38.6 H15 z" />
+  </clipPath>
+  <filter id="shadow13-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="v" gradientUnits="userSpaceOnUse" x1="0" y1="16.00" x2="0" y2="45.00">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#ff6699" />
+   <stop offset="1.0000" stop-color="#ff6699" />
+  </linearGradient>
+ </defs>
+ <g id="tag">
+  <path d="M1 23 L15 7.4 H42 Q45 7.4 45 10.4 V35.6 Q45 38.6 42 38.6 H15 z" style="fill:url(#a);stroke:#006600;stroke-linejoin:round;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="12.8" cy="23" r="3.4" style="fill:#ffffff;stroke:#006600;stroke-width:1.40" />
+  <path d="M22 16 H38.6 M22 23 H38.6 M22 30 H32" style="fill:none;stroke:#ffffff;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="drop-shadow" clip-path="url(#shadow13-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow13-blur);opacity:0.5">
+   <path d="M33 14.6 C34.6 21 45 26.6 45 34 C45 40.6 40 45 33 45 C26 45 21 40.6 21 34 C21 26.6 31.4 21 33 14.6 z" style="fill:#000000;stroke:#000000;stroke-linejoin:round;stroke-width:1.8;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="drop">
+  <path d="M33 14.6 C34.6 21 45 26.6 45 34 C45 40.6 40 45 33 45 C26 45 21 40.6 21 34 C21 26.6 31.4 21 33 14.6 z" style="fill:url(#v);stroke:#330066;stroke-linejoin:round;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>
