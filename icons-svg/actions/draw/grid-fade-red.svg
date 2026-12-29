@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="h" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="46" y2="0">
+   <stop offset="0" stop-color="#ffb3a6" />
+   <stop offset=".35" stop-color="#e62e00" />
+   <stop offset=".65" stop-color="#e62e00" />
+   <stop offset="1" stop-color="#ffb3a6" />
+  </linearGradient>
+  <linearGradient id="u" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="46">
+   <stop offset="0" stop-color="#ffb3a6" />
+   <stop offset=".35" stop-color="#e62e00" />
+   <stop offset=".65" stop-color="#e62e00" />
+   <stop offset="1" stop-color="#ffb3a6" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <rect x="0" y="9.6" width="46" height="7" style="fill:url(#h)" />
+  <rect x="0" y="29.4" width="46" height="7" style="fill:url(#h)" />
+  <rect x="9.6" y="0" width="7" height="46" style="fill:url(#u)" />
+  <rect x="29.4" y="0" width="7" height="46" style="fill:url(#u)" />
+ </g>
+</svg>

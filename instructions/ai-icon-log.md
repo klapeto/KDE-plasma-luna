@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — hierarchy-add, hierarchy-arrow, id-badge, ball-ray-blue, ball-ray-red, gradient-reverse, grid-fade-red, remove-dot, container-scroll, signal-pulse-book, signal-waves, signal-waves-group, text-height-green, text-star-violet, set-square, angle-0, angle-180, angle-270, angle-90, window-script, shader-file-down, shader-include-file, shader-rainbow-file, antenna-red, beach-ball-blue, beach-ball-red, cube-open-red, ribbon-yellow, script-add, script-arrow, script-remove, skull-blue, skull-red, skull-steel-red, sky-dome-blue, slider-joint-red, folder-tree-eye — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D152", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `hierarchy-add`, `hierarchy-arrow`, `id-badge`, `ball-ray-blue`, `ball-ray-red`, `gradient-reverse`, `grid-fade-red`, `remove-dot`, `container-scroll`, `signal-pulse-book`, `signal-waves`, `signal-waves-group`, `text-height-green`, `text-star-violet`, `set-square`, `angle-0`, `angle-180`, `angle-270`, `angle-90`, `window-script`, `shader-file-down`, `shader-include-file`, `shader-rainbow-file`, `antenna-red`, `beach-ball-blue`, `beach-ball-red`, `cube-open-red`, `ribbon-yellow`, `script-add`, `script-arrow`, `script-remove`, `skull-blue`, `skull-red`, `skull-steel-red`, `sky-dome-blue`, `slider-joint-red`, `folder-tree-eye`.
+- **Concept:** node types and editor signs of the Godot game engine.
+- **Based on:** `hierarchy-*`: `actions/code/hierarchy`; `remove-dot`: `actions/edit/delete`; `signal-pulse-book`: `actions/player/signal-pulse`, `objects/book`; `script-*`: `objects/script`, with `actions/symbols/add` and `actions/edit/delete`; `window-script`: `actions/window/window`, `objects/script`; `shader-*`: `mime/file`, `objects/shader`, `objects/shader-rainbow`, `actions/navigation/go-down`; `folder-tree-eye`: `places/folder-tree`, `actions/view/view-visible`; `antenna-red`: `objects/antenna-blue`; `cube-open-red`: `objects/cube-open-blue`; `sky-dome-blue`: `objects/sky-dome-rainbow`. The others are new drawings.
+- **SVG:** `icons-svg/actions/`, `mime/`, `objects/`, `places/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `actions/`, 33, `mimetypes/`, 3, and `places/folder-tree-eye` (10 sizes each) · shadow navy, none for `grid-fade-red` and the lines of `hierarchy-*`, `folder-tree-eye`, `signal-*` and `text-*` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 74 SVGs, 0 errors after corrections. `check-icon.py --png`: 370 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — axes-3d-rotate, draw-rectangle-integer, image-proxy, points-three, polygon-cutout-yellow, quad-red, quad-yellow, quad-yellow-cutout, ray-blue, ray-red, popup-menu, popup-panel, play-backward-from-end, play-from-start, play-travel, proximity-group-red, region-center, exclamation-square, monitor-play, antenna-blue, arrow-up-3d-blue, bulb-blue, clapperboard-play, portal-red, prism-mesh, reflection-red, sky-dome-rainbow, sun-yellow — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
