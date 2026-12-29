@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="v" gradientUnits="userSpaceOnUse" x1="0" y1="0.00" x2="0" y2="46.00">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#ff6699" />
+   <stop offset="1.0000" stop-color="#ff6699" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <line x1="23.00" y1="4.90" x2="23.00" y2="41.10" style="stroke:#330066;stroke-width:9.6;stroke-linecap:round" />
+  <line x1="38.68" y1="13.95" x2="7.32" y2="32.05" style="stroke:#330066;stroke-width:9.6;stroke-linecap:round" />
+  <line x1="38.68" y1="32.05" x2="7.32" y2="13.95" style="stroke:#330066;stroke-width:9.6;stroke-linecap:round" />
+  <line x1="23.00" y1="4.90" x2="23.00" y2="41.10" style="stroke:url(#v);stroke-width:6;stroke-linecap:round" />
+  <line x1="38.68" y1="13.95" x2="7.32" y2="32.05" style="stroke:url(#v);stroke-width:6;stroke-linecap:round" />
+  <line x1="38.68" y1="32.05" x2="7.32" y2="13.95" style="stroke:url(#v);stroke-width:6;stroke-linecap:round" />
+ </g>
+</svg>

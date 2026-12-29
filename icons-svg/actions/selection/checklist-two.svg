@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cce6ff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="lines" class="no-shadow">
+  <rect x="34" y="5.4" width="12" height="3.4" style="fill:#4d4d59" />
+  <rect x="34" y="21.4" width="12" height="3.4" style="fill:#4d4d59" />
+  <rect x="34" y="37.4" width="12" height="3.4" style="fill:#4d4d59" />
+ </g>
+ <g id="art">
+  <rect x="1" y="1" width="12" height="12" style="fill:url(#w);stroke:#1a4d80;stroke-width:1.8" />
+  <path d="M3.6 7.2 L6.2 10 L10.6 4" style="fill:none;stroke:#009900;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="17" y="1" width="12" height="12" style="fill:url(#w);stroke:#1a4d80;stroke-width:1.8" />
+  <path d="M19.6 7.2 L22.2 10 L26.6 4" style="fill:none;stroke:#009900;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="1" y="17" width="12" height="12" style="fill:url(#w);stroke:#1a4d80;stroke-width:1.8" />
+  <path d="M3.6 23.2 L6.2 26 L10.6 20" style="fill:none;stroke:#009900;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="17" y="17" width="12" height="12" style="fill:url(#w);stroke:#1a4d80;stroke-width:1.8" />
+  <path d="M19.6 23.2 L22.2 26 L26.6 20" style="fill:none;stroke:#009900;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="1" y="33" width="12" height="12" style="fill:url(#w);stroke:#1a4d80;stroke-width:1.8" />
+  <path d="M3.6 39.2 L6.2 42 L10.6 36" style="fill:none;stroke:#009900;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="17" y="33" width="12" height="12" style="fill:url(#w);stroke:#1a4d80;stroke-width:1.8" />
+  <path d="M19.6 39.2 L22.2 42 L26.6 36" style="fill:none;stroke:#009900;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

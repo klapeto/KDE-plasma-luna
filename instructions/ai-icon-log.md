@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — asterisk-rainbow, image-progress, triangle-nodes, track-capture, track-continuous, track-discrete, track-trigger, transition-arrow, container-image, panel-add, tile-map, tile-set, transition-end, transition-end-auto, transition-immediate, transition-immediate-auto, transition-sync, checklist, checklist-empty, checklist-two, list-highlight, bone-cursor, ring-rainbow, torus-mesh — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D154", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `asterisk-rainbow`, `image-progress`, `triangle-nodes`, `track-capture`, `track-continuous`, `track-discrete`, `track-trigger`, `transition-arrow`, `container-image`, `panel-add`, `tile-map`, `tile-set`, `transition-end`, `transition-end-auto`, `transition-immediate`, `transition-immediate-auto`, `transition-sync`, `checklist`, `checklist-empty`, `checklist-two`, `list-highlight`, `bone-cursor`, `ring-rainbow`, `torus-mesh`.
+- **Concept:** node types and editor signs of the Godot game engine.
+- **Based on:** `container-image`, `image-progress`: `actions/view/preview`, the latter also `objects/progress-bar`; `tile-set`: `objects/book`; `panel-add`: `actions/symbols/add`; `bone-cursor`: `objects/bone`, `actions/selection/arrow`; `track-trigger`: `actions/code/event`; `ring-rainbow`: `objects/ring-green`, with the stripes of `objects/drop-rainbow`, as `asterisk-rainbow`. The others are new drawings.
+- **SVG:** `icons-svg/actions/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `actions/`, 24 (10 sizes each) · shadow navy, none for `tile-map`, the four `track-*`, the tiles of `tile-set` and the lines of `checklist*` and `transition-arrow` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 48 SVGs, 0 errors after corrections. `check-icon.py --png`: 240 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — array-image, name-badge, grid-eye-off, style-empty, style-flat, style-image, style-line, container-tabs, container-viewport, spin-box, tab-bar, text-area, terrain-corners, terrain-corners-sides, terrain-sides, body-static-blue, body-static-red, sprite-blue, sprite-frames, sprite-red, snap-to-grid, letter-t-gears, letter-t-yellow, viewport-nested, crescent-yellow, cube-rainbow, cube-red, soft-body-red, sphere-mesh, spotlight-red, spring-arm-red — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

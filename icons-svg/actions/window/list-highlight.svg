@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <rect x="16" y="1" width="29.4" height="6" rx="1" style="fill:#8c8c99;stroke:#4d4d59;stroke-width:1.40" />
+  <rect x="16" y="28" width="29.4" height="6" rx="1" style="fill:#8c8c99;stroke:#4d4d59;stroke-width:1.40" />
+  <rect x="16" y="39" width="29.4" height="6" rx="1" style="fill:#8c8c99;stroke:#4d4d59;stroke-width:1.40" />
+  <rect x="14" y="12.4" width="31" height="10.6" rx="1.6" style="fill:url(#a);stroke:#804d00;stroke-width:1.80" />
+  <g transform="rotate(-38 14 17.7)">
+   <rect x="0.8" y="16" width="8.6" height="3.4" rx="1.4" style="fill:#ff9900;stroke:none;stroke-width:0.00" />
+  </g>
+  <g transform="rotate(0 14 17.7)">
+   <rect x="0.8" y="16" width="8.6" height="3.4" rx="1.4" style="fill:#ff9900;stroke:none;stroke-width:0.00" />
+  </g>
+  <g transform="rotate(38 14 17.7)">
+   <rect x="0.8" y="16" width="8.6" height="3.4" rx="1.4" style="fill:#ff9900;stroke:none;stroke-width:0.00" />
+  </g>
+ </g>
+</svg>

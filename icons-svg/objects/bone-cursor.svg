@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="bone17-a" gradientUnits="userSpaceOnUse" x1="6" y1="4" x2="34" y2="40">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset=".45" stop-color="#f2ead9" />
+   <stop offset="1" stop-color="#ccba94" />
+  </linearGradient>
+  <clipPath id="shadow18-clip">
+   <path d="M3 24 L24 3 L38 12 L14 36 z" />
+  </clipPath>
+  <filter id="shadow18-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="pointer15-linearGradient1304">
+   <stop id="pointer15-stop1300" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop id="pointer15-stop1302" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(1.2400805,0,0,1.2400805,46.265496,-11.782052)" gradientUnits="userSpaceOnUse" y2="45.5" x2="-5.432291" y1="11.01683" x1="-5.432291" id="pointer15-linearGradient1306" xlink:href="#pointer15-linearGradient1304" />
+ </defs>
+ <g id="bone">
+  <g transform="translate(19.0000,19.0000) scale(0.82609,0.82609) translate(-23.0000,-23.0000)">
+   <g id="bone17-art">
+    <circle cx="32.8" cy="8" r="8.00" style="fill:#665533" />
+    <circle cx="38" cy="13.2" r="8.00" style="fill:#665533" />
+    <circle cx="8" cy="32.8" r="8.00" style="fill:#665533" />
+    <circle cx="13.2" cy="38" r="8.00" style="fill:#665533" />
+    <path d="M29.76 7.76 L7.76 29.76 L16.24 38.24 L38.24 16.24 z" style="fill:#665533;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="32.8" cy="8" r="6.20" style="fill:url(#bone17-a)" />
+    <circle cx="38" cy="13.2" r="6.20" style="fill:url(#bone17-a)" />
+    <circle cx="8" cy="32.8" r="6.20" style="fill:url(#bone17-a)" />
+    <circle cx="13.2" cy="38" r="6.20" style="fill:url(#bone17-a)" />
+    <path d="M31.03 9.03 L9.03 31.03 L14.97 36.97 L36.97 14.97 z" style="fill:url(#bone17-a);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="pointer-shadow" clip-path="url(#shadow18-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow18-blur);opacity:0.5">
+   <g transform="translate(33.0000,32.9374) scale(0.58005,0.58005) translate(-23.2400,-22.5200)">
+    <g id="shadow18-pointer15-layer1" transform="translate(-12.567709)">
+     <path id="shadow18-pointer15-path1298" d="M 19.067689,0.49995515 C 23.428904,2.8715605 45.673201,19.20383 52.54986,24.061486 c -2.95747,-0.09211 -7.427277,0.786255 -10.540682,2.598959 l 9.920643,12.282006 -6.200404,5.580361 -10.540683,-13.640884 c -3.040129,2.289269 -4.522523,5.159715 -5.542641,8.737363 C 28.374507,34.806083 20.169674,6.0523657 19.067689,0.49995515 Z" style="opacity:1;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:5;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="pointer">
+  <g transform="translate(33.0000,32.9374) scale(0.58005,0.58005) translate(-23.2400,-22.5200)">
+   <g id="pointer15-layer1" transform="translate(-12.567709)">
+    <path id="pointer15-path1298" d="M 19.067689,0.49995515 C 23.428904,2.8715605 45.673201,19.20383 52.54986,24.061486 c -2.95747,-0.09211 -7.427277,0.786255 -10.540682,2.598959 l 9.920643,12.282006 -6.200404,5.580361 -10.540683,-13.640884 c -3.040129,2.289269 -4.522523,5.159715 -5.542641,8.737363 C 28.374507,34.806083 20.169674,6.0523657 19.067689,0.49995515 Z" style="opacity:1;fill:url(#pointer15-linearGradient1306);fill-opacity:1;stroke:#666699;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:5;stroke-dasharray:none;stroke-opacity:1" />
+   </g>
+  </g>
+ </g>
+</svg>
