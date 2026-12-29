@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — grid-eye, image-gradient, image-gradient-radial, graph-node-green, graph-nodes-green, checkbox-off, container-grid, frame-nodes-red, font-variation, letter-t, attractor-box-red, attractor-field-red, attractor-sphere-red, cloud-particles-blue, cloud-particles-red, collision-box-red, collision-height-field-red, collision-sdf-red, collision-sphere-red, joint-axes-red, joint-groove-blue, ring-green-dot — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D144", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `grid-eye`, `image-gradient`, `image-gradient-radial`, `graph-node-green`, `graph-nodes-green`, `checkbox-off`, `container-grid`, `frame-nodes-red`, `font-variation`, `letter-t`, `attractor-box-red`, `attractor-field-red`, `attractor-sphere-red`, `cloud-particles-blue`, `cloud-particles-red`, `collision-box-red`, `collision-height-field-red`, `collision-sdf-red`, `collision-sphere-red`, `joint-axes-red`, `joint-groove-blue`, `ring-green-dot`.
+- **Concept:** node types of the Godot game engine. Blue stands for flat (2D), red for spatial (3D), yellow for meshes, green for containers.
+- **Based on:** `image-gradient`, `image-gradient-radial`: `actions/view/preview`; `grid-eye`: `actions/view/view-visible`; `cloud-particles-*`: the cloud of `cpu-particles-*` (D142); `ring-green-dot`: `objects/ring-green`. The others are drawn new.
+- **SVG:** `icons-svg/actions/draw/`, `actions/graphs/`, `actions/layout/`, `actions/selection/`, `actions/text/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `actions/`, 22 (10 sizes each) · shadow navy, none for `letter-t`, `font-variation` and `attractor-field-red` and under the lines (`class="no-shadow"`) of `grid-eye` and `graph-nodes-green` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 44 SVGs, 0 errors after corrections. `check-icon.py --png`: 220 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — anchor-pin, draw-number-decimal, edit-dot, edit-keyframe, edit-plus-minus, container-flow, pivot-red, pivot-select, position-blue, position-off, position-red, handle-add, handle-black, handle-blue, handle-off, handle-red, node-diamond, node-square, window-folder, window-pane-bottom-up, file-broken, file-dead, ball-steel, fog-rainbow, fog-red, sticker-red, sun-blue, sun-red, folder-tree — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
