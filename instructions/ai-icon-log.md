@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — wand-cancel, wand-error, merge-wand, completion-off, pilcrow, globe-cancel, document-clock — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D113", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `objects/wand-cancel`, `objects/wand-error`, `actions/vcs/merge-wand`, `actions/code/completion-off`, `actions/text/pilcrow`, `network/globe-cancel`, `mime/document-clock`.
+- **Concept:** AI that is not used for a file or cannot be reached; resolving merge conflicts with AI; completion switched off; showing white space; links that are missing; recent files.
+- **Based on:** `objects/wand`, `actions/symbols/cancel`, `actions/symbols/error`, `actions/vcs/merge-check` (without its sign), `actions/code/completion`, `network/globe-light`, `mime/document`, `objects/clock`. The pilcrow is drawn from scratch, at 16 px on whole pixels.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `document-clock` in `mimetypes/`, 6 in `actions/` (10 sizes each) · shadow navy, none for `pilcrow` (a letter, 7.3 A) and none at 16, 22, 24 and 32 for `merge-wand`, like the other merge icons · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 14 SVGs, 0 errors. `check-icon.py --png`: 70 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — comment-wand, window-wand, search-wand, diff-wand, pencil-wand, list-wand, cloud-warning — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
