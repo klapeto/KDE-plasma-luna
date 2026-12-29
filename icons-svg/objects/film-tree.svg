@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="film11-f" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#666680;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#333347;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#14141f;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="film11-p" x1="0" y1="0" x2="0.5" y2="1">
+   <stop offset="0" style="stop-color:#cceeff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a80e6;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow12-clip">
+   <path d="M0 0 H46 V46 H0 z" />
+  </clipPath>
+  <filter id="shadow12-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+ </defs>
+ <g id="film">
+  <g transform="translate(23.0000,23.0000) scale(1.00349,1.00349) translate(-23.0000,-23.0000)">
+   <g id="film11-art">
+    <rect x="0.9" y="0.9" width="44.2" height="44.2" rx="2.5" style="fill:url(#film11-f);stroke:#0d0d14;stroke-width:1.60" />
+    <rect x="4" y="4.2" width="4.4" height="5.2" rx="1" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+    <rect x="4" y="12.2" width="4.4" height="5.2" rx="1" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+    <rect x="4" y="20.4" width="4.4" height="5.2" rx="1" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+    <rect x="4" y="28.6" width="4.4" height="5.2" rx="1" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+    <rect x="4" y="36.6" width="4.4" height="5.2" rx="1" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+    <rect x="37.6" y="4.2" width="4.4" height="5.2" rx="1" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+    <rect x="37.6" y="12.2" width="4.4" height="5.2" rx="1" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+    <rect x="37.6" y="20.4" width="4.4" height="5.2" rx="1" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+    <rect x="37.6" y="28.6" width="4.4" height="5.2" rx="1" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+    <rect x="37.6" y="36.6" width="4.4" height="5.2" rx="1" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+    <rect x="12" y="4.2" width="22" height="17.4" rx="1" style="fill:url(#film11-p);stroke:#0d0d14;stroke-width:0.80" />
+    <rect x="12" y="24.4" width="22" height="17.4" rx="1" style="fill:url(#film11-p);stroke:#0d0d14;stroke-width:0.80" />
+   </g>
+  </g>
+ </g>
+ <g id="tree-shadow" clip-path="url(#shadow12-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow12-blur);opacity:0.5">
+   <rect x="20.9" y="20.9" width="24" height="24" rx="2" style="fill:#000000;stroke:#000000;stroke-width:1.80" />
+   <path d="M27.5 28 V39.6 H34 M27.5 32.8 H34" style="fill:none;stroke:#000000;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="24.6" y="24.4" width="5.8" height="5.8" rx="0.8" style="fill:#000000;stroke:none;stroke-width:0.00" />
+   <rect x="34" y="29.8" width="7.4" height="5.4" rx="0.8" style="fill:#000000;stroke:none;stroke-width:0.00" />
+   <rect x="34" y="37" width="7.4" height="5.4" rx="0.8" style="fill:#000000;stroke:none;stroke-width:0.00" />
+  </g>
+ </g>
+ <g id="tree">
+  <rect x="20.9" y="20.9" width="24" height="24" rx="2" style="fill:#ffffff;stroke:#0066cc;stroke-width:1.80" />
+  <path d="M27.5 28 V39.6 H34 M27.5 32.8 H34" style="fill:none;stroke:#333333;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="24.6" y="24.4" width="5.8" height="5.8" rx="0.8" style="fill:#0066cc;stroke:none;stroke-width:0.00" />
+  <rect x="34" y="29.8" width="7.4" height="5.4" rx="0.8" style="fill:#ff6633;stroke:none;stroke-width:0.00" />
+  <rect x="34" y="37" width="7.4" height="5.4" rx="0.8" style="fill:#009900;stroke:none;stroke-width:0.00" />
+ </g>
+</svg>

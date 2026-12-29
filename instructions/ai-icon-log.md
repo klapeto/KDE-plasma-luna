@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — axes-2d, axes-3d, points-three-add, points-two-add, body-moving-blue, body-moving-red, sprite-stack-blue, sprite-stack-red, music-note-add, music-note-play-blue, music-note-play-green, music-note-play-red, music-note-waveform, signal-pulse, area-blue, area-red, bounding-box-cube, letter-m, letter-s, die, ear-blue, ear-red, film-off, film-play, film-reel, film-reels, film-tree — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D139", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** in `actions/`: `axes-2d`, `axes-3d`, `points-three-add`, `points-two-add`, `body-moving-blue`, `body-moving-red`, `sprite-stack-blue`, `sprite-stack-red`, `music-note-add`, `music-note-play-blue`, `music-note-play-green`, `music-note-play-red`, `music-note-waveform`, `signal-pulse`, `area-blue`, `area-red`, `bounding-box-cube`, `letter-m`, `letter-s`, `die`, `ear-blue`, `ear-red`, `film-off`, `film-play`, `film-reel`, `film-reels`, `film-tree`.
+- **Concept:** node types of the Godot game engine. Blue stands for flat (2D), red for spatial (3D).
+- **Based on:** `film-off`, `film-play`, `film-tree`: `objects/film`; `music-note-*`: `actions/player/music-note`; `bounding-box-cube`: `objects/cube`; the plus: `actions/symbols/add`. The letters are outlines of Liberation Serif Bold. The others are drawn new.
+- **SVG:** `icons-svg/actions/draw/`, `actions/object/`, `actions/player/`, `actions/selection/`, `actions/text/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 27 (10 sizes each) · shadow navy, none for `letter-m`, `letter-s`, `signal-pulse` and under the lines (`class="no-shadow"`) of `area-*`, `body-moving-*`, `ear-*`, `bounding-box-cube`, `music-note-waveform` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 54 SVGs, 0 errors after corrections. `check-icon.py --png`: 270 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — panel, radio-button-group, text-frame-color, text-box-color — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
