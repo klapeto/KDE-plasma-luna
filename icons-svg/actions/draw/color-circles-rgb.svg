@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <clipPath id="c0">
+   <circle cx="23" cy="14.6" r="13.6" />
+  </clipPath>
+  <clipPath id="c1">
+   <circle cx="14.6" cy="30.4" r="13.6" />
+  </clipPath>
+  <clipPath id="c2">
+   <circle cx="31.4" cy="30.4" r="13.6" />
+  </clipPath>
+ </defs>
+ <g id="art">
+  <circle cx="23" cy="14.6" r="13.6" style="fill:#ff3300;stroke:None;stroke-width:0.00" />
+  <circle cx="14.6" cy="30.4" r="13.6" style="fill:#0059ff;stroke:None;stroke-width:0.00" />
+  <circle cx="31.4" cy="30.4" r="13.6" style="fill:#33b300;stroke:None;stroke-width:0.00" />
+  <g clip-path="url(#c0)">
+   <circle cx="14.6" cy="30.4" r="13.6" style="fill:#e633e6;stroke:None;stroke-width:0.00" />
+  </g>
+  <g clip-path="url(#c0)">
+   <circle cx="31.4" cy="30.4" r="13.6" style="fill:#ffcc00;stroke:None;stroke-width:0.00" />
+  </g>
+  <g clip-path="url(#c1)">
+   <circle cx="31.4" cy="30.4" r="13.6" style="fill:#33cccc;stroke:None;stroke-width:0.00" />
+  </g>
+  <path d="M23 23 L26.4 27.2 L23 28.4 L19.6 27.2 z" style="fill:#ffffff;stroke:#ffffff;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="23" cy="14.6" r="13.6" style="fill:none;stroke:#8c1c00;stroke-width:1.80" />
+  <circle cx="14.6" cy="30.4" r="13.6" style="fill:none;stroke:#00318c;stroke-width:1.80" />
+  <circle cx="31.4" cy="30.4" r="13.6" style="fill:none;stroke:#1c6200;stroke-width:1.80" />
+ </g>
+</svg>

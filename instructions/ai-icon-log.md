@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — any-badge, uv-badge, vector-2, vector-2i, vector-3, vector-3i, vector-4, vector-4i, color-circles-rgb, draw-number-unsigned, crossfade, crossfade-off, graph-node-rgb, container-flow-vertical, container-play, container-rows, signal-waves-play, transition-sync-auto, corner-nodes-red, transpose, tween-violet, eye-focus-blue, eye-focus-red, eye-notify-blue, eye-notify-red, viewport-image, shader-blocks-file, bone-broken, tube-mesh, wheel-red — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D155", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `any-badge`, `uv-badge`, `vector-2`, `vector-2i`, `vector-3`, `vector-3i`, `vector-4`, `vector-4i`, `color-circles-rgb`, `draw-number-unsigned`, `crossfade`, `crossfade-off`, `graph-node-rgb`, `container-flow-vertical`, `container-play`, `container-rows`, `signal-waves-play`, `transition-sync-auto`, `corner-nodes-red`, `transpose`, `tween-violet`, `eye-focus-blue`, `eye-focus-red`, `eye-notify-blue`, `eye-notify-red`, `viewport-image`, `shader-blocks-file`, `bone-broken`, `tube-mesh`, `wheel-red`.
+- **Concept:** node types and editor signs of the Godot game engine.
+- **Based on:** `transition-sync-auto`: `actions/player/transition-sync`; `container-rows`, `container-flow-vertical`: `actions/layout/container-bars`, `container-flow`; `signal-waves-play`: `actions/player/signal-waves`; `viewport-image`: `actions/view/preview`; `eye-focus-*`, `eye-notify-*`: `actions/view/view-visible`; `vector-*`, `any-badge`, `uv-badge`: `actions/code/name-badge`; `graph-node-rgb`: `actions/graphs/graph-node-green`; `corner-nodes-red`: `actions/selection/frame-nodes-red`; `shader-blocks-file`: `mime/file`, `objects/shader`. The others are new drawings.
+- **SVG:** `icons-svg/actions/`, `mime/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `actions/`, 29, and `mimetypes/shader-blocks-file` (10 sizes each) · shadow navy, none for `tween-violet`, the lines of `signal-waves-play` and the corners of `eye-focus-*` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 60 SVGs, 0 errors after corrections. `check-icon.py --png`: 300 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — asterisk-rainbow, image-progress, triangle-nodes, track-capture, track-continuous, track-discrete, track-trigger, transition-arrow, container-image, panel-add, tile-map, tile-set, transition-end, transition-end-auto, transition-immediate, transition-immediate-auto, transition-sync, checklist, checklist-empty, checklist-two, list-highlight, bone-cursor, ring-rainbow, torus-mesh — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
