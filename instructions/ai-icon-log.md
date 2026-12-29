@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — clock-note, error-note, warning-note, lightning, explosion, connect-lock, database-delete, dialog-layers-delete, dialog-layers-up, cellphone-refresh — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D110", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `objects/clock-note`, `objects/lightning`, `objects/explosion`, `actions/symbols/error-note`, `actions/symbols/warning-note`, `actions/network/connect-lock`, `actions/database/database-delete`, `actions/window/dialog-layers-delete`, `actions/window/dialog-layers-up`, `devices/cellphone-refresh`.
+- **Concept:** a hang, an error and a warning somebody wrote a note about; an early signal; a crash; a connection that is kept open; a database that is gone; removing and loading an overlay; a phone whose view is updated live.
+- **Based on:** `objects/clock`, `objects/database`, `actions/symbols/error`, `actions/symbols/warning`, `apps/notepad`, `actions/network/connect`, `actions/security/lock`, `actions/window/dialog-layers`, `actions/edit/delete`, `devices/cellphone`, `emblems/modified`. The lightning, the explosion and the green arrow are drawn for these icons.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `cellphone-refresh` in `devices/`, 9 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 20 SVGs, 0 errors. `check-icon.py --png`: 100 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — cellphone-gear, *-resize (4), smartwatch-1, smartwatch-2, smartwatch-hand, smartwatch-rotate, glasses-hand, glasses-camera, shutdown-sound, *-focus (3) — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <filter id="layers43-object-shadow" x="-.5" y="-.5" width="2" height="2" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" />
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <filter id="layers43-surface-white" color-interpolation-filters="sRGB">
+   <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" />
+  </filter>
+  <mask id="layers43-sheet1-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0">
+   <g style="filter:url(#layers43-surface-white)">
+    <use xlink:href="#layers43-part-part" />
+   </g>
+  </mask>
+  <mask id="layers43-sheet2-surface" maskUnits="userSpaceOnUse" x="-24.0" y="-24.0" width="144.0" height="144.0">
+   <g style="filter:url(#layers43-surface-white)">
+    <use xlink:href="#layers43-part-part" />
+    <use xlink:href="#layers43-sheet1" />
+   </g>
+  </mask>
+  <linearGradient id="layers43-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="layers43-b" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#2da8ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="layers43-y" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow44-clip">
+   <path d="M0 0 H46 V46 H0 z" />
+  </clipPath>
+  <filter id="shadow44-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="ug" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="layers">
+  <g transform="translate(20.0000,19.6522) scale(0.86957,0.86957) translate(-23.0000,-22.6000)">
+   <g id="layers43-layers">
+    <g transform="translate(0,0) scale(1)">
+     <path d="M23 24.7 L45.3 36 L23 44.5 L.7 36 z" style="fill:url(#layers43-g);stroke:#006600;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" id="layers43-part-part" />
+     <g id="layers43-sheet1-shadow" style="mask:url(#layers43-sheet1-surface)">
+      <use transform="translate(1.0,0.75)" style="filter:url(#layers43-object-shadow)" xlink:href="#layers43-sheet1" />
+     </g>
+     <path d="M23 12.7 L45.3 24 L23 32.5 L.7 24 z" style="fill:url(#layers43-y);stroke:#996600;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" id="layers43-sheet1" />
+     <g id="layers43-sheet2-shadow" style="mask:url(#layers43-sheet2-surface)">
+      <use transform="translate(1.0,0.75)" style="filter:url(#layers43-object-shadow)" xlink:href="#layers43-sheet2" />
+     </g>
+     <path d="M23 0.7000000000000002 L45.3 12 L23 20.5 L.7 12 z" style="fill:url(#layers43-b);stroke:#003399;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round" id="layers43-sheet2" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="arrow-shadow" clip-path="url(#shadow44-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow44-blur);opacity:0.5">
+   <path d="M34 21 L45 33 H39 V45 H29 V33 H23 z" style="fill:#000000;stroke:#000000;stroke-width:1.8;stroke-linejoin:round" />
+  </g>
+ </g>
+ <g id="arrow">
+  <path d="M34 21 L45 33 H39 V45 H29 V33 H23 z" style="fill:url(#ug);stroke:#006600;stroke-width:1.8;stroke-linejoin:round" />
+ </g>
+</svg>
