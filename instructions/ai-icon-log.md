@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — clock-focus, eye-focus-cancel, pause-focus, checkmark-focus, focus-frame, like-dislike, notepad-insert, folder-go — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D118", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/view/clock-focus`, `actions/view/eye-focus-cancel`, `actions/player/pause-focus`, `actions/symbols/checkmark-focus`, `actions/selection/focus-frame`, `actions/favourites/like-dislike`, `apps/notepad-insert`, `places/folder-go`.
+- **Concept:** a clock, a pause sign and a tick in the green frame, and the frame alone; the eye in its grey frame, disabled; rating something good or bad; inserting into a notepad; going to a folder.
+- **Based on:** `objects/clock`, `actions/player/pause`, `emblems/checkmark`, `actions/view/eye-focus-off`, `actions/symbols/cancel`, `actions/favourites/like-liked` and `dislike`, `apps/notepad`, `places/folder-closed`; the frame is the one of `actions/view/eye-focus`.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 7 in `actions/` and 1 in `places/` (10 sizes each) · shadow navy, none under the frames · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 16 SVGs, 0 errors. `check-icon.py --png`: 80 PNGs, 0 errors, one warning because `focus-frame` has no shadow, which is intended. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — brain, wand-airplane, beta, graph-line-wand, comment-copy, eye-focus-off — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
