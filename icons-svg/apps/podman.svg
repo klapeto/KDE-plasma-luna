@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#e3d8ee;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#c0a8d9;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#907ea3;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-61.242,-4.508) scale(0.17192)">
+   <path d="M490 43 C420 43 395 75 385 140 C378 190 376 225 362 258 C357 272 362 277 370 277 H610 C618 277 623 272 618 258 C604 225 602 190 595 140 C585 75 560 43 490 43 z" style="fill:url(#a);stroke:#4d3866;stroke-width:6.979865771812081;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M410 108 C420 97 440 97 450 108" style="fill:none;stroke:#4d3866;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="430" cy="140" r="21" style="fill:#4d3866;stroke:None;stroke-width:0.00" />
+   <circle cx="430" cy="133" r="10" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+   <circle cx="405" cy="184" r="15" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+   <path d="M455 193 L430 210 M462 208 L430 240 M474 217 L460 240" style="fill:none;stroke:#4d3866;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   <g transform="translate(980,0) scale(-1,1)">
+    <path d="M410 108 C420 97 440 97 450 108" style="fill:none;stroke:#4d3866;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="430" cy="140" r="21" style="fill:#4d3866;stroke:None;stroke-width:0.00" />
+    <circle cx="430" cy="133" r="10" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+    <circle cx="405" cy="184" r="15" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+    <path d="M455 193 L430 210 M462 208 L430 240 M474 217 L460 240" style="fill:none;stroke:#4d3866;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <circle cx="490" cy="180" r="37" style="fill:#f0ebf7;stroke:#4d3866;stroke-width:6.00" />
+   <circle cx="490" cy="170" r="15" style="fill:#4d3866;stroke:None;stroke-width:0.00" />
+   <path d="M490 180 V190 M471 188 C473 201 488 201 490 190 C492 201 507 201 509 188" style="fill:none;stroke:#4d3866;stroke-width:5.5;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

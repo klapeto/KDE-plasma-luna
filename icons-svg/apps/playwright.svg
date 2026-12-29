@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="r" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f2b3ae;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#e2574c;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#aa4139;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="g" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a1daa3;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#2ead33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#228226;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-2.589,-3.237) scale(0.16196)">
+   <path d="M20 112 C58 116 95 108 128 95 L140 236 C60 246 20 170 20 112 z" style="fill:url(#r);stroke:#661a14;stroke-width:7.409395973154363;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M50 150 L87 142 C82 164 58 165 50 150 z" style="fill:#ffffff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M80 207 C85 188 98 180 110 180 L112 200 C100 196 90 199 80 207 z" style="fill:#ffffff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M138 60 C180 95 240 107 294 101 C299 165 258 264 180 264 C118 246 92 150 138 60 z" style="fill:url(#g);stroke:#0d470f;stroke-width:7.409395973154363;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M134 140 C143 116 174 122 183 154 C168 139 150 135 134 140 z" style="fill:#ffffff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M209 163 C218 139 250 146 260 177 C245 162 228 158 209 163 z" style="fill:#ffffff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M142 181 L229 205 C205 230 153 220 142 181 z" style="fill:#ffffff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

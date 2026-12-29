@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — 34 logos: vue, vite, qt, swagger, trello, spring-boot and 28 others — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D126", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons, all in `apps/`:** `aspire`, `jetbrains-toolbox`, `openrewrite`, `openrouter`, `perforce`, `pi-agent`, `pivotal`, `pixel-star`, `playwright`, `podman`, `project-reactor`, `protractor`, `qnx`, `qodana`, `qt`, `quarkus`, `redmine`, `redoc`, `spring-boot`, `sprintly`, `stm32cubemx`, `swagger`, `tailwind`, `trac`, `trello`, `tsqlt`, `utplsql`, `vagrant`, `vcpkg`, `vite`, `vitest`, `vue`, `werf`, `west`.
+- **Concept:** the logos of development tools: their own shapes, colours and letters with the Luna finish (gradient, dark outline, light from the upper left). `spring-boot` is the leaf of `spring` with a hexagon that shows the power sign.
+- **Based on:** the products' logos, redrawn with fewer and simpler shapes, not traced. At 16 px faces, letters and small signs are drawn on whole pixels.
+- **SVG:** `icons-svg/apps/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 34 in `apps/` (10 sizes each) · shadow navy; none for `openrewrite`, `redoc`, `project-reactor`, `qnx` (lines and flat letters, 7.3), and at 16 px for `pixel-star`, `pi-agent`, `tsqlt` (flat tiles) · Krita found as a local AppImage.
+- **Aliases:** none. The icon name is the name of the SVG; an application that requests such a name, such as `vue`, gets this icon.
+- **Verification:** `check-icon.py --ai`: 68 SVGs, 0 errors. `check-icon.py --png`: 340 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** letters (section 4 says none) and colours outside the palette, because a logo isn't recognised without them. No internal shadow at 16 px under the hexagon of `spring-boot`.
+- **Open issues:** pending manual review by the maintainer. The logos are trademarks of their owners.
+
 ### 2026-12-29 — 35 logos: gradle, maven, spring, nodejs, bootstrap, jira and 29 others — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
