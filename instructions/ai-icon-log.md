@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — 27 logos: apple, react, chromium, brave, google-play, microsoft-azure, xcode and 20 others — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D130", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons, all in `apps/`:** `apache-tomcat`, `apple`, `blazor`, `brave`, `chromium`, `firefox-developer-edition`, `flow-js`, `google-play`, `google-play-console`, `grpc`, `jboss`, `jetbrains-ai`, `jetbrains-space`, `microsoft-azure`, `nwjs`, `python-hatch`, `react`, `redux`, `snowflake-db`, `testng`, `thymeleaf`, `unity-connected`, `unity-disconnected`, `vivaldi`, `white-rabbit`, `xcode`, `yandex`.
+- **Concept:** the logos of browsers, frameworks and services: their own shapes, colours and letters with the Luna finish (gradient, dark outline, light from the upper left).
+- **Based on:** the products' logos, redrawn with fewer and simpler shapes, not traced. `firefox-developer-edition` is the maintainer's `firefox-2005` with the fox in light blue; `chromium` follows `google-chrome`, the two `unity-` icons `unity`. `white-rabbit` is the mascot in JetBrains' Python plugin. At 16 px faces, letters and small signs are drawn on whole pixels.
+- **SVG:** `icons-svg/apps/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 27 in `apps/` (10 sizes each) · shadow navy; none for `react`, `redux`, `jetbrains-ai` (lines, 7.3), and at 16 px for `testng` (flat letters) · internal shadow under the hammer of `xcode` and the sign of the two `unity-` icons · Krita found as a local AppImage.
+- **Aliases:** none. The icon name is the name of the SVG; an application that requests such a name, such as `chromium` or `vivaldi`, gets this icon.
+- **Verification:** `check-icon.py --ai`: 54 SVGs, 0 errors. `check-icon.py --png`: 270 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** letters (section 4 says none) and colours outside the palette, because a logo isn't recognised without them.
+- **Open issues:** pending manual review by the maintainer. The logos are trademarks of their owners.
+
 ### 2026-12-29 — 25 logos: google-chrome, microsoft-edge, opera, safari, unity, unreal-engine, resharper and 18 others — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

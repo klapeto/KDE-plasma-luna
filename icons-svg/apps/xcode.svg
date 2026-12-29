@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a8d4ef;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3d9fdb;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2e77a4;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow3-clip">
+   <path d="M2.23 10.29 H35.61 V42.38 H2.23 z" />
+  </clipPath>
+  <filter id="shadow3-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="h" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#a6a6ad;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#595961;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="0.2">
+   <stop offset="0" style="stop-color:#ffcc80;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#d99433;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#995c0d;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="blueprint">
+  <g transform="translate(-0.556,0.650) scale(0.18548)">
+   <rect x="15" y="45" width="180" height="180" rx="30" style="fill:url(#a);stroke:#0d4073;stroke-width:6.47" />
+   <rect x="32" y="62" width="146" height="146" rx="16" style="fill:#8fd0f5;fill-opacity:.55;stroke:none;stroke-width:0.00" />
+  </g>
+ </g>
+ <g id="hammer-shadow" clip-path="url(#shadow3-clip)">
+  <g transform="translate(1,0.75)" style="filter:url(#shadow3-blur);opacity:0.5">
+   <g transform="translate(-0.556,0.650) scale(0.18548)">
+    <path d="M130 96 L168 110 L122 240 L75 223 z" style="fill:#000000;stroke:#000000;stroke-width:6.469798657718122;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M83 30 C95 8 125 -1 150 2 L198 16 L197 28 L203 34 L208 30 L240 42 L227 76 L196 64 L195 52 L186 50 L180 62 L168 110 L130 96 L148 45 C130 28 105 22 83 30 z" style="fill:#000000;stroke:#000000;stroke-width:6.469798657718122;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="hammer">
+  <g transform="translate(-0.556,0.650) scale(0.18548)">
+   <path d="M130 96 L168 110 L122 240 L75 223 z" style="fill:url(#w);stroke:#4d2600;stroke-width:6.469798657718122;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M83 30 C95 8 125 -1 150 2 L198 16 L197 28 L203 34 L208 30 L240 42 L227 76 L196 64 L195 52 L186 50 L180 62 L168 110 L130 96 L148 45 C130 28 105 22 83 30 z" style="fill:url(#h);stroke:#262626;stroke-width:6.469798657718122;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

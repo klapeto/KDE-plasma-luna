@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#b7a3f1;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#6033e0;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#4826a8;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(0.650,0.464) scale(0.18625)">
+   <path d="M1 140 C1 85 45 48 95 46 C130 45 160 45 176 12 C178 30 172 45 164 56 C190 55 215 35 226 3 C245 50 243 100 215 150 C209 168 203 180 195 190 C175 220 140 238 100 238 C45 238 2 195 1 140 z" style="fill:url(#a);stroke:#260073;stroke-width:6.442953020134229;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M202 172 C172 204 138 214 100 214 C52 212 25 180 25 142 C25 112 40 88 62 76" style="fill:none;stroke:#ffffff;stroke-width:10;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="92" cy="142" r="25" style="fill:none;stroke:#ffffff;stroke-width:14" />
+   <path d="M118 118 V146 C118 168 148 168 148 140 C148 104 126 90 98 90" style="fill:none;stroke:#ffffff;stroke-width:12;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

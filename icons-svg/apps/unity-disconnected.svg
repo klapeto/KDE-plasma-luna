@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="k" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#8c8c8c;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#333333;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0d0d0d;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow7-clip">
+   <path d="M19.79 0.55 L2.79 10.33 L2.79 30.06 L9.85 26.05 L9.85 18.83 L19.47 24.28 L19.47 36.63 L10.81 31.66 L6.00 35.51 L23.00 45.45 L40.00 35.51 L35.19 31.66 L26.53 36.63 L26.53 24.28 L36.15 18.83 L36.15 26.05 L43.20 30.06 L43.20 10.33 L26.21 0.55 L26.21 9.21 L32.14 12.42 L23.00 17.87 L13.86 12.42 L19.79 9.21 z" />
+  </clipPath>
+  <filter id="shadow7-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="d" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ee9d9d;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#d92626;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a31c1c;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="unity">
+  <g transform="translate(-2.657,-2.657) scale(0.16036)">
+   <path d="M140 20 L34 81 L34 204 L78 179 L78 134 L138 168 L138 245 L84 214 L54 238 L160 300 L266 238 L236 214 L182 245 L182 168 L242 134 L242 179 L286 204 L286 81 L180 20 L180 74 L217 94 L160 128 L103 94 L140 74 z" style="fill:url(#k);stroke:#000000;stroke-width:4.988864142538976;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="sign-shadow" clip-path="url(#shadow7-clip)">
+  <g transform="translate(1,0.75)" style="filter:url(#shadow7-blur);opacity:0.5">
+   <circle cx="9" cy="37" r="8.3" style="fill:#000000;stroke:#000000;stroke-width:1.40" />
+   <circle cx="9" cy="37" r="3.6" style="fill:#000000;stroke:#000000;stroke-width:0.00" />
+  </g>
+ </g>
+ <g id="sign">
+  <circle cx="9" cy="37" r="8.3" style="fill:url(#d);stroke:#730000;stroke-width:1.40" />
+  <circle cx="9" cy="37" r="3.6" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+ </g>
+</svg>

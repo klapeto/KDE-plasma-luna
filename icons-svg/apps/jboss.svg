@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" gradientUnits="objectBoundingBox" x2=".7" y2="1">
+   <stop offset="0" stop-color="#ff9999" />
+   <stop offset=".45" stop-color="#d90000" />
+   <stop offset="1" stop-color="#990000" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(1.209,0.650) scale(0.18625)">
+   <circle cx="177" cy="14" r="13" style="fill:url(#a);stroke:#590000;stroke-width:6.44" />
+   <circle cx="127" cy="21" r="16" style="fill:url(#a);stroke:#590000;stroke-width:6.44" />
+   <circle cx="79" cy="45" r="18" style="fill:url(#a);stroke:#590000;stroke-width:6.44" />
+   <circle cx="50" cy="99" r="21" style="fill:url(#a);stroke:#590000;stroke-width:6.44" />
+   <circle cx="57" cy="158" r="23" style="fill:url(#a);stroke:#590000;stroke-width:6.44" />
+   <circle cx="109" cy="202" r="25" style="fill:url(#a);stroke:#590000;stroke-width:6.44" />
+   <circle cx="178" cy="211" r="27" style="fill:url(#a);stroke:#590000;stroke-width:6.44" />
+  </g>
+ </g>
+</svg>

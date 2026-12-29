@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ecd497;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#d4a017;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#9f7811;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffeeba;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffd966;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bfa34c;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-2.302,-2.091) scale(0.21085)">
+   <path d="M106 172 C70 165 26 130 30 104 C34 82 52 78 70 82" style="fill:none;stroke:#1a1200;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+   <ellipse cx="76" cy="82" rx="13" ry="7" transform="rotate(8 76 82)" style="fill:#1a1200;stroke:none;stroke-width:0.00" />
+   <path d="M15 190 C20 165 40 150 60 130 C80 105 105 96 130 96 L150 150 C165 165 190 176 215 178 C226 182 226 193 220 193 H195 C160 182 130 156 100 156 C75 156 50 166 38 190 z" style="fill:url(#a);stroke:#332200;stroke-width:5.691275167785236;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M72 124 L82 142" style="fill:none;stroke:#332200;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M88 111 L98 134" style="fill:none;stroke:#332200;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M106 103 L114 126" style="fill:none;stroke:#332200;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M122 44 L142 62 H188 L208 44 C211 75 210 110 195 130 L165 148 L135 130 C120 110 119 75 122 44 z" style="fill:url(#b);stroke:#332200;stroke-width:5.691275167785236;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="120" y="112" width="24" height="20" rx="2" style="fill:#1a1200;stroke:none;stroke-width:0.00" />
+   <rect x="186" y="112" width="24" height="20" rx="2" style="fill:#1a1200;stroke:none;stroke-width:0.00" />
+   <path d="M142 84 C146 78 154 80 154 90 M188 84 C184 78 176 80 176 90 M150 118 L180 118" style="fill:none;stroke:#332200;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M157 102 L173 102 L165 112 z" style="fill:#332200;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>
