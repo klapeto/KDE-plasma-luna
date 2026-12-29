@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — intellij-idea-ce, pycharm-ce, jetbrains-mps, jetbrains-client, jetbrains-client-eap, jetbrains-dotultimate, writerside, visual-studio-code, windsurf — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D122", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons, all in `apps/`:** `intellij-idea-ce`, `jetbrains-client`, `jetbrains-client-eap`, `jetbrains-dotultimate`, `jetbrains-mps`, `pycharm-ce`, `visual-studio-code`, `windsurf`, `writerside`.
+- **Concept:** the logos of development tools: their own shapes, colours and letters with the Luna finish (gradient, dark outline, light from the upper left). `-eap` is a preview version with its orange badge, `-ce` a community edition.
+- **Based on:** the products' logos, redrawn with fewer and simpler shapes, not traced; the tiles and letters of the logos of batch D121. The letters are drawn as paths, at 16 px on whole pixels.
+- **SVG:** `icons-svg/apps/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 9 in `apps/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. The icon name is the name of the SVG; an application that requests such a name, such as `windsurf`, gets this icon.
+- **Verification:** `check-icon.py --ai`: 18 SVGs, 0 errors. `check-icon.py --png`: 90 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** letters (section 4 says none) and colours outside the palette, because a logo isn't recognised without them. At 16 px the "EAP" badge has no internal shadow: it is as wide as the logo.
+- **Open issues:** pending manual review by the maintainer. The logos are trademarks of their owners.
+
 ### 2026-12-29 — clion, intellij-idea, pycharm and 30 further product logos — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

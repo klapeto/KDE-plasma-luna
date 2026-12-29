@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="t" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#737373;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#1a1a1a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#000000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="s0" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffb3f8;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff45ed;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc2ebd;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="s1" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#d98cff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ad1df5;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#7a0db3;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="s2" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#b8adff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#6b57ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#4433cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="squares">
+  <rect x="17.95" y="0.70" width="27.35" height="27.35" rx="3.07" style="fill:url(#s0);stroke:#800073;stroke-width:1.4" />
+  <rect x="9.32" y="9.32" width="27.35" height="27.35" rx="3.07" style="fill:url(#s1);stroke:#4d0080;stroke-width:1.4" />
+  <rect x="0.70" y="17.95" width="27.35" height="27.35" rx="3.07" style="fill:url(#s2);stroke:#291a99;stroke-width:1.4" />
+  <rect x="9" y="17.5" width="20" height="20" style="fill:url(#t)" />
+  <rect x="12" y="31.5" width="8.5" height="2.6" style="fill:#ffffff" />
+ </g>
+</svg>
