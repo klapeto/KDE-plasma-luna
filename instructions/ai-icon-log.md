@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — comment-wand, window-wand, search-wand, diff-wand, pencil-wand, list-wand, cloud-warning — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D112", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/comment/comment-wand`, `actions/window/window-wand`, `actions/edit/search-wand`, `actions/file/diff-wand`, `actions/draw/pencil-wand`, `mime/list-wand`, `network/cloud-warning`.
+- **Concept:** things done with the help of AI, shown by the wand as before: asking, a service, reviewing, changing, writing and outlining; and a cloud service with a problem.
+- **Based on:** `actions/comment/comment`, `actions/window/window`, `actions/edit/search`, `actions/vcs/vcs-diff`, `actions/draw/pencil`, `actions/file/list`, `objects/wand`, `network/cloud`, `actions/symbols/warning`.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `list-wand` in `mimetypes/`, 6 in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 14 SVGs, 0 errors. `check-icon.py --png`: 70 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — *-lines (7), dram-down, dram-raindrop, dram-cup, raindrop-question, raindrop-cancel, checkmark-note, cup-record, rocket, level-empty — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
