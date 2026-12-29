@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow7-clip">
+   <path d="M3 3 H43 V10 H3 z M3 36 H43 V43 H3 z M3 3 H10 V43 H3 z M36 3 H43 V43 H36 z M9 5 L41 37 L37 41 L5 9 z" />
+  </clipPath>
+  <filter id="shadow7-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="add5-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="add5-stop853" />
+   <stop id="add5-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="add5-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.0727345,23.294554,-23.221695,-0.07250649,2207.3412,-2095.1581)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="add5-radialGradient920" xlink:href="#add5-linearGradient855" />
+ </defs>
+ <g id="mesh">
+  <rect x="6" y="4.4" width="34" height="4.6" rx="0" style="fill:#3399ff;stroke:#003399;stroke-width:1.80" />
+  <rect x="6" y="37" width="34" height="4.6" rx="0" style="fill:#3399ff;stroke:#003399;stroke-width:1.80" />
+  <rect x="4.4" y="6" width="4.6" height="34" rx="0" style="fill:#3399ff;stroke:#003399;stroke-width:1.80" />
+  <rect x="37" y="6" width="4.6" height="34" rx="0" style="fill:#3399ff;stroke:#003399;stroke-width:1.80" />
+  <path d="M8.4 5 L41 37.6 L37.6 41 L5 8.4 z" style="fill:#3399ff;stroke:#003399;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="6.7" cy="6.7" r="5.7" style="fill:url(#a);stroke:#003399;stroke-width:1.80" />
+  <circle cx="6.7" cy="39.3" r="5.7" style="fill:url(#a);stroke:#003399;stroke-width:1.80" />
+  <circle cx="39.3" cy="6.7" r="5.7" style="fill:url(#a);stroke:#003399;stroke-width:1.80" />
+  <circle cx="39.3" cy="39.3" r="5.7" style="fill:url(#a);stroke:#003399;stroke-width:1.80" />
+ </g>
+ <g id="add-shadow" clip-path="url(#shadow7-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow7-blur);opacity:0.5">
+   <g transform="translate(34.0000,34.0000) scale(0.60000,0.60000) translate(-24.0000,-24.0000)">
+    <g transform="translate(-91.93755,-88.636871)" id="shadow7-add5-layer1">
+     <path d="m 110.93755,93.636871 v 13.999999 h -14 v 10 h 14 v 14.00496 l 10,-0.005 v -14 l 14,4e-5 v -10 l -14,-4e-5 V 93.636871 Z" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="shadow7-add5-rect849" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="add">
+  <g transform="translate(34.0000,34.0000) scale(0.60000,0.60000) translate(-24.0000,-24.0000)">
+   <g transform="translate(-91.93755,-88.636871)" id="add5-layer1">
+    <path d="m 110.93755,93.636871 v 13.999999 h -14 v 10 h 14 v 14.00496 l 10,-0.005 v -14 l 14,4e-5 v -10 l -14,-4e-5 V 93.636871 Z" style="fill:url(#add5-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:2;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="add5-rect849" />
+   </g>
+  </g>
+ </g>
+</svg>

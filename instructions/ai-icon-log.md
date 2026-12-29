@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — method-overriding-slot, edit-add, interpolation-loop, container-margin, menu-bar, menu-button, chain-green, handle-red-select, mesh-blue, mesh-blue-add, mesh-red, mesh-red-add, mesh-steel, mesh-steel-image, mesh-yellow, mesh-yellow-add, mesh-yellow-book, view-list-select, ball-off, cube-off, drop-rainbow, sun-yellow-1, sun-yellow-1-off, sun-yellow-2, sun-yellow-2-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D148", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `method-overriding-slot`, `edit-add`, `interpolation-loop`, `container-margin`, `menu-bar`, `menu-button`, `chain-green`, `handle-red-select`, `mesh-blue`, `mesh-blue-add`, `mesh-red`, `mesh-red-add`, `mesh-steel`, `mesh-steel-image`, `mesh-yellow`, `mesh-yellow-add`, `mesh-yellow-book`, `view-list-select`, `ball-off`, `cube-off`, `drop-rainbow`, `sun-yellow-1`, `sun-yellow-1-off`, `sun-yellow-2`, `sun-yellow-2-off`.
+- **Concept:** node types and editor signs of the Godot game engine.
+- **Based on:** `mesh-*`: `actions/selection/frame-nodes-red`, with `objects/book` and `actions/view/preview`; `edit-add`: `actions/draw/pencil`; `view-list-select`: `actions/window/view-list`; `handle-red-select`: `actions/path/handle-red`; `method-overriding-slot`: `actions/code/method-overriding`; `cube-off`: `objects/cube`; `ball-off`: `objects/ball-steel`; `sun-yellow-*`: `objects/sun-red`. The others are new drawings.
+- **SVG:** `icons-svg/actions/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `actions/`, 25 (10 sizes each) · shadow navy, none for `interpolation-loop` (simple lines) and `chain-green` (flat sign) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 50 SVGs, 0 errors after corrections. `check-icon.py --png`: 250 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — line-endless-blue, polyline-blue, label-tag-green, label-tag-rainbow, label-tag-red, text-input, track-blend, track-position, track-rotation, track-scale, game-pad-buttons, game-pad-cross, phone-apple-iphone-wireless, bulb-half-blue, diamond-blue, diamond-gold, diamond-green, diamond-grey, diamond-move, diamond-orange, diamond-pink, diamond-rotate, diamond-scale, diamond-selected, diamond-teal, diamond-white, diamond-yellow, key-a, key-add, key-arabic, key-question, light-probe-red, oven-pixels, oven-red, square-rounded-grey, square-rounded-selected — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
