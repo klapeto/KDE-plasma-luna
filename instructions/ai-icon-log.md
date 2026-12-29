@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — pocket, slack, octagon-shape, plus-circle, plus-square, call-ringing, call-forwarded, refresh-arrows-left — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D136", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** in `apps/`: `pocket`, `slack`; in `actions/`: `octagon-shape`, `plus-circle`, `plus-square`, `call-ringing`, `call-forwarded`, `refresh-arrows-left`.
+- **Concept:** the logos keep their own shapes and colours. `plus-circle` and `plus-square` belong to `minus-circle` and `minus-square`. `octagon-shape` is drawn like `hexagon-shape`.
+- **Based on:** `call-ringing`, `call-forwarded`: the receiver of the maintainer's `status/call/call-outgoing`, with waves in the colours of `devices/microphone` or a green arrow; `refresh-arrows-left`: the maintainer's `actions/refresh/refresh`, mirrored. The others are drawn new.
+- **SVG:** `icons-svg/`: `apps/`, `actions/draw/`, `actions/symbols/`, `actions/call/`, `actions/refresh/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 8 (10 sizes each) · shadow navy, none for `refresh-arrows-left` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 16 SVGs, 0 errors. `check-icon.py --png`: 80 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — framer, instagram, linkedin, lifebuoy, minus-circle, minus-square, comment-square, map-pin, map-folded, location-arrow, location-arrow-up — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

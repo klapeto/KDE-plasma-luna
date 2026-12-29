@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="r" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f19ab5;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#e01e5a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a81644;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a5e5f8;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#36c5f0;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2894b4;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="g" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a1dec4;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#2eb67d;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#22885e;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="y" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f6dca1;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ecb22e;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b18622;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <g transform="rotate(0 23 23)">
+   <rect x="12.4" y="24.6" width="8.9" height="20.8" rx="4.45" style="fill:url(#r);stroke:#92143a;stroke-width:0.90" />
+   <path d="M10.2 24.6 V29 A4.4 4.4 0 1 1 5.8 24.6 z" style="fill:url(#r);stroke:#92143a;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g transform="rotate(90 23 23)">
+   <rect x="12.4" y="24.6" width="8.9" height="20.8" rx="4.45" style="fill:url(#b);stroke:#23809c;stroke-width:0.90" />
+   <path d="M10.2 24.6 V29 A4.4 4.4 0 1 1 5.8 24.6 z" style="fill:url(#b);stroke:#23809c;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g transform="rotate(180 23 23)">
+   <rect x="12.4" y="24.6" width="8.9" height="20.8" rx="4.45" style="fill:url(#g);stroke:#1e7651;stroke-width:0.90" />
+   <path d="M10.2 24.6 V29 A4.4 4.4 0 1 1 5.8 24.6 z" style="fill:url(#g);stroke:#1e7651;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g transform="rotate(270 23 23)">
+   <rect x="12.4" y="24.6" width="8.9" height="20.8" rx="4.45" style="fill:url(#y);stroke:#99741e;stroke-width:0.90" />
+   <path d="M10.2 24.6 V29 A4.4 4.4 0 1 1 5.8 24.6 z" style="fill:url(#y);stroke:#99741e;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>
