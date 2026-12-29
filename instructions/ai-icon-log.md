@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — frame-item-center-tall, frame-item-center-wide, frame-item-full, frame-item-left-tall, frame-item-right, frame-item-right-tall, frame-item-top, frame-item-top-left, frame-item-top-right, frame-item-top-wide, image-curve, image-curves-rgb, path-isometric, easing-constant, easing-in, easing-in-out, easing-linear, easing-out, easing-out-in, format-node-select, cpu-particles-blue, cpu-particles-red, clapperboard-add, cubemap, cubemap-array, cylinder-blue, cylinder-mesh, prism-blue, ring-green-plus — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D142", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `frame-item-center-tall`, `frame-item-center-wide`, `frame-item-full`, `frame-item-left-tall`, `frame-item-right`, `frame-item-right-tall`, `frame-item-top`, `frame-item-top-left`, `frame-item-top-right`, `frame-item-top-wide`, `image-curve`, `image-curves-rgb`, `path-isometric`, `easing-constant`, `easing-in`, `easing-in-out`, `easing-linear`, `easing-out`, `easing-out-in`, `format-node-select`, `cpu-particles-blue`, `cpu-particles-red`, `clapperboard-add`, `cubemap`, `cubemap-array`, `cylinder-blue`, `cylinder-mesh`, `prism-blue`, `ring-green-plus`.
+- **Concept:** node types of the Godot game engine. Blue stands for flat (2D), red for spatial (3D), yellow for meshes, green for containers.
+- **Based on:** `format-node-select`: `actions/path/format-node-curve`; `image-curve`, `image-curves-rgb`: `actions/view/preview`; the plus of `clapperboard-add`: `actions/symbols/add`; `frame-item-*`: as the first six (D141). The others are drawn new.
+- **SVG:** `icons-svg/actions/alignment/`, `actions/draw/`, `actions/graphs/`, `actions/path/`, `devices/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 29 (10 sizes each), `cpu-particles-*` in `devices/`, the others in `actions/` · shadow navy, none for `easing-*`, `path-isometric` and under the lines (`class="no-shadow"`) of `cubemap-array` and `format-node-select` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 58 SVGs, 0 errors after corrections. `check-icon.py --png`: 290 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — frame-item-bottom, frame-item-bottom-left, frame-item-bottom-right, frame-item-bottom-wide, frame-item-center, frame-item-left, code-highlight, polygon-concave-blue, square-blue, color-picker-button, container-center, container-dashed, container-dashed-item, runner-blue, runner-red, lines-join, arrows-to-center, movie-camera-red-cut, cube-compressed, image-compressed, capsule-mesh, cone-joint-red, cube-mesh-red, cube-open-blue, ring-green, stairs-mesh-red, level-spectrum — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
