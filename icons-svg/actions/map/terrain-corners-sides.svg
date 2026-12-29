@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="g" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="y" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <path d="M1 1 L12 1 L12 12 L1 12 z" style="fill:url(#g);stroke:#006600;stroke-linejoin:round;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M17 1 L29 1 L29 10 L23 14.6 L17 10 z" style="fill:url(#y);stroke:#804d00;stroke-linejoin:round;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M45 1 L45 12 L34 12 L34 1 z" style="fill:url(#g);stroke:#006600;stroke-linejoin:round;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M45 17 L45 29 L36 29 L31.4 23 L36 17 z" style="fill:url(#y);stroke:#804d00;stroke-linejoin:round;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M45 45 L34 45 L34 34 L45 34 z" style="fill:url(#g);stroke:#006600;stroke-linejoin:round;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M29 45 L17 45 L17 36 L23 31.4 L29 36 z" style="fill:url(#y);stroke:#804d00;stroke-linejoin:round;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M1 45 L1 34 L12 34 L12 45 z" style="fill:url(#g);stroke:#006600;stroke-linejoin:round;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M1 29 L1 17 L10 17 L14.6 23 L10 29 z" style="fill:url(#y);stroke:#804d00;stroke-linejoin:round;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — array-image, name-badge, grid-eye-off, style-empty, style-flat, style-image, style-line, container-tabs, container-viewport, spin-box, tab-bar, text-area, terrain-corners, terrain-corners-sides, terrain-sides, body-static-blue, body-static-red, sprite-blue, sprite-frames, sprite-red, snap-to-grid, letter-t-gears, letter-t-yellow, viewport-nested, crescent-yellow, cube-rainbow, cube-red, soft-body-red, sphere-mesh, spotlight-red, spring-arm-red — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D153", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `array-image`, `name-badge`, `grid-eye-off`, `style-empty`, `style-flat`, `style-image`, `style-line`, `container-tabs`, `container-viewport`, `spin-box`, `tab-bar`, `text-area`, `terrain-corners`, `terrain-corners-sides`, `terrain-sides`, `body-static-blue`, `body-static-red`, `sprite-blue`, `sprite-frames`, `sprite-red`, `snap-to-grid`, `letter-t-gears`, `letter-t-yellow`, `viewport-nested`, `crescent-yellow`, `cube-rainbow`, `cube-red`, `soft-body-red`, `sphere-mesh`, `spotlight-red`, `spring-arm-red`.
+- **Concept:** node types and editor signs of the Godot game engine.
+- **Based on:** `snap-to-grid`, `grid-eye-off`: the lines of `actions/draw/grid-eye`, with `actions/snap/snap` and `actions/view/view-hidden`; `style-*`: `objects/drop-rainbow`, `style-image` also `actions/view/preview`; `array-image`: `objects/cubemap-array`, `actions/view/preview`; `letter-t-gears`: `actions/text/letter-t`, `objects/gears`; `crescent-yellow`: `objects/crescent-red`; `sprite-*`, `body-static-*`: `actions/object/sprite-stack-*`, `body-moving-*`. The others are new drawings.
+- **SVG:** `icons-svg/actions/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `actions/`, 31 (10 sizes each) · shadow navy, none for the lines of `snap-to-grid`, `grid-eye-off`, `style-empty` and `array-image` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 62 SVGs, 0 errors after corrections. `check-icon.py --png`: 310 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — hierarchy-add, hierarchy-arrow, id-badge, ball-ray-blue, ball-ray-red, gradient-reverse, grid-fade-red, remove-dot, container-scroll, signal-pulse-book, signal-waves, signal-waves-group, text-height-green, text-star-violet, set-square, angle-0, angle-180, angle-270, angle-90, window-script, shader-file-down, shader-include-file, shader-rainbow-file, antenna-red, beach-ball-blue, beach-ball-red, cube-open-red, ribbon-yellow, script-add, script-arrow, script-remove, skull-blue, skull-red, skull-steel-red, sky-dome-blue, slider-joint-red, folder-tree-eye — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

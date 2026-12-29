@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="t" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="45">
+   <stop offset="0.0000" stop-color="#ff7a59" />
+   <stop offset="0.1429" stop-color="#ff7a59" />
+   <stop offset="0.1429" stop-color="#ffde59" />
+   <stop offset="0.2857" stop-color="#ffde59" />
+   <stop offset="0.2857" stop-color="#9cde7a" />
+   <stop offset="0.4286" stop-color="#9cde7a" />
+   <stop offset="0.4286" stop-color="#7adede" />
+   <stop offset="0.5714" stop-color="#7adede" />
+   <stop offset="0.5714" stop-color="#7abdff" />
+   <stop offset="0.7143" stop-color="#7abdff" />
+   <stop offset="0.7143" stop-color="#bd9cff" />
+   <stop offset="0.8571" stop-color="#bd9cff" />
+   <stop offset="0.8571" stop-color="#ff9cbd" />
+   <stop offset="1.0000" stop-color="#ff9cbd" />
+  </linearGradient>
+  <linearGradient id="l" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="45">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#ff6699" />
+   <stop offset="1.0000" stop-color="#ff6699" />
+  </linearGradient>
+  <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="45">
+   <stop offset="0.0000" stop-color="#c72800" />
+   <stop offset="0.1429" stop-color="#c72800" />
+   <stop offset="0.1429" stop-color="#c79f00" />
+   <stop offset="0.2857" stop-color="#c79f00" />
+   <stop offset="0.2857" stop-color="#509f28" />
+   <stop offset="0.4286" stop-color="#509f28" />
+   <stop offset="0.4286" stop-color="#289f9f" />
+   <stop offset="0.5714" stop-color="#289f9f" />
+   <stop offset="0.5714" stop-color="#2877c7" />
+   <stop offset="0.7143" stop-color="#2877c7" />
+   <stop offset="0.7143" stop-color="#7750c7" />
+   <stop offset="0.8571" stop-color="#7750c7" />
+   <stop offset="0.8571" stop-color="#c75077" />
+   <stop offset="1.0000" stop-color="#c75077" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <path d="M23 1.4 L43.4 11.6 L23 22 L2.6 11.6 z" style="fill:url(#t);stroke:#1a1a26;stroke-linejoin:round;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M2.6 11.6 L23 22 L23 44.6 L2.6 34.4 z" style="fill:url(#l);stroke:#1a1a26;stroke-linejoin:round;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M43.4 11.6 L23 22 L23 44.6 L43.4 34.4 z" style="fill:url(#r);stroke:#1a1a26;stroke-linejoin:round;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

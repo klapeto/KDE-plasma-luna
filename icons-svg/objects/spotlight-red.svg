@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ff9999;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="b" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#f7f7fa;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#b3b3c6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666680;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="y" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <rect x="17" y="1" width="12" height="13" rx="2" style="fill:url(#b);stroke:#333344;stroke-width:1.80" />
+  <path d="M15 25 A8 7.4 0 0 0 31 25 z" style="fill:url(#y);stroke:#804d00;stroke-linejoin:round;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M15 11 H31 C39 14 43.6 20 43.6 26 H2.4 C2.4 20 7 14 15 11 z" style="fill:url(#a);stroke:#800000;stroke-linejoin:round;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+  <g transform="rotate(-42 23 20)">
+   <rect x="20.8" y="36" width="4.4" height="9" rx="1" style="fill:url(#y);stroke:#804d00;stroke-width:1.40" />
+  </g>
+  <g transform="rotate(0 23 20)">
+   <rect x="20.8" y="36" width="4.4" height="9" rx="1" style="fill:url(#y);stroke:#804d00;stroke-width:1.40" />
+  </g>
+  <g transform="rotate(42 23 20)">
+   <rect x="20.8" y="36" width="4.4" height="9" rx="1" style="fill:url(#y);stroke:#804d00;stroke-width:1.40" />
+  </g>
+ </g>
+</svg>
