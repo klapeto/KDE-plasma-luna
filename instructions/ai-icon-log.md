@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — award, bell, bell-off, book-open, briefcase, aperture, at-sign, bars-ascending, arrow-double-up, arrow-double-down — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D133", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** in `actions/`: `award`, `bell`, `bell-off`, `book-open`, `briefcase`, `aperture`, `at-sign`, `bars-ascending`, `arrow-double-up`, `arrow-double-down`.
+- **Concept:** things drawn as they look: a rosette with ribbons, a brass bell, an open book, a leather briefcase, the blades of a camera's aperture, three rising bars. `bell-off` is the bell with the sign of `actions/symbols/cancel`, as in `status/camera/camera-off`.
+- **Based on:** `arrow-double-up`, `arrow-double-down`: `actions/navigation/arrow-double-right`, turned; `bell-off`: `actions/symbols/cancel`. The others are drawn new.
+- **SVG:** `icons-svg/`: `objects/`, `actions/photo/`, `actions/text/`, `actions/graphs/`, `actions/navigation/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 10 (10 sizes each) · shadow navy, none for `at-sign` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 20 SVGs, 0 errors. `check-icon.py --png`: 100 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — 4 logos, search-frame, node-ring, rainbow-cat, day-night, grey sun and moon, 2 marks — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

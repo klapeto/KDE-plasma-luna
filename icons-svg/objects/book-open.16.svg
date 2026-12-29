@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffb366;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff8000;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b34d00;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="p" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.7" style="stop-color:#f2f7ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b8cce6;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="q" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.7" style="stop-color:#f2f7ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b8cce6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <g transform="translate(.1,0) scale(.985)">
+   <g transform="scale(0.32609)">
+    <path d="M.8 10.5 H45.2 V41.5 H27 L23 44 L19 41.5 H.8 z" style="fill:url(#a);stroke:#803300;stroke-width:2.3;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M4 7.5 C10 3.5 18 4.5 23 9 V39.5 C18 35.5 10 35 4 37.5 z" style="fill:url(#p);stroke:#4d6699;stroke-width:2.3;stroke-linejoin:round;stroke-linecap:round" />
+    <g transform="translate(46,0) scale(-1,1)">
+     <path d="M4 7.5 C10 3.5 18 4.5 23 9 V39.5 C18 35.5 10 35 4 37.5 z" style="fill:url(#q);stroke:#4d6699;stroke-width:2.3;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+  <rect x="3" y="5" width="3" height="1" style="fill:#6699e6" />
+  <rect x="9" y="5" width="3" height="1" style="fill:#6699e6" />
+  <rect x="3" y="7" width="3" height="1" style="fill:#6699e6" />
+  <rect x="9" y="7" width="3" height="1" style="fill:#6699e6" />
+  <rect x="3" y="9" width="3" height="1" style="fill:#6699e6" />
+  <rect x="9" y="9" width="3" height="1" style="fill:#6699e6" />
+ </g>
+</svg>
