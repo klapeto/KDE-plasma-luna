@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="d" x1="0" y1="0" x2="0.3" y2="1">
+   <stop offset="0" style="stop-color:#f3f3ff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cfcfdd;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bcbcca;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="n" x1="0" y1="0" x2="0.3" y2="1">
+   <stop offset="0" style="stop-color:#a1a1af;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#2d2d3b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0d0d1b;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="disc">
+  <path d="M23 1 A22 22 0 0 0 23 45 z" style="fill:url(#d);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M23 1 A22 22 0 0 1 23 45 z" style="fill:url(#n);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M32.0 13.5 L33.410684605501935 17.058359213500125 L37.230810839623345 17.30040653093779 L34.28253563910837 19.741640786499875 L35.2328188876086 23.44959346906221 L32.0 21.4 L28.7671811123914 23.44959346906221 L29.717464360891633 19.741640786499875 L26.769189160376655 17.300406530937792 L30.589315394498065 17.058359213500125 z" style="fill:#e7e7f5;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="23" cy="23" r="22" style="fill:none;stroke:#171725;stroke-width:1.80" />
+  <path d="M23 1 V45" style="fill:none;stroke:#171725;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

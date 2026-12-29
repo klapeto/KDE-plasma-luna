@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — 4 logos, search-frame, node-ring, rainbow-cat, day-night, grey sun and moon, 2 marks — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D132", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `apps/espressif`, `apps/llvm`, `apps/segger`, `apps/stmicroelectronics`, `actions/search-frame`, `actions/node-ring`, `actions/rainbow-cat`, `actions/js-mark`, `actions/kotlin-mark`, `status/day-night`, `status/day-night-off`, `status/weather-clear-off`, `status/weather-clear-night-off`.
+- **Concept:** logos keep their shape and colours. `search-frame`: a magnifier in a frame. `node-ring`: three connected balls. `day-night`: half sun, half night, for "follow the system"; `-off` are the grey versions. The marks sit in the lower right corner of another icon.
+- **Based on:** `search-frame`: `actions/selection/focus-frame` and `actions/edit/search`; `weather-clear-off`, `weather-clear-night-off`: the icons of that name in `applets/`. The others are drawn new.
+- **SVG:** `icons-svg/`: `apps/`, `actions/edit/`, `network/`, `objects/`, `status/`, `emblems/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 13 (10 sizes each) · shadow navy, none for `js-mark`, none at 16 px for `stmicroelectronics` and `search-frame` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 26 SVGs, 0 errors. `check-icon.py --png`: 130 PNGs, 0 errors; 2 warnings about missing shadows, which are intended. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** size and centre (6.2) of the two marks, because they are overlay badges; marked with `size-exception`.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — status/process/process-ball-blue-1 to -8, process-ball-green-1 to -8 — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
