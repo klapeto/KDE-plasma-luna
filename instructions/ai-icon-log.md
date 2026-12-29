@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — brain, wand-airplane, beta, graph-line-wand, comment-copy, eye-focus-off — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D117", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `objects/brain`, `objects/wand-airplane`, `actions/text/beta`, `actions/graphs/graph-line-wand`, `actions/comment/comment-copy`, `actions/view/eye-focus-off`.
+- **Concept:** a brain seen from the side; AI that works offline; the letter beta on a glossy tile; a chart made by AI; copying a chat; the eye in its frame, switched off.
+- **Based on:** `objects/wand`, `actions/graphs/graph-line`, `actions/comment/comment`, `actions/edit/copy` and `actions/view/eye-focus`; the tile of `beta` follows `actions/text/hash-sign`. The brain and the small airplane seen from above are drawn from scratch.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 6 in `actions/` (10 sizes each) · shadow navy, none under the corner lines of `eye-focus-off` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 12 SVGs, 0 errors. `check-icon.py --png`: 60 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** the pinks of the brain are outside the Luna palette.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — guideline-horizontal, guideline-vertical, toggle-switch, window-toolbar, foldable-open — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
