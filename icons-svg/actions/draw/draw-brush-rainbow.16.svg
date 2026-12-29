@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="v" gradientUnits="userSpaceOnUse" x1="0" y1="1.00" x2="0" y2="45.00">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#ff6699" />
+   <stop offset="1.0000" stop-color="#ff6699" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <g transform="translate(-.05,0) scale(0.32609)">
+   <path d="M40.2 1.4 Q46.6 .4 45 6.6 L23.4 30.6 L15.6 22.6 z" style="fill:url(#v);stroke:#333344;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M14.4 24.4 Q22 25 21.8 32.4 Q20.6 44.8 1.6 44 Q7.6 40.6 6.6 34 Q6.4 25.4 14.4 24.4 z" style="fill:url(#v);stroke:#333344;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

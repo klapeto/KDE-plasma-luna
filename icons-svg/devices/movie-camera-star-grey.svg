@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#f7f7fa;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#b3b3c6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666680;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="l" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#f7f7fa;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#b3b3c6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666680;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow3-clip">
+   <path d="M3 20 H45 V44 H3 z" />
+  </clipPath>
+  <filter id="shadow3-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="s" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f7f7fa;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#b3b3c6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666680;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="camera">
+  <circle cx="11" cy="11.6" r="9.6" style="fill:url(#a);stroke:#333344;stroke-width:1.80" />
+  <circle cx="28.4" cy="10.4" r="8.4" style="fill:url(#a);stroke:#333344;stroke-width:1.80" />
+  <circle cx="11" cy="11.6" r="2.8" style="fill:#ffffff;stroke:#333344;stroke-width:1.20" />
+  <circle cx="28.4" cy="10.4" r="2.5" style="fill:#ffffff;stroke:#333344;stroke-width:1.20" />
+  <path d="M32 28 L44.8 20.6 L44.8 42 L32 34.6 z" style="fill:url(#a);stroke:#333344;stroke-linejoin:round;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+  <rect x="3.6" y="19.4" width="29.6" height="24.6" rx="3" style="fill:url(#a);stroke:#333344;stroke-width:1.80" />
+  <rect x="8" y="24" width="10" height="5" rx="1" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+ </g>
+ <g id="star-shadow" clip-path="url(#shadow3-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow3-blur);opacity:0.5">
+   <path d="M33.0 21.4 L36.17 29.43 L44.79 29.97 L38.14 35.47 L40.29 43.83 L33.0 39.2 L25.71 43.83 L27.86 35.47 L21.21 29.97 L29.83 29.43 z" style="fill:#000000;stroke:#000000;stroke-linejoin:round;stroke-width:1.6;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="star">
+  <path d="M33.0 21.4 L36.17 29.43 L44.79 29.97 L38.14 35.47 L40.29 43.83 L33.0 39.2 L25.71 43.83 L27.86 35.47 L21.21 29.97 L29.83 29.43 z" style="fill:url(#s);stroke:#333344;stroke-linejoin:round;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

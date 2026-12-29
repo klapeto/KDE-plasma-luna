@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="v" gradientUnits="userSpaceOnUse" x1="0" y1="1.00" x2="0" y2="45.00">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#ff6699" />
+   <stop offset="1.0000" stop-color="#ff6699" />
+  </linearGradient>
+  <radialGradient id="h" cx=".32" cy=".24" r=".8">
+   <stop offset="0" stop-color="#ffffff" stop-opacity=".85" />
+   <stop offset=".45" stop-color="#ffffff" stop-opacity=".1" />
+   <stop offset="1" stop-color="#000000" stop-opacity=".3" />
+  </radialGradient>
+ </defs>
+ <g id="art">
+  <circle cx="23" cy="23" r="22" style="fill:url(#v);stroke:None;stroke-width:0.00" />
+  <circle cx="23" cy="23" r="22" style="fill:url(#h);stroke:#333344;stroke-width:1.90" />
+ </g>
+</svg>

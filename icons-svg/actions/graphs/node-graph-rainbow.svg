@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="v" gradientUnits="userSpaceOnUse" x1="0" y1="1.00" x2="0" y2="45.00">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#ff6699" />
+   <stop offset="1.0000" stop-color="#ff6699" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <path d="M7.5 11.0 L38.5 11.0 L38.5 4.0 L7.5 4.0 z" style="fill:#333344;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M4.0 7.5 L4.0 38.5 L11.0 38.5 L11.0 7.5 z" style="fill:#333344;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M5.03 9.97 L36.03 40.97 L40.97 36.03 L9.97 5.03 z" style="fill:#333344;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M7.5 9.2 L38.5 9.2 L38.5 5.8 L7.5 5.8 z" style="fill:url(#v);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M5.8 7.5 L5.8 38.5 L9.2 38.5 L9.2 7.5 z" style="fill:url(#v);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M6.3 8.7 L37.3 39.7 L39.7 37.3 L8.7 6.3 z" style="fill:url(#v);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="7.5" cy="7.5" r="6.6" style="fill:url(#v);stroke:#333344;stroke-width:1.70" />
+  <circle cx="38.5" cy="7.5" r="6.6" style="fill:url(#v);stroke:#333344;stroke-width:1.70" />
+  <circle cx="7.5" cy="38.5" r="6.6" style="fill:url(#v);stroke:#333344;stroke-width:1.70" />
+  <circle cx="38.5" cy="38.5" r="6.6" style="fill:url(#v);stroke:#333344;stroke-width:1.70" />
+ </g>
+</svg>

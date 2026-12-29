@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" gradientUnits="userSpaceOnUse" x1="6" y1="4" x2="34" y2="40">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset=".45" stop-color="#f2ead9" />
+   <stop offset="1" stop-color="#ccba94" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <circle cx="32.8" cy="8" r="8.00" style="fill:#665533" />
+  <circle cx="38" cy="13.2" r="8.00" style="fill:#665533" />
+  <circle cx="8" cy="32.8" r="8.00" style="fill:#665533" />
+  <circle cx="13.2" cy="38" r="8.00" style="fill:#665533" />
+  <path d="M29.76 7.76 L7.76 29.76 L16.24 38.24 L38.24 16.24 z" style="fill:#665533;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="32.8" cy="8" r="6.20" style="fill:url(#a)" />
+  <circle cx="38" cy="13.2" r="6.20" style="fill:url(#a)" />
+  <circle cx="8" cy="32.8" r="6.20" style="fill:url(#a)" />
+  <circle cx="13.2" cy="38" r="6.20" style="fill:url(#a)" />
+  <path d="M31.03 9.03 L9.03 31.03 L14.97 36.97 L36.97 14.97 z" style="fill:url(#a);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

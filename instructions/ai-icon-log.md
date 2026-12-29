@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — color-frame, draw-brush-frame, draw-brush-rainbow, image-brush, triangle-letter-a, node-graph-rainbow, container-bars, marker-a-left, marker-a-right, marker-e-left, marker-e-right, circle-selected, movie-camera-blue, movie-camera-red, movie-camera-star-blue, movie-camera-star-grey, movie-camera-star-violet, movie-camera-star-yellow, bone, bone-blue, bone-red, bone-violet, cube-cutout, cube-mesh, megaphone, oven, push-button, shader-rainbow — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D140", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `color-frame`, `draw-brush-frame`, `draw-brush-rainbow`, `image-brush`, `triangle-letter-a`, `node-graph-rainbow`, `container-bars`, `marker-a-left`, `marker-a-right`, `marker-e-left`, `marker-e-right`, `circle-selected`, `movie-camera-blue`, `movie-camera-red`, `movie-camera-star-blue`, `movie-camera-star-grey`, `movie-camera-star-violet`, `movie-camera-star-yellow`, `bone`, `bone-blue`, `bone-red`, `bone-violet`, `cube-cutout`, `cube-mesh`, `megaphone`, `oven`, `push-button`, `shader-rainbow`.
+- **Concept:** node types of the Godot game engine. Blue stands for flat (2D), red for spatial (3D), rainbow stripes for shaders.
+- **Based on:** `triangle-letter-a`: `actions/draw/draw-triangle3`; `draw-brush-frame`: `actions/draw/draw-brush`; `image-brush`: `actions/view/preview` and `actions/draw/draw-brush`. The letters are drawn as strokes, at 16 px as pixels. The others are drawn new.
+- **SVG:** `icons-svg/actions/draw/`, `actions/graphs/`, `actions/layout/`, `actions/player/`, `actions/selection/`, `devices/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 28 (10 sizes each), the `movie-camera-*` in `devices/`, the others in `actions/` · shadow navy, none under the lines (`class="no-shadow"`) of `circle-selected` and `draw-brush-frame` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 56 SVGs, 0 errors after corrections. `check-icon.py --png`: 280 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — axes-2d, axes-3d, points-three-add, points-two-add, body-moving-blue, body-moving-red, sprite-stack-blue, sprite-stack-red, music-note-add, music-note-play-blue, music-note-play-green, music-note-play-red, music-note-waveform, signal-pulse, area-blue, area-red, bounding-box-cube, letter-m, letter-s, die, ear-blue, ear-red, film-off, film-play, film-reel, film-reels, film-tree — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
