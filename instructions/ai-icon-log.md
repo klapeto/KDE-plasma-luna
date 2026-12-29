@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — checkbox-empty-off, checkbox-partial-off, radio-button-empty-off, radio-button-off, scroll-button-left, scroll-button-left-hover, scroll-button-right, scroll-button-right-hover, scroll-thumb, scroll-thumb-hover, scroll-thumb-pressed, spin-buttons, spin-buttons-off, resize-grip-top-left, progress-blocks, slider-thumb, slider-thumb-hover — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D145", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `checkbox-empty-off`, `checkbox-partial-off`, `radio-button-empty-off`, `radio-button-off`, `scroll-button-left`, `scroll-button-left-hover`, `scroll-button-right`, `scroll-button-right-hover`, `scroll-thumb`, `scroll-thumb-hover`, `scroll-thumb-pressed`, `spin-buttons`, `spin-buttons-off`, `resize-grip-top-left`, `progress-blocks`, `slider-thumb`, `slider-thumb-hover`.
+- **Concept:** parts of the controls of the Godot game engine, drawn as the controls of Windows XP.
+- **Based on:** `checkbox-*-off`, `radio-button-*off`: `actions/layout/checkbox-off` and `radio-button`; `resize-grip-top-left`: `actions/window/resize-grip-left`; `scroll-button-*`, `scroll-thumb*`, `spin-buttons*`: the buttons of `actions/gnumeric/gnumeric-object-spinbutton`; `slider-thumb*`: `objects/slider`; `progress-blocks`: `objects/progress-bar`.
+- **SVG:** `icons-svg/actions/layout/`, `actions/window/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `actions/`, 17 (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 34 SVGs, 0 errors after corrections. `check-icon.py --png`: 170 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — grid-eye, image-gradient, image-gradient-radial, graph-node-green, graph-nodes-green, checkbox-off, container-grid, frame-nodes-red, font-variation, letter-t, attractor-box-red, attractor-field-red, attractor-sphere-red, cloud-particles-blue, cloud-particles-red, collision-box-red, collision-height-field-red, collision-sdf-red, collision-sphere-red, joint-axes-red, joint-groove-blue, ring-green-dot — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
