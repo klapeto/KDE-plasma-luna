@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#c1ebc1;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#76d275;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#589e58;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#aad4ac;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#43a047;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#327835;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="c" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#8cbf98;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#00701a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#005414;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="d" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#8caa8c;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#004300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#003200;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <path d="M0.5 11.75 L11.75 0.5 L23.0 11.75 L11.75 23.0 z" style="fill:url(#a);stroke:#003d0d;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M23.0 11.75 L34.25 0.5 L45.5 11.75 L34.25 23.0 z" style="fill:url(#a);stroke:#003d0d;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M0.5 11.75 L11.75 23.0 L11.75 34.25 L0.5 23.0 z" style="fill:url(#b);stroke:#003d0d;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M34.25 23.0 L45.5 11.75 L45.5 23.0 L34.25 34.25 z" style="fill:url(#b);stroke:#003d0d;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M11.75 23.0 L23.0 11.75 L34.25 23.0 L23.0 34.25 z" style="fill:url(#b);stroke:#003d0d;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M11.75 23.0 L23.0 34.25 L23.0 45.5 L11.75 34.25 z" style="fill:url(#c);stroke:#003d0d;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M34.25 23.0 L23.0 34.25 L23.0 45.5 L34.25 34.25 z" style="fill:url(#d);stroke:#003d0d;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

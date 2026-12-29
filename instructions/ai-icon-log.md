@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — 32 logos: github, claude, godot, swift, firebase, teamcity and 26 others — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D123", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons, all in `apps/`:** `actix`, `angular`, `app-engine`, `asana`, `assembla`, `asyncapi`, `axum`, `azure-devops`, `azure-devops-warning`, `bazel`, `bitbucket`, `bugzilla`, `bun`, `circleci`, `claude`, `claude-cloud`, `claude-off`, `code-with-me`, `firebase`, `gemini`, `github`, `godot`, `graphql`, `grunt`, `gulp`, `jenkins`, `jetbrains-air`, `jupyter`, `swift`, `teamcity`, `terraform`, `v8`.
+- **Concept:** the logos of development tools: their own shapes, colours and letters with the Luna finish (gradient, dark outline, light from the upper left). `claude-off` is the grey version, `gemini` the four-pointed star.
+- **Based on:** the products' logos, redrawn with fewer and simpler shapes, not traced. `claude`: the spark of `apps/claude-desktop`, at 16 px with 8 rays as there; `godot`: the robot of `mime/application-x-godot-project`, at 16 px redrawn on whole pixels; `claude-cloud`: `network/cloud`; `azure-devops-warning`: `actions/symbols/warning`; `teamcity`: the tile of batch D121. At 16 px faces, letters and small signs are drawn on whole pixels.
+- **SVG:** `icons-svg/apps/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 32 in `apps/` (10 sizes each) · shadow navy; none for `graphql`, `asyncapi`, `axum` (only lines, 7.3) and at 16 px for `claude`, `claude-off` (thin rays) · Krita found as a local AppImage.
+- **Aliases:** none. The icon name is the name of the SVG; an application that requests such a name, such as `github`, gets this icon.
+- **Verification:** `check-icon.py --ai`: 64 SVGs, 0 errors. `check-icon.py --png`: 320 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** letters (section 4 says none) and colours outside the palette, because a logo isn't recognised without them. No internal shadow under the cloud of `claude-cloud` (it would fall on thin rays) and, at 16 px, under the sign of `azure-devops-warning`.
+- **Open issues:** pending manual review by the maintainer. The logos are trademarks of their owners.
+
 ### 2026-12-29 — intellij-idea-ce, pycharm-ce, jetbrains-mps, jetbrains-client, jetbrains-client-eap, jetbrains-dotultimate, writerside, visual-studio-code, windsurf — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

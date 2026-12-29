@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#fff0e0;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#f0d0b0;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#c99a73;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a3b6c6;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#335c80;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#264560;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="c" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#cbcbcb;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#8c8c8c;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#696969;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="r" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#eea3a3;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#d93333;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a32626;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <path d="M3 45.2 C4 38 9 35 15 33.5 H33 C39 35 43 38 43.6 45.2 z" style="fill:url(#b);stroke:#0d2433;stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M17 35 L31 35 L24 45 z" style="fill:#ffffff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M22 .8 C33 .8 38.5 7 38.5 17 C38.5 30 34 39 26 39 C17 39 11.5 32 10 24 C6 24 5 17 9 16.5 C8 7 13 .8 22 .8 z" style="fill:url(#a);stroke:#26140d;stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M22 .8 C15 .8 8.6 5 9 16.5 C10 17 11 18 11.4 19.5 C13.6 17 13 13 14 10.5 C16 8.5 19 8 20.5 4.5 C21 3 21.5 2 22 .8 z" style="fill:url(#c);stroke:#262626;stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M24 40.5 L14.5 36 L14.5 45.2 z" style="fill:url(#r);stroke:#661010;stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M24 40.5 L33.5 36 L33.5 45.2 z" style="fill:url(#r);stroke:#661010;stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M18 17.5 C20 19.2 22 19.2 24 17.5 M29.5 17.5 C31.5 19.2 33.5 19 35 17.5 M18.5 12.5 C20 11 22.5 11 24 12.5 M29.5 12.5 C31 11 33 11 34.5 12.5 M28 17 C28 21 32 23 30.5 25 C29.5 26 27.5 25.6 26.5 25" style="fill:none;stroke:#26140d;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M20 29 C23 26.6 27 26.6 28 28 C29 26.8 32 27 34 29 C31 30.6 29 30.4 28 29.6 C26 31 23 31 20 29 z" style="fill:#595959;stroke:#26140d;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

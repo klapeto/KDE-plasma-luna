@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="t" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#cdc3df;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#8f7ab8;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#6b5c8a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="r" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f1b7b7;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#e06060;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a84848;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="h" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#fff5d9;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#f5d9a6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#d9a866;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <rect x="0.70" y="0.70" width="44.60" height="44.60" rx="7" style="fill:url(#t);stroke:#2e1f5c;stroke-width:1.40" />
+  <path d="M5.5 44 C6 35 11 31 17 31.5 C24 32 28 36 28.5 44 z" style="fill:url(#r);stroke:#661414;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M16 34 C18.5 27 13 21 12.8 13.5 C17.5 16.5 20.5 15 22 11 C24.5 3.5 33 2.5 35.5 8.5 C37.5 13.5 44.2 14 43.4 20 C42.5 27 34 29 28.5 27.5 C25 26.6 23.5 29 24 34.5 C21 36.5 18 36 16 34 z" style="fill:url(#h);stroke:#40200d;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+  <ellipse cx="26" cy="12.4" rx="4.4" ry="6" style="fill:#ffffff;stroke:#40200d;stroke-width:1" />
+  <ellipse cx="27" cy="10.6" rx="1.9" ry="2.8" style="fill:#000000" />
+  <path d="M41 17 L42 18.5 M30 23.5 C34 24.5 38 23.5 40.5 21.5" style="fill:none;stroke:#40200d;stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

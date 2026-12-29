@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#e6e8f0;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#8a8e9c;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#565a66;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="logo">
+  <circle cx="13.8" cy="4.6" r="4.1" style="fill:url(#a);stroke:#26262e;stroke-width:1.00" />
+  <circle cx="23.0" cy="4.6" r="4.1" style="fill:url(#a);stroke:#26262e;stroke-width:1.00" />
+  <circle cx="32.2" cy="4.6" r="4.1" style="fill:url(#a);stroke:#26262e;stroke-width:1.00" />
+  <circle cx="41.4" cy="13.8" r="4.1" style="fill:url(#a);stroke:#26262e;stroke-width:1.00" />
+  <circle cx="13.8" cy="23.0" r="4.1" style="fill:url(#a);stroke:#26262e;stroke-width:1.00" />
+  <circle cx="23.0" cy="23.0" r="4.1" style="fill:url(#a);stroke:#26262e;stroke-width:1.00" />
+  <circle cx="32.2" cy="23.0" r="4.1" style="fill:url(#a);stroke:#26262e;stroke-width:1.00" />
+  <circle cx="41.4" cy="23.0" r="4.1" style="fill:url(#a);stroke:#26262e;stroke-width:1.00" />
+  <circle cx="4.6" cy="32.2" r="4.1" style="fill:url(#a);stroke:#26262e;stroke-width:1.00" />
+  <circle cx="41.4" cy="32.2" r="4.1" style="fill:url(#a);stroke:#26262e;stroke-width:1.00" />
+  <circle cx="13.8" cy="41.4" r="4.1" style="fill:url(#a);stroke:#26262e;stroke-width:1.00" />
+  <circle cx="23.0" cy="41.4" r="4.1" style="fill:url(#a);stroke:#26262e;stroke-width:1.00" />
+  <circle cx="32.2" cy="41.4" r="4.1" style="fill:url(#a);stroke:#26262e;stroke-width:1.00" />
+  <circle cx="41.4" cy="41.4" r="4.1" style="fill:url(#a);stroke:#26262e;stroke-width:1.00" />
+ </g>
+</svg>

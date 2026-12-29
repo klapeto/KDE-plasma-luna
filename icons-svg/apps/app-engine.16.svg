@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#d4f1ff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#74c4e8;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3d94bf;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow4-clip">
+   <path d="M5.9 .3 C8.8 .3 10.1 2 10.1 4.6 V11 C10.1 13.4 8.5 14.7 5.9 14.7 C3.3 14.7 1.6 13.4 1.6 11 V4.6 C1.6 2 2.9 .3 5.9 .3 z" />
+  </clipPath>
+  <filter id="shadow4-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#aac8fa;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#4285f4;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3264b7;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="gopher">
+  <g transform="scale(0.32609)">
+   <circle cx="5.5" cy="7" r="4.2" style="fill:url(#a);stroke:#1f5c80;stroke-width:1.53" />
+   <circle cx="30.5" cy="7" r="4.2" style="fill:url(#a);stroke:#1f5c80;stroke-width:1.53" />
+   <path d="M18 .8 C27 .8 31 6 31 14 V34 C31 41 26 45.2 18 45.2 C10 45.2 5 41 5 34 V14 C5 6 9 .8 18 .8 z" style="fill:url(#a);stroke:#1f5c80;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="11.6" cy="12.2" r="4.8" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+   <circle cx="24.4" cy="12.2" r="4.8" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+   <circle cx="12.6" cy="12.6" r="2.2" style="fill:#000000;stroke:None;stroke-width:0.00" />
+   <circle cx="23.4" cy="12.6" r="2.2" style="fill:#000000;stroke:None;stroke-width:0.00" />
+   <rect x="16" y="18" width="4" height="4" style="fill:#4d2e1f" />
+  </g>
+ </g>
+ <g id="hexagon-shadow" clip-path="url(#shadow4-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow4-blur);opacity:0.5">
+   <g transform="scale(0.32609)">
+    <path d="M25.5 19.5 H37.5 Q39 19.5 39.7 20.7 L45 30.8 Q45.6 32.2 45 33.6 L39.7 44 Q39 45.2 37.5 45.2 H25.5 Q24 45.2 23.3 44 L18 33.6 Q17.4 32.2 18 30.8 L23.3 20.7 Q24 19.5 25.5 19.5 z" style="fill:#000000;stroke:#000000;stroke-width:1.8399999999999999;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <rect x="9" y="8" width="3" height="5" style="fill:#000000" />
+   <rect x="8" y="9" width="5" height="3" style="fill:#000000" />
+   <rect x="10" y="10" width="1" height="1" style="fill:#000000" />
+  </g>
+ </g>
+ <g id="hexagon">
+  <g transform="scale(0.32609)">
+   <path d="M25.5 19.5 H37.5 Q39 19.5 39.7 20.7 L45 30.8 Q45.6 32.2 45 33.6 L39.7 44 Q39 45.2 37.5 45.2 H25.5 Q24 45.2 23.3 44 L18 33.6 Q17.4 32.2 18 30.8 L23.3 20.7 Q24 19.5 25.5 19.5 z" style="fill:url(#a);stroke:#003399;stroke-width:1.8399999999999999;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <rect x="9" y="8" width="3" height="5" style="fill:#ffffff" />
+  <rect x="8" y="9" width="5" height="3" style="fill:#ffffff" />
+  <rect x="10" y="10" width="1" height="1" style="fill:#1a5ccc" />
+ </g>
+</svg>
