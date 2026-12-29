@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — framer, instagram, linkedin, lifebuoy, minus-circle, minus-square, comment-square, map-pin, map-folded, location-arrow, location-arrow-up — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D135", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** in `apps/`: `framer`, `instagram`, `linkedin`; in `actions/`: `lifebuoy`, `minus-circle`, `minus-square`, `comment-square`, `map-pin`, `map-folded`, `location-arrow`, `location-arrow-up`.
+- **Concept:** the logos keep their own shapes and colours. `minus-circle` and `minus-square` belong to `divide-circle` and `divide-square`. The location arrows have a light and a dark half, as a folded sheet.
+- **Based on:** `map-pin`: the pin of `actions/map/map-marker`; `map-folded`: the map of `actions/map/find-location`; `comment-square`: the colours of `actions/comment/comment`. The others are drawn new.
+- **SVG:** `icons-svg/`: `apps/`, `objects/`, `actions/symbols/`, `actions/comment/`, `actions/map/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 11 (10 sizes each) · shadow navy · Krita found as a local AppImage. `location-arrow-up` was rendered twice, after a correction at 16 px.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 22 SVGs, 0 errors after corrections. `check-icon.py --png`: 110 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — codepen, codesandbox, dribbble, facebook, cloud-off, cup, feather, film, divide, document-add, folder-minus, turn arrows and others — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

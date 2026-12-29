@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="a" gradientUnits="userSpaceOnUse" cx="18.4" cy="16.1" r="28.6">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset=".6" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#b3c6e6" />
+  </radialGradient>
+  <radialGradient id="b" gradientUnits="userSpaceOnUse" cx="18.4" cy="16.1" r="28.6">
+   <stop offset="0" stop-color="#ff8566" />
+   <stop offset=".55" stop-color="#ff3300" />
+   <stop offset="1" stop-color="#b30000" />
+  </radialGradient>
+ </defs>
+ <g id="art">
+  <path d="M1 23 A22 22 0 1 1 45 23 A22 22 0 1 1 1 23 z M13.8 23 A9.2 9.2 0 1 0 32.2 23 A9.2 9.2 0 1 0 13.8 23 z" style="fill:url(#a);fill-rule:evenodd;stroke:none;stroke-width:0" />
+  <path d="M43.54 30.88 A22 22 0 0 1 30.88 43.54 L26.30 31.59 A9.2 9.2 0 0 0 31.59 26.30 z" style="fill:url(#b);stroke:#800000;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M15.12 43.54 A22 22 0 0 1 2.46 30.88 L14.41 26.30 A9.2 9.2 0 0 0 19.70 31.59 z" style="fill:url(#b);stroke:#800000;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M2.46 15.12 A22 22 0 0 1 15.12 2.46 L19.70 14.41 A9.2 9.2 0 0 0 14.41 19.70 z" style="fill:url(#b);stroke:#800000;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M30.88 2.46 A22 22 0 0 1 43.54 15.12 L31.59 19.70 A9.2 9.2 0 0 0 26.30 14.41 z" style="fill:url(#b);stroke:#800000;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M1 23 A22 22 0 1 1 45 23 A22 22 0 1 1 1 23 z M13.8 23 A9.2 9.2 0 1 0 32.2 23 A9.2 9.2 0 1 0 13.8 23 z" style="fill:none;fill-rule:evenodd;stroke:#4d1a1a;stroke-width:1.9" />
+ </g>
+</svg>
