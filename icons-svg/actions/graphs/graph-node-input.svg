@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cce6ff;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow6-clip">
+   <path d="M16 2 H44 V44 H16 z" />
+  </clipPath>
+  <filter id="shadow6-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="node">
+  <rect x="15" y="1" width="30" height="44" rx="3" style="fill:url(#w);stroke:#333344;stroke-width:1.90" />
+  <path d="M15 12 V4 A3 3 0 0 1 18 1 H42 A3 3 0 0 1 45 4 V12 z" style="fill:#9999b3;stroke:#333344;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="arrow-shadow" clip-path="url(#shadow6-clip)">
+  <g transform="translate(1,0.75)" style="filter:url(#shadow6-blur);opacity:0.5">
+   <path d="M1 22.4 L16 22.4 L16 15.4 L34 28 L16 40.6 L16 33.6 L1 33.6 z" style="fill:#000000;stroke:#000000;stroke-linejoin:round;stroke-width:1.9;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="arrow">
+  <path d="M1 22.4 L16 22.4 L16 15.4 L34 28 L16 40.6 L16 33.6 L1 33.6 z" style="fill:url(#a);stroke:#006600;stroke-linejoin:round;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

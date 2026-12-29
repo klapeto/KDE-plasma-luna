@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="sun15-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="pixels" class="no-shadow">
+  <rect x="1" y="0.5" width="6.4" height="6.4" style="fill:#666680" />
+  <rect x="1" y="10.15" width="6.4" height="6.4" style="fill:#666680" />
+  <rect x="1" y="19.8" width="6.4" height="6.4" style="fill:#666680" />
+  <rect x="1" y="29.45" width="6.4" height="6.4" style="fill:#cc3300" />
+  <rect x="1" y="39.1" width="6.4" height="6.4" style="fill:#666680" />
+  <rect x="10.4" y="0.5" width="6.4" height="6.4" style="fill:#666680" />
+  <rect x="10.4" y="10.15" width="6.4" height="6.4" style="fill:#666680" />
+  <rect x="10.4" y="19.8" width="6.4" height="6.4" style="fill:#666680" />
+  <rect x="10.4" y="29.45" width="6.4" height="6.4" style="fill:#cc3300" />
+  <rect x="10.4" y="39.1" width="6.4" height="6.4" style="fill:#666680" />
+ </g>
+ <g id="sun">
+  <g transform="translate(32.5000,23.5000) scale(0.59107,0.59107) translate(-23.0000,-23.0000)">
+   <g id="sun15-art">
+    <g transform="rotate(0 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <g transform="rotate(45 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <g transform="rotate(90 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <g transform="rotate(135 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <g transform="rotate(180 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <g transform="rotate(225 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <g transform="rotate(270 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <g transform="rotate(315 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <circle cx="23" cy="23" r="12.6" style="fill:url(#sun15-a);stroke:#804d00;stroke-width:1.90" />
+    <ellipse cx="18.4" cy="17" rx="4.2" ry="2.8" transform="rotate(-40 18.4 17)" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   </g>
+  </g>
+ </g>
+</svg>

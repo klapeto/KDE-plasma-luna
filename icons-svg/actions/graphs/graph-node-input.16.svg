@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cce6ff;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow7-clip">
+   <path d="M6 1 H14 V14 H6 z" />
+  </clipPath>
+  <filter id="shadow7-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="node">
+  <rect x="5.5" y="0.5" width="9" height="14" style="fill:url(#w);stroke:#333344;stroke-width:1" />
+  <rect x="6" y="1" width="8" height="2" style="fill:#9999b3" />
+ </g>
+ <g id="arrow-shadow" clip-path="url(#shadow7-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow7-blur);opacity:0.5">
+   <path d="M0.5 6.5 L5.5 6.5 L5.5 4 L11 8.5 L5.5 13 L5.5 10.5 L0.5 10.5 z" style="fill:#000000;stroke:#000000;stroke-linejoin:round;stroke-width:1;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="arrow">
+  <path d="M0.5 6.5 L5.5 6.5 L5.5 4 L11 8.5 L5.5 13 L5.5 10.5 L0.5 10.5 z" style="fill:url(#a);stroke:#006600;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

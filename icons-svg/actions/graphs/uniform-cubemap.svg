@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cce6ff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="tile">
+  <rect x="1" y="1" width="44" height="44" rx="5" style="fill:url(#w);stroke:#330099;stroke-width:2.00" />
+ </g>
+ <g id="value">
+  <g transform="translate(23.0000,23.0000) scale(0.73785,0.73785) translate(-23.0400,-22.9600)">
+   <g id="value3-art">
+    <rect x="11.9" y="6.3" width="11.1" height="11.1" style="fill:#3399ff;stroke:#333344;stroke-width:1.7" />
+    <rect x="0.8" y="17.4" width="11.1" height="11.1" style="fill:#66cc33;stroke:#333344;stroke-width:1.7" />
+    <rect x="11.9" y="17.4" width="11.1" height="11.1" style="fill:#ff3300;stroke:#333344;stroke-width:1.7" />
+    <rect x="23.0" y="17.4" width="11.1" height="11.1" style="fill:#66cc33;stroke:#333344;stroke-width:1.7" />
+    <rect x="34.1" y="17.4" width="11.1" height="11.1" style="fill:#ff3300;stroke:#333344;stroke-width:1.7" />
+    <rect x="11.9" y="28.5" width="11.1" height="11.1" style="fill:#3399ff;stroke:#333344;stroke-width:1.7" />
+   </g>
+  </g>
+ </g>
+</svg>

@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — formula-globe, function-ball-green, function-ball-violet, boundary-blue, graph-node-input, graph-node-play, matrix-by-vector, matrix-compose, matrix-decompose, uniform-color, uniform-cubemap, uniform-image, uniform-matrix, uniform-number, uniform-vector, vector-compose, vector-decompose, vector-distance, vector-length, container-split-rows, sort-y-blue, boundary-3d-blue, cube-red-light, frustum-green, key-lightning, light-pixels, plane-blue, planet-moon, slider-vertical, xr-anchor, xr-camera, xr-controller, xr-origin — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D156", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `formula-globe`, `function-ball-green`, `function-ball-violet`, `boundary-blue`, `graph-node-input`, `graph-node-play`, `matrix-by-vector`, `matrix-compose`, `matrix-decompose`, `uniform-color`, `uniform-cubemap`, `uniform-image`, `uniform-matrix`, `uniform-number`, `uniform-vector`, `vector-compose`, `vector-decompose`, `vector-distance`, `vector-length`, `container-split-rows`, `sort-y-blue`, `boundary-3d-blue`, `cube-red-light`, `frustum-green`, `key-lightning`, `light-pixels`, `plane-blue`, `planet-moon`, `slider-vertical`, `xr-anchor`, `xr-camera`, `xr-controller`, `xr-origin`.
+- **Concept:** node types and editor signs of the Godot game engine.
+- **Based on:** `uniform-*`: `actions/draw/color-circles-rgb`, `objects/cubemap`, `actions/view/preview`; `formula-globe`: `actions/gnumeric/gnumeric-formulaguru`, `network/globe`; `planet-moon`: `network/globe`; `cube-red-light`, `light-pixels`: `objects/cube-red`, `objects/sun-yellow`, `objects/oven-pixels`; `slider-vertical`: `objects/slider`; `container-split-rows`: `actions/layout/container-split`; `graph-node-play`: `actions/graphs/graph-node-rgb`; `xr-camera`: `devices/movie-camera-red`; `xr-origin`: `actions/misc/position-red`; `key-lightning`: `objects/key-press-lightning`. The others are new drawings.
+- **SVG:** `icons-svg/actions/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `actions/`, 33 (10 sizes each) · shadow navy, none for `matrix-by-vector`, `vector-length`, the lines of `matrix-compose`, `matrix-decompose`, `vector-compose`, `vector-decompose` and `vector-distance`, the letters of `xr-*` and `formula-globe` and the squares of `light-pixels` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 66 SVGs, 0 errors after corrections. `check-icon.py --png`: 330 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — any-badge, uv-badge, vector-2, vector-2i, vector-3, vector-3i, vector-4, vector-4i, color-circles-rgb, draw-number-unsigned, crossfade, crossfade-off, graph-node-rgb, container-flow-vertical, container-play, container-rows, signal-waves-play, transition-sync-auto, corner-nodes-red, transpose, tween-violet, eye-focus-blue, eye-focus-red, eye-notify-blue, eye-notify-red, viewport-image, shader-blocks-file, bone-broken, tube-mesh, wheel-red — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

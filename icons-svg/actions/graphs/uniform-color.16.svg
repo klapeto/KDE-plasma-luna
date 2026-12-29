@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cce6ff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="tile">
+  <rect x="0.5" y="0.5" width="14" height="14" rx="1.5" style="fill:url(#w);stroke:#330099;stroke-width:1.00" />
+ </g>
+ <g id="value">
+  <g transform="translate(7.5000,7.5000) scale(0.73268,0.73268) translate(-7.5067,-7.2533)">
+   <g id="value2-art">
+    <circle cx="7.5" cy="4.5" r="4" style="fill:#ff3300;stroke:#8c1c00;stroke-width:1.00" />
+    <circle cx="4.5" cy="10" r="4" style="fill:#0059ff;stroke:#00318c;stroke-width:1.00" />
+    <circle cx="10.5" cy="10" r="4" style="fill:#33b300;stroke:#1c6200;stroke-width:1.00" />
+    <rect x="5" y="7" width="2" height="2" style="fill:#cc33cc" />
+    <rect x="8" y="7" width="2" height="2" style="fill:#ffcc00" />
+    <rect x="7" y="9" width="1" height="3" style="fill:#33cccc" />
+    <rect x="7" y="8" width="1" height="1" style="fill:#ffffff" />
+   </g>
+  </g>
+ </g>
+</svg>

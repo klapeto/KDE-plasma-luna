@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="cube12-t" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffe0d9;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff9980;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="cube12-l" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ff6640;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e62e00;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="cube12-r" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#cc2900;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#990000;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow13-clip">
+   <path d="M17 11 L33 19 V37 L17 46 L1 37 V19 z" />
+  </clipPath>
+  <filter id="shadow13-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="sun11-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="cube">
+  <g transform="translate(16.5675,28.5000) scale(0.77709,0.77709) translate(-23.0000,-23.0000)">
+   <g id="cube12-art">
+    <path d="M23 1.4 L43.4 11.6 L23 22 L2.6 11.6 z" style="fill:url(#cube12-t);stroke:#800000;stroke-linejoin:round;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M2.6 11.6 L23 22 L23 44.6 L2.6 34.4 z" style="fill:url(#cube12-l);stroke:#800000;stroke-linejoin:round;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M43.4 11.6 L23 22 L23 44.6 L43.4 34.4 z" style="fill:url(#cube12-r);stroke:#800000;stroke-linejoin:round;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="sun-shadow" clip-path="url(#shadow13-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow13-blur);opacity:0.5">
+   <g transform="translate(35.0000,11.0000) scale(0.48161,0.48161) translate(-23.0000,-23.0000)">
+    <g id="shadow13-sun11-art">
+     <g transform="rotate(0 23 23)">
+      <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#000000;stroke:#000000;stroke-width:1.60" />
+     </g>
+     <g transform="rotate(45 23 23)">
+      <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#000000;stroke:#000000;stroke-width:1.60" />
+     </g>
+     <g transform="rotate(90 23 23)">
+      <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#000000;stroke:#000000;stroke-width:1.60" />
+     </g>
+     <g transform="rotate(135 23 23)">
+      <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#000000;stroke:#000000;stroke-width:1.60" />
+     </g>
+     <g transform="rotate(180 23 23)">
+      <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#000000;stroke:#000000;stroke-width:1.60" />
+     </g>
+     <g transform="rotate(225 23 23)">
+      <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#000000;stroke:#000000;stroke-width:1.60" />
+     </g>
+     <g transform="rotate(270 23 23)">
+      <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#000000;stroke:#000000;stroke-width:1.60" />
+     </g>
+     <g transform="rotate(315 23 23)">
+      <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#000000;stroke:#000000;stroke-width:1.60" />
+     </g>
+     <circle cx="23" cy="23" r="12.6" style="fill:#000000;stroke:#000000;stroke-width:1.90" />
+     <ellipse cx="18.4" cy="17" rx="4.2" ry="2.8" transform="rotate(-40 18.4 17)" style="fill:#000000;stroke:none;stroke-width:0.00" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="sun">
+  <g transform="translate(35.0000,11.0000) scale(0.48161,0.48161) translate(-23.0000,-23.0000)">
+   <g id="sun11-art">
+    <g transform="rotate(0 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <g transform="rotate(45 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <g transform="rotate(90 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <g transform="rotate(135 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <g transform="rotate(180 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <g transform="rotate(225 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <g transform="rotate(270 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <g transform="rotate(315 23 23)">
+     <rect x="20" y="1" width="6" height="7.4" rx="1.2" style="fill:#ffcc00;stroke:#804d00;stroke-width:1.60" />
+    </g>
+    <circle cx="23" cy="23" r="12.6" style="fill:url(#sun11-a);stroke:#804d00;stroke-width:1.90" />
+    <ellipse cx="18.4" cy="17" rx="4.2" ry="2.8" transform="rotate(-40 18.4 17)" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   </g>
+  </g>
+ </g>
+</svg>

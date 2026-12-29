@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cce6ff;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="value1-c0">
+   <circle cx="23" cy="14.6" r="13.6" />
+  </clipPath>
+  <clipPath id="value1-c1">
+   <circle cx="14.6" cy="30.4" r="13.6" />
+  </clipPath>
+ </defs>
+ <g id="tile">
+  <rect x="1" y="1" width="44" height="44" rx="5" style="fill:url(#w);stroke:#330099;stroke-width:2.00" />
+ </g>
+ <g id="value">
+  <g transform="translate(23.0000,23.0000) scale(0.69808,0.69808) translate(-23.0000,-22.5200)">
+   <g id="value1-art">
+    <circle cx="23" cy="14.6" r="13.6" style="fill:#ff3300;stroke:None;stroke-width:0.00" />
+    <circle cx="14.6" cy="30.4" r="13.6" style="fill:#0059ff;stroke:None;stroke-width:0.00" />
+    <circle cx="31.4" cy="30.4" r="13.6" style="fill:#33b300;stroke:None;stroke-width:0.00" />
+    <g clip-path="url(#value1-c0)">
+     <circle cx="14.6" cy="30.4" r="13.6" style="fill:#e633e6;stroke:None;stroke-width:0.00" />
+    </g>
+    <g clip-path="url(#value1-c0)">
+     <circle cx="31.4" cy="30.4" r="13.6" style="fill:#ffcc00;stroke:None;stroke-width:0.00" />
+    </g>
+    <g clip-path="url(#value1-c1)">
+     <circle cx="31.4" cy="30.4" r="13.6" style="fill:#33cccc;stroke:None;stroke-width:0.00" />
+    </g>
+    <path d="M23 23 L26.4 27.2 L23 28.4 L19.6 27.2 z" style="fill:#ffffff;stroke:#ffffff;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="23" cy="14.6" r="13.6" style="fill:none;stroke:#8c1c00;stroke-width:1.80" />
+    <circle cx="14.6" cy="30.4" r="13.6" style="fill:none;stroke:#00318c;stroke-width:1.80" />
+    <circle cx="31.4" cy="30.4" r="13.6" style="fill:none;stroke:#1c6200;stroke-width:1.80" />
+   </g>
+  </g>
+ </g>
+</svg>
