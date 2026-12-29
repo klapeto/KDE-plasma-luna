@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="v" gradientUnits="userSpaceOnUse" x1="0" y1="3.00" x2="0" y2="38.00">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#ff6699" />
+   <stop offset="1.0000" stop-color="#ff6699" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <path d="M5 38 A22 22 0 1 1 41 38 z" style="fill:url(#v);stroke:#1a1a26;stroke-linejoin:round;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round" />
+  <g transform="translate(6.6,28) scale(0.62)">
+   <rect x="0" y="4" width="16" height="6.4" rx="3.2" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   <rect x="5" y="0" width="15" height="6.4" rx="3.2" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+  </g>
+  <g transform="translate(20,18) scale(0.8)">
+   <rect x="0" y="4" width="16" height="6.4" rx="3.2" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   <rect x="5" y="0" width="15" height="6.4" rx="3.2" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+  </g>
+ </g>
+</svg>

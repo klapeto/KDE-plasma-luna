@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — axes-3d-rotate, draw-rectangle-integer, image-proxy, points-three, polygon-cutout-yellow, quad-red, quad-yellow, quad-yellow-cutout, ray-blue, ray-red, popup-menu, popup-panel, play-backward-from-end, play-from-start, play-travel, proximity-group-red, region-center, exclamation-square, monitor-play, antenna-blue, arrow-up-3d-blue, bulb-blue, clapperboard-play, portal-red, prism-mesh, reflection-red, sky-dome-rainbow, sun-yellow — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D151", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `axes-3d-rotate`, `draw-rectangle-integer`, `image-proxy`, `points-three`, `polygon-cutout-yellow`, `quad-red`, `quad-yellow`, `quad-yellow-cutout`, `ray-blue`, `ray-red`, `popup-menu`, `popup-panel`, `play-backward-from-end`, `play-from-start`, `play-travel`, `proximity-group-red`, `region-center`, `exclamation-square`, `monitor-play`, `antenna-blue`, `arrow-up-3d-blue`, `bulb-blue`, `clapperboard-play`, `portal-red`, `prism-mesh`, `reflection-red`, `sky-dome-rainbow`, `sun-yellow`.
+- **Concept:** node types and editor signs of the Godot game engine.
+- **Based on:** `monitor-play`: `devices/monitor`, `actions/player/start`; `clapperboard-play`: `objects/clapperboard`, `actions/player/start`; `play-from-start`, `play-backward-from-end`: `actions/player/play-backward`; `image-proxy`: `actions/view/preview`; `bulb-blue`: `objects/bulb-red`; `sun-yellow`: `objects/sun-yellow-1`; `sky-dome-rainbow`: `objects/sky-rainbow`. The others are new drawings.
+- **SVG:** `icons-svg/actions/`, `devices/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `actions/`, 27, and `devices/monitor-play` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 56 SVGs, 0 errors after corrections. `check-icon.py --png`: 280 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — array-integers, array-strings, array-vectors-2, array-vectors-3, color-ring-square, color-square-bar, color-wheel-bar, path-curve-arrow-blue, path-curve-arrow-red, path-curve-blue, path-curve-red, placeholder-image, placeholder-rainbow, parallax, parallax-blue, container-panel, mesh-yellow-placeholder, pin-blue, viewports-2-columns, viewports-2-rows, viewports-3-columns, viewports-3-rows, viewports-4, bone-blue-impact, bone-red-impact, clapperboard, clapperboard-folder, cloud-particles-rainbow, cube-placeholder, panorama-rainbow, plane-mesh, plane-normal, sky-rainbow — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

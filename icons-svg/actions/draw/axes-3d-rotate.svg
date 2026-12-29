@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="b" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ff9999;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="c" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <path d="M6.4 38 L6.4 13 L1 13 L9 1 L17 13 L11.6 13 L11.6 38 z" style="fill:url(#a);stroke:#006600;stroke-linejoin:round;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M8 34.4 L33 34.4 L33 29 L45 37 L33 45 L33 39.6 L8 39.6 z" style="fill:url(#b);stroke:#800000;stroke-linejoin:round;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M20.38 12.54 L21.63 12.85 L22.75 13.21 L23.83 13.65 L24.89 14.17 L25.90 14.75 L26.87 15.41 L27.80 16.13 L28.67 16.92 L29.48 17.76 L30.24 18.66 L30.93 19.61 L31.55 20.60 L32.10 21.64 L32.62 22.81 A3.2 3.2 0 0 0 38.47 20.21 L38.47 20.21 L37.85 18.83 L37.09 17.40 L36.23 16.03 L35.28 14.72 L34.24 13.48 L33.12 12.31 L31.91 11.23 L30.64 10.23 L29.29 9.33 L27.89 8.52 L26.44 7.81 L24.93 7.20 L23.39 6.70 L21.93 6.33 A3.2 3.2 0 0 0 20.38 12.54 z" style="fill:#003399;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M28.4 22.4 L43.4 18 L38.6 31 z" style="fill:url(#c);stroke:#003399;stroke-linejoin:round;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M20.80 10.89 L22.10 11.22 L23.33 11.62 L24.52 12.10 L25.69 12.67 L26.80 13.31 L27.87 14.03 L28.89 14.83 L29.85 15.69 L30.75 16.62 L31.58 17.61 L32.34 18.65 L33.02 19.75 L33.65 20.94 A1.5 1.5 0 0 0 36.30 19.53 L36.30 19.53 L35.62 18.25 L34.82 16.98 L33.94 15.76 L32.98 14.61 L31.94 13.53 L30.82 12.53 L29.64 11.61 L28.39 10.77 L27.09 10.02 L25.74 9.36 L24.35 8.80 L22.93 8.33 L21.52 7.98 A1.5 1.5 0 0 0 20.80 10.89 z" style="fill:#3399ff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="9" cy="37" r="5.6" style="fill:url(#c);stroke:#003399;stroke-width:1.70" />
+ </g>
+</svg>
