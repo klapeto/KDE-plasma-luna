@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — 25 logos: google-chrome, microsoft-edge, opera, safari, unity, unreal-engine, resharper and 18 others — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D129", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons, all in `apps/`:** `dotcover`, `dotmemory`, `dottrace`, `firefox-nightly`, `google-chrome`, `google-chrome-canary`, `jasmine`, `microsoft-edge`, `mocha`, `mono`, `mono-monitor`, `odin-inspector`, `opera`, `phantomjs`, `qunit`, `resharper`, `safari`, `silverlight`, `silverlight-monitor`, `unity`, `unity-monitor`, `unreal-engine`, `unreal-engine-2`, `vertica`, `yugabyte`.
+- **Concept:** the logos of browsers, game engines and test tools: their own shapes, colours and letters with the Luna finish (gradient, dark outline, light from the upper left).
+- **Based on:** the products' logos, redrawn with fewer and simpler shapes, not traced. `firefox-nightly` is the maintainer's `firefox-2005` with the fox in blue. The `-monitor` versions use `devices/monitor`. The JetBrains tools follow `apps/clion` and its siblings. At 16 px letters and small signs are drawn on whole pixels.
+- **SVG:** `icons-svg/apps/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 25 in `apps/` (10 sizes each) · shadow navy; none at 16 px for `yugabyte` and `odin-inspector` (thin lines) · internal shadow under the monitor of the three `-monitor` icons, to the lower left · Krita found as a local AppImage.
+- **Aliases:** none. The icon name is the name of the SVG; an application that requests such a name, such as `google-chrome` or `opera`, gets this icon.
+- **Verification:** `check-icon.py --ai`: 50 SVGs, 0 errors. `check-icon.py --png`: 250 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** letters (section 4 says none) and colours outside the palette, because a logo isn't recognised without them.
+- **Open issues:** pending manual review by the maintainer. The logos are trademarks of their owners.
+
 ### 2026-12-29 — 42 logos, mostly databases: mysql, postgresql, mongodb, redis, sqlite, oracle, google-cloud and 35 others — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
