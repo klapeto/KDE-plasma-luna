@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="car11-w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ff8080;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#e62626;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#990000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="car11-u" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#4da6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e6f5ff;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="car11-k" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#666666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a1a1a;stop-opacity:1" />
+  </radialGradient>
+  <clipPath id="shadow12-clip">
+   <path d="M0 0 H15 V15 H0 z" />
+  </clipPath>
+  <filter id="shadow12-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="start8-linearGradient1478">
+   <stop id="start8-stop1474" offset="0" style="stop-color:#009900;stop-opacity:1" />
+   <stop style="stop-color:#66cc33;stop-opacity:1" offset="0.69999999" id="start8-stop1496" />
+   <stop id="start8-stop1476" offset="1" style="stop-color:#ccf4cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="start8-linearGradient1470">
+   <stop id="start8-stop1466" offset="0" style="stop-color:#006600;stop-opacity:1" />
+   <stop id="start8-stop1468" offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(2.7526583,0,0,2.7526583,28.339404,-7.8755353)" gradientUnits="userSpaceOnUse" y2="3.9215407" x2="-4.1303921" y1="7.7993326" x1="-0.98493528" id="start8-linearGradient1492" xlink:href="#start8-linearGradient1478" />
+  <linearGradient gradientTransform="translate(-1.0000006)" gradientUnits="userSpaceOnUse" y2="1.4135063" x2="18.283899" y1="12.930144" x1="28.650116" id="start8-linearGradient903" xlink:href="#start8-linearGradient1470" />
+ </defs>
+ <g id="car">
+  <g transform="translate(7.0000,6.3025) scale(0.93416,0.93416) translate(-7.4933,-7.5200)">
+   <g id="car11-car">
+    <g transform="translate(0.150,0.150) scale(0.31957)">
+     <rect x="4.4" y="33" width="8.4" height="10" rx="2" style="fill:url(#car11-k);stroke:#000000;stroke-width:2.280" />
+     <rect x="33.2" y="33" width="8.4" height="10" rx="2" style="fill:url(#car11-k);stroke:#000000;stroke-width:2.280" />
+     <path d="M12.4 5.6 C13 4 14 3.4 15.6 3.4 H30.4 C32 3.4 33 4 33.6 5.6 L38.4 19 C43 20 45 22 45 26 V35 C45 36.4 44.4 37 43 37 H3 C1.6 37 1 36.4 1 35 V26 C1 22 3 20 7.6 19 z" style="fill:url(#car11-w);stroke:#660000;stroke-width:2.850;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M15.4 7.4 H30.6 L34.4 18.4 H11.6 z" style="fill:url(#car11-u);stroke:#660000;stroke-width:2.090;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="8.8" cy="26.6" r="3.6" style="fill:#fff2a6;stroke:#660000;stroke-width:2.090" />
+     <circle cx="37.2" cy="26.6" r="3.6" style="fill:#fff2a6;stroke:#660000;stroke-width:2.090" />
+     <rect x="16.4" y="24.6" width="13.2" height="5" rx="1" style="fill:#4d0d0d;stroke:#660000;stroke-width:1.520" />
+     <path d="M2 32.8 H44" style="fill:none;stroke:#ffb3b3;stroke-width:1.600;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="start-shadow" clip-path="url(#shadow12-clip)">
+  <g transform="translate(-0.5,0.4)" style="filter:url(#shadow12-blur);opacity:0.5">
+   <g transform="translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">
+    <g id="shadow12-start8-layer1" transform="translate(-12.567709)">
+     <g style="stroke-width:0.675495;stroke-miterlimit:4;stroke-dasharray:none" transform="matrix(0.91081536,0,0,0.91081536,0.72344331,-0.08645775)" id="shadow12-start8-g909">
+      <circle style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.810154;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="shadow12-start8-path1464" cx="21.238405" cy="8.3293037" r="7.8293033" />
+      <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.675495;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 19.570788,12 V 4.5000001 l 4.496921,4.0000001 z" id="shadow12-start8-path905" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="start">
+  <g transform="translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">
+   <g id="start8-layer1" transform="translate(-12.567709)">
+    <g style="stroke-width:0.675495;stroke-miterlimit:4;stroke-dasharray:none" transform="matrix(0.91081536,0,0,0.91081536,0.72344331,-0.08645775)" id="start8-g909">
+     <circle style="fill:url(#start8-linearGradient1492);fill-opacity:1;stroke:url(#start8-linearGradient903);stroke-width:0.810154;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="start8-path1464" cx="21.238405" cy="8.3293037" r="7.8293033" />
+     <path style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.675495;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 19.570788,12 V 4.5000001 l 4.496921,4.0000001 z" id="start8-path905" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

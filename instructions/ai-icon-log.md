@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — cellphone-landscape, cellphone-landscape-reverse, cellphone-portrait-reverse, car-run, monitors, rotary-controller, map-marker — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D114", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `devices/cellphone-landscape`, `devices/cellphone-landscape-reverse`, `devices/cellphone-portrait-reverse`, `devices/car-run`, `devices/monitors`, `devices/rotary-controller`, `actions/map/map-marker`.
+- **Concept:** the emulator's orientations of a phone, replaying the sensors of a car, several displays, the rotary control of a car, and a location.
+- **Based on:** `devices/cellphone` (turned, so its light turns with it), `applets/car`, `actions/player/start`, `devices/monitor`, `actions/map/map-flat`. The pin and the control are drawn from scratch.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 6 in `devices/`, `map-marker` in `actions/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 14 SVGs, 0 errors. `check-icon.py --png`: 70 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** the light on the turned phones does not come from the upper left.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — wand-cancel, wand-error, merge-wand, completion-off, pilcrow, globe-cancel, document-clock — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
