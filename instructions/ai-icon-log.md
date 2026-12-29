@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — frame-item-bottom, frame-item-bottom-left, frame-item-bottom-right, frame-item-bottom-wide, frame-item-center, frame-item-left, code-highlight, polygon-concave-blue, square-blue, color-picker-button, container-center, container-dashed, container-dashed-item, runner-blue, runner-red, lines-join, arrows-to-center, movie-camera-red-cut, cube-compressed, image-compressed, capsule-mesh, cone-joint-red, cube-mesh-red, cube-open-blue, ring-green, stairs-mesh-red, level-spectrum — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D141", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `frame-item-bottom`, `frame-item-bottom-left`, `frame-item-bottom-right`, `frame-item-bottom-wide`, `frame-item-center`, `frame-item-left`, `code-highlight`, `polygon-concave-blue`, `square-blue`, `color-picker-button`, `container-center`, `container-dashed`, `container-dashed-item`, `runner-blue`, `runner-red`, `lines-join`, `arrows-to-center`, `movie-camera-red-cut`, `cube-compressed`, `image-compressed`, `capsule-mesh`, `cone-joint-red`, `cube-mesh-red`, `cube-open-blue`, `ring-green`, `stairs-mesh-red`, `level-spectrum`.
+- **Concept:** node types of the Godot game engine. Blue stands for flat (2D), red for spatial (3D), yellow for meshes, green for containers.
+- **Based on:** `movie-camera-red-cut`: `devices/movie-camera-red`, `actions/edit/cut`; `color-picker-button`: `actions/draw/color-picker`; `image-compressed`: `mime/image`; `cube-compressed`: the page of `mime/document-cube`, `objects/cube`; both with the folder of `mime/image-svg+xml-compressed`; `cube-mesh-red`, `stairs-mesh-red`, `capsule-mesh`: in the manner of `objects/cube-mesh`. The others are drawn new.
+- **SVG:** `icons-svg/actions/alignment/`, `actions/code/`, `actions/draw/`, `actions/layout/`, `actions/object/`, `actions/text/`, `actions/view/`, `devices/`, `mime/`, `objects/`, `status/level/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 27 (10 sizes each), one each in `devices/` and `status/`, two in `mimetypes/`, the others in `actions/` · shadow navy, none for `container-dashed`, `code-highlight` and under the lines (`class="no-shadow"`) of `container-dashed-item` and `lines-join` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 54 SVGs, 0 errors after corrections. `check-icon.py --png`: 270 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — color-frame, draw-brush-frame, draw-brush-rainbow, image-brush, triangle-letter-a, node-graph-rainbow, container-bars, marker-a-left, marker-a-right, marker-e-left, marker-e-right, circle-selected, movie-camera-blue, movie-camera-red, movie-camera-star-blue, movie-camera-star-grey, movie-camera-star-violet, movie-camera-star-yellow, bone, bone-blue, bone-red, bone-violet, cube-cutout, cube-mesh, megaphone, oven, push-button, shader-rainbow — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

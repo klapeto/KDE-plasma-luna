@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="button5-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.7" style="stop-color:#f2f0e6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ccc7ba;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow6-clip">
+   <path d="M1 3 H14 V12 H1 z" />
+  </clipPath>
+  <filter id="shadow6-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <linearGradient id="picker2-linearGradient8849">
+   <stop style="stop-color:#ffdb9d;stop-opacity:1" offset="0" id="picker2-stop8845" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="picker2-stop8847" />
+  </linearGradient>
+  <linearGradient id="picker2-linearGradient6225">
+   <stop style="stop-color:#d3d3d3;stop-opacity:1;" offset="0" id="picker2-stop6221" />
+   <stop style="stop-color:#494949;stop-opacity:1" offset="1" id="picker2-stop6223" />
+  </linearGradient>
+  <linearGradient id="picker2-linearGradient5451">
+   <stop style="stop-color:#deffff;stop-opacity:1" offset="0" id="picker2-stop5447" />
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="1" id="picker2-stop5449" />
+  </linearGradient>
+  <linearGradient xlink:href="#picker2-linearGradient5451" id="picker2-linearGradient5453" x1="120.87302" y1="172.98" x2="142.97995" y2="107.44395" gradientUnits="userSpaceOnUse" gradientTransform="rotate(45,128.92532,123.4315)" />
+  <radialGradient xlink:href="#picker2-linearGradient6225" id="picker2-radialGradient6227" cx="120.87949" cy="29.069555" fx="120.87949" fy="29.069555" r="19.999969" gradientTransform="matrix(0.70710678,0.70710678,-0.95630118,0.95630118,134.59567,-63.306651)" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#picker2-linearGradient6225" id="picker2-linearGradient6767" x1="96.359406" y1="66.054787" x2="157.35884" y2="66.054787" gradientUnits="userSpaceOnUse" gradientTransform="rotate(45,128.48763,124.48818)" />
+  <linearGradient xlink:href="#picker2-linearGradient8849" id="picker2-linearGradient8851" x1="55.418365" y1="180.7269" x2="114.69144" y2="180.7269" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="button">
+  <g transform="translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-49.9167)">
+   <rect x="3.3" y="16.6" width="93.4" height="66.7" rx="8" style="fill:url(#button5-a);stroke:#003366;stroke-width:6.67" />
+  </g>
+ </g>
+ <g id="picker-shadow" clip-path="url(#shadow6-clip)">
+  <g transform="translate(0.5,0.4)" style="filter:url(#shadow6-blur);opacity:0.5">
+   <g transform="translate(9.0000,6.0000) scale(0.85551,0.85551) translate(-8.0000,-8.0000)">
+    <g transform="translate(-12.567709)" id="shadow6-picker2-layer1">
+     <g id="shadow6-picker2-g9871" transform="matrix(0.08220508,0,0,0.08220508,9.7638247,-1.9960821)" style="stroke-width:6.46364;stroke-miterlimit:4;stroke-dasharray:none">
+      <path id="shadow6-picker2-rect1698" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:6.46364;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 153.35021,82.441309 16.5653,16.565306 -90.138573,90.138575 c -14.672112,4.05495 -27.309256,16.95789 -29.823848,13.93257 -2.941013,-2.31278 10.19578,-15.79553 13.258542,-30.49788 z" />
+      <path id="shadow6-picker2-rect1996" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:6.46364;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="M 179.12627,84.441036 166.6106,71.925366 c 22.7787,-70.2778304 85.35177,-6.744914 12.51567,12.51567 z" />
+      <path style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:6.46364;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 92.064322,143.87368 h 32.939208 l -42.449737,43.2151 -10.811768,6.03342 -21.091799,10.59999 0.7144,-5.79553 12.182962,-26.32402 z" id="shadow6-picker2-path8744" />
+      <path id="shadow6-picker2-path9359" style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:6.46364;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 153.35021,82.441309 16.5653,16.565306 -90.138573,90.138575 c -14.672112,4.05495 -27.309256,16.95789 -29.823848,13.93257 -2.941013,-2.31278 10.19578,-15.79553 13.258542,-30.49788 z" />
+      <path id="shadow6-picker2-rect1873" style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:6.46364;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 167.69039,71.047422 11.867,11.866998 c 1.48694,5.527594 9.92141,15.059596 10.94444,22.73525 0.72379,5.43058 0.17282,7.84523 -3.12717,10.93102 L 135.75405,64.96008 c 3.62081,-3.172717 4.40315,-4.458129 9.77691,-3.934307 7.57642,0.738532 17.29442,9.01351 22.15943,10.021649 z" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="picker">
+  <g transform="translate(9.0000,6.0000) scale(0.85551,0.85551) translate(-8.0000,-8.0000)">
+   <g transform="translate(-12.567709)" id="picker2-layer1">
+    <g id="picker2-g9871" transform="matrix(0.08220508,0,0,0.08220508,9.7638247,-1.9960821)" style="stroke-width:6.46364;stroke-miterlimit:4;stroke-dasharray:none">
+     <path id="picker2-rect1698" style="fill:url(#picker2-linearGradient5453);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:6.46364;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 153.35021,82.441309 16.5653,16.565306 -90.138573,90.138575 c -14.672112,4.05495 -27.309256,16.95789 -29.823848,13.93257 -2.941013,-2.31278 10.19578,-15.79553 13.258542,-30.49788 z" />
+     <path id="picker2-rect1996" style="fill:url(#picker2-radialGradient6227);fill-opacity:1;fill-rule:evenodd;stroke:#2c2c2c;stroke-width:6.46364;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="M 179.12627,84.441036 166.6106,71.925366 c 22.7787,-70.2778304 85.35177,-6.744914 12.51567,12.51567 z" />
+     <path style="fill:url(#picker2-linearGradient8851);fill-opacity:1;stroke:none;stroke-width:6.46364;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 92.064322,143.87368 h 32.939208 l -42.449737,43.2151 -10.811768,6.03342 -21.091799,10.59999 0.7144,-5.79553 12.182962,-26.32402 z" id="picker2-path8744" />
+     <path id="picker2-path9359" style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#0066cc;stroke-width:6.46364;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 153.35021,82.441309 16.5653,16.565306 -90.138573,90.138575 c -14.672112,4.05495 -27.309256,16.95789 -29.823848,13.93257 -2.941013,-2.31278 10.19578,-15.79553 13.258542,-30.49788 z" />
+     <path id="picker2-rect1873" style="fill:url(#picker2-linearGradient6767);fill-opacity:1;fill-rule:evenodd;stroke:#2c2c2c;stroke-width:6.46364;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 167.69039,71.047422 11.867,11.866998 c 1.48694,5.527594 9.92141,15.059596 10.94444,22.73525 0.72379,5.43058 0.17282,7.84523 -3.12717,10.93102 L 135.75405,64.96008 c 3.62081,-3.172717 4.40315,-4.458129 9.77691,-3.934307 7.57642,0.738532 17.29442,9.01351 22.15943,10.021649 z" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
