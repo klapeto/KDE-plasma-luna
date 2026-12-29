@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — guideline-horizontal, guideline-vertical, toggle-switch, window-toolbar, foldable-open — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D116", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `actions/alignment/guideline-horizontal`, `actions/alignment/guideline-vertical`, `actions/layout/toggle-switch`, `actions/window/window-toolbar`, `devices/foldable-open`.
+- **Concept:** guidelines of a layout, red and dashed as in `edit-guides`; a switch that is on; a window with a toolbar; a foldable phone opened flat.
+- **Based on:** `actions/window/window`; `foldable-open` follows the phone of `devices/foldable-resize`. The others are drawn from scratch, at 16 px on whole pixels where they are straight.
+- **SVG:** in the folders named above; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `foldable-open` in `devices/`, 4 in `actions/` (10 sizes each) · shadow navy, none for the guidelines (lines without a background, 7.3) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 10 SVGs, 0 errors. `check-icon.py --png`: 50 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — kotlin-convert — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
