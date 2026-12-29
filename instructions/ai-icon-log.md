@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — kotlin-convert — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D115", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icon:** `mime/kotlin-convert`.
+- **Concept:** converting a file to Kotlin: a green arrow leads into the Kotlin page.
+- **Based on:** `mime/text-x-kotlin`; the green arrow of the earlier batches.
+- **SVG:** in `mime/`; with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `mimetypes/` (10 sizes) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request this name; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 2 SVGs, 0 errors. `check-icon.py --png`: 10 PNGs, 0 errors. Looked at as SVG and as PNG; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — cellphone-landscape, cellphone-landscape-reverse, cellphone-portrait-reverse, car-run, monitors, rotary-controller, map-marker — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
