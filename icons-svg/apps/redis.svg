@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#eea19d;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#d92e26;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a3221c;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="d" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#d69a9a;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#a31f1f;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#7a1717;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-2.543,-2.623) scale(0.15964)">
+   <path d="M20 187 V218 L152 277 C160 281 168 281 176 277 L300 218 V187 z" style="fill:url(#d);stroke:#4d0a0a;stroke-width:7.516778523489934;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M20 187 L155 133 C163 130 170 130 178 133 L300 182 V190 L176 245 C168 249 160 249 152 245 L20 194 z" style="fill:url(#a);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M20 142 V173 L152 232 C160 236 168 236 176 232 L300 173 V142 z" style="fill:url(#d);stroke:#4d0a0a;stroke-width:7.516778523489934;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M20 142 L155 88 C163 85 170 85 178 88 L300 137 V145 L176 200 C168 204 160 204 152 200 L20 149 z" style="fill:url(#a);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M20 97 V128 L152 187 C160 191 168 191 176 187 L300 128 V97 z" style="fill:url(#d);stroke:#4d0a0a;stroke-width:7.516778523489934;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M20 97 L155 43 C163 40 170 40 178 43 L300 92 V100 L176 155 C168 159 160 159 152 155 L20 104 z" style="fill:url(#a);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M165 55 L174 64 L197 62 L184 72 L196 80 L174 79 L166 92 L158 79 L131 76 L153 69 L143 58 L162 63 z" style="fill:#ffffff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <ellipse cx="103" cy="95" rx="34" ry="13" transform="rotate(0 103 95)" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   <path d="M120 120 L186 110 L166 138 z" style="fill:#ffffff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M184 93 L225 80 L225 108 z" style="fill:#a11f1f;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M225 80 L264 93 L225 108 z" style="fill:#6b1010;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

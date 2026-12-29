@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#c9ced6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-1.313,-1.085) scale(0.15195)">
+   <path d="M14 235 C14 225 25 222 45 222 C60 222 65 205 85 190 C120 165 160 165 190 150 C215 130 215 85 245 68 C260 58 285 66 305 60 C308 75 300 90 280 102 C268 112 265 140 258 170 L250 205 C252 220 258 225 262 228 C250 236 235 232 226 222 C210 225 205 240 195 250 L165 258 C172 248 176 238 176 228 C150 218 110 218 85 222 C65 228 55 250 30 252 C18 252 15 246 28 240 C20 242 14 240 14 235 z" style="fill:url(#a);stroke:#595959;stroke-width:8;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M250 190 L262 230 C250 236 236 232 224 222 C232 212 242 200 250 190 z" style="fill:#595959;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M176 228 C178 215 183 208 192 196 C194 212 206 216 222 198" style="fill:none;stroke:#595959;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   <ellipse cx="263" cy="81" rx="7" ry="5" transform="rotate(-20 263 81)" style="fill:#595959;stroke:none;stroke-width:0.00" />
+  </g>
+ </g>
+</svg>

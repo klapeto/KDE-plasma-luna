@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="l" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#b1cfe9;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#5294cf;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3e6f9b;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="m" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a1c0df;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#2e73b8;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#22568a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="d" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#9bb5d1;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#205b99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#184473;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="scale(0.32609)">
+   <g transform="translate(-111.879,-176.351) scale(0.32978)">
+    <path d="M347 558 L358 555 L358 655 L347 651 z" style="fill:url(#d);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M358 555 L376 560 L376 648 L358 655 z" style="fill:url(#l);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M441 560 L458 555 L458 655 L441 648 z" style="fill:url(#d);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M458 555 L471 558 L471 651 L458 655 z" style="fill:url(#l);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M347 558 L358 555 L376 560 L376 648 L358 655 L347 651 z" style="fill:none;stroke:#0d2e52;stroke-width:4.184636118598384;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M441 560 L458 555 L471 558 L471 651 L458 655 L441 648 z" style="fill:none;stroke:#0d2e52;stroke-width:4.184636118598384;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M376 544 L397 537 L397 672 L376 664 z" style="fill:url(#d);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M397 537 L420 537 L420 672 L397 672 z" style="fill:url(#m);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M420 537 L441 544 L441 664 L420 672 z" style="fill:url(#l);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M376 544 L397 537 L420 537 L441 544 L441 664 L420 672 L397 672 L376 664 z" style="fill:none;stroke:#0d2e52;stroke-width:4.184636118598384;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

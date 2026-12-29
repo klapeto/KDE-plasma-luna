@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#aac9fa;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#4286f5;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3264b8;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(-0.820,-154.624) scale(0.29408)">
+   <path d="M37.10 542.98 Q41.00 536.00 49.00 536.00 L113.00 536.00 Q121.00 536.00 124.90 542.98 L155.10 597.02 Q159.00 604.00 155.10 610.98 L124.90 665.02 Q121.00 672.00 113.00 672.00 L49.00 672.00 Q41.00 672.00 37.10 665.02 L6.90 610.98 Q3.00 604.00 6.90 597.02 z" style="fill:url(#a);stroke:#0d3380;stroke-width:4.080536912751677;stroke-linejoin:round;stroke-linecap:round" />
+   <g transform="rotate(0 82 604)">
+    <path d="M82 604 V574 M72 556 V566 L82 574 L92 566 V556" style="fill:none;stroke:#ffffff;stroke-width:9;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <g transform="rotate(120 82 604)">
+    <path d="M82 604 V574 M72 556 V566 L82 574 L92 566 V556" style="fill:none;stroke:#ffffff;stroke-width:9;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <g transform="rotate(240 82 604)">
+    <path d="M82 604 V574 M72 556 V566 L82 574 L92 566 V556" style="fill:none;stroke:#ffffff;stroke-width:9;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <circle cx="82" cy="604" r="9" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+  </g>
+ </g>
+</svg>
