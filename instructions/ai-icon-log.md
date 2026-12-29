@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — insert-after, insert-before, interpolation-cubic, interpolation-cubic-angle, interpolation-linear, interpolation-linear-angle, interpolation-raw, wrap-clamp, container-split, scrollbar-horizontal, frame-nodes-red-info, cellphone-drag, cellphone-touch, game-pad-press, joystick-move, mouse-move, phone-apple-iphone-plug, touchpad-magnify, touchpad-pan, beam-yellow, clapperboard-dropdown, cube-image, heart, hill-blue, hinge-red, key-press-gear, key-press-letter, key-press-lightning, piano-keys-press, robot-arm-red — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D146", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `insert-after`, `insert-before`, `interpolation-cubic`, `interpolation-cubic-angle`, `interpolation-linear`, `interpolation-linear-angle`, `interpolation-raw`, `wrap-clamp`, `container-split`, `scrollbar-horizontal`, `frame-nodes-red-info`, `cellphone-drag`, `cellphone-touch`, `game-pad-press`, `joystick-move`, `mouse-move`, `phone-apple-iphone-plug`, `touchpad-magnify`, `touchpad-pan`, `beam-yellow`, `clapperboard-dropdown`, `cube-image`, `heart`, `hill-blue`, `hinge-red`, `key-press-gear`, `key-press-letter`, `key-press-lightning`, `piano-keys-press`, `robot-arm-red`.
+- **Concept:** node types, input events and curve modes of the Godot game engine.
+- **Based on:** `heart`: `objects/heart-pulse`; `scrollbar-horizontal`: `actions/layout/scrollbar`; `container-split`: the other `container-*`; `cube-image`: `actions/view/preview`; `frame-nodes-red-info`: `actions/selection/frame-nodes-red`; `clapperboard-dropdown`: `objects/clapperboard-add`; `phone-apple-iphone-plug`: `devices/phone-apple-iphone` and the plug of `objects/plugin-plug`. The others are new drawings.
+- **SVG:** `icons-svg/actions/`, `devices/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `actions/`, 22, and `devices/`, 8 (10 sizes each) · shadow navy, none for `interpolation-*` (simple lines) · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 60 SVGs, 0 errors after corrections. `check-icon.py --png`: 300 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — checkbox-empty-off, checkbox-partial-off, radio-button-empty-off, radio-button-off, scroll-button-left, scroll-button-left-hover, scroll-button-right, scroll-button-right-hover, scroll-thumb, scroll-thumb-hover, scroll-thumb-pressed, spin-buttons, spin-buttons-off, resize-grip-top-left, progress-blocks, slider-thumb, slider-thumb-hover — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

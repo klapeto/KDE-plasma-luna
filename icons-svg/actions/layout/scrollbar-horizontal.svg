@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#e1eafe;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#aec8f7;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <rect x="1" y="14" width="44" height="18" style="fill:#f2f5fc;stroke:#a6b8d9;stroke-width:1.6" />
+  <rect x="1" y="14" width="14" height="18" rx="3" style="fill:url(#a);stroke:#4d78cc;stroke-width:1.90" />
+  <rect x="16" y="14" width="14" height="18" rx="3" style="fill:url(#a);stroke:#4d78cc;stroke-width:1.90" />
+  <rect x="31" y="14" width="14" height="18" rx="3" style="fill:url(#a);stroke:#4d78cc;stroke-width:1.90" />
+  <path d="M10 18.6 L5.8 23 L10 27.4 M36 18.6 L40.2 23 L36 27.4" style="fill:none;stroke:#26407a;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M20 19 V27 M23 19 V27 M26 19 V27" style="fill:none;stroke:#4d78cc;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>
