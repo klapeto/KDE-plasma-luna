@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — panel, radio-button-group, text-frame-color, text-box-color — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D138", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** in `actions/`: `panel`, `radio-button-group`, `text-frame-color`, `text-box-color`.
+- **Concept:** parts of a dialog. The red letters stand for formatted text, in the red of `format-text-color`.
+- **Based on:** `radio-button-group`: `actions/layout/radio-button`; `panel`, `text-frame-color`: `actions/text/text-field-framed`; `text-box-color`: `actions/code/text-box`, `actions/code/password-box`.
+- **SVG:** `icons-svg/actions/layout/`, `actions/text/`, `actions/code/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 4 (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 8 SVGs, 0 errors after a correction. `check-icon.py --png`: 40 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — twitch, twitter, youtube, weather-sunrise, weather-sunset, weather-wind, truck, umbrella, lightning-off, trend-up, trend-down, toggle-switch-off, error-octagon, error-square, command-key, user-remove — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
