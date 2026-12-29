@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="t" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#737373;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#1a1a1a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#000000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0.4">
+   <stop offset="0" style="stop-color:#ffe066;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff8c1a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff4d6a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="g2" x1="0" y1="0" x2="0.3" y2="1">
+   <stop offset="0" style="stop-color:#ff66a3;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff318c;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#7a3dff;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="shadow12-clip">
+   <path d="M4.60 12.27 L23.00 1.73 L41.40 12.27 L41.40 33.73 L23.00 44.28 L23.00 23.00 L4.60 32.97 z" />
+  </clipPath>
+  <filter id="shadow12-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.7" />
+  </filter>
+  <linearGradient id="e" x1="0" y1="0" x2="0.3" y2="1">
+   <stop offset="0" style="stop-color:#ffeb99;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffbf1f;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e68a00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="hexagon">
+  <path d="M3.73 11.88 L23.00 0.77 L42.27 11.88 L23.00 23.00 z" style="fill:url(#g1);stroke:#b33c00;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M42.27 11.88 L42.27 34.12 L23.00 45.23 L23.00 23.00 z" style="fill:url(#g2);stroke:#660080;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M3.73 11.88 L23.00 23.00 L3.73 34.12 z" style="fill:url(#t);stroke:#000000;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="badge-shadow" clip-path="url(#shadow12-clip)">
+  <g transform="translate(-1,0.75)" style="filter:url(#shadow12-blur);opacity:0.5">
+   <rect x="11.7" y="28.7" width="33.6" height="16.6" rx="4.5" style="fill:#000000;stroke:#000000;stroke-width:1.4" />
+   <g transform="translate(15.83,32.2) scale(0.88)">
+    <path d="M5.6 0 H0 V11 H5.6 M0 5.4 H5" style="fill:none;stroke:#000000;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <g transform="translate(23.92,32.2) scale(0.88)">
+    <path d="M0 11 L4.4 0 L8.8 11 M1.6 7.4 H7.2" style="fill:none;stroke:#000000;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <g transform="translate(34.84,32.2) scale(0.88)">
+    <path d="M0 11 V0 H4 C6 0 7.2 1.2 7.2 3 C7.2 4.9 6 6.1 4 6.1 H0" style="fill:none;stroke:#000000;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="badge">
+  <rect x="11.7" y="28.7" width="33.6" height="16.6" rx="4.5" style="fill:url(#e);stroke:#804d00;stroke-width:1.4" />
+  <g transform="translate(15.83,32.2) scale(0.88)">
+   <path d="M5.6 0 H0 V11 H5.6 M0 5.4 H5" style="fill:none;stroke:#000000;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g transform="translate(23.92,32.2) scale(0.88)">
+   <path d="M0 11 L4.4 0 L8.8 11 M1.6 7.4 H7.2" style="fill:none;stroke:#000000;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g transform="translate(34.84,32.2) scale(0.88)">
+   <path d="M0 11 V0 H4 C6 0 7.2 1.2 7.2 3 C7.2 4.9 6 6.1 4 6.1 H0" style="fill:none;stroke:#000000;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

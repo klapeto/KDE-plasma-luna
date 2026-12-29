@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — clion, intellij-idea, pycharm and 30 further product logos — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "looks ok, continue next", meaning batch D121 of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons, all in `apps/`:** `appcode`, `appcode-eap`, `clion`, `clion-eap`, `cursor-editor`, `datagrip`, `dataspell`, `dataspell-eap`, `goland`, `goland-eap`, `intellij-idea`, `intellij-idea-eap`, `jetbrains`, `jetbrains-aqua`, `jetbrains-fleet`, `jetbrains-gateway`, `jetbrains-gateway-eap`, `jetbrains-off`, `junie`, `junie-cloud`, `junie-off`, `phpstorm`, `phpstorm-eap`, `pycharm`, `pycharm-eap`, `rider`, `rider-eap`, `rubymine`, `rubymine-eap`, `rustrover`, `rustrover-eap`, `webstorm`, `webstorm-eap`.
+- **Concept:** the logos of development tools: their own shapes, colours and letters with the Luna finish (gradient, dark outline, light from the upper left). `-eap` is a preview version with its orange badge, `-off` a grey one.
+- **Based on:** the products' logos, redrawn with fewer and simpler shapes, not traced; `network/cloud` for `junie-cloud`. The letters are drawn as paths, at 16 px on whole pixels.
+- **SVG:** `icons-svg/apps/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 33 in `apps/` (10 sizes each) · shadow navy · Krita found as a local AppImage.
+- **Aliases:** none. The icon name is the name of the SVG; an application that requests such a name, such as `clion` or `pycharm`, gets this icon.
+- **Verification:** `check-icon.py --ai`: 66 SVGs, 0 errors. `check-icon.py --png`: 330 PNGs, 0 errors. All were looked at on one sheet as SVG and as PNG; `preview-icon.py` was not run for each.
+- **Deviations:** letters (section 4 says none) and colours outside the palette, because a logo isn't recognised without them. At 16 px the "EAP" badge has no internal shadow: it is as wide as the logo.
+- **Open issues:** pending manual review by the maintainer. The logos are trademarks of their owners.
+
 ### 2026-12-29 — plugin-add, plugin-lightning, plugin-sleep, plugin-2, detective-flask, detective-eye, services-document, process-back, process-error, process-back-error, glasses-button-1, glasses-button-2 — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

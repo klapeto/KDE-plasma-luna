@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="b0" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#8ceec6;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#00d980;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#00a964;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="b1" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#8cc5ff;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#007fff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0063c7;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="b2" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#c0b3ff;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#7256ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#5943c7;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="t" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#737373;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#1a1a1a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#000000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="shapes">
+  <path d="M22.85 7.35 Q24.86 4.79 28.12 4.79 L37.95 4.79 Q41.21 4.79 41.21 8.05 L41.21 14.17 Q41.21 17.43 39.10 19.90 L19.54 42.82 Q17.43 45.30 14.17 45.30 L8.05 45.30 Q4.79 45.30 4.79 42.04 L4.79 33.69 Q4.79 30.43 6.80 27.87 z" style="fill:url(#b0);stroke:#006c40;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M0.70 3.96 Q0.70 0.70 3.96 0.70 L27.18 0.70 Q30.43 0.70 31.89 3.61 L34.55 8.94 Q36.01 11.85 33.81 14.25 L17.77 31.75 Q15.57 34.15 12.46 33.18 L3.81 30.48 Q0.70 29.50 0.70 26.25 z" style="fill:url(#b1);stroke:#004080;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M37.05 17.42 Q39.72 15.57 41.40 18.36 L43.62 22.06 Q45.30 24.86 45.30 28.12 L45.30 38.33 Q45.30 41.58 42.08 42.08 L24.36 44.80 Q21.14 45.30 19.86 42.31 L16.85 35.29 Q15.57 32.29 18.25 30.44 z" style="fill:url(#b2);stroke:#392b80;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="tile">
+  <rect x="7.5" y="7.5" width="31" height="31" style="fill:url(#t)" />
+  <g transform="translate(12.50,12.7) scale(1)">
+   <path d="M4.6 0 C7.4 0 9.2 2.3 9.2 5.5 C9.2 8.7 7.4 11 4.6 11 C1.8 11 0 8.7 0 5.5 C0 2.3 1.8 0 4.6 0 z M5.8 8 L9 11.6" style="fill:none;stroke:#ffffff;stroke-width:2.7;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g transform="translate(25.70,12.7) scale(1)">
+   <path d="M0 11 L4.4 0 L8.8 11 M1.6 7.4 H7.2" style="fill:none;stroke:#ffffff;stroke-width:2.7;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <rect x="11.5" y="31.5" width="12" height="2.4" style="fill:#ffffff" />
+ </g>
+</svg>

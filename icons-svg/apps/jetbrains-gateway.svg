@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="t" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#737373;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#1a1a1a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#000000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0.4">
+   <stop offset="0" style="stop-color:#ffe066;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff8c1a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff4d6a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="g2" x1="0" y1="0" x2="0.3" y2="1">
+   <stop offset="0" style="stop-color:#ff66a3;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff318c;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#7a3dff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="hexagon">
+  <path d="M3.73 11.88 L23.00 0.77 L42.27 11.88 L23.00 23.00 z" style="fill:url(#g1);stroke:#b33c00;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M42.27 11.88 L42.27 34.12 L23.00 45.23 L23.00 23.00 z" style="fill:url(#g2);stroke:#660080;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M3.73 11.88 L23.00 23.00 L3.73 34.12 z" style="fill:url(#t);stroke:#000000;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>
