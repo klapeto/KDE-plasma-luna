@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- luna: size-exception: overlay badge, circles the edge of the icon below -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="a" gradientUnits="objectBoundingBox" cx=".35" cy=".3" r=".75">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset=".3" stop-color="#6dc36d" />
+   <stop offset=".75" stop-color="#1fa31f" />
+   <stop offset="1" stop-color="#1fa31f" />
+  </radialGradient>
+ </defs>
+ <g id="ball">
+  <circle cx="34.38441917710342" cy="11.615580822896582" r="6.8" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+  <circle cx="34.38441917710342" cy="11.615580822896582" r="5.6" style="fill:url(#a);stroke:#0d4d0d;stroke-width:1.20" />
+ </g>
+</svg>

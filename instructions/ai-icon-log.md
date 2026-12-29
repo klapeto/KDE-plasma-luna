@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — status/process/process-ball-blue-1 to -8, process-ball-green-1 to -8 — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D131", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `status/process-ball-blue-1` to `-8`, `status/process-ball-green-1` to `-8`.
+- **Concept:** an overlay for an icon whose task is running: one glossy ball that circles its edge clockwise in 8 steps, 8 at the top. Its white rim keeps it visible on any colour.
+- **Based on:** the balls of `status/process/process-working-1`; drawn new.
+- **SVG:** `icons-svg/status/process/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** 16 in `status/` (10 sizes each) · shadow navy, none at 16 px · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 32 SVGs, 0 errors. `check-icon.py --png`: 160 PNGs, 0 errors. All were looked at on one sheet, and at 16 px on three icons; `preview-icon.py` was not run.
+- **Deviations:** size and centre (6.2), because it is an overlay badge; marked with `size-exception` in the SVGs.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — 27 logos: apple, react, chromium, brave, google-play, microsoft-azure, xcode and 20 others — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
