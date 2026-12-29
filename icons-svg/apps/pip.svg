@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="yt" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#fff2b3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffdb4d;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="y" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffe680;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#f2b600;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#d1d1d1;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="bt" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#b3d9ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#5c9ccc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="bd" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#4d85b3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1f5280;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#73b3e6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2e6da3;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <path d="M34.43 7.93 L42.52 9.95 L34.43 13.23 z" style="fill:url(#yt);stroke:#996600;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M34.43 13.23 L42.52 9.95 L42.52 28.14 L34.43 31.43 z" style="fill:url(#y);stroke:#996600;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M19.01 26.38 L34.43 20.06 L34.43 40.27 L19.01 45.83 z" style="fill:url(#y);stroke:#996600;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M11.18 39.52 L19.01 36.48 L19.01 45.83 L11.18 42.8 z" style="fill:url(#w);stroke:#666666;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M3.6 18.04 L11.18 15.0 L19.01 19.05 L11.18 21.83 z" style="fill:url(#bt);stroke:#0d3359;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M3.6 18.04 L11.18 21.83 L11.18 39.52 L3.6 35.73 z" style="fill:url(#bd);stroke:#0d3359;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M11.18 21.83 L19.01 19.05 L19.01 36.48 L11.18 39.52 z" style="fill:url(#b);stroke:#0d3359;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M11.18 5.65 L26.6 0.6 L34.43 4.14 L19.01 9.44 z" style="fill:url(#bt);stroke:#0d3359;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M11.18 5.65 L19.01 9.44 L19.01 19.05 L11.18 15.0 z" style="fill:url(#bd);stroke:#0d3359;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M19.01 9.44 L34.43 4.14 L34.43 20.06 L19.01 26.38 z" style="fill:url(#b);stroke:#0d3359;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+  <circle cx="22.3" cy="12.73" r="1.8" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+  <circle cx="31.65" cy="36.74" r="1.8" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+ </g>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#c6c8d2;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#80849a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#606374;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="b" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#2e7d4a;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#59b374;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a6e0b8;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="logo">
+  <g transform="translate(0.3,-0.15) scale(0.4457)">
+   <path d="M50 2 C30 2 28 10 28 18 V28 H52 V32 H18 C6 32 2 42 2 52 C2 64 6 73 17 73 H26 V60 C26 52 33 46 41 46 H62 C69 46 74 41 74 34 V18 C74 8 66 2 50 2 z" style="fill:url(#a);stroke:#33363d;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="38" cy="14" r="5" style="fill:#ffffff" />
+   <g transform="rotate(180 51 52.5)">
+    <path d="M50 2 C30 2 28 10 28 18 V28 H52 V32 H18 C6 32 2 42 2 52 C2 64 6 73 17 73 H26 V60 C26 52 33 46 41 46 H62 C69 46 74 41 74 34 V18 C74 8 66 2 50 2 z" style="fill:url(#b);stroke:#1a5c33;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="38" cy="14" r="5" style="fill:#ffffff" />
+   </g>
+  </g>
+ </g>
+</svg>

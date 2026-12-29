@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <radialGradient id="a0" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#bdd4fb;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#4285f4;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#356ac3;stop-opacity:1" />
+  </radialGradient>
+  <radialGradient id="a1" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#f8bdb8;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ea4335;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bb362a;stop-opacity:1" />
+  </radialGradient>
+  <radialGradient id="a2" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#b8e1c3;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#34a853;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2a8642;stop-opacity:1" />
+  </radialGradient>
+  <radialGradient id="a3" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#fee8a8;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#fbbc05;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#c99604;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="logo">
+  <circle cx="13.4" cy="15.6" r="12.6" style="fill:url(#a0);stroke:#21427a;stroke-width:1.20" />
+  <circle cx="34" cy="21.4" r="7.4" style="fill:url(#a1);stroke:#75221a;stroke-width:1.20" />
+  <circle cx="42.2" cy="8.6" r="3.1" style="fill:url(#a2);stroke:#1a542a;stroke-width:1.20" />
+  <circle cx="34" cy="38" r="7.2" style="fill:url(#a3);stroke:#7e5e02;stroke-width:1.20" />
+ </g>
+</svg>
