@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <linearGradient id="v" gradientUnits="userSpaceOnUse" x1="0" y1="1.00" x2="0" y2="45.00">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#ff6699" />
+   <stop offset="1.0000" stop-color="#ff6699" />
+  </linearGradient>
+ </defs>
+ <g id="art">
+  <rect x="1" y="1" width="44" height="44" rx="2" style="fill:url(#v);stroke:#1a1a26;stroke-width:1.90" />
+  <rect x="10" y="10" width="26" height="26" rx="1" style="fill:#ffffff;stroke:#1a1a26;stroke-width:1.60" />
+  <path d="M21.96 13.64 L25.16 13.64 L16.32 22.48 L13.120000000000001 22.48 z" style="fill:#8c8ca6;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M28.72 15.2 L31.919999999999998 15.2 L17.359999999999996 29.76 L14.159999999999997 29.76 z" style="fill:#8c8ca6;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M31.84 23.52 L35.04 23.52 L26.2 32.36 L23.0 32.36 z" style="fill:#8c8ca6;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+</svg>

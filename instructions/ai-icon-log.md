@@ -38,6 +38,20 @@ Write "none" rather than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — array-integers, array-strings, array-vectors-2, array-vectors-3, color-ring-square, color-square-bar, color-wheel-bar, path-curve-arrow-blue, path-curve-arrow-red, path-curve-blue, path-curve-red, placeholder-image, placeholder-rainbow, parallax, parallax-blue, container-panel, mesh-yellow-placeholder, pin-blue, viewports-2-columns, viewports-2-rows, viewports-3-columns, viewports-3-rows, viewports-4, bone-blue-impact, bone-red-impact, clapperboard, clapperboard-folder, cloud-particles-rainbow, cube-placeholder, panorama-rainbow, plane-mesh, plane-normal, sky-rainbow — new
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D150", a batch of the intellij-luna-theme repository, whose new designs are made here first.
+- **Icons:** `array-integers`, `array-strings`, `array-vectors-2`, `array-vectors-3`, `color-ring-square`, `color-square-bar`, `color-wheel-bar`, `path-curve-arrow-blue`, `path-curve-arrow-red`, `path-curve-blue`, `path-curve-red`, `placeholder-image`, `placeholder-rainbow`, `parallax`, `parallax-blue`, `container-panel`, `mesh-yellow-placeholder`, `pin-blue`, `viewports-2-columns`, `viewports-2-rows`, `viewports-3-columns`, `viewports-3-rows`, `viewports-4`, `bone-blue-impact`, `bone-red-impact`, `clapperboard`, `clapperboard-folder`, `cloud-particles-rainbow`, `cube-placeholder`, `panorama-rainbow`, `plane-mesh`, `plane-normal`, `sky-rainbow`.
+- **Concept:** node types and editor signs of the Godot game engine.
+- **Based on:** `array-*`: `actions/code/array`; `clapperboard`, `clapperboard-folder`: `objects/clapperboard-add`, with `places/folder-closed`; `bone-*-impact`: `objects/bone-blue`, `objects/bone-red`; `pin-blue`: `actions/tools/pin`; `cloud-particles-rainbow`: `objects/cloud-particles-blue`; `mesh-yellow-placeholder`: `actions/selection/mesh-yellow`; `cube-placeholder`: `objects/cube-image`; `plane-mesh`: `objects/cube-mesh`; `container-panel`: `actions/layout/container-grid`. The others are new drawings.
+- **SVG:** `icons-svg/actions/`, `objects/`; each with a `.16.svg`, which intellij-luna-theme needs.
+- **PNGs:** `actions/`, 33 (10 sizes each) · shadow navy, none for `array-*` (flat signs) and the marks of `bone-*-impact` · Krita found as a local AppImage.
+- **Aliases:** none. No application is known to request these names; the icon name is the name of the SVG.
+- **Verification:** `check-icon.py --ai`: 66 SVGs, 0 errors after corrections. `check-icon.py --png`: 330 PNGs, 0 errors. All were looked at on one sheet; `preview-icon.py` was not run.
+- **Deviations:** none.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — array-bytes, array-colors, array-floats, draw-null, draw-polygon-arrow, edit-path, node-root, container-nine-patch, data-container, location-arrow-up-red, map-pin-blue, region-blue, region-blue-link, region-red, region-red-link, chevrons-down, mesh-steel-cutout, mesh-yellow-arrow, warning-dots-2, warning-dots-3, warning-dots-4, network-wireless-hotspot-add, network-wireless-hotspot-sync, bulb-red, crescent-red, cube-rgb, onion, ring-blue, ring-off, ring-red, shadow-polygon-blue, traffic-cone-blue, traffic-cone-red — new
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
